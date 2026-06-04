@@ -1,6 +1,7 @@
 import { FileText, Download, Library as LibraryIcon, BookOpen, ArrowRight } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 import { SHIURIM_DATA } from '../data';
+import { SEO } from '../components/SEO';
 
 const LIBRARY_CATEGORIES = [
   'Torá',
@@ -15,10 +16,37 @@ const LIBRARY_CATEGORIES = [
 ];
 
 export default function Library() {
-  const documents = SHIURIM_DATA.filter(shiur => shiur.material_type !== 'none' && shiur.pdf_url);
+  const documents = SHIURIM_DATA
+    .filter(shiur => shiur.material_type !== 'none' && shiur.pdf_url)
+    .filter((v, i, a) => a.findIndex(t => (t.pdf_url === v.pdf_url)) === i);
+
+  const schemaStr = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Biblioteca Beit LaAmim",
+    "description": "Documentos, hojas de fuentes, glosarios y materiales preparados para estudiar con profundidad y claridad.",
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": documents.map((doc, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "item": {
+          "@type": "LearningResource",
+          "name": doc.pdf_title || doc.title,
+          "url": `https://beitlaamim.org/lector/${doc.slug}`
+        }
+      }))
+    }
+  });
 
   return (
     <div className="w-full flex-grow flex flex-col bg-ivory font-sans text-navy">
+      <SEO 
+        title="Biblioteca" 
+        description="Explora la biblioteca de documentos, hojas de fuentes, glosarios y materiales de estudio de Beit LaAmim."
+        canonical="/biblioteca"
+        schema={schemaStr}
+      />
       {/* Hero Section */}
       <section className="relative pt-40 pb-32 bg-charcoal text-warmwhite overflow-hidden flex justify-center items-center min-h-[50vh]">
         <div className="absolute inset-0 z-0">

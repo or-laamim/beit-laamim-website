@@ -1,14 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    
+    <!-- PWA / App info -->
+    <meta name="theme-color" content="#10243A" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Beit LaAmim" />
+    <link rel="apple-touch-icon" href="/vissual-assets/beit_laamim_logo_azul_transparente_clean.png" />
+    <link rel="manifest" href="/manifest.json" />
+    
     <title>Beit LaAmim</title>
     <link rel="icon" type="image/png" href="/vissual-assets/beit_laamim_logo_azul_transparente_clean.png" />
   </head>
-  <body>
+  <body class="antialiased text-navy bg-warmwhite overflow-x-hidden">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

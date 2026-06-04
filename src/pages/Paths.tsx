@@ -1,5 +1,6 @@
 import { Compass, Book, Star, Activity, Sparkles, BookOpenCheck, ArrowRight } from 'lucide-react';
 import { motion } from 'motion/react';
+import { SEO } from '../components/SEO';
 
 const PATHS = [
   {
@@ -75,7 +76,11 @@ export default function Paths() {
 
   return (
     <div className="w-full flex-grow flex flex-col font-sans">
-      
+      <SEO 
+        title="Rutas de Estudio" 
+        description="Rutas guiadas paso a paso para aprender judaísmo."
+        canonical="/rutas"
+      />
       {/* Hero */}
       <section className="relative pt-40 pb-32 bg-charcoal text-warmwhite overflow-hidden flex justify-center items-center min-h-[50vh]">
         <div className="absolute inset-0 z-0">

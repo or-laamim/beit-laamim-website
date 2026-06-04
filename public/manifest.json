@@ -1,0 +1,21 @@
+{
+  "name": "Beit LaAmim",
+  "short_name": "Beit LaAmim",
+  "description": "Beit Midrash digital de Or LaAmim",
+  "theme_color": "#10243A",
+  "background_color": "#F7F3EA",
+  "display": "standalone",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/vissual-assets/beit_laamim_logo_azul_transparente_clean.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/vissual-assets/beit_laamim_logo_azul_transparente_clean.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

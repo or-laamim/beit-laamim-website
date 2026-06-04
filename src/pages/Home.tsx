@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Play, Download, ChevronRight, BookOpen, Clock, ChevronLeft, ArrowRight, Library, Layers, Book, CheckCircle2, ShieldCheck, Milestone } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
+import { SEO } from '../components/SEO';
 
 export default function Home() {
   const fadeIn = {
@@ -17,6 +18,7 @@ export default function Home() {
 
   return (
     <div className="w-full flex-grow flex flex-col bg-ivory font-sans">
+      <SEO />
       
       {/* 1. HERO PRINCIPAL */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-charcoal">

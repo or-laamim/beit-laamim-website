@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { NavLink } from 'react-router-dom';
 import { SHIURIM_DATA } from '../data';
+import { SEO } from '../components/SEO';
 
 const CATEGORIES = [
   'Todos',
@@ -36,8 +37,33 @@ export default function Series() {
     show: { opacity: 1, y: 0, transition: { type: 'spring', stiffness: 300, damping: 24 } }
   };
 
+  const schemaStr = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Series y Shiurim de Beit LaAmim",
+    "description": "Catálogo completo de clases, estudios y series organizadas.",
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": filteredShiurim.map((shiur, index) => ({
+        "@type": "ListItem",
+        "position": index + 1,
+        "item": {
+          "@type": "LearningResource",
+          "name": shiur.title,
+          "url": `https://beitlaamim.org/shiur/${shiur.slug}`
+        }
+      }))
+    }
+  });
+
   return (
     <div className="w-full flex-grow flex flex-col font-sans">
+      <SEO 
+        title="Series" 
+        description="Explora todos los shiurim y series de estudio de Beit LaAmim."
+        canonical="/series"
+        schema={schemaStr}
+      />
       
       {/* Hero */}
       <section className="relative pt-40 pb-32 bg-charcoal text-warmwhite overflow-hidden flex justify-center items-center min-h-[50vh]">

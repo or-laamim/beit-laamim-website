@@ -1,6 +1,7 @@
 import { useParams, NavLink } from 'react-router-dom';
 import { ArrowLeft, BookOpen, Clock, Download, PlayCircle, Headphones } from 'lucide-react';
 import { SHIURIM_DATA } from '../data';
+import { SEO } from '../components/SEO';
 
 export default function Shiur() {
   const { id } = useParams<{ id: string }>();
@@ -9,6 +10,7 @@ export default function Shiur() {
   if (!shiur) {
     return (
       <div className="w-full flex-grow flex flex-col pt-32 bg-warmwhite min-h-screen text-center">
+        <SEO title="Estudio no encontrado" robots="noindex, nofollow" />
         <h1 className="font-serif text-3xl text-navy">Estudio no encontrado</h1>
         <NavLink to="/series" className="text-gold mt-4 font-medium hover:underline">Volver a series</NavLink>
       </div>
@@ -24,8 +26,38 @@ export default function Shiur() {
   if (shiur.category === 'Torá Oral') bgImage = '/vissual-assets/images/study_table_books.png';
   if (shiur.path === '/biblioteca') bgImage = '/vissual-assets/images/warm_library_interior.png';
 
+  const schemaStr = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": shiur.title,
+    "description": shiur.description || `Estudio sobre ${shiur.title} en Beit LaAmim`,
+    "provider": {
+      "@type": "Organization",
+      "name": "Beit LaAmim",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://beitlaamim.org/vissual-assets/beit_laamim_logo_azul_transparente_clean.png"
+      }
+    },
+    ... (shiur.youtube_url ? {
+      "video": {
+        "@type": "VideoObject",
+        "name": shiur.title,
+        "description": shiur.description || `Clase sobre ${shiur.title}`,
+        "embedUrl": `https://www.youtube.com/embed/${youtubeId}`
+      }
+    } : {})
+  });
+
   return (
     <div className="w-full flex-grow flex flex-col font-sans">
+      <SEO 
+        title={shiur.title} 
+        description={shiur.description || `Estudio sobre ${shiur.title} en Beit LaAmim`}
+        type="article"
+        canonical={`/shiur/${shiur.slug}`}
+        schema={schemaStr}
+      />
       <section className="relative pt-40 pb-24 bg-charcoal text-warmwhite overflow-hidden flex justify-center items-center min-h-[40vh]">
         <div className="absolute inset-0 z-0">
           <img src={bgImage} alt="Background" className="w-full h-full object-cover opacity-100" />
@@ -78,19 +110,35 @@ export default function Shiur() {
           </div>
         )}
 
-        {shiur.format.includes('podcast') && !shiur.format.includes('video') && (
-           <div className="w-full bg-ivory rounded-3xl p-12 border border-navy/5 flex flex-col items-center justify-center text-center space-y-6 shadow-sm">
+        {shiur.format.includes('podcast') && (
+           <div className="w-full bg-ivory rounded-3xl p-12 border border-navy/5 flex flex-col items-center justify-center text-center space-y-6 shadow-sm mt-8">
               <Headphones className="w-12 h-12 text-gold opacity-80" />
               <div className="space-y-2">
                 <h3 className="font-serif text-3xl text-navy">Audio del estudio</h3>
                  {shiur.spotify_url ? (
-                   <a href={shiur.spotify_url} target="_blank" rel="noreferrer" className="text-[0.7rem] font-bold tracking-[0.2em] uppercase text-gold hover:text-navy transition-colors inline-block mt-4 border-b border-gold hover:border-navy pb-1">Escuchar en Spotify</a>
+                   <a href={shiur.spotify_url} target="_blank" rel="noreferrer" className="text-[0.7rem] font-bold tracking-[0.2em] uppercase text-gold hover:text-navy transition-colors inline-block mt-4 border-b border-gold hover:border-navy pb-1">Escuchar en YouTube/Spotify</a>
                  ) : (
                    <p className="text-elegantgray font-light text-lg pt-2">Audio disponible próximamente</p>
                  )}
               </div>
            </div>
         )}
+
+        {/* Resumen AEO */}
+        <div className="bg-white p-8 md:p-12 rounded-[2.5rem] border border-navy/5 shadow-sm space-y-6 flex flex-col mt-8">
+           <h3 className="font-serif text-3xl text-navy">Resumen del estudio</h3>
+           <p className="text-elegantgray font-light leading-relaxed text-lg max-w-3xl">
+             Este shiur aborda <strong>{shiur.title}</strong> desde una lectura judía y formativa, integrando análisis de fuentes clásicas bajo el nivel <em>{shiur.level}</em>. Está ubicado dentro de nuestra línea de estudio de <em>{shiur.category}</em> {shiur.subseries && `(específicamente en la serie ${shiur.subseries})`}. 
+           </p>
+           {shiur.description && (
+             <p className="text-elegantgray font-light leading-relaxed text-lg max-w-3xl">
+               <strong>Temas principales:</strong> {shiur.description}
+             </p>
+           )}
+           <p className="text-elegantgray font-light leading-relaxed text-lg max-w-3xl">
+             Incluye {shiur.format.join(' y ')} y material referencial preparado para estudio de profundidad. Si eres nuevo, puedes continuar explorando la categoría de {shiur.category} o dirigiéndote a nuestras rutas recomendadas.
+           </p>
+        </div>
 
         {(shiur.material_type === 'own_pdf' || shiur.material_type === 'shared_series_pdf') && (
           <div className="bg-ivory/50 p-8 md:p-12 rounded-[2.5rem] border border-navy/5 shadow-sm space-y-6 relative overflow-hidden">

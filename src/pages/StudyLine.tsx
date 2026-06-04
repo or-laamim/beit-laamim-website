@@ -1,4 +1,5 @@
 import { BookOpen, Glasses, Edit3, Landmark, ShieldCheck, Check } from 'lucide-react';
+import { SEO } from '../components/SEO';
 
 export default function StudyLine() {
   const pillars = [
@@ -30,7 +31,11 @@ export default function StudyLine() {
 
   return (
     <div className="w-full flex-grow flex flex-col font-sans">
-      
+      <SEO 
+        title="Línea de Estudio" 
+        description="Conoce la metodología, fuentes y enfoque de estudio de Beit LaAmim."
+        canonical="/linea-de-estudio"
+      />
       {/* Hero */}
       <section className="relative pt-40 pb-32 bg-charcoal text-warmwhite overflow-hidden flex justify-center items-center min-h-[50vh]">
         <div className="absolute inset-0 z-0">

@@ -1,4 +1,5 @@
 import { BookOpen, Map, Users, Lightbulb, Compass, Heart, ShieldCheck, CheckCircle2, Bookmark } from 'lucide-react';
+import { SEO } from '../components/SEO';
 
 export default function About() {
   const values = [
@@ -7,6 +8,11 @@ export default function About() {
 
   return (
     <div className="w-full flex-grow flex flex-col font-sans">
+      <SEO 
+        title="Sobre Beit LaAmim" 
+        description="Conoce qué es Beit LaAmim, su misión, visión y por qué nace."
+        canonical="/nosotros"
+      />
       
       {/* Hero */}
       <section className="relative pt-40 pb-32 bg-navy text-warmwhite overflow-hidden flex justify-center items-center min-h-[50vh]">
