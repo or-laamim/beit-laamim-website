@@ -1,0 +1,237 @@
+# Jukat · Números 19:1–22:1
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+19:1 Habló el Eterno a Moshé y a Aharón, diciendo:
+19:2 «Este es el estatuto de la Torá que mandó el Eterno, diciendo: Habla a los hijos de Israel, y tomen para ti una vaca roja, perfecta, en la que no haya defecto, sobre la que no haya subido yugo.
+19:2.1 Este es el estatuto de la Torá || Porque el Satán y las naciones del mundo molestan a Israel, diciendo: «¿Qué es este mandamiento, y qué razón hay en él?». Por eso escribió de él «estatuto»: es un decreto de ante mí; no tienes permiso de cavilar sobre él (Yomá 67).
+19:2.1* No dice que no haya sentido, dice que el sentido no es la condición. Hay cosas que se cumplen antes de entenderse, como la confianza.
+19:2.2 Y tomen para ti || Para siempre se llama por tu nombre: «la vaca que hizo Moshé en el desierto».
+19:2.3 Roja, perfecta || Que sea perfecta en lo rojo; que, si hubo en ella dos pelos negros, no es apta (Pará, capítulo 2).
+19:3 La darán a Elazar, el sacerdote; la sacará fuera del campamento, y la degollarán ante él.
+19:3.1 Elazar || Su mandamiento es por el segundo del sumo sacerdote (Sifrí).
+19:3.2 Fuera del campamento || Fuera de los tres campamentos.
+19:3.3 Y la degollarán ante él || Un extraño la degüella, y Elazar ve (allí mismo; Yomá 42).
+19:4 Tomará Elazar, el sacerdote, de su sangre con su dedo, y rociará hacia el frente de la Tienda del encuentro, de su sangre, siete veces.
+19:4.1 Hacia el frente de la Tienda del encuentro || Se para al oriente de Yerushalaim, se orienta y ve la entrada del Santuario en la hora de rociar la sangre (Sifrí; Zevajim 105).
+19:5 Quemarán la vaca ante sus ojos; su piel, su carne y su sangre, con su estiércol, quemará.
+19:6 Tomará el sacerdote madera de cedro, hisopo y lana carmesí, y lo echará dentro de lo quemado de la vaca.
+19:7 Lavará sus vestiduras el sacerdote y bañará su cuerpo en agua, y después entrará al campamento; y será impuro el sacerdote hasta la tarde.
+19:7.1 Al campamento || Al campamento de la Presencia divina; que no hay impuro enviado fuera de dos campamentos, sino el que tiene flujo, el que tuvo emisión y el que tiene tsaráat (véase Pesajim 67).
+19:7.2 Y será impuro el sacerdote hasta la tarde || Invierte el orden e interprétalo: será impuro hasta la tarde, y después entrará al campamento.
+19:8 Y el que la quema lavará sus vestiduras en agua y bañará su cuerpo en agua, y será impuro hasta la tarde.
+19:9 Recogerá un hombre puro la ceniza de la vaca y la pondrá fuera del campamento, en lugar puro; y será para la congregación de los hijos de Israel en guardia, para agua de rociar; ofrenda por el pecado es.
+19:9.1 Y la pondrá fuera del campamento || En tres partes la reparte: una se ponía en el monte de la unción [de los Olivos], una se repartía a todas las guardias, y una se ponía en el muro bajo (Sifrí; Pará, capítulo 3). La de las guardias estaba fuera del patio, para que tomaran de ella los hijos de las ciudades y todos los que necesitaran purificarse. Y de la del monte de la unción, los sumos sacerdotes santificaban otras vacas. Y la del muro bajo se daba en guardia por decreto de la Escritura, como está dicho: «y será para la congregación de los hijos de Israel en guardia».
+19:9.2 Para agua de rociar [mei nidá] || Para agua de rociar, como en «y echaron [vayadú] piedra sobre mí» (Lamentaciones 3), «para echar [leyadot] los cuernos de las naciones» (Zacarías 2): expresión de lanzar.
+19:9.3 Ofrenda por el pecado es [jatat] || Expresión de purificar, según su sentido simple. Y según sus leyes la llamó la Escritura «ofrenda por el pecado», para decir que es como las cosas santas en cuanto a estar prohibida para provecho (véase Sifrí; Menajot 51).
+19:10 Lavará el que recoge la ceniza de la vaca sus vestiduras, y será impuro hasta la tarde; y será para los hijos de Israel y para el extranjero que mora en medio de ellos estatuto perpetuo.
+19:11 El que toque a un muerto, a cualquier alma de persona, será impuro siete días.
+19:12 Él se purificará con ella el día tercero, y el día séptimo será puro; y si no se purifica el día tercero, el día séptimo no será puro.
+19:12.1 Él se purificará con ella || Con esta ceniza.
+19:13 Todo el que toque a un muerto, el alma de una persona que muera, y no se purifique, el Mishkán del Eterno hizo impuro, y será cortada esa alma de Israel; porque agua de rociar no se arrojó sobre él, impuro será; todavía su impureza está en él.
+19:13.1 A un muerto, el alma || ¿Y qué muerto? El de alma de persona; para excluir el alma de un animal, cuya impureza no requiere rociar. Otra explicación: «el alma»: esto es un cuarto [de log] de sangre (Julín 72).
+19:13.2 El Mishkán del Eterno hizo impuro || Si entró al patio, aun con inmersión, sin el rociar del tercero y del séptimo.
+19:13.3 Todavía su impureza está en él || Aunque se sumergió.
+19:14 Esta es la ley: cuando muera una persona en una tienda, todo el que entre a la tienda y todo lo que haya en la tienda será impuro siete días;
+19:14.1 Todo el que entre a la tienda || Mientras el muerto está dentro de ella.
+19:15 y todo utensilio abierto que no tenga sobre él tapa ajustada, impuro es.
+19:15.1 Y todo utensilio abierto || De un utensilio de barro habla la Escritura, que no recibe impureza por fuera, sino por dentro. Por eso, si no está la tapa que lo cierra unida bien sobre él con juntura, es impuro; he aquí que, si hay tapa ajustada sobre él, es puro (allí, 25).
+19:15.2 Ajustada [patil] || Expresión de unido, en lengua árabe; y así (Génesis 30): «con uniones [naftulei] de Dios me uní [niftalti]»: me junté con mi hermana.
+19:16 Y todo el que toque, sobre la faz del campo, a un muerto a espada, o a un muerto, o un hueso de persona, o una tumba, será impuro siete días.
+19:16.1 Sobre la faz del campo || Nuestros maestros interpretaron: para incluir la tapa de la tumba y la piedra que la sostiene (Sifrí; Julín 72). Y su sentido simple: «sobre la faz del campo», que no hay allí tienda, el muerto hace impuro allí por tocarlo.
+19:17 Tomarán para el impuro del polvo de lo quemado de la ofrenda por el pecado, y pondrá sobre él agua viva, en un utensilio.
+19:18 Tomará hisopo y lo mojará en el agua un hombre puro, y rociará sobre la tienda, sobre todos los utensilios y sobre las almas que estaban allí, y sobre el que tocó el hueso, o al muerto a espada, o al muerto, o la tumba.
+19:19 Rociará el puro sobre el impuro el día tercero y el día séptimo, y lo purificará el día séptimo; lavará sus vestiduras y se bañará en agua, y será puro por la tarde.
+19:19.1 Y lo purificará el día séptimo || Es el final de su purificación (véase Sifrí).
+19:20 Y el hombre que sea impuro y no se purifique, será cortada esa alma de en medio de la asamblea, porque el Santuario del Eterno hizo impuro; agua de rociar no se arrojó sobre él, impuro es.
+19:20.1 Y el hombre que sea impuro… || Si se dijo «Santuario», ¿por qué se dijo «Mishkán»?…, como se dice en Shevuot (folio 16).
+19:21 Y será para ellos estatuto perpetuo. Y el que rocía el agua de rociar lavará sus vestiduras; y el que toque el agua de rociar será impuro hasta la tarde.
+19:21.1 Y el que rocía el agua de rociar || Nuestros maestros dijeron que el que rocía es puro, y esto viene a enseñar que el que carga el agua de purificación es impuro con impureza grave, para hacer impuras las vestiduras que están sobre él, lo que no es así en el que la toca. Y lo que la expresó con «el que rocía» es para decirte que no hacen impuro hasta que haya en ellas medida para rociar (Nidá 9).
+19:21.2 Y el que toque… será impuro || Y no requiere lavar las vestiduras.
+19:22 Y todo lo que toque el impuro será impuro; y el alma que lo toque será impura hasta la tarde».
+19:22.1 Y todo lo que toque el impuro || Este que se hizo impuro por un muerto, «será impuro».
+19:22.2 Y el alma que lo toque || Al impuro por un muerto.
+19:22.3 Será impura hasta la tarde || Aquí aprendimos que el muerto es padre de los padres de la impureza; el que lo toca es padre de la impureza y hace impura a una persona. Esta es su explicación según su sentido y sus leyes. Y un Midrash de Agadá copié de la obra de Rabí Moshé el predicador, y es este:
+19:22.4 Y tomen para ti || De lo de ellos. Así como ellos se quitaron los aros de oro para el becerro, de lo de ellos, así traerán esta como expiación, de lo de ellos. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.5 Una vaca roja || Una parábola: el hijo de una sierva que ensució el palacio del rey. Dijeron: «Venga su madre y limpie la suciedad». Así: venga la vaca y expíe por el becerro (Tanjumá). [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.6 Roja || Por «si son rojos como el carmesí» (Isaías 1): que el pecado se llama rojo. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.7 Perfecta || Por Israel, que eran perfectos, y con él se hicieron defectuosos; venga esta y expíe por ellos, y vuelvan a su perfección. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.8 Sobre la que no haya subido yugo || Así como se quitaron de encima el yugo del Cielo. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.9 A Elazar, el sacerdote || Así como se reunieron contra Aharón, que era sacerdote, para hacer el becerro. Y porque Aharón hizo el becerro, no se dio este servicio por su mano: que el acusador no se hace defensor. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.10 Quemarán la vaca || Así como se quemó el becerro. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.11 Madera de cedro, hisopo y lana carmesí || Estas tres especies, frente a los tres mil hombres que cayeron por el becerro. Y el cedro es el más alto de todos los árboles, y el hisopo, el más bajo de todos: señal de que el alto que se enorgulleció y pecó se haga bajo como el hisopo y el gusano [del carmesí], y se le expiará. [Rashí, en nombre de Rabí Moshé el predicador].
+19:22.12 En guardia || Como la transgresión del becerro está guardada por generaciones para castigo; que no tienes cuenta en la que no haya algo de la cuenta del becerro, como está dicho: «y en el día en que yo recuerde, recordaré…» (Éxodo 32). Y así como el becerro hace impuros a todos los que se ocupan de él, así la vaca hace impuros a todos los que se ocupan de ella; y así como se purificaron con su ceniza, como está dicho: «y lo esparció sobre la faz del agua…» (allí mismo), así «tomarán para el impuro del polvo de lo quemado de la ofrenda por el pecado…». [Rashí, en nombre de Rabí Moshé el predicador].
+20:1 Vinieron los hijos de Israel, toda la congregación, al desierto de Tsin, en el mes primero, y se quedó el pueblo en Kadesh; murió allí Miryam y fue enterrada allí.
+20:1.1 Toda la congregación || La congregación completa: que ya habían muerto los muertos del desierto, y estos fueron apartados para la vida.
+20:1.2 Murió allí Miryam || ¿Por qué se puso el pasaje de la muerte de Miryam junto al pasaje de la vaca roja? Para decirte: así como las ofrendas expían, también la muerte de los justos expía (Moed Katán 28).
+20:1.3 Murió allí Miryam || También ella murió con un beso. ¿Y por qué no se dijo de ella «por boca del Eterno»? Porque no es modo de honor hacia lo Alto. Y de Aharón se dijo «por boca del Eterno», en «Estas son las jornadas» (Números 33).
+20:2 Y no hubo agua para la congregación, y se reunieron contra Moshé y contra Aharón.
+20:2.1 Y no hubo agua para la congregación || De aquí [se aprende] que todos los cuarenta años tuvieron el pozo por el mérito de Miryam (Taanit 9).
+20:2.1* Mientras vivió, nadie dijo de dónde venía el agua. Se nota quién sostenía a todos cuando ya no está.
+20:3 Disputó el pueblo con Moshé, y dijeron, diciendo: «¡Si hubiéramos expirado cuando expiraron nuestros hermanos ante el Eterno!
+20:3.1 ¡Si hubiéramos expirado! || Ojalá hubiéramos expirado.
+20:3.2 Cuando expiraron nuestros hermanos || Con la muerte de nuestros hermanos, por la peste. Enseña que la muerte de sed es más fea que ella.
+20:3.3 Cuando expiraron [bigvá] || Es un sustantivo, como «en la muerte de nuestros hermanos»; y no es correcto explicarlo «cuando murieron nuestros hermanos», que, si fuera así, debía estar vocalizado bigvóa.
+20:4 ¿Y por qué trajeron a la asamblea del Eterno a este desierto, para morir allí nosotros y nuestro ganado?
+20:5 ¿Y por qué nos hicieron subir de Egipto, para traernos a este mal lugar? No es lugar de semilla, ni de higuera, ni de vid, ni de granado, y agua no hay para beber».
+20:6 Vino Moshé, y Aharón, de ante la asamblea a la entrada de la Tienda del encuentro, y cayeron sobre sus rostros; y se vio la gloria del Eterno a ellos.
+20:7 Habló el Eterno a Moshé, diciendo:
+20:8 «Toma la vara y reúne a la congregación, tú y Aharón, tu hermano, y hablen a la peña ante sus ojos, y dará su agua; sacarás para ellos agua de la peña y darás de beber a la congregación y a su ganado».
+20:8.1 Y a su ganado || De aquí [se aprende] que el Santo, bendito sea, cuida los bienes de Israel.
+20:9 Tomó Moshé la vara de ante el Eterno, como Él le mandó.
+20:10 Reunieron Moshé y Aharón a la asamblea ante la peña, y les dijo: «Oigan, les ruego, rebeldes: ¿acaso de esta peña sacaremos agua para ustedes?».
+20:10.1 Reunieron… || Este es uno de los lugares en que lo poco contuvo a lo mucho (Bereshit Rabá 5).
+20:10.2 ¿Acaso de esta peña sacaremos? || Porque no la reconocían, pues se fue la peña y se asentó entre las peñas cuando se retiró el pozo, e Israel les decía: «¿Qué les importa de cuál peña nos saquen agua?». Por eso les dijo «rebeldes» [morim]: porfiados; en griego, «necios»; «los que enseñan a sus maestros». «¿Acaso de esta peña, sobre la que no fuimos mandados, sacaremos agua para ustedes?» (Tanjumá).
+20:11 Alzó Moshé su mano y golpeó la peña con su vara dos veces; y salió agua mucha, y bebió la congregación y su ganado.
+20:11.1 Dos veces || Porque la primera vez no sacó sino gotas, ya que el Omnipresente no les mandó golpearla, sino «hablen a la peña»; y ellos hablaron a otra peña, y no sacó. Dijeron: «Quizá hay que golpearla como al principio», como está dicho: «y golpearás la roca» (Éxodo 17). Y se les presentó aquella peña, y la golpeó (Tanjumá).
+20:12 Dijo el Eterno a Moshé y a Aharón: «Porque no creyeron en mí, para santificarme a los ojos de los hijos de Israel, por eso no traerán a esta asamblea a la tierra que les di».
+20:12.1 Porque no creyeron en mí || Descubrió la Escritura que, si no fuera por este solo pecado, habrían entrado en la tierra; para que no digan de ellos: «Como la culpa de la generación del desierto, sobre los que se decretó que no entraran, así fue la culpa de Moshé y Aharón». ¿Y «¿ovejas y vacunos se les degollarán?» (Números 11, 22) no es más duro que esto? Sino que, porque fue en oculto, la Escritura lo cuidó; y aquí, que fue en presencia de todo Israel, no lo cuidó la Escritura, por la santificación del Nombre.
+20:12.2 Para santificarme || Que, si hubieran hablado a la peña y hubiera sacado, Yo habría sido santificado a los ojos de la congregación, y dirían: «Si esta peña, que no habla, no oye y no necesita sustento, cumple la palabra del Omnipresente, con más razón nosotros».
+20:12.2* Quien enseña a hablar no puede volver al golpe, aunque el golpe también saque agua.
+20:12.3 Por eso no traerán || Con juramento, como en «y por eso juré a la casa de Elí» (1 Samuel 3). Juró de pronto, para que no multiplicaran la oración por esto.
+20:13 Estas son las aguas de Merivá, donde disputaron los hijos de Israel con el Eterno, y fue santificado en ellos.
+20:13.1 Estas son las aguas de Merivá || Son las mencionadas en otro lugar. Estas vieron los astrólogos del Faraón: que el salvador de Israel sería golpeado por agua; por eso decretaron (Éxodo 1): «todo hijo que nazca, al río lo echarán» (Sanhedrín 101).
+20:13.2 Y fue santificado en ellos || Que murieron Moshé y Aharón por causa de ellas. Cuando el Santo, bendito sea, hace justicia en sus santificados, es temido y santificado ante las criaturas. Y así dice: «temible es Dios desde tus santuarios» (Salmos 68), y así dice: «en los cercanos a mí seré santificado» (Levítico 10).
+20:14 Envió Moshé mensajeros desde Kadesh al rey de Edom: «Así dijo tu hermano Israel: Tú conociste toda la fatiga que nos halló:
+20:14.1 Tu hermano Israel || ¿Qué vio para mencionar aquí la hermandad? Sino que le dijo: «Hermanos somos, hijos de Avraham, a quien se le dijo: "porque extranjera será tu descendencia" (Génesis 15); y sobre los dos estaba aquella deuda por pagar» (Tanjumá).
+20:14.2 Tú conociste toda la fatiga || Por eso se separó el padre de ustedes de nuestro padre, como está dicho: «y fue a otra tierra, de ante Yaakov, su hermano» (Génesis 36:6): por el documento de deuda que estaba puesto sobre ellos, y lo pusieron sobre Yaakov.
+20:15 bajaron nuestros padres a Egipto, y habitamos en Egipto muchos días, y nos hicieron mal los egipcios a nosotros y a nuestros padres;
+20:15.1 Y nos hicieron mal || Sufrimos muchas angustias.
+20:15.2 Y a nuestros padres || De aquí [se aprende] que los padres se afligen en la tumba cuando viene castigo sobre Israel (véase Tanjumá).
+20:16 clamamos al Eterno, y oyó nuestra voz, y envió un mensajero y nos sacó de Egipto; y he aquí que nosotros estamos en Kadesh, ciudad en el extremo de tu límite.
+20:16.1 Y oyó nuestra voz || Por la bendición con que nos bendijo nuestro padre: «la voz es la voz de Yaakov»; que clamamos y somos respondidos (Tanjumá, Beshalaj).
+20:16.2 Un mensajero [malaj] || Es Moshé. De aquí [se aprende] que los profetas se llaman «mensajeros» [malajim]; y dice: «y se burlaban de los mensajeros de Dios» (2 Crónicas 36).
+20:17 Pasemos, te ruego, por tu tierra; no pasaremos por campo ni por viña, y no beberemos agua de pozo; por el camino del rey iremos, no nos desviaremos a derecha ni a izquierda hasta que pasemos tu límite».
+20:17.1 Pasemos, te ruego, por tu tierra || No tienes por qué reclamar la herencia de la tierra de Israel, así como no pagaste la deuda. Haznos una pequeña ayuda: pasar por el camino de tu tierra.
+20:17.2 Y no beberemos agua de pozo || «Agua de cisternas» debía decir. Sino que así dijo Moshé: «Aunque tenemos en nuestra mano maná para comer y un pozo para beber, no beberemos de él, sino que compraremos de ustedes comida y agua, para provecho de ustedes». De aquí [se aprende] para un huésped: que, aunque tenga en su mano para comer, compre del tendero, para beneficiar a quien lo hospeda (Tanjumá).
+20:17.3 Por el camino del rey iremos… || Nosotros ponemos bozal a nuestro animal, y no se desviarán acá y allá para comer (allí mismo).
+20:18 Le dijo Edom: «No pasarás por mí, no sea que con la espada salga a tu encuentro».
+20:18.1 No sea que con la espada salga a tu encuentro || Ustedes se enorgullecen de la voz que les dejó en herencia su padre, y dicen: «clamamos al Eterno, y oyó nuestra voz»; y yo saldré contra ustedes con lo que me dejó en herencia mi padre: «y sobre tu espada vivirás» (Génesis 27).
+20:19 Le dijeron los hijos de Israel: «Por la calzada subiremos, y si de tu agua bebemos, yo y mi ganado, daré su precio; solo que no hay nada: a pie pasaré».
+20:19.1 Solo que no hay nada || No hay cosa alguna que te dañe.
+20:20 Dijo: «No pasarás». Y salió Edom a su encuentro con pueblo numeroso y con mano fuerte.
+20:20.1 Y con mano fuerte || Con la promesa de nuestro anciano: «y las manos son las manos de Esav» (allí mismo).
+20:21 Se negó Edom a dejar a Israel pasar por su límite, y se desvió Israel de sobre él.
+20:22 Partieron de Kadesh, y vinieron los hijos de Israel, toda la congregación, al monte Hor.
+20:22.1 Toda la congregación || Todos completos y listos para entrar en la tierra, que no había entre ellos ninguno de aquellos sobre los que se decretó el decreto: que ya se habían acabado los muertos del desierto, y estos son de aquellos de quienes está escrito (Deuteronomio 4): «vivos están todos ustedes hoy» (Tanjumá).
+20:22.2 Al monte Hor [Hor hahar] || Un monte encima de un monte, como una manzana pequeña encima de una manzana grande. Y aunque la nube iba delante de ellos y allanaba los montes, tres quedaron entre ellos: el monte Sinaí para la Torá, el monte Hor para la sepultura de Aharón y el monte Nevó para la sepultura de Moshé (Tanjumá).
+20:23 Dijo el Eterno a Moshé y a Aharón en el monte Hor, sobre el límite de la tierra de Edom, diciendo:
+20:23.1 Sobre el límite de la tierra de Edom || Dice que, porque se juntaron aquí para acercarse a Esav el malvado, se quebraron sus obras y perdieron a este justo. Y así el profeta dice a Yehoshafat (2 Crónicas 20): «por juntarte con Ajazyahu, quebró el Eterno tus obras» (Tanjumá).
+20:24 «Será recogido Aharón a su pueblo, porque no vendrá a la tierra que di a los hijos de Israel, porque fueron rebeldes a mi boca en las aguas de Merivá.
+20:25 Toma a Aharón y a Elazar, su hijo, y hazlos subir al monte Hor;
+20:25.1 Toma a Aharón || Con palabras de consuelo. Le dijo: «Dichoso tú, que verás tu corona puesta en tu hijo, lo que yo no merezco» (allí mismo).
+20:26 desviste a Aharón de sus vestiduras y viste con ellas a Elazar, su hijo; y Aharón será recogido y morirá allí».
+20:26.1 De sus vestiduras || Lo vistió con las vestiduras del sumo sacerdocio y se las quitó de encima, para ponerlas sobre su hijo en su presencia. Le dijo: «Entra a la cueva», y entró. Vio una cama tendida y una lámpara encendida. Le dijo: «Sube a la cama», y subió; «extiende tus manos», y las extendió; «cierra tu boca», y la cerró; «cierra tus ojos», y los cerró. Enseguida codició Moshé esa muerte. Y esto es lo que se le dijo (Deuteronomio 32): «como murió Aharón, tu hermano»: la muerte que deseaste (Sifrí, allí).
+20:27 Hizo Moshé como mandó el Eterno, y subieron al monte Hor a los ojos de toda la congregación.
+20:27.1 Hizo Moshé || Aunque la cosa le era dura, no se detuvo (Tanjumá).
+20:28 Desvistió Moshé a Aharón de sus vestiduras y vistió con ellas a Elazar, su hijo; y murió Aharón allí, en la cabeza del monte; y bajó Moshé, y Elazar, del monte.
+20:29 Vio toda la congregación que había expirado Aharón, y lloraron a Aharón treinta días, toda la casa de Israel.
+20:29.1 Vio toda la congregación || Cuando vieron a Moshé y a Elazar bajar, y Aharón no bajó, dijeron: «¿Dónde está Aharón?». Les dijo: «Murió». Dijeron: «¿Es posible que aquel que se paró contra el ángel y detuvo la plaga, domine sobre él el ángel de la muerte?». Enseguida pidió Moshé misericordia, y se lo mostraron los ángeles del servicio puesto en la cama. Vieron y creyeron (allí mismo).
+20:29.2 Toda la casa de Israel || Los hombres y las mujeres, porque Aharón perseguía la paz y ponía amor entre los que disputaban y entre el hombre y su mujer (Avot de Rabí Natán 12).
+20:29.2* Moshé fue llorado; Aharón fue llorado por todos. La ley guía a un pueblo, pero quien hace las paces entra en cada casa.
+20:29.3 Que había expirado || Digo yo que el que traduce «porque he aquí que murió» se equivoca, a menos que traduzca «vieron» como «fueron vistos»: que no dijeron nuestros maestros que este ki sirve con la expresión de «porque he aquí», sino según el midrash de que se retiraron las nubes de la gloria; y como dijo Rabí Abahu (Rosh Hashaná 3): «No leas "vieron", sino "fueron vistos"». Y sobre esta expresión cae la expresión «porque he aquí», pues es dar razón de lo que está arriba: ¿por qué fueron vistos? Porque he aquí que murió Aharón. Pero sobre el Targum «y vio toda la congregación» no cae la expresión «porque he aquí», sino la expresión «que», que es de la clase del uso de «si»: que encontramos im sirviendo con la expresión de «que», como en «y si [que], ¿por qué no se acortará mi espíritu?» (Job 21), y muchos se explican con esta expresión: «si [que] están fijados sus días» (allí, 14).
+21:1 Oyó el kenaaneo, rey de Arad, que habitaba en el Néguev, que venía Israel por el camino de Atarim, y peleó contra Israel y tomó de él un cautivo.
+21:1.1 Oyó el kenaaneo || Oyó que murió Aharón y que se retiraron las nubes de la gloria…, como se dice en Rosh Hashaná (folio 3). Y Amalek fue siempre correa de castigo para Israel, preparado en todo tiempo para la calamidad.
+21:1.2 Que habitaba en el Néguev || Es Amalek, como está dicho: «Amalek habita en la tierra del Néguev» (Números 13). Y cambió su lengua para hablar en la lengua de Kenaan, para que Israel orara al Santo, bendito sea, que entregara a los kenaaneos en su mano, y ellos no eran kenaaneos. Vio Israel sus vestidos como los vestidos de los amalekitas, y su lengua, la lengua de Kenaan. Dijeron: «Oremos sin precisar», como está dicho: «si das a este pueblo en mi mano» (véase Yalkut Shimoní 764).
+21:1.3 El camino de Atarim || El camino del Néguev, por el que anduvieron los espías, como está dicho: «y subieron por el Néguev» (Números 13). Otra explicación: «el camino de Atarim», el camino del gran explorador [tayar] que partía delante de ellos, como está dicho (allí, 10): «camino de tres días, para buscarles [latur] descanso» (Tanjumá).
+21:1.4 Y tomó de él un cautivo || No era sino una sola sierva (Yalkut Shimoní, allí).
+21:2 Hizo Israel un voto al Eterno y dijo: «Si das a este pueblo en mi mano, consagraré sus ciudades».
+21:2.1 Consagraré || Santificaré su botín para lo Alto.
+21:3 Oyó el Eterno la voz de Israel y entregó al kenaaneo, y lo destruyó a él y a sus ciudades; y llamó el nombre del lugar Jormá.
+21:3.1 Y lo destruyó a él || Con muerte.
+21:3.2 Y a sus ciudades || Consagradas a lo Alto.
+21:4 Partieron del monte Hor por el camino del Mar de Suf, para rodear la tierra de Edom; y se acortó el alma del pueblo en el camino.
+21:4.1 Por el camino del Mar de Suf || Ya que murió Aharón y vino sobre ellos esta guerra, volvieron atrás por el camino del Mar de Suf; es el camino por el que volvieron cuando se decretó sobre ellos el decreto de los espías, como está dicho: «y partan al desierto, camino del Mar de Suf» (Deuteronomio 1). Y aquí volvieron atrás siete jornadas, como está dicho: «y los hijos de Israel partieron de Beerot Benei Yaakán a Moserá; allí murió Aharón». ¿Y acaso en Moserá murió? ¿No murió en el monte Hor? Sino que allí volvieron e hicieron duelo por él y lo lloraron como si estuviera ante ellos. Y sal y examina en las jornadas, y las hallarás: siete jornadas desde Moserá hasta el monte Hor (Tanjumá).
+21:4.2 Para rodear la tierra de Edom || Que no los dejó pasar por su tierra.
+21:4.3 Y se acortó el alma del pueblo en el camino || Por la fatiga del camino, que les fue dura. Dijeron: «Ahora estábamos cerca de entrar en la tierra, y volvemos atrás. Así volvieron nuestros padres, y tardaron treinta y ocho años hasta hoy». Por eso se acortó su alma con la aflicción del camino; en laaz, אנקרוט״לור [se les encogió]. Y no es correcto decir «se acortó el alma del pueblo en el camino», estando en el camino, y que no se explicara con qué se acortó; que todo lugar en que halles «acortarse el alma» en la Escritura, se explica allí con qué se acortó, como en «y se acortó mi alma con ellos» (Zacarías 11), y como en «y se acortó su alma con la fatiga de Israel» (Jueces 10). Y toda cosa dura para una persona, cae en ella la expresión de «acortarse el alma»: como una persona a quien le viene la fatiga y su mente no es ancha para recibir aquella cosa, y no tiene lugar dentro de su corazón para que resida allí la pena. Y en la cosa que fatiga cae la expresión de «grande»: que es grande y pesada sobre la persona, como en «y también el alma de ellos se agrandó contra mí» (Zacarías 11): fue grande sobre mí; «y si se alza, como león me cazas» (Job 10). La regla de la explicación: toda expresión de «acortarse el alma» por una cosa es expresión de que no puede sufrirla: que la mente no la soporta.
+21:5 Habló el pueblo contra Dios y contra Moshé: «¿Por qué nos hicieron subir de Egipto, para morir en el desierto? Porque no hay pan y no hay agua, y nuestra alma está harta del pan ligero».
+21:5.1 Contra Dios y contra Moshé || Igualaron al siervo con su Creador (Tanjumá).
+21:5.2 ¿Por qué nos hicieron subir? || Los dos, iguales.
+21:5.3 Y nuestra alma está harta || También esto es expresión de acortarse el alma y de rechazo.
+21:5.4 Del pan ligero [kelokel] || Porque el maná se absorbía en los miembros, lo llamaron «ligero». Dijeron: «Este maná se hinchará en nuestras entrañas. ¿Hay acaso nacido de mujer que meta y no saque?» (Yomá 75).
+21:6 Envió el Eterno contra el pueblo las serpientes ardientes, y mordieron al pueblo, y murió mucho pueblo de Israel.
+21:6.1 Las serpientes ardientes || Que queman a la persona con el veneno de sus dientes.
+21:6.2 Y mordieron al pueblo || Venga la serpiente, que fue golpeada por sacar mala fama, y cobre de los que sacan mala fama; venga la serpiente, a la que todas las especies le saben a un solo sabor, y cobre de los que niegan el bien, a quienes una sola cosa les cambia a muchos sabores (Tanjumá).
+21:7 Vino el pueblo a Moshé y dijeron: «Pecamos, porque hablamos contra el Eterno y contra ti; ora al Eterno, y que aparte de sobre nosotros la serpiente». Y oró Moshé por el pueblo.
+21:7.1 Y oró Moshé || De aquí [se aprende] para aquel a quien le piden perdón: que no sea cruel al perdonar (véase Tanjumá).
+21:8 Dijo el Eterno a Moshé: «Haz para ti una ardiente y ponla sobre un asta; y será que todo el que esté mordido la verá y vivirá».
+21:8.1 Sobre un asta [nes] || Sobre un palo, que llaman פירק״א [percha] en laaz. Y así, «y como asta sobre la colina» (Isaías 30), «alzaré mi estandarte [nes]» (allí, 49), «alcen estandarte» (allí, 13). Y porque es alto, para señal y para ser visto, lo llama nes.
+21:8.2 Todo el que esté mordido || Aunque lo mordiera un perro o un asno, quedaba dañado y se iba consumiendo; sino que la mordida de la serpiente se apresura a matar. Por eso se dijo aquí «la verá», una vista cualquiera; y en la mordida de la serpiente se dijo «y miraba»: «y era que, si había mordido la serpiente a un hombre, miraba…»: que no se apresuraba el mordido por la serpiente a curarse sino si la miraba con intención. Y dijeron nuestros maestros: ¿y acaso la serpiente mata o hace vivir? Sino que, cuando Israel miraba hacia arriba y sometía su corazón a su Padre que está en los cielos, se curaba; y si no, se consumía (Rosh Hashaná 29).
+21:8.2* El Tanaj cuenta que siglos después la gente empezó a quemarle incienso a esta serpiente, y el rey Jizkiyahu la hizo pedazos (2 Reyes 18:4). La señal servía mientras señalaba hacia arriba.
+21:9 Hizo Moshé una serpiente de cobre y la puso sobre el asta; y era que, si había mordido la serpiente a un hombre, miraba a la serpiente de cobre y vivía.
+21:9.1 Una serpiente de cobre [nejash nejóshet] || No se le dijo que la hiciera de cobre; sino que dijo Moshé: «El Santo, bendito sea, la llama "serpiente" [najash], y yo la haré de cobre [nejóshet]»: una palabra que cae sobre otra (Bereshit Rabá 31).
+21:10 Partieron los hijos de Israel y acamparon en Ovot.
+21:11 Partieron de Ovot y acamparon en Iyei Haavarim, en el desierto que está frente a Moav, por donde nace el sol.
+21:11.1 En Iyei Haavarim || No sé por qué se llamó su nombre iyim; y i es expresión de ruina: cosa que se barre con la escoba. Y la áyin es la única raíz en ella, y es de la expresión de «palas» [yaím] (Éxodo 27), «y barrerá [veyaá] el granizo» (Isaías 28).
+21:11.2 Haavarim || El camino de paso de los que cruzan allí el monte Nevó hacia la tierra de Kenaan, que separa entre la tierra de Moav y la tierra del emoreo.
+21:11.3 Frente a Moav, por donde nace el sol || Al oriente de la tierra de Moav.
+21:12 De allí partieron y acamparon en el arroyo de Zéred.
+21:13 De allí partieron y acamparon del otro lado del Arnón, que está en el desierto, que sale del límite del emoreo; porque el Arnón es límite de Moav, entre Moav y el emoreo.
+21:13.1 Del límite del emoreo || El término del final de su confín; y así, «límite de Moav»: expresión de extremo y final.
+21:13.2 Del otro lado del Arnón || Rodearon la tierra de Moav, todo su sur y su oriente, hasta que vinieron del otro lado del Arnón, dentro de la tierra del emoreo, al norte de la tierra de Moav.
+21:13.3 Que sale del límite del emoreo || Una franja que sale del límite del emoreo, y es de los emoreos, y entra en el límite de Moav hasta el Arnón, que es límite de Moav; y allí acampó Israel, y no entraron en el límite de Moav, «porque el Arnón es límite de Moav». Y ellos no les dieron permiso de pasar por su tierra. Y aunque no lo explicó Moshé, lo explicó Yiftaj, como dijo Yiftaj (Jueces 11): «y también al rey de Moav envió, y no quiso». Y Moshé lo aludió (Deuteronomio 2): «como hicieron conmigo los hijos de Esav que habitan en Seír y los moavitas que habitan en Ar»: así como estos no los dejaron pasar por dentro de su tierra, sino que los rodearon alrededor, también Moav así.
+21:14 Por eso se dirá en el libro de las guerras del Eterno: «Lo que dio en Suf, y los arroyos del Arnón,
+21:14.1 Por eso se dirá || De este acampar y de los milagros que se hicieron en él «se dirá en el libro de las guerras del Eterno»: cuando cuenten los milagros que se hicieron a nuestros padres, contarán «lo que dio…».
+21:14.2 Lo que dio [et vahev] || Como et yahev. Así como se dice de yaad, vaed, así se dice de yahev, vahev, y la vav es de la raíz. Es decir: lo que les dio, y les multiplicó milagros en el Mar de Suf.
+21:14.3 Y los arroyos del Arnón || Así como se cuentan los milagros del Mar de Suf, así hay que contar los milagros de los arroyos del Arnón, que también aquí se hicieron grandes milagros. ¿Y cuáles son los milagros?
+21:15 y el derrame de los arroyos que se inclinó hacia la morada de Ar y se apoyó en el límite de Moav».
+21:15.1 Y el derrame [eshed] de los arroyos || El Targum de «derramar» es ashad: el derrame de los arroyos, donde se derramó la sangre de los emoreos que estaban escondidos allí. Porque los montes eran altos, y el arroyo, profundo y estrecho, y los montes, cercanos uno a otro: una persona se para en el monte de aquí y habla con su compañero en el monte de allá, y el camino pasa por dentro del arroyo. Dijeron los emoreos: «Cuando Israel entre en la tierra por dentro del arroyo, para pasar, saldremos de las cuevas que hay en los montes, arriba de ellos, y los mataremos con flechas y piedras de catapulta». Y había aquellas hendiduras en el monte del lado de Moav, y en el monte del lado de los emoreos había, frente a aquellas hendiduras, como cuernos y pechos que sobresalían hacia fuera. Cuando vino Israel a pasar, se estremeció el monte de la tierra de Israel, como una sierva que sale a recibir a su señora, y se acercó hacia el monte de Moav, y entraron aquellos pechos dentro de aquellas hendiduras y los mataron. Y esto es «que se inclinó hacia la morada de Ar»: que el monte se inclinó de su lugar, se acercó hacia Moav y se pegó a él; y esto es «y se apoyó en el límite de Moav» (Tanjumá; Berajot 54).
+21:16 Y de allí, al pozo; este es el pozo del que dijo el Eterno a Moshé: «Reúne al pueblo, y les daré agua».
+21:16.1 Y de allí, al pozo || De allí vino el derrame al pozo. ¿Cómo? Dijo el Santo, bendito sea: «¿Quién hará saber a mis hijos estos milagros?». El proverbio dice: «Si diste pan a un niño, hazlo saber a su madre». Después de que pasaron, los montes volvieron a su lugar, y el pozo bajó dentro del arroyo y subió de allí la sangre de los muertos, brazos y miembros, y los llevaba alrededor del campamento; e Israel vio y dijo un canto.
+21:17 Entonces cantó Israel este canto: «Sube, pozo; respóndanle.
+21:17.1 Sube, pozo || De dentro del arroyo, y sube lo que tú subes. ¿Y de dónde [sabemos] que el pozo se lo hizo saber? Porque está dicho «y de allí, al pozo». ¿Y acaso de allí era? ¿No estuvo con ellos desde el principio de los cuarenta años? Sino que bajó para hacer públicos los milagros (Tanjumá). Y así, «entonces cantó»: este canto se dijo al final de los cuarenta, y el pozo se les dio desde el principio de los cuarenta. ¿Qué vio para escribirse aquí? Sino que este asunto se interpreta por lo que está arriba de él.
+21:18 Pozo que excavaron príncipes, que cavaron los nobles del pueblo, con el legislador, con sus varas». Y del desierto, un regalo [Mataná];
+21:18.1 Pozo que excavaron || Este es el pozo que excavaron «príncipes»: Moshé y Aharón.
+21:18.2 Con sus varas || Con la vara.
+21:18.3 Y del desierto || Se les dio.
+21:19 y de Mataná, a Najaliel; y de Najaliel, a Bamot;
+21:19.1 Y de Mataná, a Najaliel || Como en el Targum.
+21:20 y de Bamot, al valle que está en el campo de Moav, cabeza de la altura, y que mira sobre la faz del yermo.
+21:20.1 Y de Bamot, al valle que está en el campo de Moav || Porque allí murió Moshé, y allí se anuló el pozo. Otra explicación: «que cavaron los nobles del pueblo»: cada príncipe, cuando acampaban, tomaba su vara y trazaba hacia su estandarte y su campamento, y el agua del pozo se atraía por aquella señal y venía ante el acampar de cada tribu (Tanjumá).
+21:20.2 Con el legislador || Por boca de Moshé, que se llama «legislador», como está dicho: «porque allí está la parte del legislador, oculta» (Deuteronomio 33). ¿Y por qué no se menciona a Moshé en este canto? Porque fue golpeado por medio del pozo. Y ya que no se menciona el nombre de Moshé, no se menciona el Nombre del Santo, bendito sea. Una parábola: un rey a quien invitaban a un banquete. Dijo: «Si mi amigo está allí, yo estoy allí; y si no, no voy» (Tanjumá).
+21:20.3 Cabeza de la altura [pisgá] || Como en el Targum, «cabeza de la altura».
+21:20.4 Altura [pisgá] || Expresión de alto; y así, «alcen [pasgú] sus palacios» (Salmos 48): alcen sus palacios.
+21:20.5 Y que mira || Aquella altura, sobre el lugar cuyo nombre es Yeshimón, que es expresión de desierto, que está desolado. Otra explicación: «y que mira», el pozo, «sobre la faz del yermo»: que se escondió en el mar de Teverya; y el que se para sobre el yermo mira y ve como una criba en el mar, y es el pozo. Así lo interpretó Rabí Tanjumá.
+21:21 Envió Israel mensajeros a Sijón, rey del emoreo, diciendo:
+21:21.1 Envió Israel mensajeros || Y en otro lugar cuelga el envío en Moshé, como está dicho: «y envié mensajeros desde el desierto de Kedemot» (Deuteronomio 2). Y así, «envió Moshé mensajeros desde Kadesh al rey de Edom» (Números 20), y en Yiftaj dice (Jueces 11): «y envió Israel mensajeros al rey de Edom…». Estos versículos se necesitan uno al otro: este cierra y este abre. Que Moshé es Israel, e Israel es Moshé; para decirte que el príncipe de la generación es como toda la generación, porque el príncipe es el todo (Tanjumá).
+21:22 «Pase yo por tu tierra; no nos desviaremos por campo ni por viña, no beberemos agua de pozo; por el camino del rey iremos hasta que pasemos tu límite».
+21:22.1 Pase yo por tu tierra || Aunque no fueron mandados a abrirles con paz, les pidieron paz (allí mismo).
+21:23 Y no dejó Sijón a Israel pasar por su límite; reunió Sijón a todo su pueblo y salió al encuentro de Israel, al desierto, vino a Yahats y peleó contra Israel.
+21:23.1 Y no dejó Sijón… || Porque todos los reyes de Kenaan le pagaban tributo, pues los guardaba para que no pasaran sobre ellos tropas. Cuando le dijo Israel «pase yo por tu tierra», les dijo: «Yo mismo no estoy sentado aquí sino para guardarlos de ustedes, ¡y ustedes dicen así!» (Tanjumá).
+21:23.2 Y salió al encuentro de Israel || Si Jeshbón hubiera estado llena de mosquitos, ninguna criatura habría podido conquistarla; y si Sijón hubiera estado en una aldea débil, ninguna persona habría podido conquistarlo; y con más razón que estaba en Jeshbón. Dijo el Santo, bendito sea: «¿Para qué fatigo a mis hijos con todo esto, sitiar cada ciudad?». Puso en el corazón de todos los hombres de guerra salir de las ciudades, y se juntaron todos en un lugar, y allí cayeron. Y de allí fue Israel a las ciudades, y no había quien se le parara enfrente, porque no había allí sino mujeres y niños (allí mismo).
+21:24 Lo golpeó Israel a filo de espada y heredó su tierra desde el Arnón hasta el Yabok, hasta los hijos de Amón; porque fuerte es el límite de los hijos de Amón.
+21:24.1 Porque fuerte es || ¿Y cuál es su fuerza? La advertencia del Santo, bendito sea, que les dijo: «no los hostigues…» (Deuteronomio 2).
+21:25 Tomó Israel todas estas ciudades, y habitó Israel en todas las ciudades del emoreo, en Jeshbón y en todas sus hijas.
+21:25.1 Sus hijas || Las aldeas cercanas a ella.
+21:26 Porque Jeshbón es la ciudad de Sijón, rey del emoreo; y él peleó contra el primer rey de Moav y tomó toda su tierra de su mano, hasta el Arnón.
+21:26.1 Y él peleó || ¿Por qué fue necesario escribirlo? Porque está dicho (allí mismo): «no hostigues a Moav», y Jeshbón era de Moav. Nos escribió que Sijón la tomó de ellos, y por medio de él quedó pura para Israel (Julín 60; Guitín 38).
+21:26.2 De su mano || De su dominio (Bavá Metsiá 56).
+21:27 Por eso dirán los que hacen proverbios: «¡Vengan a Jeshbón! Constrúyase y afírmese la ciudad de Sijón.
+21:27.1 Por eso || Por aquella guerra que peleó Sijón contra Moav.
+21:27.2 Dirán los que hacen proverbios || Bilam, de quien está dicho: «y alzó su proverbio» (Números 23).
+21:27.3 Los que hacen proverbios || Bilam y Beor. Y ellos dijeron:
+21:27.4 ¡Vengan a Jeshbón! || Que Sijón no podía conquistarla, y fue y contrató a Bilam para maldecirlo (Tanjumá). Y esto es lo que le dijo Balak: «porque sé que al que bendices es bendito…» (Números 22).
+21:27.5 Constrúyase y afírmese || Jeshbón, en nombre de Sijón, para ser su ciudad.
+21:28 Porque un fuego salió de Jeshbón, una llama de la ciudad de Sijón; consumió a Ar de Moav, a los dueños de las alturas del Arnón.
+21:28.1 Porque un fuego salió de Jeshbón || Desde que la conquistó Sijón.
+21:28.2 Consumió a Ar de Moav || El nombre de aquella provincia se llama Ar en lengua hebrea, y Lejayat en lengua aramea.
+21:28.3 Ar de Moav || Ar, la de Moav.
+21:29 ¡Ay de ti, Moav! Te perdiste, pueblo de Kemosh. Entregó a sus hijos como fugitivos, y a sus hijas, al cautiverio, al rey emoreo Sijón.
+21:29.1 ¡Ay de ti, Moav! || Que maldijeron a Moav para que fuera entregado en su mano (Tanjumá).
+21:29.2 Kemosh || El nombre del dios de Moav.
+21:29.3 Entregó || El que entrega «a los hijos» de Moav.
+21:29.4 Como fugitivos || Que huyen y escapan de la espada, «y a sus hijas, al cautiverio…».
+21:30 Y su reinado se perdió, Jeshbón hasta Divón; y desolamos hasta Nófaj, que está hasta Medevá».
+21:30.1 Y su reinado se perdió || El reino de ellos.
+21:30.2 Se perdió, Jeshbón hasta Divón || El reinado y el yugo que Moav tenía en Jeshbón se perdió de allí, y así hasta Divón. El Targum de «se apartó» es ad; es decir: se apartó el reinado de Divón. Nir es expresión de reinado y de yugo del gobierno de un hombre, como en «para que haya reinado [nir] para David, mi siervo» (1 Reyes 11).
+21:30.3 Y desolamos [vanashim] || La shin tiene daguesh; expresión de desolación. Así dirán los que hacen proverbios: «y desolamos a ellos hasta Nófaj»: los desolamos hasta Nófaj.
+21:31 Habitó Israel en la tierra del emoreo.
+21:32 Envió Moshé a espiar Yazer, y conquistaron sus hijas, y expulsó al emoreo que estaba allí.
+21:32.1 Envió Moshé a espiar Yazer || Los espías la conquistaron. Dijeron: «No haremos como los primeros; confiados estamos en la fuerza de la oración de Moshé para pelear» (Tanjumá).
+21:33 Se volvieron y subieron por el camino del Bashán; y salió Og, rey del Bashán, a su encuentro, él y todo su pueblo, a la guerra, en Edrei.
+21:34 Dijo el Eterno a Moshé: «No le temas, porque en tu mano lo entregué a él, a todo su pueblo y a su tierra; y harás con él como hiciste con Sijón, rey del emoreo, que habitaba en Jeshbón».
+21:34.1 No le temas || Que Moshé temía pelear, no fuera que estuviera a su favor el mérito de Avraham, como está dicho: «y vino el fugitivo» (Génesis 14): es Og, que se escapó de los refaím que golpearon Kedarlaómer y sus compañeros en Ashterot Karnáyim, como está dicho (Deuteronomio 3): «porque solo Og, rey del Bashán, quedó del resto de los refaím» (Nidá 61).
+21:35 Lo golpearon a él, a sus hijos y a todo su pueblo, hasta no dejarle sobreviviente, y heredaron su tierra.
+21:35.1 Lo golpearon || Moshé lo mató, como se dice en Berajot, en el capítulo «El que ve» (Berajot, folio 54): «arrancó un monte de tres parasangas…».
+22:1 Partieron los hijos de Israel y acamparon en las llanuras de Moav, del otro lado del Yardén de Yerijó.

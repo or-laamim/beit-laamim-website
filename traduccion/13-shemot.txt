@@ -1,0 +1,326 @@
+# Shemot · Éxodo 1:1–6:1
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí.
+# «cap:vers.n* texto» es una nota nuestra a ese comentario: qué pregunta responde Rashí o qué hace falta saber.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo.
+
+1:1 Estos son los nombres de los hijos de Israel que vinieron a Egipto; con Yaakov, cada uno vino con su casa:
+1:1.1 Estos son los nombres de los hijos de Israel || Aunque ya los había contado por sus nombres mientras vivían, volvió a contarlos al morir, para dar a conocer cuánto los ama [Dios]: fueron comparados con las estrellas, a las que Él saca y hace entrar por número y por nombre (Shemot Rabá), como está dicho: «El que saca por número a su ejército, a todos llama por nombre» (Isaías 40).
+1:1.1* La lista ya apareció en Génesis 46. Rashí responde por qué la Torá la repite: lo que se ama se vuelve a contar.
+1:2 Reuvén, Shimón, Leví y Yehudá;
+1:3 Yisajar, Zevulún y Binyamín;
+1:4 Dan y Naftalí, Gad y Asher.
+1:5 Y todas las personas salidas del muslo de Yaakov fueron setenta personas; y Yosef estaba en Egipto.
+1:5.1 Y Yosef estaba en Egipto || ¿Acaso él y sus hijos no estaban incluidos en los setenta? ¿Qué viene entonces a enseñarnos? ¿Es que no sabíamos que estaba en Egipto? Es para darte a conocer la rectitud de Yosef: el mismo Yosef que apacentaba el rebaño de su padre es el Yosef que estuvo en Egipto y llegó a ser rey, y se mantuvo en su rectitud (Shemot Rabá).
+1:6 Murió Yosef, y todos sus hermanos, y toda aquella generación.
+1:7 Y los hijos de Israel fructificaron, proliferaron, se multiplicaron y se fortalecieron en gran manera, y la tierra se llenó de ellos.
+1:7.1 Proliferaron || Daban a luz seis en cada parto (allí mismo).
+1:7.1* El verbo hebreo evoca a los animales pequeños que se reproducen en gran número. El midrash cuenta, además, seis expresiones de crecimiento en el versículo.
+1:8 Se levantó sobre Egipto un rey nuevo, que no conocía a Yosef.
+1:8.1 Se levantó un rey nuevo || Rav y Shmuel [discrepan]: uno dijo que era realmente nuevo, y el otro, que se renovaron sus decretos.
+1:8.2 Que no conocía || Se comportó como si no lo conociera (Sotá 11).
+1:9 Dijo a su pueblo: «Miren, el pueblo de los hijos de Israel es más numeroso y fuerte que nosotros.
+1:10 Vamos, actuemos con astucia contra él, no sea que se multiplique y, si nos sobreviene una guerra, también él se una a nuestros enemigos, combata contra nosotros y suba de la tierra».
+1:10.1 Vamos, actuemos con astucia || La palabra havá expresa siempre preparación y disposición para algo; es decir: dispónganse para esto.
+1:10.2 Actuemos con astucia contra él || Contra el pueblo: ideemos con astucia qué hacerle. Y nuestros maestros interpretaron: seamos más astutos que el Salvador de Israel, castigándolos por medio del agua, pues Él ya juró que no traería otro diluvio al mundo (allí mismo).
+1:10.2* El pronombre «él» está en singular. Según el sentido simple es el pueblo; según el midrash, Dios, que castiga medida por medida. Creyeron haber encontrado un castigo que Él no podría devolverles.
+1:10.3 Y suba de la tierra || Contra nuestra voluntad. Y nuestros maestros interpretaron: como quien se maldice a sí mismo y achaca su maldición a otros (allí mismo); es como si estuviera escrito «y nosotros subamos de la tierra», y ellos la hereden.
+1:11 Pusieron sobre él jefes de tributo, para afligirlo con sus cargas; y edificó ciudades de almacenaje para el Faraón, Pitom y Raamsés.
+1:11.1 Sobre él || Sobre el pueblo.
+1:11.2 Tributo || Expresión de impuesto: jefes que cobraban de ellos el impuesto. ¿Y cuál era el impuesto? Que edificaran ciudades de almacenaje para el Faraón.
+1:11.3 Para afligirlo con sus cargas || Las de Egipto.
+1:11.4 Ciudades de almacenaje || Como lo traduce el Targum. Del mismo modo: «Ve, preséntate a este intendente [sojén]» (Isaías 22): el tesorero encargado de los depósitos.
+1:11.5 Pitom y Raamsés || Al principio no eran aptas para ello, y las hicieron fuertes y fortificadas para servir de depósito.
+1:11.5* Raamsés ya aparece en Génesis 47. Por eso Rashí no entiende que las fundaran, sino que las reforzaron.
+1:12 Pero cuanto más lo afligían, tanto más se multiplicaba y tanto más se extendía; y sintieron hastío a causa de los hijos de Israel.
+1:12.1 Cuanto más lo afligían || En la misma medida en que ellos ponían el corazón en afligir, el corazón del Santo, bendito sea, estaba en multiplicar y extender.
+1:12.2 Tanto más se multiplicaba || Así se multiplicó y así se extendió. Y su midrash: el espíritu de santidad es quien dice «así»: ustedes dicen «no sea que se multiplique», y Yo digo «así se multiplicará» (Sotá 11).
+1:12.3 Y sintieron hastío || Se hastiaron de sus propias vidas. Y nuestros maestros interpretaron: eran a sus ojos como espinas (allí mismo).
+1:12.3* El verbo vayakutsu, «se hastiaron», se parece a kotsim, «espinas». De ahí la segunda lectura.
+1:13 Y los egipcios hicieron trabajar a los hijos de Israel con dureza.
+1:13.1 Con dureza || Con un trabajo duro, que quebranta el cuerpo y lo rompe (allí mismo).
+1:14 Les amargaron la vida con trabajo duro, en barro y en ladrillos y en todo trabajo del campo: todo el trabajo que les impusieron, con dureza.
+1:15 Dijo el rey de Egipto a las parteras hebreas, de las cuales una se llamaba Shifrá y la otra se llamaba Puá;
+1:15.1 A las parteras || [Meyaldot] significa lo mismo que molidot, «las que hacen nacer», solo que hay una forma ligera y una forma intensiva, como shover y meshaber, «romper», y dover y medaber, «hablar»; así también molid y meyaled.
+1:15.2 Shifrá || Es Yojéved, llamada así porque embellecía [meshaperet] al recién nacido (allí mismo).
+1:15.3 Puá || Es Miryam, que le hablaba en voz alta y le murmuraba al recién nacido (allí mismo), como hacen las mujeres que calman a un bebé que llora.
+1:15.4 Puá || Es una expresión de grito, como en «gritaré [ef'é] como la que da a luz» (Isaías 42).
+1:16 y dijo: «Cuando asistan en el parto a las hebreas, miren sobre las piedras: si es un hijo, mátenlo; y si es una hija, que viva».
+1:16.1 Cuando asistan en el parto || Beyaledjén es como beholidjén, «cuando hagan nacer».
+1:16.2 Sobre las piedras || El asiento de la mujer que da a luz; en otro lugar (Isaías 37) lo llama mashber. Semejante a esto es «hacía su obra sobre las piedras» (Jeremías 18): el asiento de los instrumentos de trabajo del alfarero.
+1:16.3 Si es un hijo || Solo le preocupaban los varones, porque sus astrólogos le habían dicho que iba a nacer un hijo que los salvaría.
+1:16.4 Que viva || Vejaya equivale a «vivirá».
+1:17 Pero las parteras temieron a Dios y no hicieron como les había dicho el rey de Egipto, e hicieron vivir a los niños.
+1:17.1 E hicieron vivir a los niños || Les proporcionaban agua y alimento. El Targum traduce la primera vez [la palabra vatejayena, en este versículo] «y mantuvieron con vida», y la segunda [en el versículo 18] «y ustedes mantuvieron con vida». Porque, tratándose de varias mujeres y en pasado, esta palabra y las semejantes sirven tanto para «ellas hicieron» como para «ustedes hicieron». Por ejemplo: «Y dijeron [vatomarna]: un hombre egipcio» (Éxodo 2), en pasado, como vayomeru en masculino; y «hablaron ustedes [vatedaberna] con su boca» (Jeremías 44), con el sentido de dibarten, como vatedaberu en masculino; y asimismo «y ustedes me profanaron [vatejalelna] ante mi pueblo» (Ezequiel 13), en pasado, con el sentido de jilalten, como vatejalelu en masculino.
+1:18 Llamó el rey de Egipto a las parteras y les dijo: «¿Por qué han hecho esto y han dejado vivir a los niños?».
+1:19 Dijeron las parteras al Faraón: «Porque las hebreas no son como las mujeres egipcias, pues son vigorosas: antes de que llegue a ellas la partera, ya han dado a luz».
+1:19.1 Pues son vigorosas || [Jayot:] expertas como parteras; el Targum de «parteras» es jayatá. Y nuestros maestros interpretaron: se las compara con los animales del campo [jayot] (Sotá 11), que no necesitan parteras. ¿Y dónde se las compara con animales? «Cachorro de león» y «lobo que desgarra» (Génesis 49), «el primogénito de su toro» (Deuteronomio 33), «cierva suelta» (Génesis 49). Y a aquel de quien no se escribió una comparación, la Escritura lo incluyó [en las demás, al decir] «y los bendijo» (allí mismo); y además está escrito: «¿Qué era tu madre? Una leona» (Ezequiel 19).
+1:20 Hizo Dios bien a las parteras; y el pueblo se multiplicó y se fortaleció mucho.
+1:20.1 Hizo bien || Les hizo el bien. Esta es la diferencia en las palabras cuya raíz tiene dos letras y a las que se antepone vav y yod: cuando expresa que alguien causa la acción, la yod se vocaliza con tseré, que es el kamats pequeño, como en «hizo Dios bien [vayétev] a las parteras»; «y multiplicó [vayérev] en la hija de Yehudá» (Lamentaciones 2), es decir, aumentó el lamento; así también «y desterró [vayéguel] al resto», dicho de Nevuzaradán (2 Crónicas 36), es decir, llevó al destierro al resto; «y volvió [vayéfen] cola con cola» (Jueces 15), volvió las colas una hacia la otra. Todas estas expresan hacer que otros reciban la acción. En cambio, cuando la forma es simple, la yod se vocaliza con jirik, como «y fue bueno [vayitav] a sus ojos» (Levítico 10), que significa «pareció bien»; y también «y se multiplicó [vayírev] el pueblo»; «y fue desterrado [vayíguel] Yehudá» (2 Reyes 25); «y se volvió [vayifen] a un lado y a otro» (Éxodo 2:12). Y no me objetes con vayélej, vayéshev, vayéred y vayetsé, pues no son de la misma formación: en ellas la yod es parte de la raíz —yélej, yéshev, yéred, yetsé— y es su tercera letra.
+1:20.1* Es una nota de gramática: una sola vocal distingue «hacer el bien a otro» de «ser bueno». Por eso el versículo habla de una recompensa que recibieron las parteras.
+1:20.2 Hizo Dios bien a las parteras || ¿Cuál fue el bien?
+1:21 Y como las parteras temieron a Dios, Él les hizo casas.
+1:21.1 Les hizo casas || Casas [dinastías] de sacerdocio, de levitas y de realeza, que se llaman «casas», como está escrito: «edificar la casa del Eterno y la casa del rey» (1 Reyes 9:1). El sacerdocio y los levitas, de Yojéved; la realeza, de Miryam, como se expone en el tratado Sotá.
+1:21.1* Responde a la pregunta que quedó abierta en el versículo anterior: cuál fue el bien que recibieron.
+1:22 Ordenó el Faraón a todo su pueblo, diciendo: «A todo hijo que nazca, arrójenlo al Nilo; y a toda hija, déjenla vivir».
+1:22.1 A todo su pueblo || También sobre ellos lo decretó (Sotá 12). El día en que nació Moshé, sus astrólogos le dijeron: «Hoy ha nacido su salvador, y no sabemos si es de los egipcios o de Israel; y vemos que al final será castigado por medio del agua». Por eso decretó aquel día también sobre los egipcios, pues está dicho «todo hijo que nazca» y no «que nazca a los hebreos». Y ellos no sabían que al final sería castigado por las aguas de Merivá.
+2:1 Fue un hombre de la casa de Leví y tomó a una hija de Leví.
+2:1.1 Y tomó a una hija de Leví || Se había separado de ella por el decreto del Faraón, y la hizo volver y se casó con ella por segunda vez; y también ella volvió a ser como una joven. Tenía ciento treinta años, pues había nacido al llegar a Egipto, «entre los muros»; doscientos diez años permanecieron allí, y cuando salieron Moshé tenía ochenta. Siendo así, cuando ella lo concibió tenía ciento treinta años, y la llama «hija de Leví» (ver Sotá 12, Bavá Batrá 119 y Shemot Rabá).
+2:1.1* La cuenta: 210 años en Egipto menos los 80 de Moshé dan los 130 de Yojéved. El matrimonio ya tenía a Aharón y a Miryam; por eso el versículo debe hablar de un segundo casamiento.
+2:2 Concibió la mujer y dio a luz un hijo; vio que era bueno, y lo escondió tres meses.
+2:2.1 Que era bueno || Cuando nació, toda la casa se llenó de luz (Sotá 12).
+2:2.1* «Vio que era bueno» repite las palabras de Génesis 1:4: «Vio Dios la luz, que era buena». De ahí la luz.
+2:3 Y no pudo esconderlo más; tomó para él un arca de juncos, la untó con barro y con pez, puso en ella al niño y la puso en el cañaveral, a la orilla del Nilo.
+2:3.1 Y no pudo esconderlo más || Porque los egipcios le contaron [el tiempo] desde el día en que [su esposo] la hizo volver; y ella lo dio a luz a los seis meses y un día (allí mismo), pues la que da a luz en el séptimo mes puede hacerlo sin completar los meses (Nidá 38). Y ellos la inspeccionaron al cabo de nueve.
+2:3.2 De juncos || Gamí en la lengua de la Mishná (Shabat 78), y en laaz, יונק"ו. Es un material blando, que resiste tanto lo blando como lo duro (Sotá 12).
+2:3.2* Laaz es la lengua romance de Rashí, el francés antiguo. Dejamos esas palabras como él las escribió, en letras hebreas. Esta designa el junco.
+2:3.3 Con barro y con pez || La pez por fuera y el barro por dentro, para que aquel justo no oliera el mal olor de la pez (allí mismo).
+2:3.4 Y la puso en el cañaveral || [Suf] es un lugar pantanoso con cañas; רושיי"ל en laaz. Semejante a esto: «la caña y el junco [suf] se marchitarán» (Isaías 19).
+2:4 Y su hermana se situó a lo lejos, para saber qué se haría con él.
+2:5 Bajó la hija del Faraón a bañarse en el Nilo, y sus doncellas iban junto al Nilo; vio el arca en medio del cañaveral, envió a su sierva y la tomó.
+2:5.1 A bañarse en el Nilo || Invierte el orden del versículo y explícalo así: la hija del Faraón bajó al Nilo para bañarse en él.
+2:5.2 Junto al Nilo || Al lado del Nilo, como en «miren, el campo de Yoav está junto a mí [el yadí]» (2 Samuel 14). Es literalmente la palabra «mano» [yad], pues la mano de la persona está cerca de ella. Y nuestros maestros dijeron que «iban» es aquí expresión de muerte (Sotá 12), como en «he aquí que voy a morir» (Génesis 25): iban a morir, porque se lo reprocharon. Y el texto lo apoya, pues, ¿para qué habría de escribir que sus doncellas iban?
+2:5.3 A su sierva || A su criada. Y nuestros maestros interpretaron (Sotá, allí) que es expresión de «mano»; pero, según la gramática de la lengua sagrada, debería haberse vocalizado amatá, con dagesh [en la mem]. Ellos, sin embargo, interpretaron et amatá como «su mano», y que su brazo se alargó muchos codos.
+2:5.3* Amá puede ser «sierva» y también «codo» o «antebrazo». Rashí presenta las dos lecturas y reconoce que la gramática favorece la primera.
+2:6 La abrió y vio al niño, y he aquí que era un muchacho que lloraba; tuvo compasión de él y dijo: «De los niños de los hebreos es este».
+2:6.1 La abrió y lo vio || ¿A quién vio? Al niño. Este es su sentido simple. Y su midrash (allí mismo): que vio con él a la Presencia divina.
+2:6.1* El hebreo dice literalmente «lo vio, al niño». El midrash aprovecha esa palabra de más.
+2:6.2 Y he aquí que era un muchacho que lloraba || Su voz era como la de un muchacho (allí mismo).
+2:7 Dijo su hermana a la hija del Faraón: «¿Voy y te llamo a una nodriza de las hebreas, para que te amamante al niño?».
+2:7.1 De las hebreas || Porque lo habían pasado por muchas egipcias para que mamara y no mamó, ya que iba a hablar con la Presencia divina (allí mismo).
+2:8 Le dijo la hija del Faraón: «Ve». Y fue la joven y llamó a la madre del niño.
+2:8.1 Y fue la joven || Fue con presteza y con vigor juvenil, como un muchacho (allí mismo).
+2:9 Le dijo la hija del Faraón: «Llévate a este niño y amamántamelo, y yo te daré tu salario». Tomó la mujer al niño y lo amamantó.
+2:9.1 Llévate || Profetizó, y no supo qué había profetizado: [helíji, como si dijera] hei shelíji, «he aquí lo que es tuyo».
+2:10 Creció el niño y lo trajo a la hija del Faraón, y fue para ella como un hijo; lo llamó Moshé y dijo: «Porque de las aguas lo saqué».
+2:10.1 Lo saqué || [El Targum traduce] shejaltei, que es expresión de sacar en arameo: «como quien saca un cabello de la leche». Y en hebreo, meshitihu sería expresión de «lo aparté», como en «no se apartará [yamush]» o «no se apartaron [mashu]»; así lo clasificó Menajem. Pero yo digo que no pertenece al grupo de mash y yamush, sino a la raíz mashá, y es expresión de sacar; del mismo modo, «me sacó [yamshéni] de muchas aguas» (2 Samuel 22). Pues si fuera del grupo de mash, no podría decirse meshitihu sino hamishotihu, como se dice de kam, hakimoti; de shav, hashivoti; y de ba, haviotí; o bien mashtihu, como en «y quitaré [umashti] la culpa de la tierra» (Zacarías 3). En cambio, meshiti solo procede de una palabra cuyo verbo tiene como base una he al final, como mashá, baná, asá, tsivá, paná: cuando se quiere decir «yo hice», la yod viene en lugar de la he, como en baniti, asiti, tsiviti.
+2:10.1* Menajem ben Saruk compuso en el siglo X un diccionario del hebreo bíblico. Rashí lo consulta a menudo y aquí discrepa de él sobre la raíz del nombre de Moshé.
+2:11 Y fue en aquellos días: creció Moshé, salió hacia sus hermanos y vio sus cargas; y vio a un hombre egipcio que golpeaba a un hombre hebreo, de sus hermanos.
+2:11.1 Creció Moshé || ¿No estaba ya escrito «creció el niño»? Dijo Rabí Yehudá hijo de Rabí Elai: el primero se refiere a la estatura y el segundo a la grandeza, pues el Faraón lo puso al frente de su casa (Yalkut Shimoní).
+2:11.2 Y vio sus cargas || Puso los ojos y el corazón en afligirse por ellos (Shemot Rabá 1).
+2:11.3 Un hombre egipcio || Era un capataz, puesto sobre los oficiales de Israel, y los hacía levantarse al canto del gallo para su trabajo (allí mismo).
+2:11.4 Que golpeaba a un hombre hebreo || Lo azotaba y lo sometía. [El golpeado] era el marido de Shelomit, hija de Divrí, en quien [el egipcio] había puesto los ojos. De noche lo hizo levantarse y lo sacó de su casa; y él volvió, entró en la casa y se unió a la mujer, que creía que era su marido. El hombre regresó a su casa y se dio cuenta de lo ocurrido; y cuando el egipcio vio que se había dado cuenta, lo golpeaba y lo sometía todo el día (allí mismo).
+2:12 Se volvió a un lado y a otro, vio que no había nadie, golpeó al egipcio y lo escondió en la arena.
+2:12.1 Se volvió a un lado y a otro || Vio lo que le había hecho en la casa y lo que le había hecho en el campo (allí mismo). Y según el sentido simple, es como suena.
+2:12.2 Vio que no había nadie || Que hubiera de salir de él y convertirse (Targum Yonatán).
+2:13 Salió al segundo día, y he aquí que dos hombres hebreos reñían; y dijo al malvado: «¿Por qué golpeas a tu prójimo?».
+2:13.1 Dos hombres hebreos || Datán y Aviram; ellos fueron los que dejaron sobrar del maná (Nedarim 64).
+2:13.2 Reñían || Peleaban.
+2:13.3 ¿Por qué golpeas? || Aunque todavía no lo había golpeado, se lo llama malvado por haber alzado la mano (Sanhedrín 58).
+2:13.4 A tu prójimo || Un malvado como tú (Tanjumá).
+2:14 Y dijo: «¿Quién te ha puesto por hombre, jefe y juez sobre nosotros? ¿Acaso dices matarme como mataste al egipcio?». Temió Moshé y dijo: «En verdad, el asunto se ha sabido».
+2:14.1 ¿Quién te ha puesto por hombre? || Si todavía eres un muchacho.
+2:14.2 ¿Acaso dices matarme? || De aquí aprendemos que lo mató por medio del Nombre inefable (Shemot Rabá 1).
+2:14.2* No pregunta «¿quieres matarme?», sino «¿dices matarme?». De ese verbo aprende el midrash que lo hizo con palabras.
+2:14.3 Temió Moshé || Según su sentido simple. Y su midrash: se angustió al ver en Israel malvados delatores, y dijo: «Siendo así, quizá no sean dignos de ser redimidos» (Shemot Rabá 1).
+2:14.4 En verdad, el asunto se ha sabido || Como suena. Y su midrash: he llegado a saber aquello que me asombraba: qué pecado cometió Israel, más que todas las setenta naciones, para ser sometido a trabajo duro. Pero ahora veo que lo merecen (Shemot Rabá 1).
+2:15 Oyó el Faraón este asunto y buscó matar a Moshé; huyó Moshé de delante del Faraón, se estableció en la tierra de Midyán y se sentó junto al pozo.
+2:15.1 Oyó el Faraón || Ellos lo delataron (Shemot Rabá 1).
+2:15.2 Y buscó matar a Moshé || Lo entregó al verdugo para que lo matara, y la espada no tuvo poder sobre él (allí mismo). A esto se refirió Moshé al decir: «y me salvó de la espada del Faraón» (Éxodo 18:4).
+2:15.3 Se estableció en la tierra de Midyán || (Permaneció allí, como en «y se estableció Yaakov» (Génesis 37).)
+2:15.4 Y se sentó junto al pozo || Expresión de sentarse. Aprendió de Yaakov, que encontró a su pareja junto a un pozo (Shemot Rabá 1).
+2:15.4* La misma palabra, vayéshev, aparece dos veces en el versículo: primero es «se estableció» y luego «se sentó».
+2:16 El sacerdote de Midyán tenía siete hijas; vinieron, sacaron agua y llenaron los abrevaderos para dar de beber al rebaño de su padre.
+2:16.1 El sacerdote de Midyán || El principal entre ellos. Se había apartado de la idolatría, y lo expulsaron de entre ellos (allí mismo).
+2:16.2 Los abrevaderos || Las pilas donde corren las aguas, hechas en la tierra.
+2:17 Vinieron los pastores y las echaron; se levantó Moshé, las salvó y dio de beber a su rebaño.
+2:17.1 Y las echaron || A causa de la expulsión (allí mismo).
+2:18 Vinieron a Reuel, su padre, y él dijo: «¿Por qué se han dado prisa en venir hoy?».
+2:19 Dijeron: «Un hombre egipcio nos libró de la mano de los pastores; y además sacó agua para nosotras y dio de beber al rebaño».
+2:20 Y dijo a sus hijas: «¿Y dónde está? ¿Por qué han dejado a ese hombre? Llámenlo, y que coma pan».
+2:20.1 ¿Por qué han dejado? || Reconoció en él que era de la descendencia de Yaakov, pues las aguas subían a su encuentro (Shemot Rabá 1).
+2:20.2 Y que coma pan || Tal vez se case con una de ustedes, como en lo que dices: «sino el pan que él comía» (Génesis 39).
+2:20.2* En Génesis 39, Rashí explica que «el pan» es una manera delicada de referirse a la esposa.
+2:21 Moshé accedió a quedarse con el hombre, y este dio a Tsiporá, su hija, a Moshé.
+2:21.1 Accedió || Como lo traduce el Targum. Y semejante a esto: «accede, te ruego, y pasa la noche» (Jueces 19); «ojalá hubiéramos accedido» (Josué 7); «he accedido a hablar» (Génesis 18). Y su midrash: es expresión de juramento [alá]: le juró que no se movería de Midyán sino con su permiso (Nedarim 65).
+2:22 Dio a luz un hijo, y lo llamó Guershom, pues dijo: «Extranjero he sido en tierra extraña».
+2:23 Y fue en aquellos muchos días: murió el rey de Egipto; los hijos de Israel gimieron a causa del trabajo y clamaron, y su grito a causa del trabajo subió a Dios.
+2:23.1 Y fue en aquellos muchos días || En los que Moshé residía en Midyán, murió el rey de Egipto, e Israel necesitó salvación; «y Moshé apacentaba» (Éxodo 3:1), y la salvación vino por su mano. Por eso se pusieron juntos estos pasajes.
+2:23.2 Murió el rey de Egipto || Se enfermó de tsaráat, y degollaba niños de Israel y se bañaba en su sangre (Shemot Rabá 1).
+2:23.2* La pregunta es por qué gimieron justamente entonces, si la muerte de un opresor debería traer alivio. El midrash entiende que «murió» alude a la tsaráat, una afección de la piel que se compara con la muerte.
+2:24 Oyó Dios su gemido, y recordó Dios su pacto con Avraham, con Yitzjak y con Yaakov.
+2:24.1 Su gemido || Su clamor; y del mismo modo, «desde la ciudad gimen los hombres» (Job 24).
+2:24.2 Su pacto con Avraham || [Et Avraham significa] «con Avraham».
+2:25 Vio Dios a los hijos de Israel, y supo Dios.
+2:25.1 Y supo Dios || Puso el corazón en ellos y no apartó los ojos.
+3:1 Moshé apacentaba el rebaño de Yitró, su suegro, sacerdote de Midyán; condujo el rebaño tras el desierto y llegó al monte de Dios, a Jorev.
+3:1.1 Tras el desierto || Para alejarse del robo, para que no pastaran en campos ajenos (Shemot Rabá 2).
+3:1.2 Al monte de Dios || Se lo llama así por lo que habría de suceder.
+3:2 Se le apareció un ángel del Eterno en una llama de fuego, de en medio de la zarza; y vio que la zarza ardía en el fuego, y la zarza no se consumía.
+3:2.1 En una llama de fuego || Belabat esh: en la llama del fuego, el corazón del fuego, como en «el corazón de los cielos» (Deuteronomio 4) y «en el corazón de la encina» (2 Samuel 18). Y no te extrañe la letra tav [de labat], pues tenemos un caso semejante: «cuán débil es tu corazón [libatej]» (Ezequiel 16).
+3:2.2 De en medio de la zarza || Y no de otro árbol, por aquello de «con él estoy Yo en la angustia» (Salmos 91:15).
+3:2.3 Se consumía || Ukal equivale a «era consumida», como en «con la que no se haya trabajado» (Deuteronomio 21) y «de la que fue tomado» (Génesis 3).
+3:3 Dijo Moshé: «Me apartaré, pues, y veré esta gran visión: por qué no se quema la zarza».
+3:3.1 Me apartaré, pues || Me apartaré de aquí para acercarme allá.
+3:4 Vio el Eterno que se apartaba para ver, y lo llamó Dios de en medio de la zarza y dijo: «¡Moshé, Moshé!». Y él dijo: «Heme aquí».
+3:5 Y dijo: «No te acerques acá. Quita tus sandalias de tus pies, porque el lugar sobre el que estás es tierra de santidad».
+3:5.1 Quita || Shal: descalza y saca, como en «y se salga [venashal] el hierro» (Deuteronomio 19) y «pues se caerá [yishal] tu aceituna» (allí, 28).
+3:5.2 Es tierra de santidad || El lugar.
+3:5.2* En hebreo, «tierra» es femenino y el pronombre del versículo es masculino. Por eso Rashí aclara que se refiere al «lugar».
+3:6 Y dijo: «Yo soy el Dios de tu padre, el Dios de Avraham, el Dios de Yitzjak y el Dios de Yaakov». Moshé ocultó su rostro, porque temía mirar hacia Dios.
+3:7 Dijo el Eterno: «He visto bien la aflicción de mi pueblo que está en Egipto, y he oído su clamor a causa de sus opresores, pues conozco sus dolores.
+3:7.1 Pues conozco sus dolores || Como en «y supo Dios» (Éxodo 2). Es decir: porque he puesto el corazón en observar y conocer sus dolores, y no he apartado mis ojos ni cerraré mis oídos a su clamor.
+3:8 He descendido para librarlo de la mano de Egipto y hacerlo subir de esa tierra a una tierra buena y amplia, a una tierra que mana leche y miel, al lugar del cananeo, del hitita, del amorreo, del perizeo, del jiveo y del yevuseo.
+3:9 Y ahora, he aquí que el clamor de los hijos de Israel ha llegado a mí, y he visto también la opresión con que los egipcios los oprimen.
+3:10 Y ahora, ve, y te enviaré al Faraón; y saca de Egipto a mi pueblo, los hijos de Israel».
+3:10.1 Y ahora, ve, y te enviaré al Faraón || Y si dijeras: «¿De qué servirá?», [la respuesta es] «y saca a mi pueblo»: tus palabras servirán, y los sacarás de allí.
+3:11 Dijo Moshé a Dios: «¿Quién soy yo para ir al Faraón y para sacar de Egipto a los hijos de Israel?».
+3:11.1 ¿Quién soy yo? || ¿Qué importancia tengo yo para hablar con los reyes?
+3:11.2 Y para sacar a los hijos de Israel || Y aunque yo fuera importante, ¿qué mérito tiene Israel para que se le haga un milagro y yo los saque de Egipto?
+3:12 Y dijo: «Porque Yo estaré contigo; y esta es para ti la señal de que Yo te he enviado: cuando saques al pueblo de Egipto, servirán a Dios sobre este monte».
+3:12.1 Y dijo: «Porque Yo estaré contigo» || Le respondió a lo primero en primer lugar y a lo último en último lugar. En cuanto a lo que dijiste, «¿quién soy yo para ir al Faraón?»: no es cosa tuya sino mía, «porque Yo estaré contigo»; «y esta» visión que has visto en la zarza «es para ti la señal de que Yo te he enviado», y de que soy capaz de salvar: así como viste que la zarza cumplía mi misión y no se consumía, así irás tú en mi misión y no sufrirás daño. Y en cuanto a lo que preguntaste, qué mérito tiene Israel para salir de Egipto: tengo un gran asunto en esta salida, pues habrán de recibir la Torá sobre este monte al cabo de 3 meses de haber salido de Egipto. Otra explicación: «porque Yo estaré contigo, y esto», que tendrás éxito en tu misión, «es para ti la señal» de otra promesa, pues te prometo que, cuando los saques de Egipto, me servirán sobre este monte, ya que en él recibirán la Torá; y ese es el mérito que sostiene a Israel. Encontramos una expresión semejante en «y esta es para ti la señal: coman este año lo que brote solo…» (Isaías 37): la caída de Sanjeriv será para ti la señal de otra promesa, pues su tierra está desolada, sin frutos, y Yo bendeciré lo que brote solo.
+3:12.1* Moshé hizo dos preguntas en el versículo 11: quién es él y qué mérito tiene Israel. Rashí reparte el versículo 12 para que cada una reciba su respuesta.
+3:13 Dijo Moshé a Dios: «He aquí que yo llego a los hijos de Israel y les digo: "El Dios de sus padres me ha enviado a ustedes"; y me dirán: "¿Cuál es su nombre?". ¿Qué les diré?».
+3:14 Dijo Dios a Moshé: «Seré el que seré». Y dijo: «Así dirás a los hijos de Israel: "Seré me ha enviado a ustedes"».
+3:14.1 Seré el que seré || Estaré con ellos en esta angustia, así como estaré con ellos en el sometimiento a los demás reinos. Dijo [Moshé] ante Él: «Señor del universo, ¿para qué he de mencionarles otra angustia? Les basta con esta». Le dijo: «Bien has hablado. "Así dirás…"» (Berajot 9).
+3:14.1* La explicación atiende a un detalle: Dios dice primero «Seré el que seré», pero lo que Moshé debe transmitir es solo «Seré».
+3:15 Dijo además Dios a Moshé: «Así dirás a los hijos de Israel: "El Eterno, Dios de sus padres, Dios de Avraham, Dios de Yitzjak y Dios de Yaakov, me ha enviado a ustedes". Este es mi nombre para siempre, y este es mi recuerdo de generación en generación.
+3:15.1 Este es mi nombre para siempre || [Leolam] está escrito sin la letra vav, como para decir: «ocúltalo» [haalimehu], que no se lea como está escrito (Pesajim 50).
+3:15.2 Y este es mi recuerdo || Le enseñó cómo se lee. Y así dice David: «Eterno, tu nombre es para siempre; Eterno, tu recuerdo es de generación en generación» (Salmos 135).
+3:16 Ve, reúne a los ancianos de Israel y diles: "El Eterno, Dios de sus padres, se me ha aparecido, el Dios de Avraham, Yitzjak y Yaakov, diciendo: Los he tenido en cuenta a ustedes y lo que se les ha hecho en Egipto,
+3:16.1 A los ancianos de Israel || Los designados para el estudio. Porque, si dijeras que son los ancianos en general, ¿cómo le sería posible reunir a los ancianos de seiscientos mil? (Yomá 28).
+3:17 y he dicho: Los haré subir de la aflicción de Egipto a la tierra del cananeo, del hitita, del amorreo, del perizeo, del jiveo y del yevuseo, a una tierra que mana leche y miel".
+3:18 Escucharán tu voz; y vendrás tú, con los ancianos de Israel, al rey de Egipto, y le dirán: "El Eterno, Dios de los hebreos, se nos ha presentado; y ahora, vayamos, te rogamos, camino de tres días por el desierto y ofrezcamos sacrificios al Eterno, nuestro Dios".
+3:18.1 Escucharán tu voz || En cuanto les digas estas palabras escucharán tu voz, pues ya les fue transmitida esta señal, de Yaakov y de Yosef: que con estas palabras serán redimidos. Yaakov les dijo: «y Dios ciertamente los tendrá en cuenta» (Génesis 50); Yosef les dijo: «ciertamente Dios los tendrá en cuenta» (allí mismo).
+3:18.2 Se nos ha presentado || Expresión de algo que sucede. Y así: «y se presentó Dios» y «yo iré a su encuentro allá» (Números 23): seré encontrado por Él aquí.
+3:19 Y Yo sé que el rey de Egipto no los dejará ir, ni siquiera por mano fuerte.
+3:19.1 El rey de Egipto no los dejará ir || Si Yo no le muestro mi mano fuerte. Es decir: mientras Yo no le dé a conocer mi mano fuerte, no los dejará ir.
+3:19.2 No los dejará || [El Targum traduce] «no permitirá», como en «por eso no te dejé» (Génesis 20) y «y Dios no lo dejó hacerme mal» (allí, 31); y todas son expresiones de «dar». Y hay quienes explican «y no por mano fuerte»: no porque su mano sea fuerte, pues «entonces extenderé mi mano y golpearé a Egipto…»; y lo traducen así: «y no por causa de que su fuerza sea grande». Me fue dicho en nombre de Rabí Yaakov hijo de Rabí Menajem.
+3:20 Extenderé mi mano y golpearé a Egipto con todas mis maravillas, que haré en medio de él; y después de eso los dejará ir.
+3:21 Y daré a este pueblo gracia a los ojos de los egipcios; y será que, cuando se vayan, no se irán vacíos.
+3:22 Cada mujer pedirá a su vecina y a la que habita en su casa objetos de plata, objetos de oro y vestidos; los pondrán sobre sus hijos y sobre sus hijas, y vaciarán a Egipto».
+3:22.1 Y a la que habita en su casa || A aquella con quien ella habita en la casa.
+3:22.2 Y vaciarán || Como lo traduce el Targum: «y vaciarán». Y así: «y vaciaron a Egipto» (Éxodo 12); «y se despojaron los hijos de Israel de sus adornos» (allí, 33). La letra nun es en ella parte de la raíz. Menajem la clasificó en el grupo de la letra tsadi, junto con «y Dios quitó [vayatsel] el ganado de su padre» y «que Dios quitó [hitsil] a nuestro padre» (Génesis 31). Pero sus palabras no son convincentes, porque si la nun no fuera de la raíz, estando vocalizada con jirik, no serviría para expresar «ustedes harán», sino «a ustedes se les hará», como en «y serán arrancados [venisajtem] de la tierra» (Deuteronomio 28); «y serán entregados [venitatem] en mano del enemigo» y «y serán derrotados [veniguaftem] ante sus enemigos» (Levítico 26); «y serán fundidos [venitajtem] en medio de ella» (Ezequiel 22); «y dirán: hemos sido salvados [nitsalnu]» (Jeremías 7), expresión de «se nos ha hecho». Y toda nun que a veces aparece en la palabra y a veces cae de ella —como la nun de noguef, nosé, notén, noshej—, cuando expresa «ustedes harán», se vocaliza con una vocal breve, como en «y llevarán [unsatem] a su padre» (Génesis 45); «y les darán [untatem] la tierra de Guilad» (Números 32); «y circuncidarán [unmaltem] la carne de su prepucio» (Génesis 17). Por eso digo que esta, que se vocaliza con jirik, es de la raíz, y que la base del sustantivo es nitsul, «despojo»; pertenece a las formas intensivas, como dibur, kipur, limud, que al expresar «ustedes harán» se vocalizan con jirik, como en «y hablarán [vedibartem] a la peña» (Números 20); «y expiarán [vejipartem] por la casa» (Ezequiel 45); «y las enseñarán [velimadtem] a sus hijos» (Deuteronomio 11).
+3:22.2* La discusión gramatical tiene consecuencia: ¿la palabra viene de «salvar» o de «vaciar»? Rashí muestra que es «vaciar», como la entiende el Targum.
+4:1 Respondió Moshé y dijo: «Pero no me creerán ni escucharán mi voz, pues dirán: "No se te ha aparecido el Eterno"».
+4:2 Le dijo el Eterno: «¿Qué es eso que tienes en tu mano?». Y dijo: «Una vara».
+4:2.1 ¿Qué es eso que tienes en tu mano? || Se escribió como una sola palabra [mizé, «de esto»] para interpretarlo: «Por esto que está en tu mano mereces ser golpeado, pues sospechaste de inocentes». Y su sentido simple: como quien dice a su compañero: «¿Reconoces que esto que tienes delante es una piedra?». Le dice: «Sí». Le dice: «Pues voy a convertirla en madera».
+4:3 Y dijo: «Arrójala a tierra». La arrojó a tierra, y se convirtió en serpiente; y Moshé huyó de ella.
+4:3.1 Y se convirtió en serpiente || Le insinuó que había hablado mal de Israel y había adoptado el oficio de la serpiente (Shemot Rabá).
+4:4 Dijo el Eterno a Moshé: «Extiende tu mano y agárrala por la cola». Extendió su mano y la asió, y se convirtió en vara en su palma.
+4:4.1 Y la asió || Es expresión de agarrar. Hay muchos casos en la Escritura: «y los hombres asieron su mano» (Génesis 19); «y asiere sus partes» (Deuteronomio 25); «lo asía por su barba» (1 Samuel 17). (Toda expresión de «fortalecer» [jizuk] unida a la letra bet es expresión de agarrar.)
+4:5 «Para que crean que se te ha aparecido el Eterno, Dios de sus padres, Dios de Avraham, Dios de Yitzjak y Dios de Yaakov».
+4:6 Le dijo además el Eterno: «Mete tu mano en tu seno». Metió su mano en su seno, la sacó, y he aquí que su mano tenía tsaráat, como la nieve.
+4:6.1 Tenía tsaráat, como la nieve || Es propio de la tsaráat ser blanca: «y si es una mancha blanca» (Levítico 13). También con esta señal le insinuó que había hablado mal al decir «no me creerán»; por eso lo golpeó con tsaráat, como fue golpeada Miryam por hablar mal (Shabat 97).
+4:7 Y dijo: «Vuelve tu mano a tu seno». Volvió su mano a su seno, la sacó de su seno, y he aquí que había vuelto a ser como su carne.
+4:7.1 La sacó de su seno, y he aquí que había vuelto a ser como su carne || De aquí [se aprende] que la medida del bien llega más pronto que la medida del castigo, pues en la primera ocasión no se dijo «de su seno» (allí mismo).
+4:7.1* Al enfermar, el texto dice solo «la sacó»; al sanar dice «la sacó de su seno». Sanó, entonces, antes de salir.
+4:8 «Y será que, si no te creen ni escuchan la voz de la primera señal, creerán a la voz de la última señal.
+4:8.1 Creerán a la voz de la última señal || Cuando les digas: «Por causa de ustedes fui golpeado, por haber hablado mal de ustedes», te creerán, pues ya han aprendido que quienes se disponen a hacerles daño son golpeados con plagas, como el Faraón y Avimélej por causa de Sará.
+4:9 Y será que, si no creen tampoco a estas dos señales ni escuchan tu voz, tomarás de las aguas del Nilo y las derramarás en lo seco; y las aguas que tomes del Nilo serán, serán sangre en lo seco».
+4:9.1 Y las aguas serán… || «Serán, serán»: 2 veces. Me parece que, si se hubiera dicho «y las aguas que tomes del Nilo serán sangre en lo seco», yo entendería que en su mano se convierten en sangre, y que también al caer a tierra permanecen en ese estado. Pero ahora nos enseña que no serán sangre hasta que estén en lo seco.
+4:10 Dijo Moshé al Eterno: «Te ruego, Señor: no soy hombre de palabras, ni desde ayer, ni desde anteayer, ni desde que hablas a tu siervo, pues soy pesado de boca y pesado de lengua».
+4:10.1 Ni desde ayer… || Aprendemos que durante 7 días enteros el Santo, bendito sea, estuvo persuadiendo a Moshé en la zarza para que fuera en su misión: «ayer», «anteayer» y «desde que hablas» son 3; y las tres veces que se dice «ni» [gam] son ampliaciones, con lo que son seis; y él estaba en el séptimo día cuando le dijo todavía: «Envía, te ruego, por mano de quien envíes», hasta que [Dios] se enojó con él y él aceptó (Shemot Rabá). Y todo esto porque no quería tomar una grandeza por encima de Aharón, su hermano, que era mayor que él y era profeta, pues está dicho: «¿No me revelé a la casa de tu padre cuando estaban en Egipto?» (1 Samuel 2): ese es Aharón. Y así: «Me di a conocer a ellos en la tierra de Egipto… y les dije: cada uno arroje las abominaciones de sus ojos» (Ezequiel 20); y esa profecía fue dicha a Aharón (Tanjumá).
+4:10.2 Pesado de boca || Hablo con pesadez; y en laaz, בלב"ו.
+4:10.2* La palabra romance que cita Rashí designa a la persona tartamuda.
+4:11 Le dijo el Eterno: «¿Quién ha dado boca al hombre? ¿O quién hace al mudo o al sordo, al que ve o al ciego? ¿Acaso no soy Yo, el Eterno?
+4:11.1 ¿Quién ha dado boca…? || ¿Quién te enseñó a hablar cuando eras juzgado ante el Faraón por causa del egipcio?
+4:11.2 ¿O quién hace al mudo? || ¿Quién hizo mudo al Faraón, de modo que no insistió en la orden de matarte, y sordos a sus servidores, que no oyeron cuando dio la orden contra ti? Y a los verdugos que matan, ¿quién los hizo ciegos, de modo que no vieron cuando huiste del estrado y escapaste?
+4:11.3 ¿Acaso no soy Yo? || Yo, cuyo nombre es el Eterno, hice todo esto (allí mismo).
+4:12 Y ahora, ve, y Yo estaré con tu boca y te enseñaré lo que has de hablar».
+4:13 Y dijo: «Te ruego, Señor: envía, por favor, por mano de quien envíes».
+4:13.1 Por mano de quien envíes || Por mano de aquel a quien acostumbras enviar, que es Aharón. Otra explicación: por mano de otro a quien quieras enviar, pues no soy yo quien al final los hará entrar en la Tierra ni quien será su redentor en el futuro; tienes muchos enviados.
+4:14 Se encendió la ira del Eterno contra Moshé, y dijo: «¿No está Aharón, tu hermano, el levita? Yo sé que él hablará bien; y además, he aquí que sale a tu encuentro, te verá y se alegrará en su corazón.
+4:14.1 Se encendió la ira || Rabí Yehoshúa ben Korjá dice: todo «encendimiento de ira» en la Torá deja una marca; pero en este no se menciona ninguna, y no encontramos que viniera un castigo por esa ira. Le dijo Rabí Yosé: también en este se menciona una marca: «¿No está Aharón, tu hermano, el levita?», que estaba destinado a ser levita y no sacerdote, y Yo pensaba que el sacerdocio saldría de ti; de ahora en adelante no será así, sino que él será sacerdote y tú el levita, como está dicho: «Y Moshé, hombre de Dios, sus hijos serán contados en la tribu de Leví» (1 Crónicas 23) (Zevajim 102).
+4:14.2 He aquí que sale a tu encuentro || Cuando vayas a Egipto.
+4:14.3 Te verá y se alegrará en su corazón || No como tú supones, que se molestará contigo porque asciendes a la grandeza. Y por eso mereció Aharón el adorno del pectoral, que se pone sobre el corazón (Shabat 139).
+4:15 Hablarás a él y pondrás las palabras en su boca; y Yo estaré con tu boca y con su boca, y les enseñaré lo que han de hacer.
+4:16 Él hablará por ti al pueblo; y será que él te será por boca, y tú le serás por Dios.
+4:16.1 Él hablará por ti || Por causa tuya hablará al pueblo. Y esto demuestra que todos los lejá, li, lo, lajem y lahem [«a ti», «a mí», «a él», «a ustedes», «a ellos»] que van junto al verbo «hablar» significan «acerca de».
+4:16.2 Te será por boca || Por intérprete, puesto que eres pesado de boca.
+4:16.3 Por Dios || Por maestro y por jefe.
+4:17 Y esta vara tomarás en tu mano, con la cual harás las señales».
+4:18 Fue Moshé, volvió a Yéter, su suegro, y le dijo: «Iré, te ruego, y volveré a mis hermanos que están en Egipto, y veré si todavía viven». Dijo Yitró a Moshé: «Ve en paz».
+4:18.1 Volvió a Yéter, su suegro || Para pedir permiso, pues se lo había jurado (Nedarim 65). Y tenía 7 nombres: Reuel, Yéter, Yitró, Keiní, Jovav, Jéver y Putiel.
+4:19 Dijo el Eterno a Moshé en Midyán: «Ve, vuelve a Egipto, pues han muerto todos los hombres que buscaban tu vida».
+4:19.1 Pues han muerto todos los hombres || ¿Quiénes son? Datán y Aviram. Estaban vivos, pero habían perdido sus bienes, y el pobre es considerado como muerto.
+4:19.1* Datán y Aviram vuelven a aparecer en Números 16; por eso no pudieron morir aquí en sentido literal.
+4:20 Tomó Moshé a su mujer y a sus hijos, los hizo montar sobre el asno y volvió a la tierra de Egipto; y tomó Moshé la vara de Dios en su mano.
+4:20.1 Sobre el asno || El asno señalado: es el asno que ensilló Avraham para la atadura de Yitzjak, y es aquel sobre el que habrá de revelarse el rey Mashíaj, como está dicho: «humilde y montado sobre un asno» (Zacarías 9) (Pirkei de Rabí Eliézer 31).
+4:20.2 Volvió a la tierra de Egipto; y tomó Moshé la vara || El orden de lo anterior y lo posterior no es estricto en la Escritura.
+4:21 Dijo el Eterno a Moshé: «Cuando vayas de regreso a Egipto, mira todos los prodigios que he puesto en tu mano, y los harás ante el Faraón; y Yo endureceré su corazón, y no dejará ir al pueblo.
+4:21.1 Cuando vayas de regreso a Egipto… || Sabe que vas con esta condición: que seas valiente en mi misión, para hacer todos mis prodigios ante el Faraón y no temerle.
+4:21.2 Que he puesto en tu mano || No se refiere a las tres señales mencionadas arriba, pues no mandó hacerlas ante el Faraón, sino ante Israel, para que le creyeran; y no encontramos que las hiciera ante él. Son, más bien, los prodigios que habré de poner en tu mano en Egipto, como en «cuando les hable el Faraón…» (Éxodo 7). Y no te extrañe que esté escrito «que he puesto», pues su sentido es: cuando hables con él, ya los habré puesto en tu mano.
+4:22 Y dirás al Faraón: "Así ha dicho el Eterno: Mi hijo, mi primogénito, es Israel.
+4:22.1 Y dirás al Faraón || Cuando oigas que su corazón es duro y se niega a dejarlos ir, dile así.
+4:22.2 Mi hijo, mi primogénito || Expresión de grandeza, como en «también Yo lo pondré por primogénito» (Salmos 89). Este es su sentido simple. Y su midrash: aquí el Santo, bendito sea, puso su sello a la venta de la primogenitura que Yaakov tomó de Esav (Bereshit Rabá 63).
+4:23 Y te digo: Deja ir a mi hijo, para que me sirva; y te has negado a dejarlo ir. He aquí que Yo mato a tu hijo, tu primogénito"».
+4:23.1 Y te digo || En misión del Omnipresente: «Deja ir a mi hijo».
+4:23.2 He aquí que Yo mato… || Es la última plaga, y con ella le advirtió primero, porque es dura. A esto se refiere lo que dice: «He aquí que Dios es excelso en su poder»; por eso, «¿quién enseña como Él?» (Job 36). Cuando un ser de carne y hueso quiere vengarse de su compañero, oculta sus palabras para que este no busque salvarse; pero el Santo, bendito sea, es excelso en su poder, y no hay modo de escapar de su mano sino volviendo a Él. Por eso le enseña y le advierte que vuelva.
+4:24 Y fue en el camino, en la posada: lo encontró el Eterno y buscó matarlo.
+4:24.1 Y fue || Moshé, en el camino, en la posada.
+4:24.2 Y buscó matarlo || (El ángel, a) Moshé, por no haber circuncidado a Eliézer, su hijo; y por haberse descuidado fue sentenciado a muerte. Se enseñó: dijo Rabí Yosé: ¡No lo permita Dios! No se descuidó, sino que dijo: «¿Lo circuncidaré y saldré al camino? Es un peligro para el niño hasta los tres días. ¿Lo circuncidaré y esperaré 3 días? El Santo, bendito sea, me ha mandado: "Ve, vuelve a Egipto"». ¿Y por qué fue sentenciado? Porque se ocupó primero de la posada (Mejiltá). En el tratado Nedarim: el ángel se hacía como una serpiente y lo tragaba desde la cabeza hasta los muslos, y volvía y lo tragaba desde los pies hasta aquel lugar; y Tsiporá comprendió que era por causa de la circuncisión (Nedarim 32).
+4:25 Tomó Tsiporá un pedernal, cortó el prepucio de su hijo y lo hizo llegar a sus pies; y dijo: «Porque esposo de sangres eres tú para mí».
+4:25.1 Y lo hizo llegar a sus pies || Lo arrojó ante los pies de Moshé.
+4:25.2 Y dijo || Acerca de su hijo.
+4:25.3 Porque esposo de sangres eres tú para mí || Tú ibas a causar que mi esposo fuera muerto por ti; eres para mí el que mata a mi marido.
+4:26 Y lo soltó. Entonces ella dijo: «Esposo de sangres por la circuncisión».
+4:26.1 Y lo soltó || El ángel. Entonces ella comprendió que por la circuncisión había venido a matarlo.
+4:26.2 Dijo: «Esposo de sangres por la circuncisión» || Mi esposo iba a ser muerto por el asunto de la circuncisión.
+4:26.3 Por la circuncisión || Por el asunto de las circuncisiones. Es un sustantivo, y la letra lamed tiene aquí el sentido de «acerca de», como en «y dirá el Faraón acerca de los hijos de Israel» (Éxodo 14). Pero Onkelós tradujo «sangres» como la sangre de la circuncisión.
+4:27 Dijo el Eterno a Aharón: «Ve al encuentro de Moshé, al desierto». Fue, lo encontró en el monte de Dios y lo besó.
+4:28 Y contó Moshé a Aharón todas las palabras del Eterno, que lo había enviado, y todas las señales que le había mandado.
+4:29 Fueron Moshé y Aharón y reunieron a todos los ancianos de los hijos de Israel.
+4:30 Habló Aharón todas las palabras que el Eterno había hablado a Moshé, e hizo las señales a los ojos del pueblo.
+4:31 Y el pueblo creyó; oyeron que el Eterno había tenido en cuenta a los hijos de Israel y que había visto su aflicción, y se inclinaron y se postraron.
+5:1 Después vinieron Moshé y Aharón y dijeron al Faraón: «Así ha dicho el Eterno, Dios de Israel: Deja ir a mi pueblo, para que me celebre una fiesta en el desierto».
+5:1.1 Después vinieron Moshé y Aharón… || Pero los ancianos se escabulleron uno a uno de detrás de Moshé y Aharón, hasta que todos se habían escabullido antes de llegar al palacio, porque tuvieron miedo de ir. Y en el Sinaí se les retribuyó: «Se acercará Moshé solo al Eterno, y ellos no se acercarán» (Éxodo 24): los hizo volver atrás (Shemot Rabá).
+5:1.1* Dios había dicho «vendrás tú, con los ancianos de Israel» (3:18), y aquí los ancianos ya no se mencionan. Esa ausencia es lo que Rashí explica.
+5:2 Dijo el Faraón: «¿Quién es el Eterno, para que yo escuche su voz y deje ir a Israel? No conozco al Eterno, y tampoco dejaré ir a Israel».
+5:3 Dijeron: «El Dios de los hebreos se nos ha presentado. Vayamos, te rogamos, camino de tres días por el desierto y ofrezcamos sacrificios al Eterno, nuestro Dios, no sea que nos alcance con peste o con espada».
+5:3.1 No sea que nos alcance || Debían haber dicho «no sea que te alcance», pero mostraron respeto a la realeza. Este «alcanzar» es expresión de un suceso de muerte (allí mismo).
+5:4 Les dijo el rey de Egipto: «¿Por qué, Moshé y Aharón, distraen al pueblo de sus labores? Vayan a sus cargas».
+5:4.1 Distraen al pueblo de sus labores || Lo separan y lo alejan de su trabajo, pues los escuchan y piensan descansar de la labor. Y así: «Apártate de él [peraehu], no pases por él» (Proverbios 4): aléjalo; «y desecharon [vatifreú] todo mi consejo» (allí, 1); «que estaba desenfrenado [parúa]» (Éxodo 32): alejado y despreciado.
+5:4.2 Vayan a sus cargas || Vayan a las labores que tienen que hacer en sus casas. Pero el trabajo de la servidumbre de Egipto no recaía sobre la tribu de Leví. Sabe que es así, pues Moshé y Aharón salían y entraban (Shemot Rabá).
+5:5 Y dijo el Faraón: «He aquí que ahora es numeroso el pueblo de la tierra, y ustedes los hacen cesar de sus cargas».
+5:5.1 He aquí que ahora es numeroso el pueblo de la tierra || Sobre quienes recae el trabajo; y ustedes los hacen cesar de sus cargas. Es una gran pérdida.
+5:6 Ordenó el Faraón aquel día a los capataces del pueblo y a sus oficiales, diciendo:
+5:6.1 A los capataces || Eran egipcios, y los oficiales eran israelitas. El capataz estaba puesto sobre varios oficiales, y el oficial estaba puesto para dirigir a los que hacían el trabajo (Shemot Rabá).
+5:7 «No sigan dando paja al pueblo para hacer los ladrillos, como ayer y anteayer; que vayan ellos y se recojan la paja.
+5:7.1 Paja || אשטו"בלא. La amasaban con el barro.
+5:7.2 Ladrillos || טיוול"ש en laaz. Se hacen de barro y se secan al sol; y hay quienes los cuecen en un horno.
+5:7.3 Como ayer y anteayer || Como venían haciendo hasta ahora.
+5:7.4 Y se recojan || Y junten.
+5:8 Pero la cantidad de ladrillos que hacían ayer y anteayer se la impondrán; no disminuyan nada de ella, pues son flojos; por eso claman, diciendo: "Vayamos, ofrezcamos sacrificios a nuestro Dios".
+5:8.1 La cantidad de ladrillos || La suma de los ladrillos que cada uno hacía al día cuando se les daba la paja; esa misma suma les impondrán también ahora, para que el trabajo pese sobre ellos.
+5:8.2 Pues son flojos || En el trabajo; por eso su corazón se vuelve a la ociosidad, y claman diciendo: «Vayamos…».
+5:8.3 La cantidad || [Matkónet.] «Y el número [tójen] de ladrillos», «y por Él son medidas [nitkenú] las acciones» (1 Samuel 2), «el dinero contado [hametukán]» (2 Reyes 12): todas son expresiones de cuenta.
+5:8.4 Flojos || El trabajo está flojo en sus manos y lo tienen abandonado, y ellos se aflojan en él; רטריי"ט en laaz.
+5:9 Que pese el trabajo sobre los hombres, y que se ocupen de él, y no hablen palabras de mentira».
+5:9.1 Y no hablen palabras de mentira || Que no mediten y hablen continuamente palabras de viento, diciendo «vayamos, ofrezcamos sacrificios». Semejante a esto: «y hablaré [veeshá] de tus estatutos continuamente» (Salmos 119); «por refrán y por burla» (Deuteronomio 28), que el Targum traduce uleshoei; y «y contó», [que el Targum traduce] veishtaei. Y no puede decirse que yishú sea como en «y se volvió [vayisha] el Eterno hacia Hével» y «hacia Kayin y su ofrenda no se volvió [shaá]» (Génesis 4), ni explicar «al yishú» como «no se vuelvan», pues en ese caso debería haber escrito «no se vuelvan hacia palabras de mentira» [con el o con la letra lamed]. Así es la construcción de todos ellos: «se volverá el hombre hacia su Hacedor» (Isaías 17); «y no se volverá hacia los altares» (allí mismo); «y no se volvieron hacia el Santo de Israel» (allí, 31). Y no he encontrado que les siga la letra bet. En cambio, tras una expresión de hablar, cuando alguien se ocupa en hablar de algo, sí cabe la letra bet, como en «los que hablan de ti» (Ezequiel 33); «y habló Miryam, con Aharón, contra Moshé» (Números 12); «el ángel que hablaba conmigo» (Zacarías 4); «hablando de ellas» (Deuteronomio 11); «y hablaré de tus testimonios» (Salmos 119). También aquí: que no anden hablando palabras vanas y sin sentido.
+5:10 Salieron los capataces del pueblo y sus oficiales y dijeron al pueblo, diciendo: «Así ha dicho el Faraón: No les doy paja.
+5:11 Vayan ustedes, tomen para ustedes paja de donde la encuentren, pues nada se disminuye de su trabajo».
+5:11.1 Vayan ustedes, tomen para ustedes paja || Y deben ir con presteza,
+5:11.2 Pues nada se disminuye de su trabajo || de toda la suma de ladrillos que hacían al día cuando se les daba la paja preparada, de la casa del rey.
+5:12 Y el pueblo se dispersó por toda la tierra de Egipto para recoger rastrojo para paja.
+5:12.1 Para recoger rastrojo para paja || Para reunir lo recogido y juntar lo juntado, para la paja que necesitaba el barro.
+5:12.2 Rastrojo || [Kash] es expresión de recoger; porque es algo que se esparce y hay que recogerlo, se llama kash en los demás lugares.
+5:13 Y los capataces apremiaban, diciendo: «Completen sus labores, lo de cada día en su día, como cuando había paja».
+5:13.1 Apremiaban || Presionaban.
+5:13.2 Lo de cada día en su día || Completen la cuenta de cada día en su día, como hacían cuando la paja estaba preparada.
+5:14 Y fueron golpeados los oficiales de los hijos de Israel que los capataces del Faraón habían puesto sobre ellos, diciendo: «¿Por qué no han completado su cuota de ladrillos, como ayer y anteayer, ni ayer ni hoy?».
+5:14.1 Y fueron golpeados los oficiales de los hijos de Israel || Los oficiales eran israelitas y se compadecían de sus compañeros para no presionarlos. Cuando entregaban los ladrillos a los capataces, que eran egipcios, y faltaba algo de la suma, los azotaban por no haber presionado a los que hacían el trabajo. Por eso aquellos oficiales merecieron ser el Sanhedrín, y se apartó del espíritu que estaba sobre Moshé y se puso sobre ellos, como está dicho: «Reúneme setenta hombres de los ancianos de Israel…», de aquellos de quienes sabes el bien que hicieron en Egipto, «que son los ancianos del pueblo y sus oficiales» (Números 11) (Shemot Rabá).
+5:14.1* Un oficial que prefiere recibir el golpe antes que darlo: de ahí, dice el midrash, salieron los setenta ancianos.
+5:14.2 Y fueron golpeados los oficiales que los capataces del Faraón habían puesto || Como oficiales sobre ellos, diciendo: «¿Por qué…?». ¿Por qué fueron golpeados? Porque les decían: «¿Por qué no han completado, ni ayer ni hoy, la cuota fijada para ustedes de ladrillos, como el tercer día atrás?», que es el día anterior a ayer; y eso era cuando se les daba la paja.
+5:14.3 Y fueron golpeados || Expresión pasiva: fueron golpeados por mano de otros; los capataces los golpearon.
+5:15 Vinieron los oficiales de los hijos de Israel y clamaron al Faraón, diciendo: «¿Por qué haces así a tus siervos?
+5:16 Paja no se da a tus siervos, y ladrillos, nos dicen, hagan; y he aquí que tus siervos son golpeados, y es pecado para tu pueblo».
+5:16.1 Y ladrillos, nos dicen || Los capataces: «hagan», según el número anterior.
+5:16.2 Y es pecado para tu pueblo || Si estuviera vocalizado con pataj, yo diría que está unido [a la palabra siguiente]: «y esto es el pecado de tu pueblo». Pero como está con kamats, es un sustantivo, y su explicación es: «y esto trae pecado sobre tu pueblo», como si estuviera escrito «y pecado para tu pueblo»; como «cuando llegaron a Bet Léjem» (Rut 1), que equivale a «hacia Bet Léjem». Y hay muchos casos así.
+5:17 Y dijo: «Flojos son ustedes, flojos; por eso dicen: "Vayamos, ofrezcamos sacrificios al Eterno".
+5:18 Y ahora, vayan, trabajen; paja no se les dará, y entregarán el número de ladrillos».
+5:18.1 Y el número de ladrillos || La cuenta de los ladrillos. Y así: «el dinero contado» (2 Reyes 12), como se dice en ese pasaje: «y ataban y contaban el dinero».
+5:19 Vieron los oficiales de los hijos de Israel que estaban en mal, al decir: «No disminuirán de sus ladrillos lo de cada día en su día».
+5:19.1 Vieron los oficiales de los hijos de Israel || A sus compañeros, sometidos por mano de ellos,
+5:19.2 En mal || los vieron en el mal y la angustia que los alcanzaban, al hacer pesar el trabajo sobre ellos, diciendo: «No disminuirán…».
+5:20 Y encontraron a Moshé y a Aharón, de pie frente a ellos, cuando salían de ante el Faraón.
+5:20.1 Y encontraron || Hombres de Israel a Moshé y a Aharón. Y nuestros maestros interpretaron: siempre que se dice «reñían» [nitsim] y «de pie» [nitsavim], son Datán y Aviram, de quienes está dicho: «salieron y se pusieron de pie» (Números 16:24) (Nedarim 64).
+5:21 Y les dijeron: «Que el Eterno mire sobre ustedes y juzgue, pues han hecho hediondo nuestro olor a los ojos del Faraón y a los ojos de sus siervos, para poner una espada en su mano para matarnos».
+5:22 Volvió Moshé al Eterno y dijo: «Señor, ¿por qué has hecho mal a este pueblo? ¿Por qué me has enviado?
+5:22.1 ¿Por qué has hecho mal a este pueblo? || Y si dijeras: «¿Qué te importa a ti?», me quejo de que me hayas enviado (Shemot Rabá).
+5:23 Desde que vine al Faraón para hablar en tu nombre, ha hecho mal a este pueblo; y librar, no has librado a tu pueblo».
+5:23.1 Ha hecho mal || Es la forma causativa: ha aumentado el mal sobre ellos; y su Targum es av'ésh.
+6:1 Dijo el Eterno a Moshé: «Ahora verás lo que haré al Faraón, pues por mano fuerte los dejará ir, y por mano fuerte los echará de su tierra».
+6:1.1 Ahora verás… || Has cuestionado mis medidas; no como Avraham, a quien dije: «pues por Yitzjak se llamará tu descendencia» (Génesis 21), y después le dije: «hazlo subir en ofrenda», y no las cuestionó. Por eso, «ahora verás»: verás lo que se hará al Faraón, y no lo que se hará a los reyes de las siete naciones, cuando los haga entrar en la Tierra (Sanhedrín 111).
+6:1.2 Pues por mano fuerte los dejará ir || Por causa de mi mano fuerte, que se hará fuerte sobre él, los dejará ir.
+6:1.3 Y por mano fuerte los echará de su tierra || Contra la voluntad de Israel los echará, y no alcanzarán a prepararse provisiones. Y así dice: «Y apremiaban los egipcios al pueblo…» (Éxodo 12).

@@ -1,0 +1,248 @@
+# Bamidbar · Números 1:1–4:20
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+1:1 Habló el Eterno a Moshé en el desierto de Sinaí, en la Tienda del encuentro, el primero del mes segundo, en el segundo año de su salida de la tierra de Egipto, diciendo:
+1:1.1 Habló… en el desierto de Sinaí, el primero del mes… || Por el cariño que les tiene los cuenta a cada hora: cuando salieron de Egipto los contó; cuando cayeron por el becerro los contó, para saber el número de los que quedaban; cuando vino a hacer reposar su Presencia divina sobre ellos los contó. El primero de Nisán se levantó el Mishkán, y el primero de Iyar los contó.
+1:1.1* Se cuenta una y otra vez lo que se quiere. Aquí el censo no es administración, es afecto.
+1:2 «Levanten la cuenta de toda la congregación de los hijos de Israel, por sus familias, por la casa de sus padres, según el número de nombres, todo varón, por cabeza;
+1:2.1 Por sus familias || Para saber el número de cada tribu.
+1:2.2 Por la casa de sus padres || Aquel cuyo padre es de una tribu y su madre de otra tribu quedará en la tribu de su padre (véase Bavá Batrá 109).
+1:2.3 Por cabeza || Por medio de los shekel: un beka por cabeza.
+1:3 de veinte años en adelante, todo el que sale al ejército en Israel, los contarán por sus ejércitos, tú y Aharón.
+1:3.1 Todo el que sale al ejército || Dice que no sale al ejército uno menor de veinte años.
+1:4 Y con ustedes estará un hombre por cada tribu, un hombre cabeza de la casa de sus padres.
+1:4.1 Y con ustedes estará || Cuando los cuenten, estará con ustedes el príncipe de cada tribu.
+1:5 Y estos son los nombres de los hombres que estarán con ustedes: de Reuvén, Elitsur, hijo de Shedeur;
+1:6 de Shimón, Shelumiel, hijo de Tsurishadai;
+1:7 de Yehudá, Najshón, hijo de Aminadav;
+1:8 de Yisajar, Netanel, hijo de Tsuar;
+1:9 de Zevulún, Eliav, hijo de Jelón;
+1:10 de los hijos de Yosef: de Efráyim, Elishamá, hijo de Amihud; de Menashé, Gamliel, hijo de Pedahtsur;
+1:11 de Binyamín, Avidán, hijo de Guidoní;
+1:12 de Dan, Ajiézer, hijo de Amishadai;
+1:13 de Asher, Paguiel, hijo de Ojrán;
+1:14 de Gad, Eliasaf, hijo de Deuel;
+1:15 de Naftalí, Ajirá, hijo de Enán».
+1:16 Estos son los convocados de la congregación, príncipes de las tribus de sus padres; cabezas de los millares de Israel son.
+1:16.1 Estos son los convocados de la congregación || Los que se convocan para toda cosa importante de la congregación.
+1:17 Tomaron Moshé y Aharón a estos hombres que fueron señalados por nombre,
+1:17.1 Estos hombres || Estos doce príncipes.
+1:17.2 Que fueron señalados || A él, aquí, «por nombre».
+1:18 y a toda la congregación reunieron el primero del mes segundo; declararon su linaje por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, por cabeza.
+1:18.1 Declararon su linaje por sus familias || Trajeron los libros de su linaje y testigos de su nacimiento, cada uno, para mostrar su linaje en la tribu (véase Yalkut 684).
+1:19 Como mandó el Eterno a Moshé, los contó en el desierto de Sinaí.
+1:20 Fueron los hijos de Reuvén, primogénito de Israel, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, por cabeza, todo varón de veinte años en adelante, todo el que sale al ejército;
+1:21 sus contados, de la tribu de Reuvén, cuarenta y seis mil quinientos.
+1:22 De los hijos de Shimón, sus descendencias, por sus familias, por la casa de sus padres, sus contados según el número de nombres, por cabeza, todo varón de veinte años en adelante, todo el que sale al ejército;
+1:23 sus contados, de la tribu de Shimón, cincuenta y nueve mil trescientos.
+1:24 De los hijos de Gad, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:25 sus contados, de la tribu de Gad, cuarenta y cinco mil seiscientos cincuenta.
+1:26 De los hijos de Yehudá, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:27 sus contados, de la tribu de Yehudá, setenta y cuatro mil seiscientos.
+1:28 De los hijos de Yisajar, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:29 sus contados, de la tribu de Yisajar, cincuenta y cuatro mil cuatrocientos.
+1:30 De los hijos de Zevulún, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:31 sus contados, de la tribu de Zevulún, cincuenta y siete mil cuatrocientos.
+1:32 De los hijos de Yosef: de los hijos de Efráyim, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:33 sus contados, de la tribu de Efráyim, cuarenta mil quinientos.
+1:34 De los hijos de Menashé, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:35 sus contados, de la tribu de Menashé, treinta y dos mil doscientos.
+1:36 De los hijos de Binyamín, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:37 sus contados, de la tribu de Binyamín, treinta y cinco mil cuatrocientos.
+1:38 De los hijos de Dan, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:39 sus contados, de la tribu de Dan, sesenta y dos mil setecientos.
+1:40 De los hijos de Asher, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:41 sus contados, de la tribu de Asher, cuarenta y un mil quinientos.
+1:42 Los hijos de Naftalí, sus descendencias, por sus familias, por la casa de sus padres, según el número de nombres, de veinte años en adelante, todo el que sale al ejército;
+1:43 sus contados, de la tribu de Naftalí, cincuenta y tres mil cuatrocientos.
+1:44 Estos son los contados que contó Moshé, y Aharón, y los príncipes de Israel, doce hombres; uno por la casa de sus padres eran.
+1:45 Fueron todos los contados de los hijos de Israel, por la casa de sus padres, de veinte años en adelante, todo el que sale al ejército en Israel,
+1:46 fueron todos los contados seiscientos tres mil quinientos cincuenta.
+1:47 Pero los levitas, por la tribu de sus padres, no fueron contados entre ellos.
+1:48 Habló el Eterno a Moshé, diciendo:
+1:49 «Solo a la tribu de Leví no contarás, y su cuenta no levantarás entre los hijos de Israel;
+1:49.1 Solo a la tribu de Leví no contarás || Digna es la legión del rey de ser contada sola (Tanjumá). Otra explicación: previó el Santo, bendito sea, que habría de levantarse un decreto sobre todos los contados de veinte años en adelante: que morirían en el desierto. Dijo: «No estén estos incluidos, porque son míos», pues no erraron con el becerro (allí mismo; Bavá Batrá 121).
+1:50 tú encarga a los levitas del Mishkán del testimonio, de todos sus utensilios y de todo lo suyo; ellos llevarán el Mishkán y todos sus utensilios, ellos lo servirán, y alrededor del Mishkán acamparán.
+1:50.1 Tú encarga a los levitas || Como en el Targum, «nombra»: expresión de nombramiento de autoridad sobre una cosa de la que está encargado, como en «y nombre el rey encargados» (Ester 2).
+1:51 Cuando parta el Mishkán, lo bajarán los levitas, y cuando acampe el Mishkán, lo levantarán los levitas; y el extraño que se acerque morirá.
+1:51.1 Lo bajarán || Como en el Targum, «lo desarmarán». Cuando venían a partir en el desierto, de una jornada a otra, lo desarmaban de como estaba levantado y lo llevaban hasta el lugar en que reposara la nube; y acampaban allí y lo levantaban.
+1:51.2 Y el extraño que se acerque || A este servicio de ellos.
+1:51.3 Morirá || Por mano del Cielo.
+1:52 Acamparán los hijos de Israel cada uno en su campamento, y cada uno junto a su estandarte, por sus ejércitos.
+1:52.1 Y cada uno junto a su estandarte || Como están ordenados los estandartes en este libro, tres tribus para cada estandarte.
+1:53 Y los levitas acamparán alrededor del Mishkán del testimonio, y no habrá ira sobre la congregación de los hijos de Israel; guardarán los levitas la guardia del Mishkán del testimonio».
+1:53.1 Y no habrá ira || Si hacen según mi mandamiento, no habrá ira; y si no, que entren extraños a este servicio de ellos, habrá ira, como encontramos en el suceso de Kóraj (Números 17): «porque salió la ira…».
+1:54 Hicieron los hijos de Israel; según todo lo que mandó el Eterno a Moshé, así hicieron.
+2:1 Habló el Eterno a Moshé y a Aharón, diciendo:
+2:2 «Cada uno junto a su estandarte, con las señales de la casa de sus padres, acamparán los hijos de Israel; a distancia, alrededor de la Tienda del encuentro, acamparán.
+2:2.1 Con las señales || Cada estandarte tendrá una señal, un lienzo de color colgado en él; el color de este no es como el color de este. El color de cada uno, como el de su piedra fijada en el pectoral; y por eso reconocerá cada uno su estandarte. Otra explicación: «con las señales de la casa de sus padres»: con la señal que les entregó Yaakov, su padre, cuando lo llevaron de Egipto, como está dicho (Génesis 50): «e hicieron sus hijos con él así, como les mandó»: Yehudá, Yisajar y Zevulún lo llevarán por el oriente; Reuvén, Shimón y Gad, por el sur…, como se dice en Tanjumá, en este pasaje.
+2:2.1* La formación del desierto repite la que los hijos hicieron para cargar a su padre. Aprendieron a caminar juntos llevándolo a él.
+2:2.2 A distancia || A la distancia de un mil, como está dicho en Yehoshúa: «pero distancia habrá entre ustedes y ella, como dos mil codos» (Josué 3), para que puedan venir en Shabat. Moshé, Aharón y sus hijos, y los levitas, acampan junto a él.
+2:3 Los que acampan delante, al oriente: el estandarte del campamento de Yehudá, por sus ejércitos; y príncipe de los hijos de Yehudá, Najshón, hijo de Aminadav;
+2:3.1 Delante [kédema] || En la parte de adelante, que se llama kédem. ¿Y cuál es? Es el lado del oriente; y el occidente se llama «atrás».
+2:4 su ejército y sus contados, setenta y cuatro mil seiscientos.
+2:5 Los que acampan junto a él: la tribu de Yisajar; y príncipe de los hijos de Yisajar, Netanel, hijo de Tsuar;
+2:6 su ejército y sus contados, cincuenta y cuatro mil cuatrocientos.
+2:7 La tribu de Zevulún; y príncipe de los hijos de Zevulún, Eliav, hijo de Jelón;
+2:8 su ejército y sus contados, cincuenta y siete mil cuatrocientos.
+2:9 Todos los contados del campamento de Yehudá, ciento ochenta y seis mil cuatrocientos, por sus ejércitos; primeros partirán.
+2:9.1 Primeros partirán || Cuando ven que la nube se aparta, tocan los sacerdotes las trompetas, y parte el campamento de Yehudá primero. Y cuando andan, andan según el modo de su acampar: los levitas y las carretas en medio, el estandarte de Yehudá al oriente, el de Reuvén al sur, el de Efráyim al occidente y el de Dan al norte.
+2:10 El estandarte del campamento de Reuvén, al sur, por sus ejércitos; y príncipe de los hijos de Reuvén, Elitsur, hijo de Shedeur;
+2:11 su ejército y sus contados, cuarenta y seis mil quinientos.
+2:12 Los que acampan junto a él: la tribu de Shimón; y príncipe de los hijos de Shimón, Shelumiel, hijo de Tsurishadai;
+2:13 su ejército y sus contados, cincuenta y nueve mil trescientos.
+2:14 Y la tribu de Gad; y príncipe de los hijos de Gad, Eliasaf, hijo de Reuel;
+2:15 su ejército y sus contados, cuarenta y cinco mil seiscientos cincuenta.
+2:16 Todos los contados del campamento de Reuvén, ciento cincuenta y un mil cuatrocientos cincuenta, por sus ejércitos; y segundos partirán.
+2:17 Partirá la Tienda del encuentro, el campamento de los levitas, en medio de los campamentos; como acampen, así partirán, cada uno en su sitio, por sus estandartes.
+2:17.1 Partirá la Tienda del encuentro || Después de estos dos estandartes.
+2:17.2 Como acampen, así partirán || Como expliqué: su andar es como su acampar; cada estandarte anda por el lado fijado para él.
+2:17.3 En su sitio [al yadó] || En su lugar. Y la expresión yad, «mano», no se mueve de su sentido: el lado que está junto a él se llama «a su mano», el que está cerca de él, a todo lo que alcanza su mano; en laaz, אינשו״ן איש״א [en su lado].
+2:18 El estandarte del campamento de Efráyim, por sus ejércitos, al occidente; y príncipe de los hijos de Efráyim, Elishamá, hijo de Amihud;
+2:19 su ejército y sus contados, cuarenta mil quinientos.
+2:20 Y junto a él, la tribu de Menashé; y príncipe de los hijos de Menashé, Gamliel, hijo de Pedahtsur;
+2:20.1 Y junto a él || Como en el Targum, «y los que están cerca de él».
+2:21 su ejército y sus contados, treinta y dos mil doscientos.
+2:22 Y la tribu de Binyamín; y príncipe de los hijos de Binyamín, Avidán, hijo de Guidoní;
+2:23 su ejército y sus contados, treinta y cinco mil cuatrocientos.
+2:24 Todos los contados del campamento de Efráyim, ciento ocho mil cien, por sus ejércitos; y terceros partirán.
+2:25 El estandarte del campamento de Dan, al norte, por sus ejércitos; y príncipe de los hijos de Dan, Ajiézer, hijo de Amishadai;
+2:26 su ejército y sus contados, sesenta y dos mil setecientos.
+2:27 Los que acampan junto a él: la tribu de Asher; y príncipe de los hijos de Asher, Paguiel, hijo de Ojrán;
+2:28 su ejército y sus contados, cuarenta y un mil quinientos.
+2:29 Y la tribu de Naftalí; y príncipe de los hijos de Naftalí, Ajirá, hijo de Enán;
+2:30 su ejército y sus contados, cincuenta y tres mil cuatrocientos.
+2:31 Todos los contados del campamento de Dan, ciento cincuenta y siete mil seiscientos; últimos partirán, por sus estandartes».
+2:32 Estos son los contados de los hijos de Israel, por la casa de sus padres; todos los contados de los campamentos, por sus ejércitos, seiscientos tres mil quinientos cincuenta.
+2:33 Pero los levitas no fueron contados entre los hijos de Israel, como mandó el Eterno a Moshé.
+2:34 Hicieron los hijos de Israel según todo lo que mandó el Eterno a Moshé: así acamparon por sus estandartes, y así partieron, cada uno por sus familias, junto a la casa de sus padres.
+3:1 Y estas son las descendencias de Aharón y Moshé, en el día en que habló el Eterno a Moshé en el monte Sinaí.
+3:1.1 Y estas son las descendencias de Aharón y Moshé || Y no menciona sino a los hijos de Aharón, y se llamaron «descendencias de Moshé», porque les enseñó Torá. Enseña que a todo el que enseña Torá al hijo de su compañero se le cuenta como si lo hubiera engendrado (Sanhedrín 19).
+3:1.2 En el día en que habló el Eterno a Moshé || Estos llegaron a ser descendencia suya, porque les enseñó lo que aprendió de boca del Poder divino.
+3:2 Estos son los nombres de los hijos de Aharón: el primogénito, Nadav, y Avihú, Elazar e Itamar.
+3:3 Estos son los nombres de los hijos de Aharón, los sacerdotes ungidos, cuya mano llenó para ejercer el sacerdocio.
+3:4 Murió Nadav, y Avihú, ante el Eterno, cuando ofrecieron fuego extraño ante el Eterno en el desierto de Sinaí, e hijos no tenían; y ejercieron el sacerdocio Elazar e Itamar ante el rostro de Aharón, su padre.
+3:4.1 Ante el rostro de Aharón || En su vida.
+3:5 Habló el Eterno a Moshé, diciendo:
+3:6 «Acerca a la tribu de Leví y ponla ante Aharón, el sacerdote, y le servirán.
+3:6.1 Y le servirán || ¿Y qué es el servicio?
+3:6.2 Guardarán su guardia || Porque la guardia del Santuario está sobre él, que no se acerque un extraño, como está dicho: «tú, tus hijos y la casa de tu padre contigo cargarán la culpa del Santuario» (Números 18), y estos levitas los ayudan. Este es el servicio.
+3:7 Guardarán su guardia y la guardia de toda la congregación, ante la Tienda del encuentro, para servir el servicio del Mishkán;
+3:7.1 Guardarán su guardia [mishméret] || Todo encargo para el que se nombra a una persona, y está puesto sobre ella hacerlo, se llama mishméret en toda la Escritura y en la expresión de la Mishná; como lo que se dice de Bigtán y Téresh: «¿no es que mi guardia y tu guardia no son iguales?» (Meguilá 13); y así, las guardias de los sacerdotes y de los levitas.
+3:8 guardarán todos los utensilios de la Tienda del encuentro y la guardia de los hijos de Israel, para servir el servicio del Mishkán.
+3:8.1 Y la guardia de los hijos de Israel || Que todos ellos tenían que ver con las necesidades del Santuario, sino que los levitas vienen en su lugar, como enviados suyos. Por eso toman de ellos los diezmos como su salario, como está dicho: «porque salario es para ustedes a cambio de su servicio» (Números 18).
+3:9 Darás los levitas a Aharón y a sus hijos; dados, dados son a él de parte de los hijos de Israel.
+3:9.1 Dados son a él || Para ayuda.
+3:9.2 De parte de los hijos de Israel || Como «de entre los hijos de Israel»; es decir: del resto de toda la congregación se apartaron para esto, por decreto del Omnipresente, y Él los dio a él, como está dicho: «y di los levitas, dados…» (Números 8).
+3:10 Y a Aharón y a sus hijos encargarás, y guardarán su sacerdocio; y el extraño que se acerque morirá».
+3:10.1 Y a Aharón y a sus hijos encargarás || Expresión de encargo, y no es expresión de contar.
+3:10.2 Y guardarán su sacerdocio || Recibir la sangre, rociar, quemar y los servicios entregados a los sacerdotes.
+3:11 Habló el Eterno a Moshé, diciendo:
+3:12 «Y Yo, he aquí que tomé a los levitas de entre los hijos de Israel en lugar de todo primogénito que abre la matriz de los hijos de Israel, y serán míos los levitas;
+3:12.1 Y Yo, he aquí que tomé || Y Yo, ¿de dónde los gané, «de entre los hijos de Israel», para que Israel los contrate para mi servicio? Por medio de los primogénitos los gané, y los tomé a cambio de ellos. Porque el servicio era de los primogénitos, y cuando pecaron con el becerro quedaron no aptos; y los levitas, que no sirvieron al ídolo, fueron escogidos en su lugar (véase Zevajim 112).
+3:13 porque mío es todo primogénito; en el día en que golpeé a todo primogénito en la tierra de Egipto santifiqué para mí a todo primogénito en Israel, de persona a animal; míos serán; Yo soy el Eterno».
+3:14 Habló el Eterno a Moshé en el desierto de Sinaí, diciendo:
+3:15 «Cuenta a los hijos de Leví por la casa de sus padres, por sus familias; a todo varón de un mes en adelante los contarás».
+3:15.1 De un mes en adelante || Desde que sale de la categoría de los que no se sabe si vivirán, se cuenta para llamarse «guarda de la guardia de lo santo». Dijo Rabí Yehudá, hijo de Rabí Shalom: acostumbrada está esa tribu a ser contada desde el vientre, como está dicho: «que la dio a luz a Leví en Egipto» (Números 26:59): al entrar por la puerta de Egipto la dio a luz, y se cuenta entre las setenta almas; que, cuando cuentas su suma, no los hallas sino setenta menos uno, y ella completó el número (Tanjumá).
+3:16 Los contó Moshé por boca del Eterno, como fue mandado.
+3:16.1 Por boca del Eterno || Dijo Moshé ante el Santo, bendito sea: «¿Cómo entro yo en sus tiendas para saber el número de sus niños de pecho?». Le dijo el Santo, bendito sea: «Haz tú lo tuyo, y Yo haré lo mío». Fue Moshé y se paró a la puerta de la tienda, y la Presencia divina se adelantaba a él, y una voz salía de la tienda y decía: «Tantos y tantos niños hay en esta tienda». Por eso se dijo «por boca del Eterno».
+3:16.1* Moshé no entra en la intimidad de una madre. Hace su parte hasta la puerta, y el resto lo deja en manos de Dios.
+3:17 Y estos eran los hijos de Leví por sus nombres: Guershón, Kehat y Merarí.
+3:18 Estos son los nombres de los hijos de Guershón por sus familias: Livní y Shimí.
+3:19 Los hijos de Kehat por sus familias: Amram, Yitshar, Jevrón y Uziel.
+3:20 Los hijos de Merarí por sus familias: Majlí y Mushí. Estas son las familias de Leví por la casa de sus padres.
+3:21 De Guershón, la familia de Livní y la familia de Shimí; estas son las familias de Guershón.
+3:21.1 De Guershón, la familia de Livní || Es decir: de Guershón eran los contados la familia de Livní y la familia de Shimí; sus contados, tantos y tantos.
+3:22 Sus contados, según el número de todo varón de un mes en adelante, sus contados, siete mil quinientos.
+3:23 Las familias de Guershón detrás del Mishkán acamparán, al occidente;
+3:24 y príncipe de la casa del padre de los de Guershón, Eliasaf, hijo de Lael.
+3:25 La guardia de los hijos de Guershón en la Tienda del encuentro: el Mishkán y la tienda, su cubierta, la cortina de la entrada de la Tienda del encuentro,
+3:25.1 El Mishkán || Los paños de abajo.
+3:25.2 Y la tienda || Los paños de pelo de cabra, hechos para techo.
+3:25.3 Su cubierta || Las pieles de carnero y de tájash.
+3:25.4 La cortina de la entrada || Es el velo.
+3:26 las colgaduras del atrio, la cortina de la entrada del atrio, que está junto al Mishkán y junto al altar alrededor, y sus cuerdas, para todo su servicio.
+3:26.1 Y sus cuerdas || Del Mishkán y de la tienda, y no del atrio.
+3:27 De Kehat, la familia de Amram, la familia de Yitshar, la familia de Jevrón y la familia de Uziel; estas son las familias de Kehat.
+3:28 Según el número de todo varón de un mes en adelante, ocho mil seiscientos, guardas de la guardia de lo santo.
+3:29 Las familias de los hijos de Kehat acamparán al costado del Mishkán, al sur;
+3:29.1 Las familias de los hijos de Kehat acamparán… al sur || Y junto a ellos el estandarte de Reuvén, que acampan al sur. ¡Ay del malvado, ay de su vecino! Por eso fueron golpeados de ellos Datán, Aviram y doscientos cincuenta hombres con Kóraj y su grupo, que se dejaron llevar con ellos en su disputa (Tanjumá).
+3:30 y príncipe de la casa del padre de las familias de Kehat, Elitsafán, hijo de Uziel.
+3:31 Su guardia: el arca, la mesa, el candelabro, los altares y los utensilios de lo santo con los que sirven, la cortina y todo su servicio.
+3:31.1 La cortina || Es la parójet, pues también ella se llama «parójet de la cortina».
+3:32 Y príncipe de los príncipes de Leví, Elazar, hijo de Aharón, el sacerdote, encargado de los guardas de la guardia de lo santo.
+3:32.1 Y príncipe de los príncipes de Leví || Nombrado sobre todos. ¿Y sobre qué es su principado?
+3:32.2 Encargado de los guardas de la guardia || Por su mano es el encargo de todos.
+3:33 De Merarí, la familia de Majlí y la familia de Mushí; estas son las familias de Merarí.
+3:34 Sus contados, según el número de todo varón de un mes en adelante, seis mil doscientos.
+3:35 Príncipe de la casa del padre de las familias de Merarí, Tsuriel, hijo de Avijáyil; al costado del Mishkán acamparán, al norte.
+3:36 El encargo de la guardia de los hijos de Merarí: las tablas del Mishkán, sus travesaños, sus columnas, sus basas, todos sus utensilios y todo su servicio;
+3:37 las columnas del atrio alrededor, sus basas, sus estacas y sus cuerdas.
+3:38 Los que acampan ante el Mishkán, delante, ante la Tienda del encuentro, al oriente: Moshé, Aharón y sus hijos, guardas de la guardia del Santuario, para la guardia de los hijos de Israel; y el extraño que se acerque morirá.
+3:38.1 Moshé, Aharón y sus hijos || Y junto a ellos el estandarte del campamento de Yehudá, y los que acampan junto a él, Yisajar y Zevulún. ¡Bien para el justo, bien para su vecino! Porque eran vecinos de Moshé, que se ocupaba de la Torá, llegaron a ser grandes en la Torá, como está dicho: «Yehudá es mi legislador» (Salmos 60:9), «y de los hijos de Yisajar, conocedores de entendimiento…, doscientos» (1 Crónicas 12), cabezas de tribunales, «y de Zevulún, los que llevan la vara del escriba» (Jueces 5:14) (Tanjumá).
+3:39 Todos los contados de los levitas que contó Moshé, y Aharón, por boca del Eterno, por sus familias, todo varón de un mes en adelante, veintidós mil.
+3:39.1 Que contó Moshé, y Aharón || Hay puntos sobre «y Aharón», para decir que no estaba en el número de los levitas (Bejorot 4).
+3:39.2 Veintidós mil || Y en su detalle hallas trescientos de más: los hijos de Guershón, siete mil quinientos; los hijos de Kehat, ocho mil seiscientos; los hijos de Merarí, seis mil doscientos. ¿Y por qué no los incluyó con los demás, y rescatarían a los primogénitos, y no necesitarían rescate los doscientos setenta y tres primogénitos que sobraban del número? Dijeron nuestros maestros en el tratado de Bejorot (folio 5): esos trescientos levitas eran primogénitos, y les basta con librarse a sí mismos del rescate.
+3:40 Dijo el Eterno a Moshé: «Cuenta a todo primogénito varón de los hijos de Israel de un mes en adelante, y levanta el número de sus nombres;
+3:40.1 Cuenta a todo primogénito varón de un mes en adelante || Desde que sale de la duda de si vivirá.
+3:41 y tomarás a los levitas para mí, Yo soy el Eterno, en lugar de todo primogénito de los hijos de Israel, y el ganado de los levitas en lugar de todo primogénito del ganado de los hijos de Israel».
+3:42 Contó Moshé, como le mandó el Eterno, a todo primogénito de los hijos de Israel.
+3:43 Fueron todos los primogénitos varones, según el número de nombres, de un mes en adelante, por sus contados, veintidós mil doscientos setenta y tres.
+3:44 Habló el Eterno a Moshé, diciendo:
+3:45 «Toma a los levitas en lugar de todo primogénito de los hijos de Israel, y el ganado de los levitas en lugar de su ganado, y serán míos los levitas; Yo soy el Eterno.
+3:45.1 Y el ganado de los levitas… || No rescató el ganado de los levitas a los primogénitos del ganado puro de Israel, sino a los primeros nacidos de sus asnos; y un solo cordero de un levita libró a varios primeros nacidos de asnos de Israel. Sábelo, pues contó a los que sobraban entre las personas y no contó a los que sobraban entre el ganado (allí, 4).
+3:46 Y por el rescate de los doscientos setenta y tres que sobran de los levitas entre los primogénitos de los hijos de Israel,
+3:46.1 Y por el rescate de los doscientos setenta y tres… || Y a los primogénitos que necesitan ser rescatados entre ellos, estos doscientos setenta y tres que sobran, más que los levitas, de ellos tomarás «cinco shekel por cabeza». Así fue la venta de Yosef, veinte piezas de plata, que era el primogénito de Rajel (Bereshit Rabá 84).
+3:47 tomarás cinco shekel por cada cabeza; según el shekel del Santuario tomarás, veinte guerá el shekel;
+3:48 y darás la plata a Aharón y a sus hijos, rescate de los que sobran entre ellos».
+3:49 Tomó Moshé la plata del rescate de los que sobraban sobre los rescatados por los levitas;
+3:49.1 De los que sobraban sobre los rescatados por los levitas || Sobre aquellos que rescataron los levitas con su cuerpo.
+3:50 de los primogénitos de los hijos de Israel tomó la plata, mil trescientos sesenta y cinco, según el shekel del Santuario;
+3:50.1 Mil trescientos sesenta y cinco || Así es la suma de la cuenta: cinco shekel por cabeza; por doscientos primogénitos, mil shekel; por setenta primogénitos, trescientos cincuenta shekel; y por tres primogénitos, quince shekel. Dijo: «¿Cómo haré? El primogénito al que le diga: "Da cinco shekel", me dirá: "Yo soy de los rescatados por los levitas"». ¿Qué hizo? Trajo veintidós mil papeletas y escribió sobre ellas «hijo de Leví», y en doscientas setenta y tres papeletas escribió «cinco shekel»; las mezcló y las puso en la urna. Les dijo: «Vengan y tomen sus papeletas según la suerte» (Sanhedrín 17).
+3:51 y dio Moshé la plata del rescate a Aharón y a sus hijos por boca del Eterno, como mandó el Eterno a Moshé.
+4:1 Habló el Eterno a Moshé y a Aharón, diciendo:
+4:2 «Levanta la cuenta de los hijos de Kehat de entre los hijos de Leví, por sus familias, por la casa de sus padres,
+4:2.1 Levanta la cuenta… || Cuenta de ellos a los aptos para el servicio de llevar carga; y son desde la edad de treinta hasta la edad de cincuenta años. Y al que es menor de treinta no se le completó la fuerza. De aquí dijeron (Avot 5): «a los treinta, para la fuerza». Y al que es mayor de cincuenta, su fuerza se le debilita desde entonces.
+4:3 desde la edad de treinta años en adelante hasta la edad de cincuenta años, todo el que entra al ejército, para hacer obra en la Tienda del encuentro.
+4:4 Este es el servicio de los hijos de Kehat en la Tienda del encuentro: lo santísimo.
+4:4.1 Lo santísimo || Lo más santo de todo: el arca, la mesa, el candelabro, los altares, la cortina y los utensilios de servicio.
+4:5 Vendrá Aharón, y sus hijos, al partir el campamento; bajarán la parójet de la cortina y cubrirán con ella el arca del testimonio;
+4:5.1 Vendrá Aharón, y sus hijos… || Meterán cada utensilio en su funda, la que se detalla para él en este pasaje, y no tendrán los levitas, hijos de Kehat, sino que llevar.
+4:5.2 Al partir el campamento || Cuando la nube se aparta, ellos saben que partirán.
+4:6 pondrán sobre ella una cubierta de piel de tájash, y extenderán encima un paño todo de tejélet, y pondrán sus varas.
+4:7 Sobre la mesa de los rostros extenderán un paño de tejélet, y pondrán sobre ella las fuentes, las cucharas, los soportes y los tubos de cubrir; y el pan continuo estará sobre ella;
+4:7.1 Fuentes, cucharas, tubos y soportes || Ya lo expliqué en la obra del Mishkán.
+4:7.2 De cubrir [hanásej] || La cubierta; expresión de masaj, «cortina», como está escrito: «con que se cubre [yusaj]» (Éxodo 25).
+4:8 extenderán sobre ellos un paño de carmesí, lo cubrirán con una cubierta de piel de tájash y pondrán sus varas.
+4:9 Tomarán un paño de tejélet y cubrirán el candelabro de la luminaria, sus lámparas, sus pinzas, sus paletas y todos los utensilios de su aceite con los que lo sirven;
+4:9.1 Sus pinzas || Como unas tenazas, con las que se tira de la mecha hacia el lado que se quiera.
+4:9.2 Sus paletas || Como una cuchara pequeña, de fondo plano y no redondo, que no tiene pared delante sino a los lados; y con ella recoge la ceniza de las lámparas cuando las limpia.
+4:9.3 Sus lámparas || En laaz, לוצי״ש [lámparas], en las que se ponen el aceite y las mechas.
+4:10 lo pondrán, con todos sus utensilios, en una cubierta de piel de tájash, y lo pondrán sobre las andas.
+4:10.1 En una cubierta de piel de tájash || Como un saco.
+4:11 Sobre el altar de oro extenderán un paño de tejélet, lo cubrirán con una cubierta de piel de tájash y pondrán sus varas.
+4:12 Tomarán todos los utensilios de servicio con los que sirven en lo santo, los pondrán en un paño de tejélet, los cubrirán con una cubierta de piel de tájash y los pondrán sobre las andas.
+4:12.1 Todos los utensilios de servicio con los que sirven en lo santo || Dentro del Mishkán, que es santo; y son los utensilios del incienso, con los que sirven en el altar interior.
+4:13 Quitarán la ceniza del altar y extenderán sobre él un paño de púrpura;
+4:13.1 Quitarán la ceniza del altar || El altar de cobre.
+4:13.2 Quitarán la ceniza || Tomarán la ceniza de encima de él.
+4:13.3 Y extenderán sobre él un paño de púrpura || Y el fuego que bajó del cielo estaba echado bajo el paño como un león en la hora de las jornadas, y no lo quemaba, porque volcaban sobre él una vasija de cobre (Yomá 21).
+4:14 pondrán sobre él todos sus utensilios con los que sirven sobre él: las paletas, los tenedores, las palas y los tazones, todos los utensilios del altar; extenderán sobre él una cubierta de piel de tájash y pondrán sus varas.
+4:14.1 Las paletas || Con las que recogen las brasas para alzar la ceniza; hechas como una sartén que no tiene sino tres paredes, y por delante recoge las brasas.
+4:14.2 Los tenedores || Garfios de cobre con los que golpean los miembros que están sobre el altar para darles vuelta, para que se consuman bien y pronto.
+4:14.3 Las palas || Son rastrillos; en laaz, וודי״ל [badil]. Y son de cobre, y con ellas barren la ceniza de sobre el altar.
+4:15 Acabará Aharón, y sus hijos, de cubrir lo santo y todos los utensilios de lo santo al partir el campamento, y después vendrán los hijos de Kehat para llevar; y no tocarán lo santo, y morirían. Esta es la carga de los hijos de Kehat en la Tienda del encuentro.
+4:15.1 De cubrir lo santo || El arca y el altar.
+4:15.2 Y todos los utensilios de lo santo || El candelabro y los utensilios de servicio.
+4:15.3 Y morirían || Que, si tocan, son reos de muerte por mano del Cielo.
+4:16 El encargo de Elazar, hijo de Aharón, el sacerdote: el aceite de la luminaria, el incienso de las especias, la ofrenda vegetal continua y el aceite de la unción; el encargo de todo el Mishkán y de todo lo que hay en él, en lo santo y en sus utensilios».
+4:16.1 El encargo de Elazar || Que él está nombrado sobre ellos para llevarlos: el aceite, el incienso, el aceite de la unción «y la ofrenda vegetal continua»; sobre él está ordenar, apresurar y ofrecer en el tiempo de su acampar (Talmud de Yerushalaim, Shabat 10).
+4:16.2 El encargo de todo el Mishkán || Y además estaba nombrado sobre la carga de los hijos de Kehat, para ordenar a cada uno en su servicio y en su carga; y es «el Mishkán y todo lo que hay en él», todos los que están ordenados arriba en este pasaje. Pero la carga de los hijos de Guershón y de Merarí, que no es de lo santísimo, era por orden de Itamar, como está escrito en el pasaje Nasó.
+4:17 Habló el Eterno a Moshé y a Aharón, diciendo:
+4:18 «No hagan cortar a la tribu de las familias de Kehat de entre los levitas;
+4:18.1 No hagan cortar || No les causen que mueran.
+4:19 esto hagan con ellos, y vivirán y no morirán, cuando se aproximen a lo santísimo: Aharón, y sus hijos, vendrán y los pondrán a cada uno en su servicio y en su carga;
+4:20 y no vendrán a ver cuando se envuelva lo santo, y morirían».
+4:20.1 Y no vendrán a ver cuando se envuelva [kevalá] lo santo || Dentro de su funda, como expliqué arriba en este pasaje: «y extenderán sobre él tal paño, y lo cubrirán con tal cubierta»; y el envolverlo [literalmente, tragarlo] es el cubrirlo.

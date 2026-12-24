@@ -1,8 +1,155 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/sala",
       "destination": "/index.html"
+    },
+    {
+      "source": "/fuentes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/parasha-y-glosario",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/libros/:slug/muestra",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cuaderno",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rashi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/libros",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/libros/:slug",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/biblioteca/preguntas-de-pesaj",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/shiur/:id",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/lector/:id",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/series",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rutas",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/biblioteca",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/nosotros",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/linea-de-estudio",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/or-laamim",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contacto",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/uso-de-materiales",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacidad",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/aviso-editorial",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rutas/:slug",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'self'; form-action 'self' mailto:; frame-ancestors 'self'; script-src 'self' https://www.youtube.com https://apis.google.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https://i.ytimg.com https://img.youtube.com https://*.googleusercontent.com; media-src 'self' blob:; worker-src 'self' blob:; manifest-src 'self'; connect-src 'self' https://www.sefaria.org https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://open.spotify.com https://beit-laamim.firebaseapp.com https://accounts.google.com; upgrade-insecure-requests"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(folios|libretas|portadas|vissual-assets|textos|pdfs|muestras)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
     }
   ]
 }

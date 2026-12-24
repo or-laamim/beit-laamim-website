@@ -1,0 +1,251 @@
+# Sheminí · Levítico 9:1–11:47
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+9:1 Y fue en el octavo día que llamó Moshé a Aharón, a sus hijos y a los ancianos de Israel,
+9:1.1 Y fue en el octavo día || De la investidura. Es el comienzo del mes de Nisán, en que se levantó el Mishkán ese mismo día; y tomó diez coronas, las que se enseñan en Séder Olam.
+9:1.2 Y a los ancianos de Israel || Para hacerles oír que, por la palabra [de Dios], Aharón entra y sirve en el sumo sacerdocio, y no digan que entró por sí mismo (Tanjumá).
+9:2 y dijo a Aharón: «Toma para ti un becerro, cría de vacuno, para ofrenda por el pecado, y un carnero para ofrenda de elevación, sin defecto, y acércalos ante el Eterno.
+9:2.1 Toma para ti un becerro || Para hacer saber que el Santo, bendito sea, le perdona por medio de este becerro el hecho del becerro que hizo (allí mismo).
+9:3 Y a los hijos de Israel hablarás, diciendo: Tomen un macho cabrío para ofrenda por el pecado, y un becerro y un cordero de un año, sin defecto, para ofrenda de elevación,
+9:4 y un toro y un carnero para ofrendas de paz, para sacrificar ante el Eterno, y una ofrenda vegetal mezclada con aceite; porque hoy el Eterno se les muestra».
+9:4.1 Porque hoy el Eterno se les muestra || Para hacer reposar su Presencia en la obra de sus manos; por eso vienen estas ofrendas, como obligación para este día.
+9:5 Tomaron lo que mandó Moshé delante de la Tienda del encuentro, y se acercó toda la congregación y se puso de pie ante el Eterno.
+9:6 Dijo Moshé: «Esto es lo que mandó el Eterno que hagan, y se les mostrará la gloria del Eterno».
+9:7 Dijo Moshé a Aharón: «Acércate al altar, haz tu ofrenda por el pecado y tu ofrenda de elevación, y expía por ti y por el pueblo; haz la ofrenda del pueblo y expía por ellos, como mandó el Eterno».
+9:7.1 Acércate al altar || Que Aharón se avergonzaba y temía acercarse. Le dijo Moshé: «¿Por qué te avergüenzas? Para esto fuiste elegido» (Sifrá).
+9:7.1* También se lee: «precisamente por eso, porque te avergüenzas, fuiste elegido».
+9:7.2 Tu ofrenda por el pecado || El becerro, cría de vacuno.
+9:7.3 Y tu ofrenda de elevación || El carnero.
+9:7.4 La ofrenda del pueblo || El macho cabrío, el becerro y el cordero. En todo lugar en que se dice «becerro», es de un año, y de aquí lo aprendes (allí mismo).
+9:8 Se acercó Aharón al altar y degolló el becerro de su ofrenda por el pecado.
+9:9 Le acercaron los hijos de Aharón la sangre; mojó su dedo en la sangre y la puso sobre los cuernos del altar, y la sangre la vertió en la base del altar.
+9:10 La grasa, los riñones y el lóbulo del hígado de la ofrenda por el pecado los quemó en el altar, como mandó el Eterno a Moshé;
+9:11 y la carne y la piel las quemó en el fuego fuera del campamento.
+9:11.1 Y la carne y la piel… || No encontramos ofrenda por el pecado exterior que se queme sino esta y la de la investidura; y todas, por la palabra [de Dios].
+9:12 Degolló la ofrenda de elevación, y le presentaron los hijos de Aharón la sangre, y la roció sobre el altar alrededor.
+9:12.1 Le presentaron [vayamtsíu] || Expresión de extender y tener listo.
+9:13 La ofrenda de elevación se la presentaron en sus partes, con la cabeza, y la quemó en el altar.
+9:14 Lavó las entrañas y las patas y las quemó sobre la ofrenda de elevación en el altar.
+9:15 Acercó la ofrenda del pueblo: tomó el macho cabrío de la ofrenda por el pecado del pueblo, lo degolló y lo ofreció por el pecado, como el primero.
+9:15.1 Lo ofreció por el pecado || Lo hizo según la norma de la ofrenda por el pecado.
+9:15.2 Como el primero || Como su becerro.
+9:16 Acercó la ofrenda de elevación y la hizo según la norma.
+9:16.1 La hizo según la norma || La que se explica en la ofrenda de elevación voluntaria en Vayikrá.
+9:17 Acercó la ofrenda vegetal, llenó de ella su palma y la quemó en el altar, además de la ofrenda de elevación de la mañana.
+9:17.1 Llenó su palma || Es el tomar el puñado (allí mismo).
+9:17.2 Además de la ofrenda de elevación de la mañana || Todo esto lo hizo después de la ofrenda de elevación continua.
+9:18 Degolló el toro y el carnero, el sacrificio de paz del pueblo; le presentaron los hijos de Aharón la sangre, y la roció sobre el altar alrededor;
+9:19 y las grasas del toro, y del carnero la cola, la que cubre, los riñones y el lóbulo del hígado.
+9:19.1 La que cubre || La grasa que cubre las entrañas.
+9:20 Pusieron las grasas sobre los pechos, y quemó las grasas en el altar.
+9:20.1 Pusieron las grasas sobre los pechos || Después de mecerlas, el sacerdote que mece las dio a otro sacerdote para quemarlas; resulta que lo de arriba quedó abajo (Menajot 62).
+9:21 Los pechos y la pierna derecha los meció Aharón como ofrenda mecida ante el Eterno, como mandó Moshé.
+9:22 Alzó Aharón sus manos hacia el pueblo y los bendijo; y bajó de hacer la ofrenda por el pecado, la ofrenda de elevación y las ofrendas de paz.
+9:22.1 Y los bendijo || La bendición de los sacerdotes: «te bendiga», «ilumine», «alce» (Sotá 38).
+9:22.2 Y bajó || De encima del altar.
+9:23 Entraron Moshé y Aharón en la Tienda del encuentro, salieron y bendijeron al pueblo; y se mostró la gloria del Eterno a todo el pueblo.
+9:23.1 Entraron Moshé y Aharón… || ¿Para qué entraron? Encontré en el pasaje de la investidura, en la Baraita añadida a nuestra Torat Kohanim: ¿para qué entró Moshé con Aharón? Para enseñarle sobre la obra del incienso. ¿O no entró sino para otra cosa? He aquí que razono: el bajar y el entrar requieren bendición. Así como el bajar es del servicio, también el entrar es del servicio. Luego aprendiste para qué entró Moshé con Aharón: para enseñarle sobre la obra del incienso. Otra explicación: cuando vio Aharón que se habían ofrecido todas las ofrendas y se habían hecho todas las obras, y no había descendido la Presencia divina para Israel, se afligía y decía: «Sé que el Santo, bendito sea, se airó contra mí, y por mí no ha descendido la Presencia divina para Israel». Dijo a Moshé: «Moshé, hermano mío, ¿así me hiciste, que entré y me avergoncé?». Enseguida entró Moshé con él, pidieron misericordia, y descendió la Presencia divina para Israel (Sifrá).
+9:23.2 Salieron y bendijeron al pueblo || Dijeron: «Y sea la gracia del Eterno, nuestro Dios, sobre nosotros»; sea la voluntad que repose la Presencia divina en la obra de sus manos. Porque todos los siete días de la investidura, en que Moshé levantaba el Mishkán, servía en él y lo desarmaba cada día, no reposó en él la Presencia divina. Y los de Israel se avergonzaban y decían a Moshé: «Moshé, maestro nuestro, toda la fatiga que nos fatigamos fue para que reposara la Presencia divina entre nosotros y supiéramos que se nos perdonó la culpa del becerro». Por eso les dijo: «Esto es lo que mandó el Eterno que hagan, y se les mostrará la gloria del Eterno»: Aharón, mi hermano, es más digno e importante que yo, pues por medio de sus ofrendas y su servicio reposará la Presencia divina en ustedes, y sabrán que el Omnipresente lo eligió.
+9:24 Salió fuego de delante del Eterno y consumió sobre el altar la ofrenda de elevación y las grasas; lo vio todo el pueblo, cantaron y cayeron sobre sus rostros.
+9:24.1 Cantaron || Como en el Targum.
+10:1 Tomaron los hijos de Aharón, Nadav y Avihú, cada uno su incensario, pusieron en ellos fuego, pusieron sobre él incienso y acercaron ante el Eterno un fuego extraño que Él no les mandó.
+10:2 Salió fuego de delante del Eterno y los consumió, y murieron ante el Eterno.
+10:2.1 Salió fuego || Rabí Eliézer dice: no murieron los hijos de Aharón sino porque enseñaron una norma ante Moshé, su maestro. Rabí Yishmael dice: entraron bebidos de vino en el Santuario. Sábelo, porque, después de su muerte, advirtió a los que quedaron que no entraran bebidos de vino en el Santuario. Una parábola: un rey que tenía un hombre de su casa…, como se dice en Vayikrá Rabá.
+10:3 Dijo Moshé a Aharón: «Es lo que habló el Eterno, diciendo: Con los que me son cercanos seré santificado, y ante todo el pueblo seré honrado». Y calló Aharón.
+10:3.1 Es lo que habló… || ¿Dónde habló? «Me encontraré allí con los hijos de Israel, y será santificado con mi gloria [bijvodí]» (Éxodo 29). No leas bijvodí, sino bimejubadai, «con mis honrados». Dijo Moshé a Aharón: «Aharón, hermano mío, yo sabía que sería santificada la Casa con los conocidos del Omnipresente, y creía que sería conmigo o contigo. Ahora veo que ellos son más grandes que tú y que yo» (Sifrá).
+10:3.2 Y calló Aharón || Recibió recompensa por su silencio. ¿Y qué recompensa recibió? Que fue exclusiva con él el habla: que se le dijo a él solo el pasaje de los bebidos de vino (Vayikrá Rabá 12).
+10:3.2* Ante la muerte de dos hijos, Moshé busca palabras. La Torá alaba a Aharón por no tenerlas.
+10:3.3 Con los que me son cercanos || Con mis elegidos.
+10:3.4 Y ante todo el pueblo seré honrado || Cuando el Santo, bendito sea, hace justicia con los justos, es temido, enaltecido y alabado. Si es así con estos, cuánto más con los malvados. Y así dice: «Temible es Dios desde tus santuarios [mimikdasheja]» (Salmos 68). No leas mimikdasheja, sino mimekudasheja, «por tus santificados».
+10:4 Llamó Moshé a Mishael y a Eltsafán, hijos de Uziel, tío de Aharón, y les dijo: «Acérquense, lleven a sus hermanos de delante del Santuario, fuera del campamento».
+10:4.1 Tío de Aharón || Uziel era hermano de Amram, como está dicho: «y los hijos de Kehat…» (Éxodo 6).
+10:4.2 Lleven a sus hermanos… || Como una persona que dice a su compañero: «Aparta al muerto de delante de la novia, para no turbar la alegría».
+10:5 Se acercaron y los llevaron con sus túnicas fuera del campamento, como habló Moshé.
+10:5.1 Con sus túnicas || De los muertos. Enseña que no se quemaron sus vestiduras, sino su alma: como dos hilos de fuego que entraron en sus narices (Sifrá).
+10:6 Dijo Moshé a Aharón, y a Elazar y a Itamar, sus hijos: «No dejen crecer el cabello de sus cabezas ni rasguen sus vestiduras, y no morirán, ni se airará Él contra toda la congregación; y sus hermanos, toda la casa de Israel, llorarán el incendio que encendió el Eterno.
+10:6.1 No dejen crecer [al tifraú] || No dejen crecer el cabello. De aquí [se aprende] que al que está de duelo le está prohibido cortarse el cabello; pero ustedes no turben la alegría del Omnipresente (Moed Katán 14).
+10:6.2 Y no morirán || Luego, si lo hacen, morirán (Sifrá).
+10:6.3 Y sus hermanos, toda la casa de Israel || De aquí [se aprende] que el sufrimiento de los estudiosos de la Torá está puesto sobre todos, para hacer duelo por él (Moed Katán 28).
+10:7 Y de la entrada de la Tienda del encuentro no saldrán, no sea que mueran, porque el aceite de la unción del Eterno está sobre ustedes». E hicieron según la palabra de Moshé.
+10:8 Habló el Eterno a Aharón, diciendo:
+10:9 «Vino y bebida fuerte no beberás, tú ni tus hijos contigo, cuando entren en la Tienda del encuentro, y no morirán; estatuto perpetuo por sus generaciones,
+10:9.1 Vino y bebida fuerte || Vino, de modo que embriague (Sifrá).
+10:9.2 Cuando entren en la Tienda del encuentro || No tengo sino cuando entran en el Santuario. Cuando se acercan al altar, ¿de dónde? Se dijo aquí el entrar en la Tienda del encuentro, y se dijo en la santificación de manos y pies el entrar en la Tienda del encuentro. Así como allí hizo el acercarse al altar como el entrar en la Tienda del encuentro, también aquí hizo el acercarse al altar como el entrar en la Tienda del encuentro (allí mismo).
+10:10 y para distinguir entre lo santo y lo común, y entre lo impuro y lo puro,
+10:10.1 Y para distinguir || Para que distingan entre un servicio santo y uno profanado. Luego aprendiste que, si sirvió, su servicio no es válido (allí mismo).
+10:11 y para enseñar a los hijos de Israel todos los estatutos que les habló el Eterno por mano de Moshé».
+10:11.1 Y para enseñar || Enseñó que al ebrio le está prohibido enseñar una norma. ¿Acaso será reo de muerte? La Escritura enseña: «tú ni tus hijos contigo…, y no morirán»: los sacerdotes, en su servicio, con muerte; y no los sabios, en su enseñanza, con muerte (allí mismo).
+10:12 Habló Moshé a Aharón, y a Elazar y a Itamar, sus hijos que quedaron: «Tomen la ofrenda vegetal que quedó de las ofrendas de fuego del Eterno y cómanla sin levadura junto al altar, porque santísima es.
+10:12.1 Que quedaron || De la muerte. Enseña que también sobre ellos se había decretado la muerte por la culpa del becerro. Es lo que está dicho (Deuteronomio 9): «y contra Aharón se airó mucho el Eterno, para destruirlo [lehashmidó]»; y no hay hashmadá sino acabar con los hijos, como está dicho (Amós 2): «y destruí [vaashmid] su fruto por arriba». Y la oración de Moshé anuló la mitad, como está dicho (Deuteronomio 9): «y oré también por Aharón en aquel tiempo».
+10:12.2 Tomen la ofrenda vegetal || Aunque ustedes están de duelo ese día, y las cosas santas están prohibidas al que está de duelo ese día.
+10:12.3 La ofrenda vegetal || Es la ofrenda vegetal del octavo día y la ofrenda vegetal de Najshón (Sifrá).
+10:12.4 Y cómanla sin levadura || ¿Qué enseña? Porque es una ofrenda vegetal de la comunidad y una ofrenda vegetal de esa hora, y no hay semejante a ella para las generaciones, fue necesario explicar en ella la norma de las demás ofrendas vegetales (allí mismo).
+10:13 La comerán en lugar santo, porque es tu porción fija y la porción fija de tus hijos, de las ofrendas de fuego del Eterno, porque así se me mandó.
+10:13.1 Y la porción fija de tus hijos || Las hijas no tienen porción fija en las cosas santas (allí mismo).
+10:13.2 Porque así se me mandó || En el duelo de ese día la comerán (allí mismo; Zevajim 101).
+10:14 El pecho de la ofrenda mecida y la pierna de la ofrenda alzada los comerán en lugar puro, tú, tus hijos y tus hijas contigo, porque como tu porción fija y la porción fija de tus hijos han sido dados, de los sacrificios de paz de los hijos de Israel.
+10:14.1 El pecho de la ofrenda mecida || De la ofrenda de paz de la comunidad.
+10:14.2 Los comerán en lugar puro || ¿Y acaso los primeros los comieron en lugar impuro? Sino que los primeros, que son santísimos, requieren comerse en lugar santo; pero estos no necesitan estar dentro de las cortinas, aunque necesitan comerse dentro del campamento de Israel, que es puro de que entren allí los afectados de tsaráat. De aquí [se aprende] que las cosas santas leves se comen en toda la ciudad (allí, 55).
+10:14.3 Tú, tus hijos y tus hijas || Tú y tus hijos, en el reparto; pero tus hijas, no en el reparto, sino que, si les dan de regalo, les está permitido comer del pecho y de la pierna. ¿O acaso no es sino que también las hijas están en el reparto? La Escritura enseña: «porque como tu porción fija y la porción fija de tus hijos han sido dados»: porción fija para los hijos, y no hay porción fija para las hijas (Sifrá).
+10:15 La pierna de la ofrenda alzada y el pecho de la ofrenda mecida, sobre las ofrendas de fuego de las grasas traerán, para mecerlos como ofrenda mecida ante el Eterno; y será para ti y para tus hijos contigo por estatuto perpetuo, como mandó el Eterno».
+10:15.1 Sobre las ofrendas de fuego de las grasas || De aquí [se aprende] que las grasas van abajo en la hora de mecer. Y el asentar los versículos para que no se contradigan uno a otro, ya expliqué los tres en «Manda a Aharón».
+10:16 Y el macho cabrío de la ofrenda por el pecado buscó con insistencia Moshé, y he aquí que había sido quemado; y se airó contra Elazar y contra Itamar, los hijos de Aharón que quedaron, diciendo:
+10:16.1 El macho cabrío de la ofrenda por el pecado || El macho cabrío de las ofrendas añadidas del comienzo del mes. Tres machos cabríos por el pecado se ofrecieron ese día: el macho cabrío [del pueblo], el macho cabrío de Najshón y el macho cabrío del comienzo del mes; y de todos no se quemó sino este. Y discutieron sobre el asunto los sabios de Israel. Hay quienes dicen: por una impureza que lo tocó fue quemado; y hay quienes dicen: por el duelo de ese día fue quemado, porque era de las cosas santas de las generaciones; pero en las cosas santas de esa hora se apoyaron en Moshé, que les dijo de la ofrenda vegetal «y cómanla sin levadura» (Sifrá; Zevajim 101).
+10:16.2 Buscó con insistencia [darosh darash] || Dos preguntas: ¿por qué fue quemado este? ¿Y por qué fueron comidos aquellos? Así está en Torat Kohanim.
+10:16.3 Contra Elazar y contra Itamar || Por el honor de Aharón volvió su rostro hacia los hijos y se airó (Sifrá).
+10:16.4 Diciendo || Les dijo: «Respóndanme a mis palabras» (allí mismo).
+10:17 «¿Por qué no comieron la ofrenda por el pecado en el lugar santo? Porque santísima es, y se la ha dado a ustedes para cargar la culpa de la congregación, para expiar por ellos ante el Eterno.
+10:17.1 ¿Por qué no comieron la ofrenda por el pecado en el lugar santo? || ¿Y acaso la comieron fuera de lo santo? ¿No la quemaron? ¿Y qué dice con «en el lugar santo»? Sino que les dijo: «¿Quizá salió fuera de las cortinas y se invalidó?».
+10:17.2 Porque santísima es || Y se invalida al salir. Y ellos le dijeron: «No». Les dijo: «Puesto que estuvo en el lugar santo, ¿por qué no la comieron?».
+10:17.3 Y se la ha dado a ustedes para cargar… || Que los sacerdotes comen y los dueños son expiados.
+10:17.4 Para cargar la culpa de la congregación || De aquí aprendimos que era el macho cabrío del comienzo del mes, que expía por la culpa de la impureza del Santuario y de sus cosas santas; pues la ofrenda por el pecado del octavo día y la ofrenda por el pecado de Najshón no vinieron para expiar.
+10:18 He aquí que no se llevó su sangre adentro del Santuario; debían haberla comido en lo santo, como mandé».
+10:18.1 He aquí que no se llevó… || Que, si se hubiera llevado, debían quemarla, como está dicho (Levítico 6): «y ninguna ofrenda por el pecado de cuya sangre se lleve…» (Pesajim 82).
+10:18.2 Debían haberla comido || Debían comerla, aunque están de duelo ese día.
+10:18.3 Como mandé || A ustedes, en la ofrenda vegetal.
+10:19 Habló Aharón a Moshé: «He aquí que hoy ofrecieron su ofrenda por el pecado y su ofrenda de elevación ante el Eterno, y me sucedieron cosas como estas. Si hubiera comido la ofrenda por el pecado hoy, ¿habría sido bueno a los ojos del Eterno?».
+10:19.1 Habló Aharón || No hay expresión de «hablar» sino como expresión de fuerza, como está dicho: «y habló el pueblo…» (Números 21). ¿Es posible que Moshé se airara contra Elazar e Itamar, y Aharón hable? He aquí que supiste que no fue sino por respeto. Dijeron: «No es justo que nuestro padre esté sentado y nosotros hablemos ante él; y no es justo que un discípulo responda a su maestro». ¿Acaso porque Elazar no era capaz de responder? La Escritura enseña: «y dijo Elazar, el sacerdote, a los hombres del ejército…» (allí, 31): he aquí que, cuando quiso, habló ante Moshé y ante los príncipes. Esto lo encontré en el Sifrí de la segunda versión.
+10:19.2 He aquí que hoy ofrecieron || ¿Qué dice? Sino que le dijo Moshé: «¿Quizá rociaron su sangre estando de duelo ese día, y el que está de duelo ese día y sirve, profana?». Le dijo Aharón: «¿Y acaso ellos, que son sacerdotes comunes, ofrecieron? Yo ofrecí, que soy sumo sacerdote y ofrezco estando de duelo ese día» (Zevajim 101).
+10:19.3 Y me sucedieron cosas como estas || Aunque los muertos no fueran mis hijos, sino otros parientes por los que estoy obligado al duelo de ese día como por estos, como todos los que se dicen en el pasaje de los sacerdotes, por los que el sacerdote se hace impuro (Sifrá).
+10:19.4 Si hubiera comido la ofrenda por el pecado || Y si hubiera comido, «¿habría sido bueno…?».
+10:19.5 Hoy || Pero el duelo de la noche está permitido; pues no hay duelo de ese día sino el día del entierro (Sifrá; Zevajim 100).
+10:19.6 ¿Habría sido bueno a los ojos del Eterno? || Si lo oíste en las cosas santas de esa hora, no tienes que ser indulgente en las cosas santas de las generaciones.
+10:20 Oyó Moshé, y fue bueno a sus ojos.
+10:20.1 Y fue bueno a sus ojos || Lo reconoció, y no se avergonzó de decir: «No lo oí» (Zevajim 101).
+10:20.1* Moshé acababa de enojarse y estaba equivocado. Lo reconoció en público, delante de los jóvenes a los que había reprendido.
+11:1 Habló el Eterno a Moshé y a Aharón, diciéndoles:
+11:1.1 A Moshé y a Aharón || A Moshé dijo que dijera a Aharón.
+11:1.2 Diciéndoles || Dijo que dijera a Elazar y a Itamar. ¿O no es sino «diciendo» a Israel? Cuando dice «hablen a los hijos de Israel», he aquí que se dice el habla a Israel. Luego, ¿qué establezco con «diciéndoles»? A los hijos, a Elazar y a Itamar (Sifrá).
+11:2 «Hablen a los hijos de Israel, diciendo: Este es el viviente que comerán, de todo el animal que hay sobre la tierra:
+11:2.1 Hablen a los hijos de Israel || A todos los igualó para ser enviados en esta habla, porque se igualaron en el silencio y recibieron sobre sí el decreto del Omnipresente con amor.
+11:2.2 Este es el viviente [hajayá] || Expresión de vida [jayim]. Porque los de Israel están unidos al Omnipresente y son dignos de estar vivos, por eso los separó de la impureza y decretó sobre ellos mandamientos; y a las naciones no les prohibió nada. Una parábola: un médico que entró a visitar a un enfermo…, como se dice en el Midrash de Rabí Tanjumá.
+11:2.2* Las leyes de alimentos son el modo de vida que recibió Israel; el resto de la humanidad no está obligado a ellas, ni es menos por no observarlas.
+11:2.3 Este es el viviente || Enseña que Moshé sostenía al animal y lo mostraba a Israel: «Este comerán, y este no comerán» (Julín 42). «Esto comerán…» (versículo 9): también en los que pululan en las aguas sostuvo de cada especie y se los mostró. Y así en el ave: «y estos detestarán de las aves» (versículo 13). Y así en los reptiles: «y este es para ustedes el impuro» (versículo 29).
+11:2.4 Este es el viviente… de todo el animal || Enseña que el animal doméstico está incluido en «viviente» (Sifrá; Julín 70).
+11:3 todo el que tiene pezuña partida, y hendida en dos pezuñas, y rumia, entre los animales, ese comerán.
+11:3.1 Que tiene partida [mafréset] || Como en el Targum, «partida».
+11:3.2 Pezuña || En laaz, פלנט״א [planta].
+11:3.3 Y hendida || Que está separada por arriba y por abajo en dos uñas, como en el Targum, «y hendida en pezuñas». Pues hay animales cuyas pezuñas están partidas por arriba, y no están hendidas y separadas del todo, porque por abajo están unidas.
+11:3.4 Y rumia [maalat guerá] || Sube y vomita el alimento de sus entrañas y lo devuelve a su boca, para desmenuzarlo y molerlo fino.
+11:3.5 Guerá || Así es su nombre. Y es posible que sea de la formación de «aguas que se derraman [nigarim]» (2 Samuel 14), pues es arrastrado [nigrar] tras la boca. Y su Targum es «lo deshecho», porque por medio de la guerá el alimento se deshace y se disuelve.
+11:3.6 Entre los animales [babehemá] || Es una palabra que sobra, para una interpretación: para permitir el feto que se halla en las entrañas de su madre (Sifrá; Julín 69).
+11:3.7 Ese comerán || Y no el animal impuro. ¿Y no está ya en la advertencia? Sino para que se transgreda por ello un mandamiento positivo y una prohibición (Sifrá; Zevajim 34).
+11:4 Pero este no comerán, de los que rumian y de los que tienen pezuña partida: el camello, porque rumia, pero no tiene pezuña partida; impuro es para ustedes;
+11:5 el damán, porque rumia, pero no tiene pezuña partida; impuro es para ustedes;
+11:6 la liebre, porque rumia, pero no tiene pezuña partida; impura es para ustedes;
+11:7 y el cerdo, porque tiene pezuña partida y hendida en dos pezuñas, pero no rumia; impuro es para ustedes.
+11:8 De su carne no comerán y sus cadáveres no tocarán; impuros son para ustedes.
+11:8.1 De su carne no comerán || No tengo sino estos. Los demás animales impuros, que no tienen ninguna señal de pureza, ¿de dónde? Dijiste con más razón: si estos, que tienen algunas señales de pureza, están prohibidos… (Sifrá).
+11:8.2 De su carne || Sobre su carne hay advertencia, y no sobre los huesos, tendones, cuernos y pezuñas (allí mismo).
+11:8.3 Y sus cadáveres no tocarán || ¿Acaso están los de Israel advertidos de tocar un cadáver de animal? La Escritura enseña: «di a los sacerdotes…»: los sacerdotes están advertidos, y los de Israel no están advertidos. Entonces, con más razón: si en la impureza de muerto, que es grave, no advirtió sino a los sacerdotes, en la impureza de animal muerto, que es leve, cuánto más. ¿Y qué enseña «no tocarán»? En la fiesta de peregrinación (allí mismo; Rosh Hashaná 16).
+11:9 Esto comerán de todo lo que hay en las aguas: todo lo que tiene aleta y escama en las aguas, en los mares y en los ríos, eso comerán.
+11:9.1 Aleta || Son las cosas con las que nada (Julín 59).
+11:9.2 Escama [kaskéset] || Son las cáscaras fijadas en él (como está dicho (1 Samuel 17): «y una coraza de escamas [kaskasim] vestía»).
+11:10 Y todo lo que no tiene aleta y escama en los mares y en los ríos, de todo lo que pulula en las aguas y de todo ser viviente que hay en las aguas, detestable es para ustedes,
+11:10.1 Lo que pulula [shérets] || En todo lugar su significado es una cosa baja que se mueve y se arrastra sobre la tierra.
+11:11 y detestable será para ustedes; de su carne no comerán, y sus cadáveres detestarán.
+11:11.1 Y detestable será || Para prohibir sus mezclas, si hay en ellas lo suficiente para dar sabor (Sifrá).
+11:11.2 De su carne || No está advertido sobre las aletas ni sobre los huesos (allí mismo).
+11:11.3 Y sus cadáveres detestarán || Para incluir los mosquitos que coló; mosquitos, en laaz, מושיירונ״ש [mosquiteros] (Julín 67).
+11:12 Todo lo que no tiene aleta y escama en las aguas, detestable es para ustedes.
+11:12.1 Todo lo que no tiene aleta… || ¿Qué enseña? Que ¿acaso no tengo permitido sino el que sube sus señales a tierra firme? El que las soltó en el agua, ¿de dónde? La Escritura enseña: «todo lo que no tiene aleta y escama en las aguas»: luego, si las tenía en las aguas, aunque las soltó al subir, está permitido (Sifrá).
+11:13 Y a estas detestarán de las aves; no serán comidas, detestables son: el águila, el quebrantahuesos y el águila marina,
+11:13.1 No serán comidas || Para hacer culpable al que las da de comer a los pequeños; pues así es su significado: no sean comidas por tu mano. ¿O no es sino para prohibir obtener provecho de ellas? La Escritura enseña: «no las comerán»: para comer están prohibidas, para provecho están permitidas. En toda ave de la que se dice «según su especie», hay en esa especie algunas que no se parecen unas a otras ni en su apariencia ni en su nombre, y todas son de una misma especie.
+11:13.1* La identificación de muchas de estas aves es incierta. Por eso la práctica judía es comer solo las que se reconocen por tradición.
+11:14 el milano y el halcón según su especie,
+11:15 todo cuervo según su especie,
+11:16 el avestruz, el tajmás, la gaviota y el gavilán según su especie,
+11:16.1 El gavilán [nets] || אשפר״ויר [esparver].
+11:17 el búho, el shálaj y el mochuelo,
+11:17.1 El shálaj || Explicaron nuestros maestros: es el que saca [sholé] peces del mar. Y esto es lo que tradujo Onkelós: «y el que saca peces» (Julín 63).
+11:17.2 El búho y el mochuelo || Son los צואי״טש [chuetas], que gritan de noche, y tienen quijadas como de persona. Y hay otro que se le parece, que llaman יי״בו [búho].
+11:18 el tinshémet, el pelícano y el buitre,
+11:18.1 El tinshémet || Es קלב״א ש״וריץ [murciélago], y se parece a un ratón que vuela de noche. Y el tinshémet que se dice entre los reptiles se le parece y no tiene ojos, y lo llaman טלפ״א [topo].
+11:19 la cigüeña, la garza según su especie, la abubilla y el murciélago.
+11:19.1 La cigüeña [jasidá] || Es un milano blanco, ציגוני״א [cigüeña]. ¿Y por qué se llama jasidá? Porque hace bondad [jasidut] con sus compañeras en el alimento (allí mismo).
+11:19.1* Los maestros jasídicos preguntaron: si es bondadosa, ¿por qué es impura? Porque su bondad es solo con las suyas.
+11:19.2 La garza [anafá] || Es un milano iracundo; y me parece que es el que llaman הי״רון [heron, garza].
+11:19.3 La abubilla [dujifat] || Un gallo silvestre, y su cresta es doble; en laaz, הרופ״א [upupa]. ¿Y por qué se llama dujifat? Porque su esplendor está atado [hodó kafut], y esto es su cresta. Y «carpintero del monte» se llama por sus obras, como explicaron nuestros maestros en el tratado de Guitín, en el capítulo «El que fue tomado» (Guitín, folio 68).
+11:20 Todo insecto alado que anda sobre cuatro, detestable es para ustedes.
+11:20.1 Insecto alado || Son los menudos y bajos que se mueven sobre la tierra, como moscas, avispas, mosquitos y langostas.
+11:21 Pero esto comerán de todo insecto alado que anda sobre cuatro: el que tiene patas por encima de sus pies para saltar con ellas sobre la tierra.
+11:21.1 Sobre cuatro || Sobre cuatro pies.
+11:21.2 Por encima de sus pies || Cerca de su cuello tiene como dos pies, además de sus cuatro pies; y cuando quiere volar y saltar de la tierra, se afirma con esas dos patas y vuela. Y hay muchos, como los que llaman לנגו״שטא [langosta], pero no somos expertos en ellos. Pues cuatro señales de pureza se dijeron de ellos: cuatro pies, cuatro alas, patas saltadoras —son las patas escritas aquí— y que sus alas cubran la mayor parte de él. Y todas estas señales se hallan en los que hay entre nosotros; pero hay los que tienen la cabeza larga y los que no tienen cola, y es necesario que su nombre sea jagav, y en esto no sabemos distinguir entre ellos.
+11:22 De ellos, a estos comerán: la langosta arbé según su especie, la solam según su especie, la jargol según su especie y la jagav según su especie.
+11:23 Y todo insecto alado que tiene cuatro pies, detestable es para ustedes.
+11:23.1 Y todo insecto alado… || Vino y enseñó que, si tiene cinco, es puro (Sifrá).
+11:24 Y por estos se harán impuros; todo el que toque su cadáver será impuro hasta la tarde;
+11:24.1 Y por estos || Los que se dirán en el tema de más abajo.
+11:24.2 Se harán impuros || Es decir: en su contacto hay impureza.
+11:25 y todo el que lleve de su cadáver lavará sus ropas y será impuro hasta la tarde.
+11:25.1 Y todo el que lleve de su cadáver || En todo lugar en que se dice impureza por llevar, es más grave que la impureza por contacto, pues requiere lavar las ropas (Sifrá).
+11:26 Por todo animal que tiene pezuña partida, pero no hendida, y no rumia: impuros son para ustedes; todo el que los toque será impuro.
+11:26.1 Que tiene pezuña partida, pero no hendida || Como el camello, cuya pezuña está partida por arriba, pero por abajo está unida. Aquí te enseñó que el cadáver de animal impuro hace impuro; y en el tema del final del pasaje explicó sobre el animal puro.
+11:27 Y todo el que anda sobre sus palmas, entre todos los vivientes que andan sobre cuatro, impuros son para ustedes; todo el que toque su cadáver será impuro hasta la tarde;
+11:27.1 Sobre sus palmas || Como el perro, el oso y el gato.
+11:27.2 Impuros son para ustedes || Para el contacto.
+11:28 y el que lleve su cadáver lavará sus ropas y será impuro hasta la tarde; impuros son para ustedes.
+11:29 Y este es para ustedes el impuro entre los reptiles que se arrastran sobre la tierra: la comadreja, el ratón y el lagarto según su especie,
+11:29.1 Y este es para ustedes el impuro || Todas estas impurezas no son para prohibir comer, sino impureza en sentido propio: ser impuro por su contacto, y quedarle prohibido comer ofrenda alzada y cosas santas y entrar en el Santuario.
+11:29.2 La comadreja || מוש״טילא [mustela].
+11:29.3 El lagarto [tsav] || פויי״ט, que se parece a una rana.
+11:30 el erizo, el kóaj, la lagartija, la babosa y el topo.
+11:30.1 El erizo [anaká] || הרי״ון [erizo].
+11:30.2 La lagartija [letaá] || לישרד״ה [lagarto].
+11:30.3 La babosa [jómet] || לימצ״א [limaza].
+11:30.4 El topo [tinshémet] || טל״פא [topo].
+11:31 Estos son los impuros para ustedes entre todos los reptiles; todo el que los toque cuando estén muertos será impuro hasta la tarde.
+11:32 Y todo aquello sobre lo que caiga alguno de ellos cuando estén muertos será impuro: todo utensilio de madera, o ropa, o piel, o saco, todo utensilio con que se haga obra, en agua se meterá y será impuro hasta la tarde, y será puro.
+11:32.1 En agua se meterá || Y también después de su inmersión es impuro para la ofrenda alzada.
+11:32.2 Hasta la tarde || Y después, «y será puro», con la puesta del sol.
+11:33 Y toda vasija de barro en cuyo interior caiga alguno de ellos, todo lo que hay en su interior será impuro, y a ella la quebrarán.
+11:33.1 En cuyo interior || La vasija de barro no se hace impura sino por su espacio interior (Julín 24).
+11:33.2 Todo lo que hay en su interior será impuro || La vasija vuelve y hace impuro lo que hay en su espacio interior.
+11:33.3 Y a ella la quebrarán || Enseñó que no tiene purificación en la mikvé.
+11:34 De todo alimento que se come, sobre el que venga agua, será impuro; y todo líquido que se beba en cualquier vasija será impuro.
+11:34.1 De todo alimento que se come || Se refiere al versículo de arriba: «todo lo que hay en su interior será impuro», de todo alimento que se come sobre el que vino agua, y que está dentro de la vasija de barro impura, será impuro. (Y así, todo líquido que se beba en cualquier vasija, y que está dentro de la vasija de barro impura, será impuro). Aprendimos de aquí muchas cosas. Aprendimos que un alimento no se hace apto y dispuesto para recibir impureza hasta que venga sobre él agua una vez; y desde que vino sobre él agua una vez, recibe impureza para siempre, aunque esté seco. Y el vino, el aceite y todo lo que se llama líquido hace aptas las semillas para la impureza, como el agua; pues así hay que interpretar el versículo: sobre el que venga agua, o cualquier líquido que se beba en cualquier vasija, será impuro el alimento. Y además aprendieron nuestros maestros de aquí que una impureza derivada no hace impuros a los utensilios. Pues así enseñamos (Pesajim 80): ¿acaso todos los utensilios se hacen impuros por el espacio interior de la vasija de barro? La Escritura enseña: «todo lo que hay en su interior será impuro…, de todo alimento»: el alimento (y el líquido) se hace impuro por el espacio interior de la vasija de barro, y no todos los utensilios se hacen impuros por el espacio interior de la vasija de barro. Porque el reptil es padre de impureza, y la vasija que se hizo impura por él es impureza derivada; por eso no vuelve y hace impuros a los utensilios que hay en su interior. Y aprendimos además que, si el reptil cayó en el espacio interior del horno y el pan estaba dentro, y el reptil no tocó el pan, el horno es primero y el pan es segundo; y no se dice: vemos el horno como lleno de impureza, y sea el pan primero. Porque, si dices así, no se excluyeron todos los utensilios de hacerse impuros por el espacio interior de la vasija de barro, pues la impureza misma los tocó por su exterior. Y aprendimos además sobre el venir del agua, que no hace aptas las semillas sino si cayó sobre ellas después de arrancadas. Porque, si dices que reciben aptitud estando unidas a la tierra, no tienes ninguna sobre la que no haya venido agua. ¿Y qué dice con «sobre el que venga agua»? Y aprendimos además que un alimento no hace impuro a otros sino si hay en él como el tamaño de un huevo, como está dicho «que se come»: un alimento que se come de una vez; y calcularon los sabios: no cabe en la garganta más que un huevo de gallina (Sifrá; Yomá 80).
+11:35 Y todo aquello sobre lo que caiga algo de su cadáver será impuro; horno y fogón serán derribados; impuros son, e impuros serán para ustedes.
+11:35.1 Horno y fogón || Son utensilios que se mueven, y son de barro, y tienen interior; y se pone la olla sobre el agujero del hueco, y ambos tienen la boca hacia arriba.
+11:35.2 Serán derribados || Que la vasija de barro no tiene purificación por inmersión.
+11:35.3 E impuros serán para ustedes || Que no digas: «Se me manda derribarlos». La Escritura enseña: «e impuros serán para ustedes»: si quiere conservarlos en su impureza, le está permitido.
+11:36 Pero un manantial y una cisterna, reunión de aguas, será puro; mas el que toque su cadáver será impuro.
+11:36.1 Pero un manantial y una cisterna, reunión de aguas || Que están unidos a la tierra, no reciben impureza. Y además tienes que aprender: «será puro» el que se sumerge en ellos, de su impureza.
+11:36.2 Mas el que toque su cadáver será impuro || Aunque esté dentro de un manantial o de una cisterna y toque su impureza, será impuro. Que no digas, con más razón: si purifica a los impuros de su impureza, con más razón librará al puro de hacerse impuro. Por eso se dijo: «mas el que toque su cadáver será impuro» (Nedarim 75).
+11:37 Y cuando caiga algo de su cadáver sobre cualquier semilla de siembra que se ha de sembrar, pura es.
+11:37.1 Semilla de siembra [zeruá] || Siembra de especies de semillas. Zeruá es un sustantivo, como en «y nos den de las legumbres [zeroim]» (Daniel 1).
+11:37.2 Pura es || Te enseñó la Escritura que no se hizo apta y dispuesta para llamarse alimento y recibir impureza hasta que venga sobre ella agua.
+11:38 Pero cuando se ponga agua sobre semilla y caiga algo de su cadáver sobre ella, impura es para ustedes.
+11:38.1 Pero cuando se ponga agua sobre semilla || Después de que fue arrancada; pues, si dices que hay aptitud estando unida, no tienes semilla que no se haya hecho apta (Julín 118).
+11:38.2 Agua sobre semilla || Sea agua, sean otros líquidos, sea que ellos caigan sobre la semilla, sea que la semilla caiga dentro de ellos: todo se interpreta en Torat Kohanim.
+11:38.3 Y caiga algo de su cadáver sobre ella || Incluso después de que se secó del agua; pues la Torá no fue estricta sino en que tenga nombre de alimento. Y desde que le bajó la aptitud de recibir impureza una vez, ya no se arranca de ella.
+11:39 Y cuando muera uno de los animales que son para ustedes para comer, el que toque su cadáver será impuro hasta la tarde;
+11:39.1 Su cadáver || Y no los huesos ni los tendones, ni los cuernos ni las pezuñas, ni la piel (Sifrá).
+11:40 el que coma de su cadáver lavará sus ropas y será impuro hasta la tarde; y el que lleve su cadáver lavará sus ropas y será impuro hasta la tarde.
+11:40.1 Y el que lleve su cadáver || Es más grave la impureza por llevar que la impureza por contacto: pues el que lleva hace impuras las ropas, y al que toca no se le hacen impuras las ropas, porque no se dijo de él «lavará sus ropas».
+11:40.2 El que coma de su cadáver || ¿Acaso lo hace impuro el comerlo? Cuando dice del cadáver de ave pura (Levítico 22) «animal muerto y desgarrado no comerá, para hacerse impuro con él»: con él. Aquel hace impuras las ropas al comerlo, y el cadáver de animal no hace impuras las ropas al comerlo sin llevarlo, como si su compañero se lo metió en la garganta. Si es así, ¿qué enseña «el que coma»? Para dar una medida para el que lleva y para el que toca: lo suficiente para comer, y es como una aceituna (Sifrá; Nidá 42).
+11:40.3 Y será impuro hasta la tarde || Aunque se sumergió, necesita la puesta del sol.
+11:41 Y todo reptil que se arrastra sobre la tierra, detestable es; no será comido.
+11:41.1 Que se arrastra sobre la tierra || Para excluir los mosquitos que hay en los garbanzos y en las habas, y los gusanillos que hay en las lentejas, pues no se arrastraron sobre la tierra, sino dentro del alimento. Pero desde que salieron al aire y se arrastraron, quedaron prohibidos (Sifrá; Julín 67).
+11:41.2 No será comido || Para hacer culpable al que da de comer como al que come. Y no se llama shérets sino a una cosa baja, corta de pies, que no se ve sino como que se mueve y se desplaza.
+11:42 Todo el que anda sobre el vientre, y todo el que anda sobre cuatro, hasta todo el que tiene muchos pies, de todo reptil que se arrastra sobre la tierra, no los comerán, porque detestables son.
+11:42.1 El que anda sobre el vientre [gajón] || Es la serpiente. Y gajón es expresión de inclinarse: que anda inclinada y echada sobre sus entrañas.
+11:42.2 Todo el que anda || Para incluir las lombrices y lo que se parece a lo parecido.
+11:42.3 El que anda sobre cuatro || Es el escorpión.
+11:42.4 Todo || Para incluir el escarabajo, en laaz, אשקר״בוט [escarabajo], y lo que se parece a lo parecido.
+11:42.5 El que tiene muchos pies || Es el ciempiés: un reptil que tiene pies desde la cabeza hasta la cola, de aquí y de allá, y lo llaman צינטפי״דש [centípedes] (Sifrá).
+11:43 No hagan detestables sus almas con ningún reptil que se arrastra, ni se hagan impuros con ellos, para que no sean impuros por ellos.
+11:43.1 No hagan detestables || Al comerlos; pues está escrito «sus almas», y no hay «hacer detestable el alma» por contacto. Y así, «ni se hagan impuros», al comerlos.
+11:43.2 Para que no sean impuros por ellos || Si ustedes se hacen impuros por ellos en la tierra, también Yo los hago impuros en el mundo venidero y en la academia de lo alto (Yomá 39).
+11:44 Porque Yo soy el Eterno, su Dios; se santificarán y serán santos, porque santo soy Yo; y no harán impuras sus almas con ningún reptil que se mueve sobre la tierra.
+11:44.1 Porque Yo soy el Eterno, su Dios || Así como Yo soy santo, que soy el Eterno, su Dios, así «se santificarán»: santifíquense abajo.
+11:44.2 Y serán santos || Porque Yo los santificaré arriba y en el mundo venidero.
+11:44.3 Y no harán impuras… || Para que se transgredan por ellos muchas prohibiciones, y toda prohibición es con azotes. Y esto es lo que dijeron en el Talmud (Makot 16b): si comió un insecto acuático, recibe azotes cuatro veces; una hormiga, recibe azotes cinco veces; una avispa, recibe azotes seis veces.
+11:45 Porque Yo soy el Eterno, que los sube de la tierra de Egipto para ser su Dios; serán santos, porque santo soy Yo.
+11:45.1 Porque Yo soy el Eterno, que los sube || Con la condición de que reciban mis mandamientos los subí. Otra explicación: «porque Yo soy el Eterno, que los sube»: en todos está escrito «saqué», y aquí está escrito «que los sube». Enseñó la escuela de Rabí Yishmael: aunque no hubiera subido a Israel de Egipto sino porque no se hacen impuros con reptiles como las demás naciones, les basta. Y es una altura para ellos; esta es la expresión de «subir».
+11:46 Esta es la ley del animal, del ave, de todo ser viviente que se mueve en las aguas y de todo ser que se arrastra sobre la tierra,
+11:47 para distinguir entre lo impuro y lo puro, y entre el viviente que se come y el viviente que no se comerá».
+11:47.1 Para distinguir || No solo que lo estudie, sino que lo sepas, lo reconozcas y seas experto en ello (Sifrá).
+11:47.2 Entre lo impuro y lo puro || ¿Es necesario decir: entre el asno y la vaca? ¿No están ya explicados? Sino: entre lo impuro para ti y lo puro para ti; entre al que se le degolló la mitad de la tráquea y al que se le degolló la mayor parte.
+11:47.3 Y entre el viviente que se come || ¿Es necesario decir: entre el ciervo y el asno salvaje? ¿No están ya explicados? Sino: entre el que tuvo señales de desgarro y es apto, y el que tuvo señales de desgarro y no es apto (Sifrá).

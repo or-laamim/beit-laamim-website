@@ -1,0 +1,107 @@
+.mesa[data-zoom=false]{cursor:grab;user-select:none;-webkit-user-select:none}
+.mesa:active{cursor:grabbing}
+.papeles .guarda{background:repeating-linear-gradient(28deg,#ffffff16 0 1px,transparent 1px 6px),linear-gradient(90deg,#e5dbca,#f5efe2,#dbcebb)}
+.hoja-viva{visibility:hidden;position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+.folios.enfoque{position:fixed;inset:0;height:100dvh;z-index:55;background:#111b29}
+.folios.enfoque .folio-top{padding-block:env(safe-area-inset-top) 0;background:transparent;border:none}
+.folios.enfoque :is(.folio-top>div,.folio-top a,.folio-top button:not(:last-child),.folio-bottom input,.folio-bottom p,.folio-controles small){display:none}
+.folios.enfoque .folio-top{justify-content:flex-end}
+.folios.enfoque .folio-bottom{padding-block:0 max(4px,env(safe-area-inset-bottom))}
+.espera-papel{position:absolute;top:46%;left:50%;transform:translateX(-50%);background:#10243a;color:#fff;padding:10px 16px;border-radius:6px}
+.folios .opcion-hoja{align-self:start;flex:none;margin:12px 0}
+.indice-folios{z-index:7}
+.folio-top button:focus-visible,.folio-bottom button:focus-visible{outline:2px solid #edcd95}
+@media(max-width:720px){.folio-top .estilo-giro,.folio-top .link-kindle{display:none}.folio-top h2{font-size:17px}.folio-top small{letter-spacing:.05em}.folio-bottom p{font-size:12px}.folio-controles small{font-size:12px}.folio-zoom button{touch-action:manipulation}}
+@media(max-width:425px){.folio-top>div small{white-space:normal;font-size:10px}.folio-top button{padding:0 6px;min-width:38px}.folio-top>div h2{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.folio-bottom p{column-gap:8px}.folio-controles small{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}}
+/* Mesa de estudio y cuaderno */
+.retomar{background:#10243a;color:#fffaf1;border-top:1px solid #fffbef3b}
+.retomar .marco,.atajos-estudio,.cuaderno .filtros button,.lista-notas a,.retomar a,.boton-apuntes,.tabs-cuaderno,.panel-notas h2,.panel-notas>div:first-child,.btn-audio{display:flex;align-items:center;gap:12px}
+.retomar .marco{gap:clamp(18px,3vw,60px);padding:28px 0}
+.retomar a:first-child{display:block;flex:1}
+.retomar a:not(:first-child){font-size:15px;min-height:44px;color:#f2d598}
+.retomar span,.ficha-estudio>span,.nota-hoja label{display:block;font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.retomar span{color:#dbc18f}
+.retomar strong{font:500 clamp(1.5rem,2.3vw,2rem)/1.1 var(--font-serif)}
+.retomar a:hover,.retomar a:focus-visible,.panel-notas button:hover{color:#c59543}
+.atajos-estudio{gap:24px;flex-wrap:wrap;margin-bottom:24px}
+.atajos-estudio a,.cuaderno-vacio :is(a,button),.nota-hoja a,.ficha-estudio a{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline;text-decoration-color:#bd9957;text-underline-offset:6px;font-size:.9375rem;font-weight:500}
+.cuaderno{color:#10243a;background:#fffcf6;min-height:90vh;padding-bottom:6rem}
+.cuaderno>header{background:linear-gradient(90deg,#07182bf7 0%,#10243abf 50%,#10243a3d),url('/vissual-assets/images/study_table_books.webp') center 58%/cover;color:#fffcf6;padding:clamp(9rem,14vw,12rem) max(5.5vw,calc(50vw - 625px)) 4rem}
+.cuaderno>header .ceja{color:#edd298}
+.cuaderno h1{font-size:clamp(3.6rem,8vw,7rem);line-height:1;letter-spacing:-.045em;margin:14px 0}
+.cuaderno>header p{font-size:1rem;line-height:1.6}
+.tabs-cuaderno{margin:22px 0 26px;gap:clamp(12px,4vw,58px);border-bottom:1px solid #10243a24}
+.tabs-cuaderno button{min-height:58px;padding:8px 0;border-bottom:3px solid transparent;font-size:1rem}
+.tabs-cuaderno button[aria-pressed=true]{border-bottom-color:#a78042;font-weight:600}
+.tabs-cuaderno small{color:#7b5b22;margin-left:5px}
+.lista-notas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:24px}
+.lista-notas article{padding:clamp(21px,3vw,34px);background:#f5f0e6;border-top:2px solid #bb9857;display:flex;flex-direction:column;align-items:start;overflow-wrap:anywhere}
+.lista-notas b{font-size:1.9rem;font-weight:400;color:#835e23}
+.lista-notas h2,.cuaderno-vacio h2,.panel-notas h2{font-size:clamp(1.75rem,2.6vw,2.15rem);line-height:1.08;margin:10px 0 14px}
+.lista-notas p,.cuaderno-vacio p{line-height:1.7;white-space:pre-wrap;margin-bottom:22px}
+.lista-notas a{margin-top:auto;padding:15px 0 0;border-top:1px solid #19344930;width:100%;font-size:.925rem;line-height:1.4}
+.lista-notas a:hover{text-decoration:underline}
+.lista-notas svg{width:18px;flex:none}
+.cuaderno-vacio{max-width:620px;margin:40px auto;text-align:center}
+.cuaderno-vacio a{margin:0 12px}
+.cuaderno .filtros{margin-bottom:32px}
+.mesa-estudio{display:flex;position:relative;min-height:0;flex:1;isolation:isolate}
+.mesa-estudio>main,.mesa-estudio>.folios{min-width:0}
+.panel-notas{width:clamp(350px,31vw,470px);flex:none;background:#fffaf2;color:#10243a;overflow-y:auto;overscroll-behavior:contain;padding:16px 24px max(env(safe-area-inset-bottom),32px);border-left:1px solid #10243a29}
+.panel-notas>div:first-child{justify-content:space-between;margin-bottom:14px}
+.panel-notas button{min-height:44px;min-width:44px}
+.panel-notas .sala{margin:0}
+.panel-notas .barra-medio{font-size:14px;padding:4px 10px}
+.btn-audio{width:100%;justify-content:center;background:#10243a;color:#fffcf6;padding:12px;font-size:15px}
+.nota-hoja textarea{background:repeating-linear-gradient(transparent 0 31px,#af9c774d 31px 32px) 0 9px/100% 32px local;border:1px solid #b5a88666;width:100%;padding:9px 12px;font-size:1rem;line-height:32px;resize:vertical}
+.nota-hoja small{display:block;color:#526273;font-size:14px}
+.nota-hoja a{margin-bottom:16px}
+.ficha-estudio{border-block:1px solid #b59058a6;padding:26px 0;margin-block:24px;text-align:left}
+.ficha-estudio h3{font:500 clamp(1.65rem,3vw,2rem)/1.2 var(--font-serif);margin:14px 0 18px}
+.ficha-estudio summary{cursor:pointer;line-height:1.6}
+.ficha-estudio b{font-size:1.45rem;font-weight:400;vertical-align:middle;margin-inline:9px}
+.ficha-estudio details p{margin:10px 0;line-height:1.55}
+.pregunta-clase{margin:0 0 18px}
+.barra-lector button[aria-expanded=true]{background:#c8a85a48}
+@media(max-width:980px){
+ .panel-notas{position:absolute;inset:0 0 0 auto;max-width:100%;width:min(425px,95%);z-index:20;box-shadow:-20px 0 36px #08182940}
+ .barra-lector .boton-apuntes span{display:none}
+ .barra-lector{column-gap:0}
+}
+@media(max-width:760px){
+ .retomar .marco{flex-wrap:wrap;gap:10px 24px}.retomar a:first-child{flex:1 0 100%}
+ .tabs-cuaderno{justify-content:space-between;gap:5px}.tabs-cuaderno button{font-size:14px}
+ .panel-notas{padding:10px 16px 32px}
+ .cuaderno .filtros label{flex-basis:100%}
+ .barra-lector>div:first-of-type{flex-grow:1;justify-content:center}
+ .barra-lector a,.barra-lector button{gap:4px;padding-inline:6px}
+ .barra-lector:has(.tipografia) .tipografia{order:3}
+ .cuaderno>header{padding-bottom:2.8rem}
+ .archivo>.subarchivo .tipos{flex-wrap:wrap;gap:16px}
+}
+@media(max-width:420px){
+ .tabs-cuaderno small{display:none}
+ .barra-lector>div:not(.tipografia) button svg{display:none}
+ .barra-lector .tipografia button{padding-inline:5px}
+ .barra-lector>a{max-width:96px;line-height:1.15}
+ .barra-lector>a svg{flex:none;width:15px}
+ .cuaderno-vacio a{display:flex;justify-content:center}
+}
+@media print{.panel-notas{display:none}.mesa-estudio{display:block}}
+.plegar{display:none;color:#7b561e;font-weight:500;font-size:14px}
+.en-escucha .panel-notas :is(.ficha-estudio,.btn-audio,.nota-hoja,.fuente-audio,.barra-medio){display:none}
+.en-escucha .panel-notas{position:relative;width:100%;height:auto;padding:0;border:0;box-shadow:none;flex:none;background:#10243a}
+.en-escucha .panel-notas>div:first-child{margin:0 auto;color:#fcf8eb;max-width:560px;padding-inline:14px}
+.en-escucha .panel-notas>div:first-child h2{font:500 15px var(--font-sans);margin:0}
+.en-escucha .panel-notas .plegar{display:block;color:#e6ca97}
+.en-escucha{flex-direction:column}
+.en-escucha>.folios{height:auto}
+.en-escucha .panel-notas .sala{max-width:560px;margin:auto}
+.en-escucha .panel-notas .spotify{padding:0 8px 4px}
+.en-escucha .panel-notas .spotify iframe{height:152px}
+@media(max-width:980px){.plegar{display:block}}
+@media(max-height:520px){.en-escucha{flex-direction:row}.en-escucha .panel-notas{width:44%}}
+
+.en-escucha .panel-notas .cambia-fuente{display:block;width:100%;padding:0 8px;font-size:14px;min-height:42px;color:#f6d58c}
+.en-escucha .folio-bottom p{display:none}
+.en-escucha .panel-notas{padding-bottom:env(safe-area-inset-bottom)}

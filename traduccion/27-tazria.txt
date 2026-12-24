@@ -1,0 +1,166 @@
+# Tazría · Levítico 12:1–13:59
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+12:1 Habló el Eterno a Moshé, diciendo:
+12:2 «Habla a los hijos de Israel, diciendo: Cuando una mujer conciba y dé a luz un varón, será impura siete días; como en los días del apartamiento de su dolencia será impura.
+12:2.1 Cuando una mujer conciba || Dijo Rabí Simlai: así como la formación del hombre fue después de todo animal doméstico, animal silvestre y ave en la obra del principio, así su ley se explicó después de la ley del animal doméstico, del animal silvestre y del ave (Vayikrá Rabá 14).
+12:2.1* Primero los animales, después la persona. El orden recuerda dos cosas: que somos lo último y más elevado de la creación, y que hasta el mosquito nos precedió.
+12:2.2 Cuando conciba [tazría] || Para incluir que, aunque lo diera a luz disuelto —que se disolvió y se hizo como semilla [zéra]—, su madre es impura por parto (Nidá 27).
+12:2.3 Como en los días del apartamiento de su dolencia será impura || Según el orden de toda impureza que se dice en la mujer apartada se hace impura por la impureza de parto, incluso si se abrió la matriz sin sangre (allí, 21).
+12:2.4 Su dolencia [devotá] || Expresión de una cosa que fluye de su cuerpo. Otra expresión: expresión de dolencia y enfermedad, pues no hay mujer que vea sangre que no se sienta mal, y le pesen la cabeza y los miembros (allí, 9).
+12:3 En el octavo día se circuncidará la carne de su prepucio.
+12:4 Treinta y tres días permanecerá en la sangre de pureza; ninguna cosa santa tocará y en el Santuario no entrará, hasta que se completen los días de su pureza.
+12:4.1 Permanecerá [teshev] || «Permanecer» no es sino expresión de detenerse, como en «y permanecieron en Kadesh» (Deuteronomio 1), «y permaneció en los encinares de Mamré» (Génesis 13).
+12:4.2 En la sangre de pureza || Aunque ve [sangre], es pura.
+12:4.3 En la sangre de pureza [tohorá] || No se pronuncia la he final; es un sustantivo, como «pureza».
+12:4.4 Los días de su pureza [tohoráh] || Se pronuncia la he final: los días de la pureza de ella.
+12:4.5 Ninguna cosa santa || Para incluir la ofrenda alzada. Porque esta es una «sumergida ese día» larga: que se sumergió al final de siete, y su sol no se pone para purificarla hasta la puesta del sol del día cuarenta, pues al día siguiente traerá la expiación de su purificación.
+12:4.6 No tocará || Es una advertencia para el que come…, como se enseña en Yevamot (folio 75).
+12:5 Y si da a luz una hembra, será impura dos semanas, como en su apartamiento, y sesenta y seis días permanecerá sobre la sangre de pureza.
+12:6 Y al completarse los días de su pureza, por hijo o por hija, traerá un cordero de un año para ofrenda de elevación, y un pichón de paloma o una tórtola para ofrenda por el pecado, a la entrada de la Tienda del encuentro, al sacerdote.
+12:7 Él lo ofrecerá ante el Eterno y expiará por ella, y será pura del manantial de su sangre. Esta es la ley de la que da a luz, por varón o por hembra.
+12:7.1 Lo ofrecerá || Te enseñó que no le impide comer de las cosas santas sino uno de ellos. ¿Y cuál es? Es la ofrenda por el pecado, como está dicho: «y expiará por ella el sacerdote, y será pura»: del que viene a expiar, de él depende la pureza.
+12:7.2 Y será pura || De donde se desprende que hasta aquí se llama impura.
+12:8 Y si su mano no alcanza lo suficiente para un cordero, tomará dos tórtolas o dos pichones de paloma, uno para ofrenda de elevación y uno para ofrenda por el pecado; expiará por ella el sacerdote, y será pura».
+12:8.1 Uno para ofrenda de elevación y uno para ofrenda por el pecado || No la adelantó la Escritura sino para la lectura; pero, para ofrecerlas, la ofrenda por el pecado precede a la ofrenda de elevación. Así lo enseñamos en Zevajim, en el capítulo «Todo lo frecuente» (Zevajim 90a).
+13:1 Habló el Eterno a Moshé y a Aharón, diciendo:
+13:2 «Cuando una persona tenga en la piel de su carne una hinchazón, o una erupción, o una mancha brillante, y se haga en la piel de su carne una afección de tsaráat, será traída a Aharón, el sacerdote, o a uno de sus hijos, los sacerdotes.
+13:2.1 Una hinchazón, o una erupción… || Son nombres de afecciones, unas más blancas que otras.
+13:2.1* Dejamos tsaráat sin traducir. No es la lepra que conoce la medicina: aparece también en la ropa y en las casas, y la tradición la lee como señal de algo que hay que corregir en la persona.
+13:2.2 Una mancha brillante [bahéret] || Manchas; en laaz, טיי״א [mancha]. Y así, «brillante [bahir] es en los cielos» (Job 37).
+13:2.3 A Aharón… || Es decreto de la Escritura que no hay impureza de afecciones ni su purificación sino por boca de un sacerdote (Sifrá).
+13:3 Verá el sacerdote la afección en la piel de la carne: si el pelo de la afección se volvió blanco, y el aspecto de la afección es más hondo que la piel de su carne, afección de tsaráat es; lo verá el sacerdote y lo declarará impuro.
+13:3.1 Se volvió blanco || Al principio era negro, y se volvió blanco dentro de la afección. Y el mínimo de «pelo» son dos.
+13:3.2 Más hondo que la piel de su carne || Todo aspecto blanco es hondo, como el aspecto del sol, que es más hondo que la sombra.
+13:3.3 Y lo declarará impuro || Le dirá: «Eres impuro»; pues el pelo blanco es señal de impureza, por decreto de la Escritura.
+13:4 Y si es una mancha blanca en la piel de su carne, y su aspecto no es más hondo que la piel, y su pelo no se volvió blanco, encerrará el sacerdote la afección siete días.
+13:4.1 Y su aspecto no es más hondo || No conozco su explicación.
+13:4.2 Encerrará || Lo encerrará en una casa, y no será visto hasta el final de la semana, y las señales darán prueba sobre él.
+13:5 Lo verá el sacerdote en el séptimo día; y si la afección se mantuvo a sus ojos, no se extendió la afección en la piel, lo encerrará el sacerdote siete días por segunda vez.
+13:5.1 A sus ojos || En su aspecto y en su medida primera.
+13:5.2 Lo encerrará… por segunda vez || Luego, si se extendió en la primera semana, es impuro definitivo.
+13:6 Lo verá el sacerdote en el séptimo día por segunda vez; y si se oscureció la afección, y no se extendió la afección en la piel, lo declarará puro el sacerdote: costra es; lavará sus ropas y será puro.
+13:6.1 Se oscureció || Se oscureció de su aspecto. Luego, si se mantuvo en su aspecto o se extendió, es impuro.
+13:6.2 Costra [mispájat] || Nombre de una afección pura.
+13:6.3 Lavará sus ropas y será puro || Puesto que necesitó encerrarse, se llama impuro, y requiere inmersión.
+13:7 Pero si se extiende la costra en la piel después de haberse mostrado al sacerdote para su purificación, se mostrará por segunda vez al sacerdote;
+13:8 verá el sacerdote, y si se extendió la costra en la piel, lo declarará impuro el sacerdote: tsaráat es.
+13:8.1 Lo declarará impuro el sacerdote || Y desde que lo declaró impuro, es definitivo, y necesita las aves, el raparse y la ofrenda que se dicen en el pasaje «Esta será la ley».
+13:8.2 Tsaráat es || Esta costra.
+13:8.3 Tsaráat || Es de género femenino; «afección [nega]», de género masculino.
+13:9 Afección de tsaráat, cuando la haya en una persona, será traída al sacerdote.
+13:10 Verá el sacerdote: si hay una hinchazón blanca en la piel, y ella volvió blanco el pelo, y hay señal de carne viva en la hinchazón,
+13:10.1 Señal [mijyat] || En laaz, שינמי״נט [sanamiento]: que se volvió una parte de lo blanco que hay dentro de la hinchazón en aspecto de carne. También ella es señal de impureza: pelo blanco sin carne viva, y carne viva sin pelo blanco. Y aunque no se dijo «carne viva» sino en la hinchazón, también en todos los aspectos y sus derivados es señal de impureza.
+13:11 tsaráat antigua es en la piel de su carne; lo declarará impuro el sacerdote; no lo encerrará, porque es impuro.
+13:11.1 Tsaráat antigua es || Es una herida vieja debajo de la carne viva; y esta llaga se ve sana por arriba, y debajo está llena de humor. Que no digas: «Puesto que le creció carne viva, la declararé pura».
+13:12 Y si florece la tsaráat en la piel, y cubre la tsaráat toda la piel del afectado, desde su cabeza hasta sus pies, en todo lo que ven los ojos del sacerdote,
+13:12.1 Desde su cabeza || De la persona, «hasta sus pies».
+13:12.2 En todo lo que ven los ojos del sacerdote || Excluye al sacerdote cuya vista se oscureció (Sifrá).
+13:13 verá el sacerdote, y si cubrió la tsaráat toda su carne, declarará pura la afección: todo él se volvió blanco, puro es.
+13:14 Pero en el día en que se vea en él carne viva, será impuro.
+13:14.1 En el día en que se vea en él carne viva || Si le brotó carne viva, ¿no explicó ya que la carne viva es señal de impureza? Sino que la afección estaba en una de las veinticuatro puntas de miembros, que no se hacen impuras por carne viva, porque la afección no se ve toda a la vez, pues se inclinan hacia aquí y hacia allá (Negaim 6; Kidushín 25); y volvió la punta del miembro y se descubrió su inclinación por la grasa, como que engordó y se hizo ancha, y se vio en ella la carne viva. Nos enseñó la Escritura que hace impuro (Sifrá).
+13:14.2 En el día || ¿Qué enseña? Para enseñar: hay un día en que lo ves, y hay un día en que no lo ves. De aquí dijeron: al novio se le dan todos los siete días del banquete, a él, a su ropa y a su casa; y así, en la fiesta de peregrinación se le dan todos los días de la fiesta (Negaim 3; Moed Katán 7).
+13:14.2* A un recién casado no se le revisa la mancha hasta que terminan sus siete días de fiesta. La ley sabe esperar para no arruinar una alegría.
+13:15 Verá el sacerdote la carne viva y lo declarará impuro; la carne viva, impura es: tsaráat es.
+13:15.1 Tsaráat es || Esa carne; «carne» es de género masculino.
+13:16 O si vuelve la carne viva y se torna blanca, vendrá al sacerdote;
+13:17 lo verá el sacerdote, y si se volvió la afección blanca, declarará pura el sacerdote la afección: puro es.
+13:18 Y carne en cuya piel hubo una inflamación, y se curó,
+13:18.1 Una inflamación [shejín] || Expresión de calentarse: que se calentó la carne por una dolencia que le viene a causa de un golpe, no a causa del fuego (Julín 8).
+13:18.2 Y se curó || A la inflamación le creció carne nueva, y en su lugar creció otra afección.
+13:19 y hubo en el lugar de la inflamación una hinchazón blanca, o una mancha blanca rojiza, se mostrará al sacerdote.
+13:19.1 O una mancha blanca rojiza || Que la afección no es de un blanco liso, sino mezclada y combinada de dos aspectos, blanco y rojo.
+13:20 Verá el sacerdote, y si su aspecto es más bajo que la piel, y su pelo se volvió blanco, lo declarará impuro el sacerdote: afección de tsaráat es, en la inflamación floreció.
+13:20.1 Su aspecto es más bajo || Y no es que esté baja de verdad, sino que por su blancura se ve baja y honda, como el aspecto del sol, que es más hondo que la sombra.
+13:21 Y si la ve el sacerdote, y no hay en ella pelo blanco, ni está más baja que la piel, y está oscurecida, lo encerrará el sacerdote siete días;
+13:22 y si se extiende en la piel, lo declarará impuro el sacerdote: afección es.
+13:22.1 Afección es || Esta hinchazón, o la mancha.
+13:23 Pero si en su lugar se mantiene la mancha, no se extendió, quemadura de la inflamación es; lo declarará puro el sacerdote.
+13:23.1 En su lugar [tajteha] || En su sitio.
+13:23.2 Quemadura de la inflamación [tsarévet hashejín] || Como en el Targum, «marca de la inflamación». No es sino la marca del calentamiento, que se reconoce en la carne. Toda tsarévet es expresión del encogerse de la piel, que se encoge por el calor, como en «y se abrasarán en ella todos los rostros» (Ezequiel 21); en laaz, רייטרו״ר [encoger].
+13:23.3 Quemadura || En laaz, רייטרי״שמנט [encogimiento].
+13:24 O carne en cuya piel haya una quemadura de fuego, y sea la señal de la quemadura una mancha blanca rojiza o blanca,
+13:24.1 La señal de la quemadura || שנימני״ט [sanamiento]: cuando sanó la quemadura, se volvió mancha mezclada o blanca lisa. Y las señales de la quemadura y las señales de la inflamación son iguales. ¿Y por qué las separó la Escritura? Para decir que no se suman una con otra: si nació medio garis en la inflamación y medio garis en la quemadura, no se juzgarán como un garis (Julín 8).
+13:25 la verá el sacerdote, y si se volvió blanco el pelo en la mancha, y su aspecto es más hondo que la piel, tsaráat es, en la quemadura floreció; lo declarará impuro el sacerdote: afección de tsaráat es.
+13:26 Y si la ve el sacerdote, y no hay en la mancha pelo blanco, ni está más baja que la piel, y está oscurecida, lo encerrará el sacerdote siete días;
+13:27 lo verá el sacerdote en el séptimo día: si se extiende en la piel, lo declarará impuro el sacerdote: afección de tsaráat es.
+13:28 Pero si en su lugar se mantiene la mancha, no se extendió en la piel, y está oscurecida, hinchazón de la quemadura es; lo declarará puro el sacerdote, porque quemadura del fuego es.
+13:29 Y hombre o mujer que tenga una afección en la cabeza o en la barba,
+13:29.1 En la cabeza o en la barba || Vino la Escritura a distinguir entre una afección en lugar de pelo y una afección en lugar de carne: que la señal de esta es el pelo blanco, y la señal de aquella es el pelo amarillo.
+13:30 verá el sacerdote la afección, y si su aspecto es más hondo que la piel, y hay en ella pelo amarillo fino, lo declarará impuro el sacerdote: nétek es, tsaráat de la cabeza o de la barba es.
+13:30.1 Y hay en ella pelo amarillo || Que el pelo negro que había en ella se volvió amarillo.
+13:30.2 Nétek es || Así es el nombre de la afección que está en lugar de pelo.
+13:31 Y cuando vea el sacerdote la afección del nétek, y su aspecto no es más hondo que la piel, y no hay en él pelo negro, encerrará el sacerdote al afectado del nétek siete días;
+13:31.1 Y no hay en él pelo negro || Luego, si hubiera en él pelo negro, es puro y no necesita encerrarse; pues el pelo negro es señal de pureza en los netakim, como está dicho (versículo 37): «y pelo negro brotó en él…».
+13:32 verá el sacerdote la afección en el séptimo día, y si no se extendió el nétek, ni hubo en él pelo amarillo, y el aspecto del nétek no es más hondo que la piel,
+13:32.1 Y si no se extendió… || Luego, si se extendió o hubo en él pelo amarillo, es impuro.
+13:33 se rapará, pero el nétek no lo rapará, y encerrará el sacerdote el nétek siete días por segunda vez;
+13:33.1 Se rapará || Alrededor del nétek.
+13:33.2 Pero el nétek no lo rapará || Deja dos pelos junto a él, alrededor, para que se reconozca si se extendió; pues, si se extiende, pasará los pelos y saldrá al lugar rapado (Negaim 10, Sifrá).
+13:34 verá el sacerdote el nétek en el séptimo día, y si no se extendió el nétek en la piel, y su aspecto no es más hondo que la piel, lo declarará puro el sacerdote; lavará sus ropas y será puro.
+13:35 Pero si se extiende el nétek en la piel después de su purificación,
+13:35.1 Después de su purificación || No tengo sino que se extienda después de librarlo. ¿De dónde también al final de la primera semana y al final de la segunda semana? La Escritura enseña: «si se extiende [pasó yifsé]» (Sifrá).
+13:36 lo verá el sacerdote, y si se extendió el nétek en la piel, no buscará el sacerdote el pelo amarillo: impuro es.
+13:37 Y si a sus ojos se mantuvo el nétek, y pelo negro brotó en él, se curó el nétek: puro es, y lo declarará puro el sacerdote.
+13:37.1 Y pelo negro || ¿De dónde también el verde y el rojo, que no es amarillo? La Escritura enseña: «y pelo». Y tsahov, «amarillo», se parece a la figura del oro: tsahov es como zahov, «dorado»; en laaz, אור״פלא [dorado].
+13:37.2 Puro es, y lo declarará puro el sacerdote || Luego, el impuro al que el sacerdote declaró puro no es puro.
+13:37.2* El sacerdote pronuncia la palabra, pero la palabra debe corresponder a la realidad. La autoridad no convierte en puro lo que no lo es.
+13:38 Y hombre o mujer que tengan en la piel de su carne manchas, manchas blancas,
+13:38.1 Manchas || Manchas dispersas.
+13:39 verá el sacerdote, y si en la piel de su carne hay manchas de un blanco oscurecido, bóhak es, floreció en la piel: puro es.
+13:39.1 De un blanco oscurecido || Que el blanco de ellas no es fuerte, sino oscurecido.
+13:39.2 Bóhak || Como un blanco que se ve en la carne de una persona rubicunda, que llaman רוש״ו [rojizo], entre las manchas de su rojez, se llama bóhak; como un hombre pecoso, que entre peca y peca brilla la carne con un blanco claro.
+13:40 Y hombre al que se le caiga el pelo de la cabeza, calvo es, puro es.
+13:40.1 Calvo es, puro es || Puro de la impureza de los netakim; pues no se juzga por las señales de la cabeza y la barba, que son lugar de pelo, sino por las señales de la afección de la piel de la carne: (por pelo blanco), por carne viva y por extenderse (Negaim 10).
+13:41 Y si del lado de su rostro se le cae el pelo de la cabeza, calvo de frente es, puro es.
+13:41.1 Y si del lado de su rostro || Desde la inclinación de la coronilla hacia el rostro se llama gabájat —y también las sienes de aquí y de allá están incluidas—, y desde la inclinación de la coronilla hacia atrás se llama karájat.
+13:42 Pero cuando haya en la calva o en la calva de la frente una afección blanca rojiza, tsaráat que florece es, en su calva o en la calva de su frente.
+13:42.1 Una afección blanca rojiza || Mezclada. ¿De dónde los demás aspectos? La Escritura enseña: «afección».
+13:43 Lo verá el sacerdote, y si la hinchazón de la afección es blanca rojiza en su calva o en la calva de su frente, como el aspecto de la tsaráat de la piel de la carne,
+13:43.1 Como el aspecto de la tsaráat de la piel de la carne || Como el aspecto de la tsaráat que se dice en el pasaje «piel de la carne», «cuando una persona tenga en la piel de su carne». ¿Y qué se dice allí? Que se hace impura por cuatro aspectos y se juzga en dos semanas. Y no como el aspecto de la tsaráat que se dice en la inflamación y la quemadura, que se juzga en una semana; ni como el aspecto de los netakim del lugar de pelo, que no se hacen impuros por cuatro aspectos: la hinchazón y su derivado, la mancha y su derivado.
+13:44 hombre con tsaráat es, impuro es; impuro lo declarará el sacerdote; en su cabeza está su afección.
+13:44.1 En su cabeza está su afección || No tengo sino los de netakim. ¿De dónde incluir a los demás afectados? La Escritura enseña: «impuro lo declarará», para incluir a todos. Sobre todos ellos dice: «sus ropas estarán rasgadas…».
+13:45 Y el que tiene tsaráat, en quien está la afección, sus ropas estarán rasgadas, su cabeza estará descubierta, el bigote se cubrirá, y "¡Impuro! ¡Impuro!" gritará.
+13:45.1 Rasgadas [perumim] || Rotas.
+13:45.2 Descubierta [parúa] || Que deja crecer el pelo.
+13:45.3 El bigote se cubrirá || Como el que está de duelo.
+13:45.4 El bigote [safam] || El pelo de los labios; en laaz, גרנו״ן [bigote].
+13:45.5 Y "¡Impuro! ¡Impuro!" gritará || Hace oír que es impuro, y se apartarán de él (Sifrá, Moed Katán 5).
+13:46 Todos los días en que la afección esté en él será impuro; impuro es; solo habitará, fuera del campamento será su morada.
+13:46.1 Solo habitará || Que no habiten con él otros impuros. Y dijeron nuestros maestros: ¿en qué se diferenció de los demás impuros para habitar solo? Puesto que él separó con la mala lengua entre un hombre y su esposa y entre un hombre y su compañero, también él será separado (Arajín 16).
+13:46.1* Dijeron también que el grito «impuro» sirve para otra cosa: dar a conocer su dolor, para que muchos pidan misericordia por él.
+13:46.2 Fuera del campamento || Fuera de los tres campamentos.
+13:47 Y la ropa en que haya afección de tsaráat, en ropa de lana o en ropa de lino,
+13:48 o en la urdimbre o en la trama del lino o de la lana, o en piel, o en cualquier obra de piel,
+13:48.1 Del lino o de la lana || De lino o de lana.
+13:48.2 O en piel || Es piel con la que no se hizo obra.
+13:48.3 O en cualquier obra de piel || Es piel con la que se hizo obra.
+13:49 si es la afección verdosa o rojiza en la ropa, o en la piel, o en la urdimbre, o en la trama, o en cualquier objeto de piel, afección de tsaráat es, y se mostrará al sacerdote.
+13:49.1 Verdosa [yerakrak] || La verde entre las verdes.
+13:49.2 Rojiza [adamdam] || La roja entre las rojas.
+13:50 Verá el sacerdote la afección y encerrará la afección siete días;
+13:51 verá la afección en el séptimo día: si se extendió la afección en la ropa, o en la urdimbre, o en la trama, o en la piel, en todo lo que se hace de la piel para obra, tsaráat punzante es la afección: impura es.
+13:51.1 Tsaráat punzante [mamhéret] || Expresión de «espina punzante [mamhir]» (Ezequiel 28); en laaz, פויי״נט [punzante]. Y su interpretación: pon en ella maldición [meerá], para que no obtengas provecho de ella (Sifrá).
+13:52 Quemará la ropa, o la urdimbre, o la trama, en lana o en lino, o todo objeto de piel en que esté la afección, porque tsaráat punzante es; en el fuego será quemada.
+13:52.1 En lana o en lino || De lana o de lino; este es su sentido simple. Y su interpretación: ¿acaso traerá vellones de lana y haces de lino y los quemará con ella? La Escritura enseña: «es; en el fuego será quemada»: no requiere otra cosa con ella. Si es así, ¿qué enseña «en lana o en lino»? Para excluir las orlas que hay en ella, que son de otra especie. «Orlas [imriyot]» es expresión de borde, como imrá (Sifrá).
+13:53 Y si ve el sacerdote que no se extendió la afección en la ropa, o en la urdimbre, o en la trama, o en cualquier objeto de piel,
+13:54 mandará el sacerdote que laven aquello en que está la afección, y la encerrará siete días por segunda vez;
+13:54.1 Aquello en que está la afección || ¿Acaso el lugar de la afección solo? La Escritura enseña: «aquello en que está la afección». ¿Acaso toda la ropa entera requiere lavarse? La Escritura enseña: «la afección». ¿Cómo es esto? Lavará de la ropa junto con ella.
+13:55 verá el sacerdote, después de lavada la afección, y si la afección no cambió su aspecto, aunque no se extendió la afección, impura es; en el fuego la quemarás: hundimiento es, en su parte gastada o en su parte nueva.
+13:55.1 Después de lavada || Expresión de ser hecho.
+13:55.2 No cambió la afección su aspecto || No se oscureció de su aspecto.
+13:55.3 Aunque no se extendió la afección || Oímos que, si no cambió y no se extendió, es impura; y no hace falta decir si no cambió y se extendió. Si cambió y no se extendió, no sé qué se hará con ella. La Escritura enseña: «y encerrará la afección», en todo caso: palabras de Rabí Yehudá. Y los sabios dicen…, como se dice en Torat Kohanim; y lo insinué aquí para asentar el versículo en su modo.
+13:55.4 Hundimiento [pejétet] es || Expresión de hoyo, como en «en uno de los hoyos [pejatim]» (2 Samuel 17); es decir, está baja: una afección cuyo aspecto se hunde (Sifrá).
+13:55.5 En su parte gastada o en su parte nueva [karajtó, gabajtó] || Como en el Targum, «en lo gastado o en lo nuevo de ella».
+13:55.6 Su parte gastada [karajtó] || Gastadas, viejas. Y por la interpretación, que se necesitó para una analogía verbal —¿de dónde que el florecer en la ropa es puro? Se dijo karájat y gabájat en la persona, y se dijo karájat y gabájat en la ropa: así como allí, si floreció en todo él, es puro, también aquí, si floreció en toda ella, es pura—, por eso tomó la Escritura la expresión karájat y gabájat. Y en cuanto a su explicación y su Targum, este es su significado: karájat es expresión de viejas, y gabájat es expresión de nuevas; como si estuviera escrito «en su final o en su principio», pues karájat es expresión de atrás y gabájat es expresión de delante, como está escrito: «y si del lado de su rostro…»; y karájat es todo lo que se inclina y baja desde la coronilla hacia atrás. Así se explica en Torat Kohanim.
+13:56 Y si ve el sacerdote que se oscureció la afección después de lavada, la arrancará de la ropa, o de la piel, o de la urdimbre, o de la trama.
+13:56.1 La arrancará || Arrancará el lugar de la afección de la ropa y lo quemará.
+13:57 Y si se ve otra vez en la ropa, o en la urdimbre, o en la trama, o en cualquier objeto de piel, floreciente es; en el fuego quemarás aquello en que está la afección.
+13:57.1 Floreciente es || Una cosa que vuelve y brota.
+13:57.2 En el fuego quemarás || Toda la ropa.
+13:58 Y la ropa, o la urdimbre, o la trama, o cualquier objeto de piel que laves, y se aparte de ellos la afección, se lavará por segunda vez y será puro.
+13:58.1 Y se aparte de ellos la afección || Si, cuando la lavaron al principio por boca del sacerdote, se apartó de ella la afección del todo.
+13:58.2 Se lavará por segunda vez || Expresión de inmersión. El Targum de los «lavar» de este pasaje es expresión de blanquear, «y se blanqueará», salvo este, que no es para blanquear, sino para sumergir; por eso su Targum es «y se sumergirá». Y así, todos los «lavar las ropas» que son para inmersión se traducen «y se sumergirá».
+13:59 Esta es la ley de la afección de tsaráat de la ropa de lana o de lino, o de la urdimbre, o de la trama, o de cualquier objeto de piel, para declararlo puro o para declararlo impuro».

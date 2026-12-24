@@ -8,3 +8,8 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 );
+
+import './libro.css'
+import './plataforma.css'
+import './v07.css'
+import './casa.css'

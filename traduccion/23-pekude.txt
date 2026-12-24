@@ -1,0 +1,131 @@
+# Pekudé · Éxodo 38:21–40:38
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+38:21 Estas son las cuentas del Mishkán, el Mishkán del testimonio, que se contaron por orden de Moshé: servicio de los levitas, por mano de Itamar, hijo de Aharón, el sacerdote.
+38:21.1 Estas son las cuentas || En este pasaje se contaron todos los pesos de la donación del Mishkán, de la plata, del oro y del cobre, y se contaron todos sus utensilios para todo su servicio.
+38:21.1* Moshé rinde cuentas de cada talento sin que nadie se lo pida. Quien administra lo de todos, lo muestra.
+38:21.2 El Mishkán, el Mishkán || Dos veces: insinuación del Santuario, que fue tomado en prenda [nitmashkén] en dos destrucciones por las culpas de Israel (Tanjumá).
+38:21.3 El Mishkán del testimonio || Testimonio para Israel de que el Santo, bendito sea, les perdonó el hecho del becerro, pues hizo reposar su Presencia entre ellos.
+38:21.4 Servicio de los levitas || Las cuentas del Mishkán y de sus utensilios son el servicio encomendado a los levitas en el desierto: llevar, bajar y levantar, cada uno según su carga que le fue asignada, como se dice en el pasaje de Nasó.
+38:21.5 Por mano de Itamar || Él era el encargado sobre ellos, de entregar a cada casa paterna el servicio que le tocaba.
+38:22 Y Betsalel, hijo de Urí, hijo de Jur, de la tribu de Yehudá, hizo todo lo que mandó el Eterno a Moshé;
+38:22.1 Y Betsalel, hijo de Urí… hizo todo lo que mandó el Eterno a Moshé || No está escrito aquí «lo que mandó Moshé», sino «todo lo que mandó el Eterno a Moshé»: incluso en cosas que no le dijo su maestro, coincidió su parecer con lo que se le dijo a Moshé en Sinaí. Porque Moshé mandó a Betsalel hacer primero los utensilios y después el Mishkán. Le dijo Betsalel: «La costumbre del mundo es hacer primero la casa, y después poner los utensilios dentro de ella». Le dijo: «Así lo oí de boca del Santo, bendito sea». Le dijo Moshé: «A la sombra de Dios [betsel El] estuviste, porque ciertamente así me lo mandó el Santo, bendito sea». Y así hizo: el Mishkán primero, y después hizo los utensilios.
+38:23 y con él, Aholiav, hijo de Ajisamaj, de la tribu de Dan, artesano, tejedor artista y bordador en lana celeste, en púrpura, en carmesí y en lino.
+38:24 Todo el oro hecho para la obra, en toda la obra del Santuario, el oro de la ofrenda mecida, fue de veintinueve talentos y setecientos treinta siclos, según el siclo del Santuario.
+38:24.1 Talento || Sesenta minas; y la mina del Santuario era doble. Resulta el talento de ciento veinte minas, y la mina, de veinticinco selas; resulta el talento del Santuario de tres mil siclos. Por eso contó al detalle todos los siclos que en su número son menos de tres mil, que no llegan a un talento.
+38:25 Y la plata de los contados de la congregación, cien talentos y mil setecientos setenta y cinco siclos, según el siclo del Santuario:
+38:26 un beka por cabeza, medio siclo, según el siclo del Santuario, para todo el que pasó entre los contados, de veinte años en adelante, para seiscientos tres mil quinientos cincuenta.
+38:26.1 Un beka || Es el nombre del peso de medio siclo.
+38:26.2 Para seiscientos mil… || Así eran los de Israel, y así subió su número después de que se levantó el Mishkán, en el libro de «Y habló»; y también ahora, en la donación del Mishkán, eran así. Y la cuenta de los medios siclos de seiscientos mil sube a cien talentos, cada uno de tres mil siclos. ¿Cómo es? Seiscientos mil medios son trescientos mil enteros, que son cien talentos; y los tres mil quinientos cincuenta medios suben a mil setecientos setenta y cinco siclos.
+38:27 Fueron los cien talentos de plata para fundir las basas del Santuario y las basas de la cortina: cien basas de los cien talentos, un talento por basa.
+38:27.1 Para fundir || Como en el Targum, «para fundir».
+38:27.2 Las basas del Santuario || De las tablas del Mishkán, que son cuarenta y ocho tablas, y tienen noventa y seis basas; y las basas de la cortina, cuatro: son cien. Y de todas las demás basas está escrito «cobre».
+38:28 Y de los mil setecientos setenta y cinco hizo ganchos para los pilares, recubrió sus cabezas y les puso aros.
+38:28.1 Recubrió sus cabezas || De los pilares, con ellos; pues de todos está escrito: «el recubrimiento de sus cabezas y sus aros, de plata».
+38:29 Y el cobre de la ofrenda mecida, setenta talentos y dos mil cuatrocientos siclos.
+38:30 Hizo con él las basas de la entrada de la Tienda del encuentro, el altar de cobre, la criba de cobre que tiene y todos los utensilios del altar,
+38:31 las basas del atrio alrededor, las basas de la puerta del atrio, todas las estacas del Mishkán y todas las estacas del atrio alrededor.
+39:1 Y de la lana celeste, la púrpura y el carmesí hicieron vestiduras de serad para servir en el Santuario; e hicieron las vestiduras de santidad de Aharón, como mandó el Eterno a Moshé.
+39:1.1 Y de la lana celeste, la púrpura… || El lino no se dijo aquí. Y de aquí digo yo que estas vestiduras de serad no son las vestiduras del sacerdocio, pues en las vestiduras del sacerdocio había lino; sino que son telas con las que cubren los utensilios del Santuario en la hora de partir para los viajes, en las que no había lino.
+39:2 Hizo el efod de oro, lana celeste, púrpura, carmesí y lino torcido.
+39:3 Batieron las láminas de oro y cortó filamentos para obrar entre la lana celeste, entre la púrpura, entre el carmesí y entre el lino, obra de tejedor artista.
+39:3.1 Batieron [vayerakú] || Como en «al que extiende [lerocá] la tierra» (Salmos 136). Como en el Targum, «y extendieron»: láminas extendían del oro; en laaz, אשטנ״דרא [extender], láminas delgadas. Aquí te enseña cómo hilaban el oro con los hilos: extienden láminas delgadas y cortan de ellas filamentos a lo largo de la lámina, para hacer esos filamentos mezcla con cada especie en el pectoral y el efod, de los que se dice «oro»: un hilo de oro con seis hilos de lana celeste, y así con cada especie. Pues todas las especies tienen su hilo de seis dobles, y el oro es el séptimo hilo con cada una.
+39:4 Le hicieron hombreras que se unían; en sus dos extremos estaba unido.
+39:5 Y el cinturón de su ceñido, que está sobre él, era de él, de su misma obra: de oro, lana celeste, púrpura, carmesí y lino torcido, como mandó el Eterno a Moshé.
+39:6 Hicieron las piedras de shóham rodeadas de engastes de oro, grabadas con grabados de sello, con los nombres de los hijos de Israel.
+39:7 Las puso sobre las hombreras del efod, piedras de recuerdo para los hijos de Israel, como mandó el Eterno a Moshé.
+39:8 Hizo el pectoral, obra de tejedor artista, como la obra del efod: de oro, lana celeste, púrpura, carmesí y lino torcido.
+39:9 Cuadrado era; doble hicieron el pectoral: un palmo extendido su largo y un palmo extendido su ancho, doble.
+39:10 Lo llenaron con cuatro hileras de piedra: una hilera de ódem, pitdá y baréket, la primera hilera;
+39:11 la segunda hilera: nófej, sapir y yahalom;
+39:12 la tercera hilera: léshem, shevó y ajlamá;
+39:13 y la cuarta hilera: tarshish, shóham y yashfé; rodeadas de engastes de oro en sus llenos.
+39:14 Las piedras eran según los nombres de los hijos de Israel, doce según sus nombres, grabados de sello, cada una con su nombre, para las doce tribus.
+39:15 Hicieron para el pectoral cadenas de extremo, obra de trenza, de oro puro.
+39:16 Hicieron dos engastes de oro y dos anillas de oro, y pusieron las dos anillas en los dos extremos del pectoral.
+39:17 Pusieron las dos trenzas de oro en las dos anillas, en los extremos del pectoral;
+39:18 y los dos extremos de las dos trenzas los pusieron en los dos engastes, y los pusieron sobre las hombreras del efod, hacia el frente de él.
+39:19 Hicieron dos anillas de oro y las pusieron en los dos extremos del pectoral, en su borde, el que está hacia el lado del efod, por dentro.
+39:20 Hicieron dos anillas de oro y las pusieron en las dos hombreras del efod, por abajo, por el frente de él, junto a su unión, por encima del cinturón del efod.
+39:21 Ataron el pectoral por sus anillas a las anillas del efod con un cordón de lana celeste, para que estuviera sobre el cinturón del efod y no se soltara el pectoral de encima del efod, como mandó el Eterno a Moshé.
+39:22 Hizo el manto del efod, obra de tejedor, todo de lana celeste.
+39:23 La abertura del manto, doblada hacia dentro, como abertura de coraza, con un borde en su abertura alrededor, para que no se rasgara.
+39:24 Hicieron en las orillas del manto granadas de lana celeste, púrpura y carmesí, torcidas.
+39:25 Hicieron campanillas de oro puro y pusieron las campanillas entre las granadas, en las orillas del manto alrededor, entre las granadas:
+39:26 campanilla y granada, campanilla y granada, en las orillas del manto alrededor, para servir, como mandó el Eterno a Moshé.
+39:27 Hicieron las túnicas de lino, obra de tejedor, para Aharón y para sus hijos,
+39:28 el turbante de lino, los gorros de adorno de lino, y los calzones de lino, de lino torcido,
+39:28.1 Los gorros de adorno [paarei hamigbaot] || El esplendor [tiféret] de los gorros: los gorros hermosos.
+39:29 y la faja de lino torcido, lana celeste, púrpura y carmesí, obra de bordador, como mandó el Eterno a Moshé.
+39:30 Hicieron la lámina, diadema de santidad, de oro puro, y escribieron sobre ella escritura de grabados de sello: «Santo para el Eterno».
+39:31 Pusieron sobre ella un cordón de lana celeste, para ponerla sobre el turbante por arriba, como mandó el Eterno a Moshé.
+39:31.1 Para ponerla sobre el turbante por arriba || Y por medio de los cordones la asentaba sobre el turbante como una corona. Y es imposible decir que la lámina estaba sobre el turbante, pues en «El degüello de las cosas santas» enseñamos: «Su cabello se veía entre la lámina y el turbante, donde se ponía los tefilín», y la lámina estaba puesta sobre la frente. Resulta el turbante arriba y la lámina abajo. ¿Y qué es «sobre el turbante por arriba»? Y además pregunté sobre ello: aquí dice «y pusieron sobre ella un cordón de lana celeste», y en el tema del mandato dice «la pondrás sobre un cordón de lana celeste». Y digo yo: este cordón de lana celeste son hilos, para atarla con ellos al turbante; porque la lámina no va sino de oreja a oreja, ¿y con qué la atará a su frente? Y había fijados en ella hilos de lana celeste en sus dos puntas y en su medio, con los que la ata y la cuelga del turbante cuando está en su cabeza. Y dos hilos había en cada extremo, uno por arriba y uno por abajo, hacia el lado de su frente, y así en su medio, porque así es cómodo para atar, y no se acostumbra atar con menos de dos hilos. Por eso se dijo «sobre un cordón de lana celeste» y «sobre ella un cordón de lana celeste». Y ata sus dos puntas, todas juntas, por detrás, frente a su nuca, y la asienta sobre el turbante. Y no te extrañes de que no se diga «cordones de lana celeste», siendo muchos; pues encontramos en el pectoral y el efod: «y ataron el pectoral… con un cordón de lana celeste», y por fuerza no eran menos de dos, pues en los dos extremos del pectoral estaban las dos anillas del pectoral, y en las dos hombreras del efod, las dos anillas del efod que estaban frente a ellas; y según el modo de atar eran cuatro hilos, y en todo caso, menos de dos es imposible.
+39:32 Se terminó todo el servicio del Mishkán de la Tienda del encuentro; e hicieron los hijos de Israel según todo lo que mandó el Eterno a Moshé, así hicieron.
+39:32.1 E hicieron los hijos de Israel || La obra, «según todo lo que mandó el Eterno…».
+39:33 Trajeron el Mishkán a Moshé: la tienda y todos sus utensilios, sus broches, sus tablas, sus barras, sus pilares y sus basas;
+39:33.1 Trajeron el Mishkán… || Porque no podían levantarlo. Y porque Moshé no hizo ninguna obra en el Mishkán, le dejó el Santo, bendito sea, su levantamiento; pues ninguna persona podía levantarlo por el peso de las tablas, que no hay fuerza en una persona para ponerlas en pie, y Moshé lo puso en pie. Dijo Moshé ante el Santo, bendito sea: «¿Cómo es posible levantarlo por mano de una persona?». Le dijo: «Ocúpate tú con tu mano». Y parecía que lo levantaba, y se erguía y se levantaba por sí mismo. Y esto es lo que está dicho: «fue levantado el Mishkán» (Éxodo 40): fue levantado por sí mismo. Midrash de Rabí Tanjumá.
+39:34 la cubierta de pieles de carnero teñidas de rojo, la cubierta de pieles de tájash y la cortina de separación;
+39:35 el arca del testimonio, sus varas y la cubierta;
+39:36 la mesa, todos sus utensilios y el pan de rostros;
+39:37 el candelabro puro, sus lámparas, las lámparas en orden, todos sus utensilios y el aceite de la iluminación;
+39:38 el altar de oro, el aceite de la unción, el incienso aromático y la cortina de la entrada de la tienda;
+39:39 el altar de cobre, la criba de cobre que tiene, sus varas y todos sus utensilios, la pila y su base;
+39:40 las cortinas del atrio, sus pilares y sus basas, la cortina para la puerta del atrio, sus cuerdas y sus estacas, y todos los utensilios del servicio del Mishkán, para la Tienda del encuentro;
+39:41 las vestiduras de serad para servir en el Santuario, las vestiduras de santidad para Aharón, el sacerdote, y las vestiduras de sus hijos para servir como sacerdotes.
+39:42 Según todo lo que mandó el Eterno a Moshé, así hicieron los hijos de Israel todo el servicio.
+39:43 Vio Moshé toda la obra, y he aquí que la habían hecho como mandó el Eterno, así la hicieron; y los bendijo Moshé.
+39:43.1 Y los bendijo Moshé || Les dijo: «Sea la voluntad que repose la Presencia divina en la obra de sus manos». «Y sea la gracia del Eterno, nuestro Dios, sobre nosotros…»; y es uno de los once salmos que están en «Oración de Moshé» (Sifrá).
+40:1 Habló el Eterno a Moshé, diciendo:
+40:2 «En el día del primer mes, el primero del mes, levantarás el Mishkán de la Tienda del encuentro.
+40:3 Pondrás allí el arca del testimonio y cubrirás el arca con la cortina.
+40:3.1 Y cubrirás el arca || Expresión de proteger, pues era una división.
+40:4 Meterás la mesa y dispondrás su orden; meterás el candelabro y encenderás sus lámparas.
+40:4.1 Y dispondrás su orden || Las dos hileras del pan de rostros.
+40:5 Pondrás el altar de oro para el incienso delante del arca del testimonio, y pondrás la cortina de la entrada del Mishkán.
+40:6 Pondrás el altar de la ofrenda de elevación delante de la entrada del Mishkán de la Tienda del encuentro.
+40:7 Pondrás la pila entre la Tienda del encuentro y el altar, y pondrás allí agua.
+40:8 Pondrás el atrio alrededor, y pondrás la cortina de la puerta del atrio.
+40:9 Tomarás el aceite de la unción y ungirás el Mishkán y todo lo que hay en él; lo santificarás, a él y a todos sus utensilios, y será santo.
+40:10 Ungirás el altar de la ofrenda de elevación y todos sus utensilios; santificarás el altar, y será el altar santísimo.
+40:11 Ungirás la pila y su base, y la santificarás.
+40:12 Acercarás a Aharón y a sus hijos a la entrada de la Tienda del encuentro y los lavarás con agua.
+40:13 Vestirás a Aharón con las vestiduras de santidad, lo ungirás y lo santificarás, y me servirá como sacerdote.
+40:14 A sus hijos acercarás y los vestirás con túnicas.
+40:15 Los ungirás como ungiste a su padre, y me servirán como sacerdotes; y será para que su unción les sea sacerdocio perpetuo por sus generaciones».
+40:16 E hizo Moshé según todo lo que le mandó el Eterno; así hizo.
+40:17 Y fue en el primer mes, en el segundo año, el primero del mes: fue levantado el Mishkán.
+40:18 Levantó Moshé el Mishkán: puso sus basas, colocó sus tablas, puso sus barras y levantó sus pilares.
+40:19 Extendió la tienda sobre el Mishkán y puso la cubierta de la tienda sobre él por encima, como mandó el Eterno a Moshé.
+40:19.1 Extendió la tienda || Son los paños de pelo de cabra.
+40:20 Tomó y puso el testimonio en el arca, colocó las varas en el arca y puso la cubierta sobre el arca por encima.
+40:20.1 El testimonio || Las tablas.
+40:21 Metió el arca en el Mishkán, puso la cortina de separación y cubrió el arca del testimonio, como mandó el Eterno a Moshé.
+40:22 Puso la mesa en la Tienda del encuentro, al costado del Mishkán, al norte, fuera de la cortina.
+40:22.1 Al costado del Mishkán, al norte || En la mitad norte del ancho de la casa.
+40:22.2 Costado [yérej] || Como en el Targum, «lado»: como este muslo [yérej], que está al lado de la persona.
+40:23 Dispuso sobre ella el orden del pan ante el Eterno, como mandó el Eterno a Moshé.
+40:24 Puso el candelabro en la Tienda del encuentro, frente a la mesa, al costado del Mishkán, al sur.
+40:25 Encendió las lámparas ante el Eterno, como mandó el Eterno a Moshé.
+40:26 Puso el altar de oro en la Tienda del encuentro, delante de la cortina.
+40:27 Quemó sobre él incienso aromático, como mandó el Eterno a Moshé.
+40:27.1 Quemó sobre él incienso || Por la mañana y por la tarde, como está dicho: «cada mañana, cuando prepare las lámparas…» (Éxodo 30).
+40:28 Puso la cortina de la entrada del Mishkán.
+40:29 El altar de la ofrenda de elevación puso a la entrada del Mishkán de la Tienda del encuentro, y ofreció sobre él la ofrenda de elevación y la ofrenda vegetal, como mandó el Eterno a Moshé.
+40:29.1 Y ofreció sobre él… || También en el octavo día de la investidura, que es el día del levantamiento del Mishkán, sirvió Moshé y ofreció las ofrendas de la comunidad, salvo las que se les mandaron ese mismo día, como está dicho: «acércate al altar…» (Levítico 9).
+40:29.2 La ofrenda de elevación || La ofrenda de elevación continua.
+40:29.3 Y la ofrenda vegetal || La ofrenda vegetal de las libaciones de la continua, como está dicho: «y una décima de flor de harina mezclada con aceite…» (Éxodo 29).
+40:30 Puso la pila entre la Tienda del encuentro y el altar, y puso allí agua para lavarse.
+40:31 Lavaban de ella Moshé, Aharón y sus hijos sus manos y sus pies;
+40:31.1 Lavaban de ella Moshé, Aharón… || En el octavo día de la investidura se igualaron todos en el sacerdocio. Y su Targum es «y santificaban de ella»: ese día santificó Moshé con ellos.
+40:32 cuando entraban en la Tienda del encuentro y cuando se acercaban al altar se lavaban, como mandó el Eterno a Moshé.
+40:32.1 Y cuando se acercaban [uvekorvatam] || Como uvekorvam: cuando se acerquen.
+40:33 Levantó el atrio alrededor del Mishkán y del altar, y puso la cortina de la puerta del atrio. Y terminó Moshé la obra.
+40:34 Cubrió la nube la Tienda del encuentro, y la gloria del Eterno llenó el Mishkán.
+40:35 Y no podía Moshé entrar en la Tienda del encuentro, porque reposaba sobre ella la nube, y la gloria del Eterno llenaba el Mishkán.
+40:35.1 Y no podía Moshé entrar en la Tienda del encuentro || Y otro versículo dice: «y cuando entraba Moshé en la Tienda del encuentro» (Números 7). Vino el tercer versículo y decidió entre ellos: «porque reposaba sobre ella la nube». Di, entonces: todo el tiempo que estaba sobre ella la nube, no podía entrar; se apartaba la nube, entraba y hablaba con Él (Sifrá).
+40:36 Y cuando se alzaba la nube de sobre el Mishkán, viajaban los hijos de Israel en todos sus viajes;
+40:37 y si no se alzaba la nube, no viajaban hasta el día en que se alzaba.
+40:38 Porque la nube del Eterno estaba sobre el Mishkán de día, y fuego había de noche en él, a los ojos de toda la casa de Israel, en todos sus viajes.
+40:38.1 A los ojos de toda la casa de Israel, en todos sus viajes || En todo viaje que viajaban, la nube reposaba en el lugar en que acampaban. También el lugar en que acampaban se llama «viaje». Y así, «y fue por sus viajes» (Génesis 13). Y así, «estos son los viajes de» (Números 33). Porque desde el lugar del campamento volvían y viajaban, por eso se llaman todos «viajes».

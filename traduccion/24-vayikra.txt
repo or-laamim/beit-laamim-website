@@ -1,0 +1,316 @@
+# Vayikrá · Levítico 1:1–5:26
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+1:1 Llamó a Moshé, y habló el Eterno a él desde la Tienda del encuentro, diciendo:
+1:1.1 Llamó a Moshé || A todas las hablas, a todas las dicciones y a todos los mandatos precedió un llamado: expresión de cariño, expresión que usan los ángeles del servicio, como está dicho: «y llamaba uno a otro» (Isaías 6). Pero a los profetas de las naciones del mundo se revelaba con expresión de cosa ocasional y de impureza, como está dicho: «y se encontró [vayikar] Dios con Bilam» (Números 23).
+1:1.1* Vayikrá, «llamó», y vayikar, «se encontró», difieren en una letra. En el rollo, la álef de Vayikrá se escribe pequeña.
+1:1.2 Llamó a Moshé || La voz iba y llegaba a sus oídos, y todo Israel no la oía. ¿Acaso también para las pausas había llamado? La Escritura enseña: «y habló»: para el habla había llamado, y no para las pausas. ¿Y para qué servían las pausas? Para dar espacio a Moshé para reflexionar entre pasaje y pasaje y entre tema y tema. Con más razón una persona común que aprende de otra persona común.
+1:1.3 A él || Para excluir a Aharón. Rabí Yehudá dice: trece hablas se dijeron en la Torá a Moshé y a Aharón, y frente a ellas se dijeron trece exclusiones, para enseñarte que no se dijeron a Aharón, sino a Moshé, para que las dijera a Aharón. Y estas son las trece exclusiones: «para hablar con él», «se hablaba a él», «y habló a él» (Números 7), «y me encontraré contigo» (Éxodo 25): todas están en Torat Kohanim. ¿Acaso oían la voz del habla? La Escritura enseña «voz», «a él»: Moshé oía, y todo Israel no oía.
+1:1.4 Desde la Tienda del encuentro || Enseña que la voz se cortaba y no salía fuera de la tienda. ¿Acaso porque la voz era baja? La Escritura enseña «la voz». ¿Qué es «la voz»? Es la voz que se explica en los Salmos: «la voz del Eterno, con fuerza; la voz del Eterno, con esplendor; la voz del Eterno quiebra cedros» (Salmos 29). Si es así, ¿por qué se dijo «desde la Tienda del encuentro»? Enseña que la voz se cortaba. Semejante a esto: «y la voz de las alas de los querubines se oyó hasta el atrio exterior» (Ezequiel 10). ¿Acaso la voz era baja? La Escritura enseña: «como la voz de El Shaday cuando habla». Si es así, ¿por qué se dijo «hasta el atrio exterior»? Porque, cuando llegaba allí, se cortaba.
+1:1.5 Desde la Tienda del encuentro, diciendo || ¿Acaso desde toda la casa? La Escritura enseña: «desde encima de la cubierta». ¿Acaso desde encima de toda la cubierta? La Escritura enseña: «de entre los dos querubines».
+1:1.6 Diciendo || Sal y diles palabras que conquisten el corazón: «Por ustedes se habla conmigo». Pues así encontramos que, en los treinta y ocho años que estuvieron los de Israel en el desierto como excomulgados, desde los exploradores en adelante, no fue íntima el habla con Moshé, como está dicho: «y fue que, cuando terminaron de morir todos los hombres de guerra…, me habló el Eterno, diciendo» (Deuteronomio 2): a mí fue el habla. Otra explicación: sal y diles mis palabras, y tráeme respuesta, si las reciben, como está dicho: «y llevó Moshé las palabras del pueblo…» (Éxodo 19).
+1:2 «Habla a los hijos de Israel y diles: Una persona, cuando acerque de entre ustedes una ofrenda al Eterno, del animal doméstico, de las vacas y de las ovejas acercarán su ofrenda.
+1:2.1 Una persona, cuando acerque de entre ustedes || Cuando acerque: de las ofrendas voluntarias habla el tema.
+1:2.1* Korbán, «ofrenda», viene de karov, «cerca». La palabra no dice «sacrificio», sino «acercamiento».
+1:2.2 Una persona [adam] || ¿Por qué se dijo? Así como el primer Adam no ofreció de lo robado, pues todo era suyo, tampoco ustedes ofrezcan de lo robado (Vayikrá Rabá).
+1:2.3 Del animal doméstico || ¿Acaso también el animal silvestre está incluido? La Escritura enseña: «vacas y ovejas».
+1:2.4 Del animal doméstico || Y no todo él: para excluir al que cubrió y al que fue cubierto [por una persona].
+1:2.5 De las vacas || Para excluir al que fue servido como ídolo.
+1:2.6 De las ovejas || Para excluir al apartado [para un ídolo].
+1:2.7 Y de las ovejas || Para excluir al que corneó y mató. Y cuando dice más abajo, en el tema, «de las vacas», que no era necesario enseñarlo, es para excluir al animal desgarrado [terefá] (Sifrá).
+1:2.8 Acercarán || Enseña que dos pueden donar una ofrenda de elevación en sociedad.
+1:2.9 Su ofrenda [de ustedes] || Enseña que viene como donación de la comunidad: es la ofrenda de elevación del «verano del altar», que viene de los sobrantes (Shevuot 12).
+1:3 Si su ofrenda es ofrenda de elevación de las vacas, macho sin defecto lo ofrecerá; a la entrada de la Tienda del encuentro lo ofrecerá, por su voluntad, ante el Eterno.
+1:3.1 Macho || Y no hembra. Cuando dice «macho» más abajo, que no era necesario enseñarlo, es: macho, y no de sexo oculto ni de doble sexo.
+1:3.2 Sin defecto || Sin tacha.
+1:3.3 A la entrada de la Tienda del encuentro || Se ocupa de traerlo hasta el patio. ¿Qué dice con «ofrecerá, ofrecerá»? Aunque se haya mezclado la ofrenda de elevación de Reuvén con la ofrenda de elevación de Shimón, ofrecerá cada una a nombre de quien sea. Y así, una ofrenda de elevación con animales comunes: se venden los comunes para quienes necesitan ofrendas de elevación, y he aquí que todos son ofrendas de elevación, y se ofrecerá cada una a nombre de quien sea. ¿Acaso aunque se haya mezclado con no válidos o con los que no son de su especie? La Escritura enseña: «lo ofrecerá» (Sifrá).
+1:3.4 Lo ofrecerá || Enseña que lo obligan. ¿Acaso contra su voluntad? La Escritura enseña: «por su voluntad». ¿Cómo es esto? Lo obligan hasta que diga «quiero» (allí mismo).
+1:3.5 Ante el Eterno. Y apoyará || No hay apoyar las manos en un altar particular (allí mismo).
+1:4 Apoyará su mano sobre la cabeza de la ofrenda de elevación, y será aceptada para él, para expiar por él.
+1:4.1 Sobre la cabeza de la ofrenda de elevación || Para incluir la ofrenda de elevación obligatoria en el apoyar las manos, y para incluir la ofrenda de elevación de las ovejas (allí mismo).
+1:4.2 La ofrenda de elevación || Excluye la ofrenda de elevación del ave (allí mismo).
+1:4.3 Y será aceptada para él || ¿Por qué cosa lo hace aceptar? Si dices: por los que merecen ser cortados, o muerte por el tribunal, o muerte por mano del Cielo, o azotes, ya está dicho su castigo. Luego no hace aceptar sino por un mandamiento positivo [no cumplido] y por una prohibición unida a un mandamiento positivo (allí mismo).
+1:5 Degollará el becerro ante el Eterno; y acercarán los hijos de Aharón, los sacerdotes, la sangre y rociarán la sangre sobre el altar alrededor, el que está a la entrada de la Tienda del encuentro.
+1:5.1 Degollará, y acercarán, los sacerdotes || Desde recibir la sangre en adelante es mandamiento del sacerdocio: enseña que el degüello es válido por un extraño (allí mismo).
+1:5.2 Ante el Eterno || En el patio.
+1:5.3 Y acercarán || Es el recibir [la sangre], que es lo primero; y su significado es expresión de llevar: aprendimos ambas cosas.
+1:5.4 Los hijos de Aharón || ¿Acaso los descalificados? La Escritura enseña: «los sacerdotes».
+1:5.5 La sangre y rociarán la sangre || ¿Qué enseña «sangre, sangre», dos veces? Para incluir la que se mezcló con su especie o con la que no es de su especie. ¿Acaso también con la de no válidos, o con la de ofrendas por el pecado interiores, o con la de ofrendas por el pecado exteriores, que estas son arriba y aquella es abajo? La Escritura enseña en otro lugar: «su sangre» (Zevajim 81).
+1:5.6 Y rociarán || Está de pie abajo y rocía desde el utensilio a la pared del altar, más abajo de la línea roja, frente a los ángulos. Por eso se dijo «alrededor»: que la sangre esté puesta en los cuatro vientos del altar. ¿O acaso lo rodeará como un hilo? La Escritura enseña «y rociarán», y es imposible rodear con una rociada. Si «y rociarán», ¿acaso con una sola rociada? La Escritura enseña: «alrededor». ¿Cómo es esto? Pone dos aplicaciones que son cuatro (Sifrá).
+1:5.7 El que está a la entrada de la Tienda del encuentro || Y no en el tiempo en que está desarmada (allí mismo).
+1:6 Desollará la ofrenda de elevación y la partirá en sus partes.
+1:6.1 Desollará… || ¿Qué enseña «la ofrenda de elevación»? Para incluir a todas las ofrendas de elevación en el desollar y el partir.
+1:6.2 La partirá en sus partes || Y no sus partes en partes (Sifrá).
+1:7 Pondrán los hijos de Aharón, el sacerdote, fuego sobre el altar y dispondrán leña sobre el fuego.
+1:7.1 Pondrán… fuego || Aunque el fuego desciende de los cielos, es mandamiento traer del común (allí mismo).
+1:7.2 Los hijos de Aharón, el sacerdote || Cuando está en su sacerdocio. Luego, si sirvió con las vestiduras de sacerdote común, su servicio no es válido.
+1:8 Dispondrán los hijos de Aharón, los sacerdotes, las partes, la cabeza y la grasa, sobre la leña que está sobre el fuego que está sobre el altar.
+1:8.1 Los hijos de Aharón, los sacerdotes || Cuando están en su sacerdocio. Luego, un sacerdote común que sirvió con ocho vestiduras, su servicio no es válido (Zevajim 18).
+1:8.2 Las partes, la cabeza || Porque la cabeza no está incluida en el desollar, pues ya fue cortada en el degüello, fue necesario contarla por sí misma (Julín 27).
+1:8.3 Y la grasa [páder] || ¿Por qué se dijo? Para enseñarte que la sube con la cabeza y cubre con ella el lugar del degüello; y este es el modo de honrar a lo Alto (allí mismo).
+1:8.4 Que está sobre el altar || Que los trozos de leña no salgan fuera de la hoguera (Sifrá).
+1:9 Sus entrañas y sus patas lavará con agua, y el sacerdote quemará todo en el altar: ofrenda de elevación, ofrenda de fuego, aroma grato para el Eterno.
+1:9.1 Ofrenda de elevación || Con intención de ofrenda de elevación la quemará.
+1:9.2 Ofrenda de fuego || Cuando la degüelle, que la degüelle con intención de fuego. Y todo ishé es expresión de fuego [esh]; en laaz, פוש״ייר.
+1:9.3 Grato [nijóaj] || Agrado [nájat rúaj] ante mí, que dije y se hizo mi voluntad (allí mismo).
+1:10 Y si su ofrenda es de las ovejas, de los corderos o de las cabras, para ofrenda de elevación, macho sin defecto lo ofrecerá.
+1:10.1 Y si de las ovejas || La vav añade al primer tema. ¿Y por qué se separó? Para dar espacio a Moshé para reflexionar entre pasaje y pasaje (allí mismo).
+1:10.2 De las ovejas, de los corderos, de las cabras || Son tres exclusiones: excluyen al viejo, al enfermo y al maloliente (allí mismo).
+1:11 Lo degollará al costado del altar, al norte, ante el Eterno; y rociarán los hijos de Aharón, los sacerdotes, su sangre sobre el altar alrededor.
+1:11.1 Al costado del altar || Al lado del altar.
+1:11.2 Al norte, ante el Eterno || Y no hay norte en un altar particular (allí mismo).
+1:12 Lo partirá en sus partes, con su cabeza y su grasa; y las dispondrá el sacerdote sobre la leña que está sobre el fuego que está sobre el altar.
+1:13 Las entrañas y las patas lavará con agua; y ofrecerá el sacerdote todo y lo quemará en el altar: ofrenda de elevación es, ofrenda de fuego, aroma grato para el Eterno.
+1:14 Y si su ofrenda para el Eterno es ofrenda de elevación del ave, acercará su ofrenda de las tórtolas o de los pichones de paloma.
+1:14.1 Del ave || Y no toda ave. Porque está dicho «sin defecto, macho» de las vacas, de los corderos y de las cabras: lo de sin defecto y macho es en el animal, y no hay sin defecto ni macho en las aves. ¿Acaso también al que le falta un miembro? La Escritura enseña: «del ave» (allí mismo).
+1:14.2 Tórtolas || Grandes, y no pequeñas.
+1:14.3 Pichones de paloma || Pequeños, y no grandes.
+1:14.4 De las tórtolas o de los pichones de paloma || Excluye el comienzo del amarillear, tanto en unas como en otros, que no es válido: porque es grande respecto de los pichones y pequeño respecto de las tórtolas (Julín 22).
+1:15 El sacerdote la acercará al altar, le cortará la cabeza con la uña y la quemará en el altar, y se exprimirá su sangre en la pared del altar.
+1:15.1 La acercará || Incluso una sola ave puede traer (Sifrá).
+1:15.2 El sacerdote… le cortará la cabeza con la uña [umalak] || No hay meliká con un utensilio, sino con el propio sacerdote: corta con su uña frente a la nuca, y corta su columna hasta que llega a la tráquea y el esófago, y los corta (allí mismo).
+1:15.3 Y se exprimirá [venimtsá] su sangre || Expresión de «el apretar [mits] de la ira» (Proverbios 30), «porque se acabó el opresor [hamets]» (Isaías 16): aprieta el lugar del corte contra la pared del altar, y la sangre se exprime y baja (Zevajim 65).
+1:15.4 Le cortará la cabeza, la quemará, y se exprimirá || ¿Es posible decir así? ¿Después de quemarla la exprime? Sino: así como el quemar es la cabeza por sí misma y el cuerpo por sí mismo, también el cortar es así. Y según el sentido simple, el versículo está invertido: le cortará la cabeza y la quemará, y antes de quemarla ya se habrá exprimido su sangre.
+1:16 Quitará su buche con su plumaje y lo arrojará junto al altar, al oriente, al lugar de la ceniza.
+1:16.1 Su buche [murató] || El lugar de los desechos: es el buche (Sifrá).
+1:16.2 Con su plumaje [benotsatá] || Con sus entrañas. Y notsá es expresión de cosa despreciable, como en «porque huyeron [natsú], también erraron» (Lamentaciones 4). Y esto es lo que tradujo Onkelós: «con su comida». Y este es el midrash de Aba Yosé ben Janán, que dijo: toma la molleja con él. Y nuestros maestros, de bendita memoria, dijeron: corta alrededor del buche con un cuchillo, como una ventana, y lo toma con las plumas que están sobre la piel (Sifrá). En la ofrenda de elevación del animal, que no come sino del pesebre de su dueño, se dijo: «las entrañas y las patas lavará con agua… y quemará». Y en el ave, que se alimenta de lo robado, se dijo que arroje las entrañas, que comieron de lo robado (Vayikrá Rabá 3).
+1:16.3 Junto al altar, al oriente || Al oriente de la rampa (Sifrá).
+1:16.4 Al lugar de la ceniza || El lugar donde ponen lo apartado de la ceniza cada mañana, y la ceniza del altar interior y del candelabro; y todos eran tragados allí, en su lugar.
+1:17 La hendirá por sus alas, sin separarla; y la quemará el sacerdote en el altar, sobre la leña que está sobre el fuego: ofrenda de elevación es, ofrenda de fuego, aroma grato para el Eterno.
+1:17.1 La hendirá [veshisá] || No hay hendir sino con la mano. Y así dice de Shimshón: «y lo hendió como quien hiende un cabrito…» (Jueces 14).
+1:17.2 Por sus alas [bijnafav] || Con sus alas: no necesita arrancar las plumas de sus alas.
+1:17.3 Por sus alas || Plumas en sentido propio. ¿Y no es que no hay persona común que huela el olor de plumas quemadas y no le dé asco? ¿Y por qué dijo la Escritura que lo ofrezca? Para que el altar esté satisfecho y adornado con la ofrenda del pobre (Vayikrá Rabá 3).
+1:17.4 Sin separarla || No la desprende del todo en dos trozos, sino que la rasga por su espalda. Se dijo del ave «aroma grato», y se dijo del animal «aroma grato», para decirte: lo mismo el que da mucho que el que da poco, con tal de que dirija su corazón al Cielo (Sifrá).
+2:1 Un alma, cuando acerque una ofrenda vegetal al Eterno, de flor de harina será su ofrenda; verterá sobre ella aceite y pondrá sobre ella incienso.
+2:1.1 Un alma, cuando acerque || No se dijo «alma» en ninguna de las ofrendas voluntarias sino en la ofrenda vegetal. ¿Quién acostumbra donar una ofrenda vegetal? El pobre. Dijo el Santo, bendito sea: «Se lo cuento como si ofreciera su alma» (Menajot 104).
+2:1.2 De flor de harina será su ofrenda || El que dice «me comprometo a una ofrenda vegetal» sin especificar, trae una ofrenda de flor de harina, que es la primera de las ofrendas vegetales, y se toma de ella el puñado cuando es flor de harina, como se explica en el tema. Porque se dijeron aquí cinco clases de ofrendas vegetales, y todas vienen cocidas antes de tomar el puñado, salvo esta; por eso se llama «ofrenda de flor de harina».
+2:1.3 Flor de harina [sólet] || No hay flor de harina sino de trigo, como está dicho: «flor de harina de trigo» (Éxodo 29). Y no hay ofrenda vegetal de menos de una décima, como está dicho: «y una décima de flor de harina… para ofrenda vegetal» (Levítico 14): una décima para cada ofrenda vegetal.
+2:1.4 Verterá sobre ella aceite || Sobre toda ella.
+2:1.5 Y pondrá sobre ella incienso || Sobre una parte de ella: pone un puñado de incienso sobre ella, en un lado. ¿Y qué viste para decir así? Porque no hay inclusión tras inclusión en la Torá sino para excluir. Otra explicación: aceite sobre toda ella, porque se mezcla con ella y se toma en el puñado con ella, como está dicho: «de su flor de harina y de su aceite»; e incienso sobre una parte, porque no se mezcla con ella ni se toma en el puñado con ella, como está dicho: «además de todo su incienso»: que, después de tomar el puñado, recoge todo el incienso de encima de ella y lo quema (Sifrá).
+2:1.6 Verterá, pondrá, y la traerá || Enseña que el verter y el mezclar son válidos por un extraño (allí mismo).
+2:2 La traerá a los hijos de Aharón, los sacerdotes; tomará de allí su puñado lleno, de su flor de harina y de su aceite, además de todo su incienso, y quemará el sacerdote su recuerdo en el altar: ofrenda de fuego, aroma grato para el Eterno.
+2:2.1 Los sacerdotes; tomará el puñado || Desde tomar el puñado en adelante es mandamiento del sacerdocio (allí mismo).
+2:2.2 Tomará de allí su puñado || Del lugar en que están los pies del extraño: para enseñarte que el tomar el puñado es válido en todo lugar del patio, también en los once codos del lugar que pisan los pies de Israel (Yomá 16).
+2:2.3 Su puñado lleno || ¿Acaso rebosante, que se desborde por todos lados? La Escritura enseña en otro lugar: «y alzará de ella en su puñado» (Levítico 6): no es válido sino lo que está dentro del puño. Si «en su puñado», ¿acaso faltante? La Escritura enseña: «lleno». ¿Cómo es esto? Cubre con sus tres dedos la palma de su mano: y este es el puñado [kómets], según el significado de la lengua hebrea (Menajot 11).
+2:2.4 Además de todo su incienso || Aparte de todo el incienso estará el puñado lleno.
+2:2.5 Su incienso, y quemará || También el incienso se quema.
+2:2.6 Su puñado lleno, de su flor de harina y de su aceite || Luego, si tomó el puñado y subió en su mano un grano de sal o una partícula de incienso, no es válida (allí, 6).
+2:2.7 Su recuerdo [azkaratá] || El puñado que sube a lo Alto es el recuerdo de la ofrenda vegetal, por el que se recuerda a sus dueños para bien y para agrado.
+2:3 Y lo que quede de la ofrenda vegetal es de Aharón y de sus hijos: santísimo, de las ofrendas de fuego del Eterno.
+2:3.1 De Aharón y de sus hijos || El sumo sacerdote toma su porción primero, sin reparto, y el común, en el reparto (Sifrá).
+2:3.2 Santísimo || Es para ellos.
+2:3.3 De las ofrendas de fuego del Eterno || No tienen porción en ella sino después de las dádivas al fuego (allí mismo).
+2:4 Y cuando acerques una ofrenda vegetal cocida en horno: de flor de harina, tortas sin levadura mezcladas con aceite, u obleas sin levadura ungidas con aceite.
+2:4.1 Y cuando acerques… || Que dijo: «Me comprometo a una ofrenda vegetal cocida en horno». Y enseñó la Escritura que traiga tortas u obleas: las tortas, mezcladas, y las obleas, ungidas. Y discutieron nuestros maestros sobre su unción. Hay quienes dicen: las unge, y vuelve y las unge, hasta que se acaba todo el aceite que hay en el log —pues todas las ofrendas vegetales requieren un log de aceite—. Y hay quienes dicen: las unge en forma de ji, y el resto del aceite lo comen por separado los sacerdotes (Menajot 75). ¿Qué enseña «con aceite, con aceite», dos veces? Para habilitar el segundo y el tercer aceite que sale de las aceitunas; y no se necesita el primer aceite sino para el candelabro, del que está dicho «puro» (Éxodo 27). Y enseñamos en Menajot: todas las ofrendas vegetales que se cuecen antes de tomar su puñado, y de las que se toma el puñado después de desmenuzarlas, todas vienen de diez en diez tortas; y la que se dice de obleas, viene de diez obleas (Menajot 76).
+2:5 Y si tu ofrenda es ofrenda vegetal en sartén, de flor de harina mezclada con aceite, sin levadura será.
+2:5.1 Y si es ofrenda vegetal en sartén [majavat] || Que dijo: «Me comprometo a una ofrenda vegetal de sartén». Y es un utensilio que había en el Santuario, en el que cocían esta ofrenda sobre el fuego con aceite. Y el utensilio no es hondo, sino plano, y lo hecho en él de la ofrenda es duro, porque, por ser plano, el fuego quema el aceite. Y todas requieren tres aplicaciones de aceite: verter, mezclar y poner aceite en el utensilio antes de hacerlas (allí, 74).
+2:5.2 De flor de harina mezclada con aceite || Enseña que las mezcla cuando todavía son flor de harina (Menajot 74).
+2:6 Desmenúzala en pedazos y vierte sobre ella aceite; ofrenda vegetal es.
+2:6.1 Desmenúzala en pedazos || Para incluir a todas las ofrendas vegetales que se cuecen antes de tomar el puñado en el desmenuzar (allí, 75).
+2:6.2 Y vierte sobre ella aceite; ofrenda vegetal es || Para incluir a todas las ofrendas vegetales en el verter. ¿Acaso también la ofrenda cocida en horno? La Escritura enseña: «sobre ella». ¿Excluiré las tortas y no excluiré las obleas? La Escritura enseña: «es» (allí mismo).
+2:7 Y si tu ofrenda es ofrenda vegetal de cazuela, de flor de harina con aceite se hará.
+2:7.1 De cazuela [marjéshet] || Es un utensilio que había en el Santuario, hondo; y, por ser hondo, su aceite está recogido y el fuego no lo quema. Por eso lo hecho en ella de la ofrenda se mueve [rojashín]: toda cosa blanda por un líquido parece como que se mueve y tiembla (Sifrá).
+2:8 Traerás la ofrenda vegetal hecha de estas cosas al Eterno; la acercará al sacerdote, y este la llevará junto al altar.
+2:8.1 Hecha de estas cosas || De una de estas clases.
+2:8.2 La acercará || El dueño, «al sacerdote».
+2:8.3 Y la llevará || El sacerdote.
+2:8.4 Y la llevará junto al altar || La lleva junto al cuerno suroeste del altar (Zevajim 63).
+2:9 Alzará el sacerdote de la ofrenda vegetal su recuerdo y lo quemará en el altar: ofrenda de fuego, aroma grato para el Eterno.
+2:9.1 Su recuerdo || Es el puñado.
+2:10 Y lo que quede de la ofrenda vegetal es de Aharón y de sus hijos: santísimo, de las ofrendas de fuego del Eterno.
+2:11 Ninguna ofrenda vegetal que acerquen al Eterno se hará con levadura; porque de ninguna masa fermentada ni de ninguna miel quemarán ofrenda de fuego al Eterno.
+2:11.1 Ni de ninguna miel || Toda dulzura de fruta se llama miel.
+2:12 Como ofrenda de primicias las acercarán al Eterno, pero al altar no subirán para aroma grato.
+2:12.1 Como ofrenda de primicias las acercarán || ¿Qué puedes traer de la masa fermentada y de la miel? Una ofrenda de primicias: los dos panes de Shavuot, que vienen de masa fermentada, como está dicho: «con levadura se cocerán» (Levítico 23); y las primicias, de miel, como las primicias de higos y dátiles (Menajot 58).
+2:13 Toda tu ofrenda vegetal salarás con sal, y no dejarás que falte la sal del pacto de tu Dios de tu ofrenda vegetal; con toda tu ofrenda ofrecerás sal.
+2:13.1 La sal del pacto || Pues hay un pacto hecho con la sal desde los seis días de la Creación: que se prometió a las aguas de abajo que serían ofrecidas en el altar con la sal y con el verter del agua en la fiesta [de Sucot].
+2:13.2 Con toda tu ofrenda || Con la ofrenda de elevación del animal y del ave, y con las partes de todas las ofrendas sagradas (Menajot 20).
+2:14 Y cuando ofrezcas ofrenda vegetal de primeros frutos al Eterno, espigas tiernas tostadas al fuego, grano molido de espiga llena, ofrecerás la ofrenda vegetal de tus primeros frutos.
+2:14.1 Y cuando [im] ofrezcas || Aquí im se usa en el sentido de «cuando», pues esto no es opcional: de la ofrenda del ómer habla la Escritura, que es obligación. Y así, «y cuando [im] sea el jubileo…» (Números 36).
+2:14.2 Ofrenda vegetal de primeros frutos || De la ofrenda del ómer habla la Escritura, que viene de espigas tiernas [aviv], en la hora de madurar el grano; y viene de la cebada: se dijo aquí aviv, y se dijo allí (Éxodo 9): «porque la cebada estaba en espiga [aviv]».
+2:14.3 Tostadas al fuego || Que la secan al fuego en un tubo de tostadores; que, de no ser así, no se muele en el molino, porque está húmeda.
+2:14.4 Grano molido de espiga llena || Triturada mientras está húmeda.
+2:14.5 Grano molido [gueres] || Gueres es expresión de quebrar y moler: la tritura en un molino de trituradores, como en «y quebró [vayagrés] con grava» (Lamentaciones 3). Y así, «se quebranta [garsá] mi alma» (Salmos 119).
+2:14.6 De espiga llena [karmel] || Mientras la vaina está llena [kar malé]: que el grano está húmedo y lleno en su paja. Y por eso las espigas frescas se llaman karmel. Y así, «y espiga fresca [karmel] en su saco» (2 Reyes 4).
+2:15 Pondrás sobre ella aceite y pondrás sobre ella incienso; ofrenda vegetal es.
+2:16 Quemará el sacerdote su recuerdo, de su grano molido y de su aceite, además de todo su incienso: ofrenda de fuego para el Eterno.
+3:1 Y si su ofrenda es sacrificio de paz: si de las vacas la ofrece, sea macho, sea hembra, sin defecto la ofrecerá ante el Eterno.
+3:1.1 De paz [shelamim] || Que ponen paz [shalom] en el mundo. Otra explicación: shelamim, porque hay en ellas paz para el altar, para los sacerdotes y para los dueños (Sifrá).
+3:2 Apoyará su mano sobre la cabeza de su ofrenda y la degollará a la entrada de la Tienda del encuentro; y rociarán los hijos de Aharón, los sacerdotes, la sangre sobre el altar alrededor.
+3:3 Ofrecerá del sacrificio de paz una ofrenda de fuego al Eterno: la grasa que cubre las entrañas y toda la grasa que está sobre las entrañas,
+3:3.1 Y toda la grasa… || Para incluir la grasa que está sobre el cuajar: palabras de Rabí Yishmael. Rabí Akivá dice: para incluir la grasa que está sobre los intestinos delgados (allí mismo).
+3:4 los dos riñones y la grasa que está sobre ellos, la que está sobre los flancos, y el lóbulo sobre el hígado; junto con los riñones lo quitará.
+3:4.1 Los flancos [kesalim] || En laaz, פלנק״ש [flancos]. Pues la grasa que está sobre los riñones, cuando el animal está vivo, está en lo alto de los flancos, por debajo; y esta es la grasa que está debajo de los lomos, que llaman, en laaz, לונבי״לוש: lo blanco que se ve arriba, en lo alto de los flancos, y en su parte de abajo lo cubre la carne.
+3:4.2 El lóbulo [yotéret] || Es la pared de separación que llaman איברי״ש, y en lengua aramea, «el atrio del hígado».
+3:4.3 Sobre el hígado || Que tome un poco del hígado con él. Y en otro lugar dice: «y el lóbulo del hígado» (Levítico 9).
+3:4.4 Sobre el hígado, junto con los riñones || Además del hígado y además de los riñones, quitará este.
+3:5 Lo quemarán los hijos de Aharón en el altar, sobre la ofrenda de elevación que está sobre la leña que está sobre el fuego: ofrenda de fuego, aroma grato para el Eterno.
+3:5.1 Sobre la ofrenda de elevación || Además de la ofrenda de elevación. Aprendimos que la ofrenda de elevación continua precede a toda ofrenda sobre la hoguera (Zevajim 89).
+3:6 Y si su ofrenda para sacrificio de paz al Eterno es de las ovejas, macho o hembra, sin defecto la ofrecerá.
+3:7 Si ofrece un cordero como su ofrenda, lo acercará ante el Eterno.
+3:7.1 Si un cordero || Porque hay en las partes del cordero lo que no hay en las partes de la cabra, pues la cola del cordero se ofrece, se separaron en dos pasajes (Sifrá).
+3:8 Apoyará su mano sobre la cabeza de su ofrenda y la degollará delante de la Tienda del encuentro; y rociarán los hijos de Aharón su sangre sobre el altar alrededor.
+3:8.1 Y rociarán || Dos aplicaciones que son cuatro. Y con el utensilio rocía; y no se pone con el dedo sino la ofrenda por el pecado (Zevajim 55).
+3:9 Ofrecerá del sacrificio de paz una ofrenda de fuego al Eterno: su grasa, la cola entera, junto al sacro la quitará; la grasa que cubre las entrañas y toda la grasa que está sobre las entrañas,
+3:9.1 Su grasa || Lo escogido de él. ¿Y qué es? Es la cola entera.
+3:9.2 Junto al sacro [heatsé] || Por encima de los riñones, que aconsejan [yoatsot].
+3:10 los dos riñones y la grasa que está sobre ellos, la que está sobre los flancos, y el lóbulo sobre el hígado; junto con los riñones lo quitará.
+3:11 Lo quemará el sacerdote en el altar: alimento de ofrenda de fuego para el Eterno.
+3:11.1 Alimento de ofrenda de fuego para el Eterno || El alimento del fuego, para el nombre de lo Alto.
+3:11.2 Alimento [léjem] || Expresión de comida. Y así, «destruyamos el árbol con su fruto [belajmó]» (Jeremías 11), «hizo un gran banquete [lejem]» (Daniel 5), «para risa hacen banquete [léjem]» (Eclesiastés 10).
+3:12 Y si su ofrenda es una cabra, la acercará ante el Eterno.
+3:13 Apoyará su mano sobre su cabeza y la degollará delante de la Tienda del encuentro; y rociarán los hijos de Aharón su sangre sobre el altar alrededor.
+3:14 Ofrecerá de ella su ofrenda, ofrenda de fuego al Eterno: la grasa que cubre las entrañas y toda la grasa que está sobre las entrañas,
+3:15 los dos riñones y la grasa que está sobre ellos, la que está sobre los flancos, y el lóbulo sobre el hígado; junto con los riñones lo quitará.
+3:16 Los quemará el sacerdote en el altar: alimento de ofrenda de fuego para aroma grato; toda grasa es para el Eterno.
+3:17 Estatuto perpetuo por sus generaciones, en todas sus moradas: ninguna grasa y ninguna sangre comerán».
+3:17.1 Estatuto perpetuo || Bien se explica en Torat Kohanim todo este versículo.
+4:1 Habló el Eterno a Moshé, diciendo:
+4:2 «Habla a los hijos de Israel, diciendo: Un alma, cuando peque por error en alguno de los mandamientos del Eterno que no deben hacerse, y haga alguno de ellos:
+4:2.1 De los mandamientos del Eterno || Explicaron nuestros maestros: la ofrenda por el pecado no viene sino por algo que, a propósito, es prohibición con castigo de ser cortado (Sifrá).
+4:2.1* La ofrenda por el pecado repara el error, no la maldad. La falta deliberada pide teshuvá, y ningún animal la sustituye.
+4:2.2 Alguno de ellos [meajat mehena] || Por una parte de uno de ellos; como el que escribe en Shabat «Shem» de «Shimón», «Noaj» de «Najor», «Dan» de «Daniel» (allí mismo).
+4:3 si el sacerdote ungido peca para culpa del pueblo, ofrecerá por su pecado que pecó un toro, cría de vacuno, sin defecto, al Eterno, como ofrenda por el pecado.
+4:3.1 Si el sacerdote ungido peca para culpa del pueblo || Su midrash: no es culpable sino por ignorancia de la norma junto con error en la acción, como está dicho «para culpa del pueblo», «y se oculte el asunto de los ojos de la asamblea, y hagan» (allí mismo). Y su sentido simple, según la agadá: cuando el sumo sacerdote peca, es culpa del pueblo, porque ellos dependen de él para expiar por ellos y orar por ellos, y él se corrompió.
+4:3.2 Un toro || ¿Acaso viejo? La Escritura enseña: «cría». Si «cría», ¿acaso pequeño? La Escritura enseña: «toro». ¿Cómo es esto? Es un toro de tres años (allí mismo).
+4:4 Traerá el toro a la entrada de la Tienda del encuentro, ante el Eterno; apoyará su mano sobre la cabeza del toro y degollará el toro ante el Eterno.
+4:5 Tomará el sacerdote ungido de la sangre del toro y la traerá a la Tienda del encuentro.
+4:5.1 A la Tienda del encuentro || Al Mishkán; y en la Casa eterna, al Santuario.
+4:6 Mojará el sacerdote su dedo en la sangre y rociará de la sangre siete veces ante el Eterno, frente a la cortina del Santuario.
+4:6.1 Frente a la cortina del Santuario || Frente al lugar de su santidad: dirigido frente a entre las varas. Y no tocaban las sangres en la cortina; y, si tocaron, tocaron.
+4:7 Pondrá el sacerdote de la sangre sobre los cuernos del altar del incienso aromático, ante el Eterno, que está en la Tienda del encuentro; y toda la sangre del toro la derramará en la base del altar de la ofrenda de elevación, que está a la entrada de la Tienda del encuentro.
+4:7.1 Y toda la sangre || El resto de la sangre (Zevajim 25).
+4:8 Y toda la grasa del toro de la ofrenda por el pecado alzará de él: la grasa que cubre las entrañas y toda la grasa que está sobre las entrañas,
+4:8.1 Y toda la grasa del toro || Debía decir «su grasa»; ¿qué enseña «del toro»? Para incluir el toro de Yom Kipur, en cuanto a los riñones, las grasas y el lóbulo (Sifrá).
+4:8.2 De la ofrenda por el pecado || Para incluir los machos cabríos por la idolatría, en cuanto a los riñones, las grasas y el lóbulo (allí mismo).
+4:8.3 Alzará de él || De lo unido: que no lo parta antes de quitar su grasa. Torat Kohanim.
+4:9 los dos riñones y la grasa que está sobre ellos, la que está sobre los flancos, y el lóbulo sobre el hígado; junto con los riñones lo quitará,
+4:10 como se alza del toro del sacrificio de paz; y los quemará el sacerdote sobre el altar de la ofrenda de elevación.
+4:10.1 Como se alza || De las mismas partes que se explican en el toro del sacrificio de paz. ¿Y qué explicó en el sacrificio de paz que no explicó aquí? Sino para compararlo con la ofrenda de paz: así como la ofrenda de paz debe ser con su intención, también esto, con su intención; y así como la ofrenda de paz es paz para el mundo, también esto es paz para el mundo. Y en «El degüello de las cosas santas» lo necesita para enseñar de él que no se aprende lo aprendido de lo aprendido en las cosas santas; en el capítulo «Cuál es su lugar» (Zevajim 49).
+4:10.2 Sobre el hígado, sobre los riñones, sobre su cabeza y sobre sus patas || Todos son expresión de añadir, como «además de».
+4:11 Y la piel del toro y toda su carne, con su cabeza y con sus patas, sus entrañas y su estiércol,
+4:12 sacará todo el toro fuera del campamento, a un lugar puro, al vertedero de la ceniza, y lo quemará sobre leña en el fuego; en el vertedero de la ceniza se quemará.
+4:12.1 A un lugar puro || Porque hay fuera de la ciudad un lugar dispuesto para la impureza, para arrojar piedras con llaga y para el cementerio, fue necesario decir de este «fuera del campamento», que es fuera de la ciudad, que el lugar sea puro.
+4:12.2 Fuera del campamento || Fuera de los tres campamentos; y en la Casa eterna, fuera de la ciudad, como lo explicaron nuestros maestros en el tratado de Yomá (folio 68) y en Sanhedrín (folio 42).
+4:12.3 Al vertedero de la ceniza || El lugar en que vierten la ceniza quitada del altar, como está dicho: «y sacará la ceniza fuera del campamento» (Levítico 6).
+4:12.4 En el vertedero de la ceniza se quemará || Que no era necesario decirlo, sino para enseñar que incluso cuando no hay allí ceniza (Sifrá).
+4:13 Y si toda la congregación de Israel yerra, y se oculta el asunto de los ojos de la asamblea, y hacen uno de los mandamientos del Eterno que no deben hacerse, y son culpables,
+4:13.1 La congregación de Israel || Son el Sanhedrín (allí mismo).
+4:13.2 Y se oculta el asunto || Erraron al enseñar, sobre uno de los castigos de ser cortado que hay en la Torá, que está permitido (Horayot 8).
+4:13.3 La asamblea, y hacen || Que hizo la comunidad según lo que ellos dijeron.
+4:13.3* Un tribunal que se equivoca trae ofrenda. La Torá prevé que los sabios yerren, y les pide reconocerlo en público.
+4:14 cuando se conozca el pecado que pecaron, ofrecerá la asamblea un toro, cría de vacuno, como ofrenda por el pecado, y lo traerán delante de la Tienda del encuentro.
+4:15 Apoyarán los ancianos de la congregación sus manos sobre la cabeza del toro ante el Eterno, y se degollará el toro ante el Eterno.
+4:16 Traerá el sacerdote ungido de la sangre del toro a la Tienda del encuentro;
+4:17 mojará el sacerdote su dedo en la sangre y rociará siete veces ante el Eterno, frente a la cortina.
+4:17.1 Frente a la cortina || Y más arriba dice «frente a la cortina del Santuario». Una parábola: un rey contra el que se rebeló un país. Si se rebeló una minoría, su corte permanece; y si se rebeló todo él, su corte no permanece. También aquí: cuando pecó el sacerdote ungido, todavía el nombre de la santidad del lugar está sobre el Santuario; cuando pecaron todos, Dios no lo quiera, se apartó la santidad (Zevajim 41).
+4:18 De la sangre pondrá sobre los cuernos del altar que está ante el Eterno, que está en la Tienda del encuentro; y toda la sangre la derramará en la base del altar de la ofrenda de elevación, que está a la entrada de la Tienda del encuentro.
+4:18.1 La base del altar de la ofrenda de elevación, que está a la entrada de la Tienda del encuentro || Es la base del occidente, que está frente a la entrada (allí, 51).
+4:19 Toda su grasa alzará de él y la quemará en el altar.
+4:19.1 Toda su grasa alzará || Aunque no explicó aquí el lóbulo y los dos riñones, se aprenden de «y hará con el toro como hizo…». ¿Y por qué no se explicaron en él? Enseñó la escuela de Rabí Yishmael: una parábola: un rey que se airó contra su amigo, y redujo [el relato de] su falta por el cariño que le tenía (allí, 41).
+4:20 Y hará con el toro como hizo con el toro de la ofrenda por el pecado, así hará con él; y expiará por ellos el sacerdote, y les será perdonado.
+4:20.1 Y hará con el toro || Este, «como hizo con el toro de la ofrenda por el pecado»: como se explica en el toro del sacerdote ungido. Para incluir el lóbulo y los dos riñones, que explicó allí y no explicó aquí; y para repetir el mandamiento de los servicios, para enseñar que, si faltó una de todas las aplicaciones, no es válido. Porque encontramos en las que se ponen sobre el altar exterior que, si las puso con una sola aplicación, expió, fue necesario decir aquí que una sola aplicación de ellas lo impide (allí, 39).
+4:21 Sacará el toro fuera del campamento y lo quemará como quemó el primer toro; ofrenda por el pecado de la asamblea es.
+4:22 Cuando un príncipe peque y haga por error uno de todos los mandamientos del Eterno, su Dios, que no deben hacerse, y sea culpable,
+4:22.1 Cuando [asher] un príncipe peque || Expresión de «dichosa» [ashrei]: dichosa la generación cuyo príncipe pone su corazón en traer expiación por su error; con más razón, que se arrepienta de lo que hizo a propósito (Sifrá).
+4:23 si se le hace conocer su pecado en que pecó, traerá su ofrenda, un macho cabrío, macho sin defecto.
+4:23.1 Si [o] se le hace conocer || Como «si se hace conocer el asunto». Hay muchos o que se usan en el sentido de «si», e im en lugar de «o». Y así, «si [o] se sabe que es un toro que cornea» (Éxodo 21).
+4:23.2 Se le hace conocer || Cuando pecó, creía que era permitido, y después se le hizo conocer que era prohibido.
+4:24 Apoyará su mano sobre la cabeza del macho cabrío y lo degollará en el lugar en que se degüella la ofrenda de elevación, ante el Eterno; ofrenda por el pecado es.
+4:24.1 En el lugar en que se degüella la ofrenda de elevación || Al norte, que se explica en la ofrenda de elevación.
+4:24.2 Ofrenda por el pecado es || Con su intención, es válida; sin su intención, no es válida (Sifrá).
+4:25 Tomará el sacerdote de la sangre de la ofrenda por el pecado con su dedo y la pondrá sobre los cuernos del altar de la ofrenda de elevación, y su sangre la derramará en la base del altar de la ofrenda de elevación.
+4:25.1 Y su sangre || El resto de la sangre.
+4:26 Toda su grasa la quemará en el altar, como la grasa del sacrificio de paz; y expiará por él el sacerdote de su pecado, y le será perdonado.
+4:26.1 Como la grasa del sacrificio de paz || Como las mismas partes que se explican en la cabra que se dice junto a la ofrenda de paz.
+4:27 Y si un alma peca por error, del pueblo de la tierra, al hacer uno de los mandamientos del Eterno que no deben hacerse, y es culpable,
+4:28 si se le hace conocer su pecado que pecó, traerá su ofrenda, una cabra, hembra sin defecto, por su pecado que pecó.
+4:29 Apoyará su mano sobre la cabeza de la ofrenda por el pecado y degollará la ofrenda por el pecado en el lugar de la ofrenda de elevación.
+4:30 Tomará el sacerdote de su sangre con su dedo y la pondrá sobre los cuernos del altar de la ofrenda de elevación, y toda su sangre la derramará en la base del altar.
+4:31 Toda su grasa la quitará, como se quitó la grasa de sobre el sacrificio de paz, y la quemará el sacerdote en el altar para aroma grato para el Eterno; y expiará por él el sacerdote, y le será perdonado.
+4:31.1 Como se quitó la grasa de sobre el sacrificio de paz || Como las partes de la cabra que se dicen en la ofrenda de paz.
+4:32 Y si trae un cordero como su ofrenda por el pecado, hembra sin defecto la traerá.
+4:33 Apoyará su mano sobre la cabeza de la ofrenda por el pecado y la degollará como ofrenda por el pecado en el lugar en que se degüella la ofrenda de elevación.
+4:33.1 Y la degollará como ofrenda por el pecado || Que su degüello sea con intención de ofrenda por el pecado (Zevajim 7).
+4:34 Tomará el sacerdote de la sangre de la ofrenda por el pecado con su dedo y la pondrá sobre los cuernos del altar de la ofrenda de elevación, y toda su sangre la derramará en la base del altar.
+4:35 Toda su grasa la quitará, como se quita la grasa del cordero del sacrificio de paz, y las quemará el sacerdote en el altar, sobre las ofrendas de fuego del Eterno; y expiará por él el sacerdote por su pecado que pecó, y le será perdonado.
+4:35.1 Como se quita la grasa del cordero || Cuyas partes aumentan con la cola; también la ofrenda por el pecado, cuando viene de cordera, requiere la cola con las partes.
+4:35.2 Sobre las ofrendas de fuego del Eterno || Sobre las hogueras de fuego hechas para el Nombre; en laaz, פוא״ייליש.
+5:1 Y un alma, cuando peque: que oyó voz de juramento, y es testigo, o vio, o supo, si no declara, cargará su culpa;
+5:1.1 Que oyó voz de juramento || Sobre algo de lo que es testigo: que lo hicieron jurar con juramento que, si sabía testimonio para alguien, testificara por él (Sifrá).
+5:2 o un alma que toque cualquier cosa impura, o cadáver de animal silvestre impuro, o cadáver de animal doméstico impuro, o cadáver de reptil impuro, y se le oculte, y sea impuro, y sea culpable;
+5:2.1 O un alma que toque… || Y después de esta impureza coma de lo sagrado o entre en el Santuario, que es algo que, a propósito, tiene castigo de ser cortado. En el tratado de Shevuot (folio 14) se interpreta así.
+5:2.2 Y se le oculte || La impureza.
+5:2.3 Y sea culpable || Por comer de lo sagrado o por entrar en el Santuario.
+5:3 o cuando toque impureza de persona, en cualquier impureza suya con que se haga impuro, y se le oculte, y él lo supo, y sea culpable;
+5:3.1 Impureza de persona || Es la impureza de muerto.
+5:3.2 En cualquier impureza suya || Para incluir la impureza del contacto con hombres y mujeres que tienen flujo.
+5:3.3 Con que se haga impuro || Para incluir al que toca al que tuvo relación con una menstruante.
+5:3.4 Con ella || Para incluir al que traga cadáver de ave pura (Sifrá).
+5:3.5 Y se le oculte || Y no lo supo, que olvidó la impureza.
+5:3.6 Y sea culpable || Por comer de lo sagrado o por entrar en el Santuario.
+5:4 o un alma, cuando jure, pronunciando con los labios, para hacer mal o para hacer bien, en todo lo que pronuncie una persona con juramento, y se le oculte, y él lo supo, y sea culpable por una de estas cosas:
+5:4.1 Con los labios || Y no en el corazón (allí mismo).
+5:4.2 Para hacer mal || A sí mismo.
+5:4.3 O para hacer bien || A sí mismo; como «comeré» y «no comeré», «dormiré» y «no dormiré» (Shevuot 27).
+5:4.4 En todo lo que pronuncie || Para incluir lo pasado.
+5:4.5 Y se le oculte || Y transgredió su juramento. Todos estos, con una ofrenda que sube y baja, como se explica aquí. Pero el juramento en que hay negación de dinero no es con esta ofrenda, sino con ofrenda por la culpa.
+5:5 será que, cuando sea culpable por una de estas cosas, confesará aquello en que pecó
+5:6 y traerá su ofrenda por la culpa al Eterno por su pecado que pecó: una hembra de las ovejas, cordera o cabra, como ofrenda por el pecado; y expiará por él el sacerdote de su pecado.
+5:7 Y si no alcanza su mano lo suficiente para un cordero, traerá como su ofrenda por la culpa que pecó dos tórtolas o dos pichones de paloma al Eterno: uno para ofrenda por el pecado y uno para ofrenda de elevación.
+5:8 Los traerá al sacerdote, y este ofrecerá primero el de la ofrenda por el pecado; le cortará la cabeza con la uña frente a la nuca, sin separarla.
+5:8.1 Ofrecerá primero el de la ofrenda por el pecado || La ofrenda por el pecado precede a la ofrenda de elevación (Sifrá). ¿A qué se parece esto? A un abogado que entró a apaciguar: apaciguó el abogado, y entra el regalo tras él (Zevajim 7).
+5:8.2 Sin separarla || No corta sino uno de los dos conductos (Julín 21).
+5:8.3 La nuca || Es lo alto de la cabeza, que baja hacia el lado del cuello.
+5:8.4 Frente a la nuca || Frente a lo que mira a la nuca; y es todo el largo de la parte de atrás del cuello (allí, 19).
+5:9 Rociará de la sangre de la ofrenda por el pecado sobre la pared del altar, y lo que quede de la sangre se exprimirá en la base del altar; ofrenda por el pecado es.
+5:9.1 Rociará de la sangre de la ofrenda por el pecado || En la ofrenda de elevación no requirió sino exprimir, y en la ofrenda por el pecado, rociar y exprimir: sostiene la nuca y salpica, y la sangre salta y va al altar.
+5:9.2 Ofrenda por el pecado es || Con su intención, es válida; sin su intención, no es válida (Sifrá).
+5:10 Y del segundo hará ofrenda de elevación según la norma; y expiará por él el sacerdote de su pecado que pecó, y le será perdonado.
+5:10.1 Según la norma || Según la regla que se dice en la ofrenda de elevación voluntaria del ave, al comienzo del pasaje.
+5:11 Y si no alcanza su mano para dos tórtolas o para dos pichones de paloma, traerá como su ofrenda por lo que pecó la décima parte de una efá de flor de harina como ofrenda por el pecado; no pondrá sobre ella aceite ni pondrá sobre ella incienso, porque ofrenda por el pecado es.
+5:11.1 Porque ofrenda por el pecado es || Y no es justo que su ofrenda esté adornada (Menajot 6).
+5:11.1* Cordero, dos aves o un puñado de harina: la misma expiación para todos, según lo que cada uno alcance.
+5:12 La traerá al sacerdote, y tomará el sacerdote de ella su puñado lleno, su recuerdo, y lo quemará en el altar, sobre las ofrendas de fuego del Eterno; ofrenda por el pecado es.
+5:12.1 Ofrenda por el pecado es || Si se tomó el puñado y se quemó con su intención, es válida; sin su intención, no es válida.
+5:13 Y expiará por él el sacerdote por su pecado que pecó en una de estas cosas, y le será perdonado; y será del sacerdote, como la ofrenda vegetal».
+5:13.1 Por su pecado que pecó || Aquí cambió la Escritura; pues en la riqueza y en la pobreza se dijo «de su pecado», y aquí, en la extrema pobreza, se dijo «por su pecado». Precisaron nuestros maestros de aquí: que, si pecó cuando era rico y apartó dinero para una cordera o una cabra, y se empobreció, traiga con una parte de él dos tórtolas; si apartó dinero para dos tórtolas y se empobreció, traiga con una parte de él la décima de una efá; si apartó dinero para la décima de una efá y se enriqueció, añada a él y traiga la ofrenda del rico. Por eso se dijo aquí «por su pecado».
+5:13.2 En una de estas cosas || En una de las tres expiaciones que se dicen en el tema: o en la riqueza, o en la pobreza, o en la extrema pobreza. ¿Y qué enseña? ¿Acaso los más graves de ellos serán con cordera o cabra, y los leves serán con ave, y los más leves de los leves serán con la décima de una efá? La Escritura enseña: «en una de estas cosas», para igualar los leves a los graves para la cordera y la cabra, si alcanza su mano, y los graves a los leves para la décima de una efá, en la extrema pobreza (Sifrá).
+5:13.3 Y será del sacerdote, como la ofrenda vegetal || Para enseñar sobre la ofrenda vegetal del que pecó que su resto se come. Esto, según su sentido simple. Y nuestros maestros interpretaron: «y será del sacerdote»: y si este que pecó es sacerdote, será como la demás ofrenda vegetal voluntaria del sacerdote, que es «entera será, no se comerá» (Sifrá).
+5:14 Habló el Eterno a Moshé, diciendo:
+5:15 «Un alma, cuando cometa una infidelidad y peque por error en las cosas santas del Eterno, traerá su ofrenda por la culpa al Eterno: un carnero sin defecto, de las ovejas, según tu valuación en siclos de plata, según el siclo del Santuario, para ofrenda por la culpa.
+5:15.1 Cuando cometa una infidelidad [meilá] || Meilá, en todo lugar, no es sino cambiar. Y así dice: «y fueron infieles al Dios de sus padres, y se prostituyeron tras los dioses de los pueblos de la tierra» (1 Crónicas 5). Y así dice de la mujer sospechosa: «y comete contra él una infidelidad» (Números 5).
+5:15.2 Y peque por error en las cosas santas del Eterno || Que sacó provecho de lo consagrado. ¿Y dónde se le advirtió? Se dijo aquí «pecar», y se dijo allí «pecar», en la ofrenda alzada: «y no cargarán por ello pecado» (Levítico 22). Así como allí advirtió, también aquí advirtió. Si es así, así como allí no advirtió sino al que come, también aquí no advirtió sino al que come. La Escritura enseña: «cometa una infidelidad»: incluyó (Sifrá).
+5:15.3 En las cosas santas del Eterno || Las que son exclusivas del Nombre; quedan fuera las cosas santas leves (allí mismo).
+5:15.4 Un carnero [áyil] || Expresión de fuerte, como en «y a los fuertes [eilei] de la tierra tomó» (Ezequiel 17). También aquí, fuerte: de dos años (Sifrá).
+5:15.5 Según tu valuación en siclos de plata || Que valga dos selas.
+5:16 Lo que pecó de lo santo pagará, y su quinta parte añadirá sobre ello, y lo dará al sacerdote; y el sacerdote expiará por él con el carnero de la ofrenda por la culpa, y le será perdonado.
+5:16.1 Lo que pecó de lo santo pagará || El capital y un quinto, a lo consagrado.
+5:17 Y si un alma peca y hace uno de todos los mandamientos del Eterno que no deben hacerse, y no lo supo, y es culpable, cargará su culpa.
+5:17.1 Y no lo supo, y es culpable, y traerá || Este tema habla del que le vino a la mano algo en duda de ser cortado, y no supo si transgredió o no. Por ejemplo: grasa prohibida y grasa permitida delante de él, y creyó que ambas eran permitidas y comió una. Le dijeron: «Una era de grasa prohibida», y no supo si comió la que era de grasa prohibida. Este trae una ofrenda por la culpa en duda, y ella lo protege mientras no se le haga conocer que ciertamente pecó; y si se le hace conocer después de un tiempo, traerá ofrenda por el pecado (Keritot 22).
+5:17.2 Y no lo supo, y es culpable, cargará su culpa || Rabí Yosé el galileo dice: he aquí que la Escritura castigó al que no supo; cuánto más castigará al que supo. Rabí Yosé dice: si quieres saber la recompensa de los justos, sal y aprende del primer Adam, a quien no se le mandó sino un mandamiento de no hacer, y lo transgredió. Mira cuántas muertes le fueron decretadas a él y a sus generaciones. ¿Y qué medida es mayor, la del bien o la del castigo? Di: la medida del bien. Si con la medida del castigo, que es menor, mira cuántas muertes le fueron decretadas a él y a sus generaciones, con la medida del bien, que es mayor, el que se abstiene de lo invalidado y de lo sobrante y ayuna en Yom Kipur, cuánto más alcanzará mérito para sí, para sus generaciones y para las generaciones de sus generaciones hasta el fin de todas las generaciones. Rabí Akivá dice: he aquí que dice: «por boca de dos testigos o tres…» (Deuteronomio 17). Si el testimonio se sostiene con dos, ¿por qué te especificó la Escritura tres? Sino para traer al tercero, para ser severo con él y hacer su juicio igual al de estos en cuanto al castigo del falso testimonio. Si así castigó la Escritura al que se une a los que transgreden como a los que transgreden, cuánto más pagará buena recompensa al que se une a los que cumplen un mandamiento como a los que lo cumplen (Sanhedrín 9). Rabí Elazar ben Azaryá dice: «Cuando siegues tu mies en tu campo y olvides una gavilla en el campo», he aquí que dice: «para que te bendiga…» (Deuteronomio 24): fijó la Escritura bendición para aquel por cuya mano vino un mandamiento sin que lo supiera. Di, entonces: si tenía un sela atado en su orla, y se le cayó, y lo encontró un pobre y se sustentó con él, he aquí que el Santo, bendito sea, le fija bendición (Sifrá).
+5:17.2* De un castigo por algo hecho sin saber, tres maestros sacan la misma conclusión: cuánto mayor es la recompensa por el bien, incluso el que se hizo sin saberlo.
+5:18 Traerá un carnero sin defecto, de las ovejas, según tu valuación, para ofrenda por la culpa, al sacerdote; y expiará por él el sacerdote por el error en que erró y él no lo supo, y le será perdonado.
+5:18.1 Según tu valuación, para ofrenda por la culpa || Según la valuación que se dice arriba.
+5:18.2 En que erró y él no lo supo || Luego, si lo supo después de un tiempo, no le es expiado con esta ofrenda por la culpa hasta que traiga ofrenda por el pecado. ¿A qué se parece esto? A la becerra desnucada que fue desnucada, y después se halló al que mató: este será muerto (allí mismo).
+5:19 Ofrenda por la culpa es; ciertamente es culpable ante el Eterno».
+5:19.1 Ofrenda por la culpa es; ciertamente es culpable [asham hu, ashom asham] || El primero es todo con kamats, porque es un sustantivo; y el último, la mitad con kamats y la mitad con pataj, porque es expresión de verbo. Y si dices que es un versículo sin necesidad, ya está interpretado en Torat Kohanim: ashom asham, para incluir la ofrenda por la culpa de la sierva prometida, que sea un carnero de dos selas. ¿Acaso incluyo la ofrenda por la culpa del nazir y la ofrenda por la culpa del afectado de tsaráat? La Escritura enseña: «es» (allí mismo).
+5:20 Habló el Eterno a Moshé, diciendo:
+5:21 «Un alma, cuando peque y cometa una infidelidad contra el Eterno, y niegue a su compañero un depósito, o un préstamo, o un robo, o haya oprimido a su compañero,
+5:21.1 Un alma, cuando peque || Dijo Rabí Akivá: ¿qué enseña «y cometa una infidelidad contra el Eterno»? Porque todo el que presta, el que toma prestado y el que comercia no lo hace sino con testigos y con documento; por eso, cuando niega, niega a los testigos y al documento. Pero el que deposita en manos de su compañero no quiere que lo sepa alma alguna, sino el Tercero que está entre ellos; por eso, cuando niega, niega al Tercero que está entre ellos (allí mismo).
+5:21.1* Engañar al prójimo se llama aquí infidelidad «contra el Eterno». No hay asunto entre dos personas del que Él no sea testigo.
+5:21.2 Un préstamo [bitsúmet yad] || Que puso [sam] en su mano dinero para negociar, o en préstamo.
+5:21.3 O un robo || Que robó algo de su mano.
+5:21.4 O haya oprimido || Es el salario del jornalero (allí mismo).
+5:22 o haya hallado un objeto perdido y lo niegue, y jure en falso sobre una de todas las cosas que hace la persona para pecar en ellas,
+5:22.1 Y lo niegue || Que negó «sobre una de todas» estas «cosas que hace la persona para pecar» y jurar en falso para negar dinero.
+5:23 será que, cuando peque y sea culpable, devolverá lo robado que robó, o lo oprimido que oprimió, o el depósito que se depositó con él, o el objeto perdido que halló,
+5:23.1 Cuando peque y sea culpable || Cuando reconozca por sí mismo volver en teshuvá, y tenga en su mente confesar que pecó y es culpable.
+5:24 o todo aquello sobre lo que haya jurado en falso; lo pagará en su capital, y sus quintos añadirá sobre ello; a aquel de quien es lo dará en el día de su culpa.
+5:24.1 En su capital [beroshó] || Es el capital, la cabeza [rosh] del dinero.
+5:24.2 Y sus quintos || La Torá incluyó muchos quintos para un mismo capital: que, si negó el quinto y juró y confesó, vuelve y trae un quinto sobre ese quinto. Y así sigue añadiendo hasta que el capital sobre el que jura sea menos del valor de una perutá (Bavá Kamá 103).
+5:24.3 A aquel de quien es || A aquel de quien es el dinero (allí mismo).
+5:25 Y su ofrenda por la culpa traerá al Eterno: un carnero sin defecto, de las ovejas, según tu valuación, para ofrenda por la culpa, al sacerdote.
+5:26 Y expiará por él el sacerdote ante el Eterno, y le será perdonado por cualquiera de las cosas que hizo para ser culpable en ella».

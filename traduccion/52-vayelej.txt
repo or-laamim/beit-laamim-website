@@ -1,0 +1,62 @@
+# Vayélej · Deuteronomio 31:1–31:30
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+31:1 Fue Moshé y habló estas palabras a todo Israel,
+31:2 y les dijo: «De ciento veinte años soy yo hoy; no podré más salir y entrar; y el Eterno me dijo: "No pasarás este Yardén".
+31:2.1 Fue Moshé…, soy yo hoy || Hoy se llenaron mis días y mis años: en este día nací y en este día moriré (Sotá 13).
+31:2.2 No podré más salir y entrar || ¿Acaso porque se debilitó su fuerza? La Escritura enseña: «no se oscureció su ojo ni huyó su frescura». Sino, ¿qué es «no podré»? No tengo permiso, que me fue tomado el permiso y fue dado a Yehoshúa. Otra explicación: «salir y entrar» en palabras de la Torá: enseña que se le cerraron las tradiciones y las fuentes de la sabiduría (Sotá 13).
+31:2.3 Y el Eterno me dijo || Esta es la explicación de «no podré más salir y entrar»: porque el Eterno me dijo.
+31:3 El Eterno, tu Dios, Él pasa delante de ti; Él destruirá a estas naciones de ante ti, y las heredarás; Yehoshúa, él pasa delante de ti, como habló el Eterno.
+31:4 Y hará el Eterno con ellas como hizo con Sijón y con Og, reyes del emoreo, y con su tierra, que los destruyó.
+31:5 Y las pondrá el Eterno ante ustedes, y les harán según todo el mandamiento que les mandé.
+31:6 Sean fuertes y valientes; no teman ni se quiebren ante ellos, porque el Eterno, tu Dios, Él es el que va contigo; no te soltará ni te abandonará».
+31:6.1 No te soltará || No te dará soltura para que seas abandonado por Él.
+31:7 Llamó Moshé a Yehoshúa y le dijo ante los ojos de todo Israel: «Sé fuerte y valiente, porque tú entrarás con este pueblo a la tierra que juró el Eterno a sus padres darles, y tú se la harás heredar.
+31:7.1 Porque tú entrarás con este pueblo || [En el Targum] «porque tú entrarás con este pueblo»: Moshé le dijo a Yehoshúa: «Los ancianos de la generación estarán contigo; todo según su parecer y su consejo». Pero el Santo, bendito sea, dijo a Yehoshúa: «porque tú harás entrar a los hijos de Israel a la tierra que les juré» [31:23]: harás entrar, aun contra su voluntad; todo depende de ti: toma un palo y golpéales la coronilla. Un solo conductor para la generación, y no dos conductores para la generación (Sanhedrín 8).
+31:8 Y el Eterno, Él es el que va delante de ti; Él estará contigo, no te soltará ni te abandonará; no temas ni te quiebres».
+31:9 Escribió Moshé esta Torá y la dio a los sacerdotes, hijos de Leví, que cargaban el arca del pacto del Eterno, y a todos los ancianos de Israel.
+31:9.1 Escribió Moshé… y la dio || Cuando se terminó toda ella, la dio a los hijos de su tribu (véase Sifrí, Deuteronomio 34).
+31:10 Les mandó Moshé, diciendo: «Al cabo de siete años, en el tiempo del año de la remisión, en la fiesta de Sucot,
+31:10.1 Al cabo de siete años || En el primer año del [nuevo] ciclo, en el octavo. ¿Y por qué lo llama «año de la remisión»? Porque todavía se aplica en él el séptimo, en la siega del séptimo que sale a la salida del séptimo.
+31:11 cuando venga todo Israel a aparecer ante el rostro del Eterno, tu Dios, en el lugar que escoja, leerás esta Torá frente a todo Israel, a sus oídos.
+31:11.1 Leerás esta Torá || El rey leía desde el comienzo de «estas son las palabras» [Deuteronomio 1], como se dice en el tratado de Sotá (folio 41), sobre una plataforma de madera que hacían en el patio.
+31:12 Reúne al pueblo, los hombres, las mujeres, los niños y tu extranjero que está en tus puertas, para que oigan y para que aprendan, y teman al Eterno, su Dios, y guarden para hacer todas las palabras de esta Torá.
+31:12.1 Los hombres || Para aprender.
+31:12.2 Y las mujeres || Para oír.
+31:12.3 Y los niños || ¿Para qué vienen? Para dar recompensa a los que los traen (Jaguigá 3).
+31:12.3* Una casa de estudio donde caben los bebés que lloran, las mujeres y el extranjero. Esa es la foto que la Torá quiere cada siete años.
+31:13 Y sus hijos que no supieron oirán y aprenderán a temer al Eterno, su Dios, todos los días que ustedes vivan sobre la tierra a la que ustedes pasan el Yardén para heredarla».
+31:14 Dijo el Eterno a Moshé: «He aquí que se acercaron tus días para morir; llama a Yehoshúa y párense en la Tienda de Reunión, y le mandaré». Fue Moshé, y Yehoshúa, y se pararon en la Tienda de Reunión.
+31:14.1 Y le mandaré || Y lo animaré.
+31:15 Y apareció el Eterno en la Tienda, en columna de nube, y se puso la columna de nube a la entrada de la Tienda.
+31:16 Dijo el Eterno a Moshé: «He aquí que tú yacerás con tus padres, y se levantará este pueblo y se prostituirá tras los dioses extraños de la tierra a la que él entra, en medio de ella, y me abandonará y romperá mi pacto que corté con él.
+31:16.1 Extraños de la tierra || Las naciones de la tierra.
+31:17 Y se encenderá mi ira contra él en aquel día, y los abandonaré y ocultaré mi rostro de ellos; y será para ser devorado, y lo hallarán muchos males y angustias; y dirá en aquel día: "¿No es porque no está mi Dios en medio de mí que me hallaron estos males?".
+31:17.1 Y ocultaré mi rostro || Como si no viera en su angustia.
+31:18 Y Yo ocultar, ocultaré mi rostro en aquel día, por todo el mal que hizo, porque se volvió a otros dioses.
+31:19 Y ahora, escriban para ustedes este cántico, y enséñalo a los hijos de Israel; ponlo en su boca, para que me sea este cántico por testigo entre los hijos de Israel.
+31:19.1 Este cántico || Desde «presten oído, cielos» hasta «y expiará su tierra, su pueblo» [Deuteronomio 32:1–43].
+31:20 Porque lo haré entrar a la tierra que juré a sus padres, que mana leche y miel, y comerá y se saciará y engordará, y se volverá a otros dioses y los servirán, y me despreciarán, y romperá mi pacto.
+31:20.1 Y me despreciarán [niatsuni] || Y me harán enojar; y así todo niúts es expresión de enojo.
+31:21 Y será, cuando lo hallen muchos males y angustias, que responderá este cántico ante él por testigo, porque no se olvidará de la boca de su descendencia; porque conozco su impulso, lo que hace hoy, antes de que lo haga entrar a la tierra que juré».
+31:21.1 Y responderá este cántico ante él por testigo || Que le advertí en él de todo lo que lo halla.
+31:21.2 Porque no se olvidará de la boca de su descendencia || He aquí que esta es una promesa a Israel: que la Torá no se olvida de su descendencia por completo.
+31:21.2* Incluso anunciando la caída, Dios deja escrita una certeza: lo aprendido no se perderá del todo.
+31:22 Escribió Moshé este cántico en aquel día y lo enseñó a los hijos de Israel.
+31:23 Y mandó a Yehoshúa, hijo de Nun, y dijo: «Sé fuerte y valiente, porque tú harás entrar a los hijos de Israel a la tierra que les juré, y Yo estaré contigo».
+31:23.1 Y mandó a Yehoshúa, hijo de Nun || Se refiere arriba, a la Presencia divina, como está explicado: «a la tierra que les juré».
+31:24 Y fue, cuando acabó Moshé de escribir las palabras de esta Torá en un libro, hasta terminarlas,
+31:25 que mandó Moshé a los levitas que cargaban el arca del pacto del Eterno, diciendo:
+31:26 «Tomen este libro de la Torá y pónganlo al lado del arca del pacto del Eterno, su Dios, y estará allí contra ti por testigo.
+31:26.1 Tomen [lakóaj] || Como «recordar» [zajor] (Éxodo 20), «guardar» [shamor] (Deuteronomio 5), «andar» [haloj] (Jeremías 2).
+31:26.2 Al lado del arca del pacto del Eterno || Discutieron sobre esto los sabios de Israel en Bavá Batrá (folio 14): hay de ellos quien dice: una tabla sobresalía del arca por afuera, y allí estaba puesto; y hay quien dice: al lado de las tablas estaba puesto, dentro del arca.
+31:27 Porque yo conozco tu rebeldía y tu dura cerviz; he aquí que, viviendo yo todavía con ustedes hoy, rebeldes fueron con el Eterno, ¡y cuánto más después de mi muerte!
+31:28 Reúnanme a todos los ancianos de sus tribus y a sus oficiales, y hablaré a sus oídos estas palabras, y pondré por testigos contra ellos al cielo y a la tierra.
+31:28.1 Reúnanme || Y no tocaron aquel día las trompetas para reunir a la asamblea, porque está dicho (Números 10): «haz para ti», y no puso a Yehoshúa al mando de ellas; y también en su vida se guardaron, el día de su muerte, para cumplir lo que está dicho (Eclesiastés 8): «y no hay dominio en el día de la muerte» (Tanjumá, Vayejí y Behaalotjá).
+31:28.2 Y pondré por testigos contra ellos al cielo y a la tierra || Y si dices: he aquí que ya los puso por testigos arriba, «pongo por testigos contra ustedes hoy…» [30:19]: allí lo dijo a Israel, pero al cielo y a la tierra no se lo dijo; y ahora viene a decir: «presten oído, cielos…» (Deuteronomio 32).
+31:29 Porque sé que, después de mi muerte, corromperse, se corromperán, y se apartarán del camino que les mandé, y los encontrará el mal al final de los días, cuando hagan el mal a los ojos del Eterno, para airarlo con la obra de sus manos».
+31:29.1 Después de mi muerte, corromperse, se corromperán || Y he aquí que todos los días de Yehoshúa no se corrompieron, como está dicho: «y sirvió el pueblo al Eterno todos los días de Yehoshúa» (Jueces 2). De aquí [se aprende] que el alumno de una persona le es querido como su propio cuerpo: todo el tiempo que Yehoshúa vivía, le parecía a Moshé como si él viviera.
+31:29.1* Un maestro sigue vivo mientras vive quien aprendió de él.
+31:30 Y habló Moshé a los oídos de toda la asamblea de Israel las palabras de este cántico, hasta terminarlas:

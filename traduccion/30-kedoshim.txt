@@ -1,0 +1,191 @@
+# Kedoshim · Levítico 19:1–20:27
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+19:1 Habló el Eterno a Moshé, diciendo:
+19:2 «Habla a toda la congregación de los hijos de Israel y diles: Santos serán, porque santo soy Yo, el Eterno, su Dios.
+19:2.1 Habla a toda la congregación de los hijos de Israel || Enseña que este pasaje se dijo en asamblea, porque la mayoría de los fundamentos de la Torá dependen de él (Sifrá).
+19:2.1* La santidad no se enseñó a unos pocos en privado. Se dijo delante de todos, porque es tarea de todos.
+19:2.2 Santos serán || Estén apartados de las uniones prohibidas y de la transgresión; pues en todo lugar en que encuentras una cerca ante la desnudez, encuentras santidad: «mujer prostituta y profanada…, Yo soy el Eterno, que los santifico» (Levítico 21); «y no profanará su descendencia, Yo soy el Eterno, que lo santifico» (allí mismo); «santos serán…, mujer prostituta y profanada» (allí mismo).
+19:3 Cada hombre a su madre y a su padre temerán, y mis Shabatot guardarán; Yo soy el Eterno, su Dios.
+19:3.1 Cada hombre a su madre y a su padre temerán || Cada uno de ustedes temerá a su padre y a su madre; este es su sentido simple. Y su interpretación: no tengo sino al hombre. La mujer, ¿de dónde? Cuando dice «temerán», he aquí dos. Si es así, ¿por qué se dijo «hombre»? Que el hombre tiene en su mano hacerlo, pero la mujer tiene autoridad de otros sobre ella (Sifrá; Kidushín 30).
+19:3.2 A su madre y a su padre temerán || Aquí adelantó la madre al padre, porque está revelado ante Él que el hijo teme a su padre más que a su madre. Y en el honrar adelantó el padre a la madre, porque está revelado ante Él que el hijo honra a su madre más que a su padre, porque ella lo atrae con palabras (allí mismo).
+19:3.3 Y mis Shabatot guardarán || Puso el Shabat junto al temor del padre, para decir: aunque te advertí sobre el temor del padre, si te dice: «Profana el Shabat», no le hagas caso. Y así en todos los demás mandamientos (Bavá Metsiá 32).
+19:3.4 Yo soy el Eterno, su Dios || Tú y tu padre están obligados a mi honor; por eso no le hagas caso para anular mis palabras. ¿Qué es temor? No se sentará en su lugar, ni hablará en su lugar, ni contradirá sus palabras. ¿Y qué es honra? Le da de comer y de beber, lo viste y lo calza, lo entra y lo saca (Kidushín 31).
+19:4 No se vuelvan a los ídolos, y dioses de fundición no se harán; Yo soy el Eterno, su Dios.
+19:4.1 No se vuelvan a los ídolos [elilim] || Para servirlos. Elilim es expresión de al, «no»: como nada es considerado.
+19:4.2 Y dioses de fundición || Al principio son «ídolos»; y si te vuelves tras ellos, tu final es hacerlos dioses (Sifrá).
+19:4.3 No se harán || No harán para otros, ni otros para ustedes. Y si dices: no harán para sí mismos, pero otros harán para ustedes, ya está dicho: «no tendrás» (Éxodo 20), ni tuyo ni de otros.
+19:5 Y cuando sacrifiquen un sacrificio de paz al Eterno, para su aceptación lo sacrificarán.
+19:5.1 Y cuando sacrifiquen… || No se dijo este pasaje sino para enseñar que su degüello no sea sino con intención de comerlo dentro de este tiempo; pues, si es para fijarles el tiempo de comer, ya está dicho (Levítico 7): «y si es voto o donación el sacrificio de su ofrenda…» (Sifrá).
+19:5.2 Para su aceptación lo sacrificarán || Que el principio de su degüello sea con intención de satisfacción, para que les sea de aceptación; que, si piensan sobre él un pensamiento que invalida, no será aceptado por ustedes ante mí.
+19:5.3 Para su aceptación || אפיי״צימנטו [apaciguamiento]; esto es según su sentido simple. Y nuestros maestros aprendieron de aquí que el que se ocupa sin intención en las cosas santas las invalida, pues se necesita que tenga intención de degollar (Zevajim 47; Julín 13).
+19:6 En el día de su sacrificio se comerá, y al día siguiente; y lo que quede hasta el tercer día en el fuego se quemará.
+19:6.1 En el día de su sacrificio se comerá || Cuando lo sacrifiquen, degüéllenlo con intención de este tiempo que ya les fijé.
+19:7 Y si llega a comerse en el tercer día, cosa invalidada es, no será aceptado;
+19:7.1 Y si llega a comerse… || Si no es asunto de «fuera de su tiempo», pues ya está dicho: «y si llega a comerse de la carne de su sacrificio de paz…» (Levítico 7), dalo como asunto de «fuera de su lugar». ¿Acaso serán culpables de ser cortados por comerlo? La Escritura enseña: «y el alma que coma de ella cargará su culpa»: «de ella», y no de su semejante; queda fuera el degollado con pensamiento de «fuera de su lugar» (Zevajim 28).
+19:7.2 Cosa invalidada [pigul] || Abominable, como en «y caldo de abominaciones [pigulim] en sus vasijas» (Isaías 65).
+19:8 el que lo coma cargará su culpa, porque lo santo del Eterno profanó, y será cortada esa alma de su pueblo.
+19:8.1 El que lo coma cargará su culpa || Del sobrante propiamente dicho habla la Escritura. Y no es castigado con ser cortado por el degollado con pensamiento de «fuera de su lugar», pues ya lo excluyó la Escritura; y este habla del sobrante propiamente dicho. Y en el tratado de Keritot (folio 5) lo aprendieron de una analogía verbal.
+19:9 Cuando sieguen la siega de su tierra, no acabarás la orilla de tu campo al segar, y las espigas caídas de tu siega no recogerás.
+19:9.1 No acabarás la orilla de tu campo || Que deje una orilla [peá] al final de su campo (véase Sifrá).
+19:9.2 Las espigas caídas de tu siega || Las espigas que caen en la hora de la siega, una o dos; pero tres no son «caídas» (Peá 6).
+19:10 Tu viña no rebuscarás, y los granos caídos de tu viña no recogerás; para el pobre y para el extranjero los dejarás; Yo soy el Eterno, su Dios.
+19:10.1 No rebuscarás [teolel] || No tomes los racimitos que hay en ella, y se reconocen. ¿Cuáles son racimitos? Todo el que no tiene ni hombro ni goteo (Sifrá).
+19:10.2 Los granos caídos de tu viña || Los granos de uva que caen en la hora de la vendimia.
+19:10.3 Yo soy el Eterno, su Dios || Juez para cobrar; y no cobro de ustedes sino almas, como está dicho: «no robes al débil…, porque el Eterno defenderá su causa…» (Proverbios 22).
+19:10.3* No dice «dale al pobre», dice «déjale». Es suyo, y entra a recogerlo con sus manos, sin deber un favor.
+19:11 No hurtarán, no negarán y no mentirán, cada uno a su prójimo.
+19:11.1 No hurtarán || Advertencia para el que hurta dinero. Pero «no hurtarás», de las diez palabras, es advertencia para el que hurta personas: es una cosa que se aprende de su tema, algo por lo que se es reo de muerte por la casa de juicio.
+19:11.2 Y no negarán || Porque está dicho (Levítico 5): «y lo niegue», que paga el capital y un quinto, aprendimos el castigo. La advertencia, ¿de dónde? La Escritura enseña: «y no negarán».
+19:11.3 Y no mentirán || Porque está dicho (allí mismo): «y jure en falso», que pagará el capital y un quinto, aprendimos el castigo. La advertencia, ¿de dónde? La Escritura enseña: «y no mentirán».
+19:11.4 No hurtarán, no negarán, no mentirán y no jurarán || Si hurtaste, tu final es negar; tu final es mentir; tu final es jurar en falso.
+19:12 Y no jurarán por mi Nombre en falso, pues profanarías el Nombre de tu Dios; Yo soy el Eterno.
+19:12.1 Y no jurarán por mi Nombre || ¿Por qué se dijo? Porque está dicho: «no tomarás el Nombre del Eterno, tu Dios, en vano» (Éxodo 20). ¿Acaso no será culpable sino por el Nombre exclusivo? ¿De dónde incluir todos los demás nombres? La Escritura enseña: «y no jurarán por mi Nombre en falso»: todo nombre que tengo (Sifrá).
+19:13 No oprimirás a tu compañero ni robarás; no pernoctará el salario del jornalero contigo hasta la mañana.
+19:13.1 No oprimirás || Es el que retiene el salario del jornalero (Bavá Metsiá 61).
+19:13.2 No pernoctará || Es expresión de femenino, y se refiere a «la paga [peulá]».
+19:13.3 Hasta la mañana || Del jornalero de día habla la Escritura, que sale desde que se puso el sol; por eso el tiempo de cobrar su salario es toda la noche. Y en otro lugar dice: «y no se pondrá sobre él el sol» (Deuteronomio 24): habla del jornalero de noche, cuyo trabajo se completa desde que sube el alba; por eso el tiempo de cobrar su salario es todo el día. Porque la Torá dio tiempo al dueño de casa, un plazo, para buscar dinero (Bavá Metsiá 110).
+19:14 No maldecirás al sordo, y delante del ciego no pondrás tropiezo; temerás a tu Dios; Yo soy el Eterno.
+19:14.1 No maldecirás al sordo || No tengo sino al sordo. ¿De dónde incluir a toda persona? La Escritura enseña: «en tu pueblo no maldecirás» (Éxodo 22). Si es así, ¿por qué se dijo «sordo»? Así como el sordo se distingue en que está en vida, también todo el que está en vida; queda fuera el muerto, que no está en vida (Sifrá).
+19:14.2 Y delante del ciego no pondrás tropiezo || Delante del que es ciego en una cosa no des un consejo que no le conviene. No digas: «Vende tu campo y cómprate un asno», y tú lo rodeas y se lo quitas (allí mismo).
+19:14.3 Temerás a tu Dios || Porque esta cosa no está entregada a las criaturas, para saber si la intención de este es para bien o para mal, y puede escabullirse y decir: «Para bien pensé», por eso se dijo de él: «temerás a tu Dios», que conoce tus pensamientos. Y así, en toda cosa entregada al corazón de la persona que la hace, y que las demás criaturas no reconocen, se dijo «temerás a tu Dios».
+19:15 No harán injusticia en el juicio; no favorecerás al débil ni honrarás al grande; con justicia juzgarás a tu prójimo.
+19:15.1 No harán injusticia en el juicio || Enseña que el juez que corrompe el juicio se llama injusto, odiado y detestado, proscrito y abominación. Pues la injusticia se llama abominación, como está dicho: «porque abominación del Eterno…, todo el que hace injusticia» (Deuteronomio 25); y la abominación se llama proscrito y detestable, como está dicho: «no traerás abominación a tu casa, y serás proscrito como ella; la detestarás…» (allí, 7).
+19:15.2 No favorecerás al débil || Que no digas: «Este es pobre, y el rico está obligado a sustentarlo; lo haré ganar en el juicio, y resultará sustentado con honra» (Sifrá).
+19:15.3 Ni honrarás al grande || Que no digas: «Este es rico, este es hijo de grandes, ¿cómo lo avergonzaré y veré su vergüenza? Hay castigo en la cosa». Por eso se dijo: «ni honrarás al grande».
+19:15.4 Con justicia juzgarás a tu prójimo || Según su sentido. Otra explicación: juzga a tu compañero hacia el lado del mérito (Shevuot 30).
+19:16 No andarás chismeando entre tu pueblo; no te quedarás quieto ante la sangre de tu compañero; Yo soy el Eterno.
+19:16.1 No andarás chismeando [rajil] || Yo digo que, porque todos los que siembran pleitos y cuentan la mala lengua van a las casas de sus compañeros a espiar [leraguel] qué mal verán o qué mal oirán para contarlo en el mercado, se llaman «los que andan rajil», los que andan espiando; en laaz, אשפיי״מנט [espionaje]. Y una prueba a mis palabras: que no encontramos chisme [rejilut] que no esté escrito con expresión de andar: «no andarás chismeando», «que andan con chisme, cobre y hierro» (Jeremías 6). Y en las demás expresiones de mala lengua no está escrito andar: «el que difama en secreto a su compañero» (Salmos 101), «lengua engañosa» (allí, 120), «lengua que habla grandezas» (allí, 12). Por eso digo que la expresión es «anda y espía [meraguel]», pues la kaf se cambia por la guímel; porque todas las letras cuya salida es de un mismo lugar se cambian unas por otras: la bet por la pe, la guímel por la kaf y la kof, la nun por la lámed, y la zayin por la tsadi. Y así, «y habló [vayeraguel] contra tu siervo» (2 Samuel 19): espió con engaño para decir mal de mí. Y así, «no espió [ragal] con su lengua» (Salmos 15). Y así, rojel, el mercader que espía tras toda mercancía; y así, el que vende perfumes para que se adornen con ellos las mujeres, porque recorre siempre las ciudades, se llama rojel, expresión de roguel. [El Targum traduce] «no comerás kurtsín», como en «y comieron los kurtsín de los judíos» (Daniel 3:8), «comió de él kurtsá en casa del rey» (Berajot 58b). Me parece a mí que era su norma comer, en casa del que recibía sus palabras, algún bocado; y esto era la conclusión que afirmaba que sus palabras se sostenían y las establecería como verdad. Y ese bocado se llama «comer kurtsín», expresión de «guiña [korets] con sus ojos» (Proverbios 6); pues así es el modo de todos los que andan chismeando: guiñar con sus ojos e insinuar las palabras de su chisme, para que no entiendan los demás que oyen.
+19:16.2 No te quedarás quieto ante la sangre de tu compañero || Para ver su muerte, pudiendo tú salvarlo; como el que se ahoga en el río, o una fiera o ladrones que vienen sobre él (Sanhedrín 73).
+19:16.2* La ley no castiga solo al que hace daño. También le pide cuentas al que miraba y podía ayudar.
+19:16.3 Yo soy el Eterno || Fiel para pagar recompensa y fiel para cobrar.
+19:17 No odiarás a tu hermano en tu corazón; reprender, reprenderás a tu prójimo, y no cargarás por él pecado.
+19:17.1 Y no cargarás por él pecado || No le hagas palidecer el rostro en público (véase Sifrá).
+19:18 No te vengarás ni guardarás rencor a los hijos de tu pueblo, y amarás a tu compañero como a ti mismo; Yo soy el Eterno.
+19:18.1 No te vengarás || Le dijo: «Préstame tu hoz». Le dijo: «No». Al día siguiente le dijo: «Préstame tu hacha». Le dijo: «No te presto, así como tú no me prestaste». Esto es venganza. ¿Y qué es guardar rencor? Le dijo: «Préstame tu hacha». Le dijo: «No». Al día siguiente le dijo: «Préstame tu hoz». Le dijo: «Aquí la tienes; no soy como tú, que no me prestaste». Esto es guardar rencor: que guarda el odio en su corazón, aunque no se venga (Sifrá; Yomá 23).
+19:18.2 Y amarás a tu compañero como a ti mismo || Dijo Rabí Akivá: esta es una gran regla en la Torá (Sifrá).
+19:18.2* Ben Azai proponía una regla todavía mayor: «Este es el libro de las generaciones del hombre» (Génesis 5), porque toda persona está hecha a imagen de Dios.
+19:19 Mis estatutos guardarán: a tu animal no harás ayuntar con otra especie; tu campo no sembrarás con dos especies; y ropa de dos especies, shaatnez, no subirá sobre ti.
+19:19.1 Mis estatutos guardarán || Y estos son: «a tu animal no harás ayuntar con otra especie…». «Estatutos»: son decretos del Rey, que no tienen razón para la cosa.
+19:19.2 Y ropa de dos especies || ¿Por qué se dijo? Porque está dicho: «no vestirás shaatnez, lana y lino juntos» (Deuteronomio 22), ¿acaso no vestirá vellones de lana y haces de lino? La Escritura enseña: «ropa». ¿De dónde incluir los fieltros? La Escritura enseña: «shaatnez»: una cosa que está alisada [shúa], hilada [tavui] y torcida [nuz]. Y digo yo que nuz es expresión de una cosa plegada y torcida una con otra para juntarla; en laaz, טישט״יר [tejer], como en «vemos los que están marchitos [nazei] en ellos» (Moed Katán 12), que explicamos como expresión de marchito, פליש״טרא [marchito]. Y la expresión shaatnez la explicó Menajem: unión de lana y lino.
+19:20 Y un hombre, cuando se acueste con una mujer con emisión de simiente, y ella sea sierva destinada a un hombre, y no fue rescatada ni se le dio libertad, habrá indagación; no morirán, porque no fue liberada.
+19:20.1 Destinada [nejerefet] a un hombre || Asignada y designada a un hombre; y no conozco semejante a ello en la Escritura. De una sierva kenaanea que es mitad sierva y mitad libre, comprometida con un siervo hebreo, al que le está permitida una sierva, habla la Escritura.
+19:20.2 Y no fue rescatada || Rescatada y no rescatada [del todo]. Y «rescate», sin especificar, es con dinero.
+19:20.3 Ni se le dio libertad || Con un documento (Sifrá).
+19:20.4 Habrá indagación [bikóret] || Ella recibe azotes, y él no. La casa de juicio debe indagar la cosa para no condenarla a muerte, «porque no fue liberada» y su compromiso no es un compromiso completo. Y nuestros maestros aprendieron de aquí (Makot 22) que, para el que está en azotes, hay lectura [keriá]: que los jueces que azotan leen sobre el azotado «si no guardas para hacer…, hará el Eterno extraordinarias tus plagas…» (Deuteronomio 28).
+19:20.5 Porque no fue liberada || Por eso no es reo de muerte por ella, pues su compromiso no es compromiso. Luego, si fue liberada, su compromiso es compromiso, y es reo de muerte (Sifrá).
+19:21 Traerá su ofrenda por la culpa al Eterno, a la entrada de la Tienda del encuentro: un carnero para ofrenda por la culpa;
+19:22 expiará por él el sacerdote con el carnero de la ofrenda por la culpa ante el Eterno, por su pecado que pecó, y se le perdonará su pecado que pecó.
+19:22.1 Y se le perdonará su pecado que pecó || Para incluir al que lo hizo a propósito como al que lo hizo por error (Sifrá).
+19:23 Cuando vengan a la tierra y planten cualquier árbol de comer, tendrán por incircunciso su fruto; tres años será para ustedes incircunciso, no se comerá.
+19:23.1 Tendrán por incircunciso [vaaraltem orlató] || Cerrarán su cerradura: estará cerrado y tapado para no obtener provecho de él.
+19:23.2 Tres años será para ustedes incircunciso || ¿Desde cuándo los cuenta? Desde la hora de plantarlo. ¿Acaso, si lo guardó, después de tres años estará permitido? La Escritura enseña: «será»: en su ser estará (Sifrá).
+19:24 En el cuarto año todo su fruto será santo, de alabanzas para el Eterno;
+19:24.1 Todo su fruto será santo || Como el segundo diezmo, del que está escrito: «y todo diezmo de la tierra…, santo es para el Eterno» (Levítico 27). Así como el segundo diezmo no se come fuera de los muros de Yerushalaim sino con rescate, también este es así. Y esta cosa es «de alabanzas para el Eterno»: que lo lleva allí para loar y alabar al Cielo (véase Berajot 35).
+19:25 y en el quinto año comerán su fruto, para aumentarles su producto; Yo soy el Eterno, su Dios.
+19:25.1 Para aumentarles su producto || Este mandamiento que guarden será para aumentarles su producto: que en recompensa de él les bendigo los frutos de lo plantado. Decía Rabí Akivá: habló la Torá frente a la mala inclinación, para que no diga la persona: «He aquí que cuatro años me aflijo por él en vano». Por eso se dijo: «para aumentarles su producto» (Sifrá).
+19:25.2 Yo soy el Eterno || Yo soy el Eterno, que prometo sobre ello, y soy fiel para guardar mi promesa.
+19:26 No comerán con la sangre; no adivinarán ni harán agüeros.
+19:26.1 No comerán con la sangre || De muchos modos se interpreta en Sanhedrín (folio 63): advertencia de que no coma de la carne de las cosas santas antes de rociar las sangres; y advertencia para el que come de un animal común antes de que salga su alma; y muchas más.
+19:26.2 No adivinarán || Como los que adivinan por la comadreja y por las aves, porque su pan se le cayó de la boca, porque un ciervo le cortó el camino (Sifrá).
+19:26.3 Ni harán agüeros [teonenu] || Expresión de tiempos [onot] y horas: que dice: «Tal día es bueno para empezar una obra, tal hora es dura para salir» (Sanhedrín 65).
+19:27 No redondearán la orilla de su cabeza, ni destruirás la orilla de tu barba.
+19:27.1 No redondearán la orilla de su cabeza || Es el que iguala sus sienes con lo de detrás de su oreja y con su frente; y resulta el contorno de su cabeza redondo alrededor, pues detrás de sus orejas las raíces de su pelo están mucho más arriba que sus sienes.
+19:27.2 La orilla de tu barba || El final de la barba y sus límites (Makot 20). Y son cinco: dos en cada mejilla, arriba, junto a la cabeza, donde es ancha y hay en ella dos orillas; y una abajo, en el mentón, el lugar de la unión de las dos mejillas (Shevuot 3).
+19:28 Incisión por un muerto no pondrán en su carne, y escritura de tatuaje no pondrán en ustedes; Yo soy el Eterno.
+19:28.1 Incisión por un muerto || Así es la costumbre de los emoreos: hacerse incisiones en la carne cuando se les muere un muerto.
+19:28.2 Escritura de tatuaje || Una escritura grabada y hundida que no se borra nunca, que la tatúan con aguja, y se pone negra para siempre.
+19:28.3 Tatuaje [kaaká] || Expresión de «y cuélgalos [vehoká]» (Números 25), «y los colgaremos [vehokaanum]» (2 Samuel 21): clavan un madero en la tierra y los cuelgan de él; resultan grabados y clavados en el suelo; en laaz, פורפו״ינט [punzado].
+19:29 No profanes a tu hija para prostituirla, para que no se prostituya la tierra y se llene la tierra de maldad.
+19:29.1 No profanes a tu hija para prostituirla || Del que entrega a su hija soltera a una relación que no es para matrimonio (Sanhedrín 76).
+19:29.2 Para que no se prostituya la tierra || Si haces así, la tierra se prostituye con sus frutos, para darlos en otro lugar y no en su tierra. Y así dice (Jeremías 3): «y se retuvieron las lluvias…» (Tosefta, Kidushín 1).
+19:30 Mis Shabatot guardarán y mi Santuario temerán; Yo soy el Eterno.
+19:30.1 Y mi Santuario temerán || No entrará con su bastón, ni con su calzado, ni con su bolsa, ni con el polvo que está sobre sus pies (Berajot 54). Y aunque Yo les advierto sobre el Santuario, «mis Shabatot guardarán»: la construcción del Santuario no aparta al Shabat (Sifrá).
+19:31 No se vuelvan a los que consultan espíritus ni a los adivinos; no los busquen para hacerse impuros con ellos; Yo soy el Eterno, su Dios.
+19:31.1 No se vuelvan || Advertencia para el que consulta espíritus [ov] y para el adivino [yidoní]. El del ov es el ventrílocuo que habla desde su axila; y el yidoní es el que mete en su boca un hueso de un animal cuyo nombre es yadúa, y el hueso habla (Sanhedrín 65).
+19:31.2 No los busquen || Para estar ocupados en ellos; que, si se ocupan de ellos, ustedes se hacen impuros ante mí, y Yo los abomino.
+19:31.3 Yo soy el Eterno, su Dios || Sepan a quién cambian por quién (Sifrá).
+19:32 Ante las canas te levantarás y honrarás el rostro del anciano; temerás a tu Dios; Yo soy el Eterno.
+19:32.1 Ante las canas te levantarás || ¿Acaso ante un viejo malvado? La Escritura enseña: «anciano [zakén]»; y no hay zakén sino el que adquirió sabiduría (Kidushín 32).
+19:32.2 Y honrarás el rostro del anciano || ¿Qué es honra? No se sentará en su lugar ni contradirá sus palabras. ¿Acaso cerrará sus ojos, como el que no lo vio? Por eso se dijo: «temerás a tu Dios»; pues esta cosa está entregada al corazón del que la hace, que no la reconoce sino él. Y de toda cosa entregada al corazón se dijo «temerás a tu Dios» (allí mismo).
+19:33 Y cuando more contigo un extranjero en su tierra, no lo maltratarán.
+19:33.1 No lo maltratarán || Maltrato de palabras: no le digas: «Ayer servías a los ídolos, y ahora vienes a estudiar Torá, que fue dada de boca del Poder divino» (Bavá Metsiá 58).
+19:34 Como un nativo de entre ustedes será para ustedes el extranjero que mora con ustedes, y lo amarás como a ti mismo, porque extranjeros fueron en la tierra de Egipto; Yo soy el Eterno, su Dios.
+19:34.1 Porque extranjeros fueron || El defecto que hay en ti no se lo digas a tu compañero (allí, 59).
+19:34.2 Yo soy el Eterno, su Dios || Tu Dios y su Dios soy Yo.
+19:35 No harán injusticia en el juicio, en la medida, en el peso ni en la capacidad.
+19:35.1 No harán injusticia en el juicio || Si es para el juez, ya está dicho: «no harán injusticia en el juicio» (versículo 15). ¿Y qué es el «juicio» que se repite aquí? Es la medida, el peso y la capacidad. Enseña que el que mide se llama juez; que, si mintió en la medida, es como el que corrompe el juicio, y se llama injusto, odiado y detestado, proscrito y abominación, y causa las cinco cosas que se dicen del juez: hace impura la tierra, profana el Nombre, aparta la Presencia divina, hace caer a Israel por la espada y los destierra de su tierra (Sifrá).
+19:35.1* El comerciante con su balanza ejerce de juez cada vez que atiende. Un peso alterado es una sentencia injusta.
+19:35.2 En la medida || Es la medida de la tierra (allí mismo).
+19:35.3 En el peso || Según su sentido.
+19:35.4 Ni en la capacidad || Es la medida de lo líquido y de lo seco (Bavá Metsiá 61).
+19:36 Balanzas justas, piedras justas, efá justa y hin justo tendrán; Yo soy el Eterno, su Dios, que los saqué de la tierra de Egipto.
+19:36.1 Piedras justas || Son las pesas contra las que se pesa.
+19:36.2 Efá || Es la medida de lo seco.
+19:36.3 Y hin || Es la medida de lo líquido.
+19:36.4 Que los saqué || Con esa condición. Otra explicación: Yo distinguí en Egipto entre una gota de primogénito y una gota que no era de primogénito, y soy fiel para cobrar del que esconde sus pesas en sal para engañar a las criaturas, que no las reconocen (Bavá Metsiá 61).
+19:37 Guardarán todos mis estatutos y todas mis leyes, y los harán; Yo soy el Eterno».
+20:1 Habló el Eterno a Moshé, diciendo:
+20:2 «Y a los hijos de Israel dirás: Cualquier hombre de los hijos de Israel, o del extranjero que mora en Israel, que dé de su descendencia a Mólej, morirá; el pueblo de la tierra lo apedreará.
+20:2.1 Y a los hijos de Israel dirás || Los castigos sobre las advertencias.
+20:2.2 Morirá || Por la casa de juicio; y si no hay fuerza en la casa de juicio, el pueblo de la tierra los ayuda (Sifrá).
+20:2.2* Los sabios rodearon la pena de muerte de tantas condiciones que un tribunal que ejecutaba a una persona en setenta años era llamado «destructor» (Makot 7).
+20:2.3 El pueblo de la tierra || El pueblo por causa del cual fue creada la tierra; el pueblo que ha de heredar la tierra por medio de estos mandamientos (allí mismo).
+20:3 Y Yo pondré mi rostro contra ese hombre, y lo cortaré de en medio de su pueblo, porque de su descendencia dio a Mólej, para hacer impuro mi Santuario y profanar mi santo Nombre.
+20:3.1 Pondré mi rostro [panai] || Mi tiempo libre [penai]: me libro de todas mis ocupaciones y me ocupo de él (allí mismo).
+20:3.2 Contra ese hombre || Y no contra la comunidad (allí mismo), pues no toda la comunidad es cortada.
+20:3.3 Porque de su descendencia dio a Mólej || Porque está dicho: «el que haga pasar a su hijo o a su hija por el fuego» (Deuteronomio 18). El hijo de su hijo y el hijo de su hija, ¿de dónde? La Escritura enseña: «porque de su descendencia dio a Mólej». La descendencia no apta, ¿de dónde? La Escritura enseña: «al dar de su descendencia a Mólej» (Sifrá; Sanhedrín 64).
+20:3.4 Para hacer impuro mi Santuario [mikdashí] || La asamblea de Israel, que está santificada para mí; como la expresión «y no profanará mis cosas santas [mikdashai]» (Levítico 21).
+20:4 Y si el pueblo de la tierra oculta sus ojos de ese hombre, al dar de su descendencia a Mólej, para no hacerlo morir,
+20:4.1 Y si oculta [haalem yaalimu] || Si ocultaron en una cosa, al final ocultarán en muchas cosas; si ocultó el Sanhedrín pequeño, al final ocultará el Sanhedrín grande (Sifrá).
+20:5 pondré Yo mi rostro contra ese hombre y contra su familia, y lo cortaré, a él y a todos los que se extravían tras él para extraviarse tras Mólej, de en medio de su pueblo.
+20:5.1 Y contra su familia || Dijo Rabí Shimón: ¿y la familia, en qué pecó? Sino para enseñarte que no hay familia en que haya un recaudador [abusivo] en que no sean todos recaudadores; pues todos lo encubren (Sifrá; Shevuot 39).
+20:5.2 Y lo cortaré || ¿Por qué se dijo? Porque está dicho «y contra su familia», ¿acaso será cortada toda la familia? La Escritura enseña: «a él»: él es cortado, y no toda la familia es cortada, sino con sufrimientos (allí mismo).
+20:5.3 Para extraviarse tras Mólej || Para incluir a los demás ídolos que se sirven así, aunque no sea este su servicio (Sifrá).
+20:6 Y el alma que se vuelva a los que consultan espíritus y a los adivinos, para extraviarse tras ellos, pondré mi rostro contra esa alma y la cortaré de en medio de su pueblo.
+20:7 Se santificarán y serán santos, porque Yo soy el Eterno, su Dios.
+20:7.1 Se santificarán || Es el apartarse de los ídolos (allí mismo).
+20:8 Guardarán mis estatutos y los harán; Yo soy el Eterno, que los santifico.
+20:9 Cualquier hombre que maldiga a su padre y a su madre, morirá; a su padre y a su madre maldijo, su sangre está en él.
+20:9.1 A su padre y a su madre maldijo || Para incluir después de la muerte (allí mismo; Sanhedrín 85).
+20:9.2 Su sangre está en él || Es la lapidación; y así en todo lugar en que se dice «su sangre está en él», «su sangre está en ellos». Y lo aprendimos del que consulta espíritus y del adivino, de los que está dicho: «con piedra los apedrearán, su sangre está en ellos» (Sifrá; Keritot 5). Y el sentido simple del versículo es como «su sangre en su cabeza» (Josué 2): no es castigado por su muerte sino él, pues él se causó a sí mismo que lo maten.
+20:10 Y hombre que cometa adulterio con la esposa de un hombre, que cometa adulterio con la esposa de su compañero, morirá, el adúltero y la adúltera.
+20:10.1 Y hombre || Excluye al menor.
+20:10.2 Que cometa adulterio con la esposa de un hombre || Excluye a la esposa de un menor. Aprendimos que un menor no tiene matrimonio. ¿Y por la esposa de qué hombre te hice culpable?
+20:10.3 Que cometa adulterio con la esposa de su compañero || Excluye a la esposa de un no judío. Aprendimos que este matrimonio de la Torá no se dice de él (Sifrá; Sanhedrín 52).
+20:10.3* Se trata de a quién juzga el tribunal con esta pena, no de un permiso. El adulterio está prohibido a toda la humanidad: es uno de los siete mandamientos de los hijos de Noaj (Sanhedrín 56).
+20:10.4 Morirá, el adúltero y la adúltera || Toda muerte que se dice en la Torá sin especificar no es sino estrangulación (Sifrá; Sanhedrín 55).
+20:11 Y hombre que se acueste con la esposa de su padre, la desnudez de su padre descubrió; morirán ambos, su sangre está en ellos.
+20:12 Y hombre que se acueste con su nuera, morirán ambos; perversión hicieron, su sangre está en ellos.
+20:12.1 Perversión [tével] hicieron || Deshonra. Otra expresión: confunden [mebalbelín] la simiente del padre con la simiente del hijo.
+20:13 Y hombre que se acueste con varón como se acuesta con mujer, abominación hicieron ambos; morirán, su sangre está en ellos.
+20:13.1 Como se acuesta con mujer || Que introduce como el pincel en el tubo.
+20:14 Y hombre que tome a una mujer y a su madre, maldad es; en el fuego los quemarán, a él y a ellas, y no habrá maldad en medio de ustedes.
+20:14.1 Los quemarán, a él y a ellas || No puedes decir que quemarán a su primera esposa, pues se casó con ella permitidamente y no quedó prohibida para él. Sino que «una mujer y su madre», escritas aquí, son ambas de prohibición: que se casó con su suegra y con la madre de ella. Y hay de nuestros maestros que dicen: no hay aquí sino su suegra. ¿Y qué es «a ellas [ethén]»? A una de ellas; y es expresión griega: hen es «una» (Sifrá; Sanhedrín 76).
+20:15 Y hombre que dé su simiente a un animal, morirá, y al animal matarán.
+20:15.1 Y al animal matarán || Si la persona pecó, el animal, ¿en qué pecó? Sino que, porque le vino a la persona un tropiezo por medio de él, por eso dijo la Escritura que sea apedreado. Con más razón la persona, que sabe distinguir entre el bien y el mal, y causa mal a su compañero para que cometa una transgresión. Semejante a esto dices: «destruir, destruirán todos los lugares» (Deuteronomio 12). He aquí que las cosas son con más razón: si los árboles, que no ven ni oyen, porque vino un tropiezo por medio de ellos, dijo la Torá: «Destruye, quema y acaba», el que desvía a su compañero del camino de la vida a los caminos de la muerte, cuánto más (Sifrá).
+20:16 Y mujer que se acerque a cualquier animal para ayuntarse con él, matarás a la mujer y al animal; morirán, su sangre está en ellos.
+20:17 Y hombre que tome a su hermana, hija de su padre o hija de su madre, y vea su desnudez, y ella vea la desnudez de él, vergüenza es; serán cortados a los ojos de los hijos de su pueblo; la desnudez de su hermana descubrió, su culpa cargará.
+20:17.1 Vergüenza [jésed] es || En arameo, «vergüenza» se dice jisudá. Y su interpretación: si dices: «Kayin se casó con su hermana», bondad [jésed] hizo el Omnipresente, para edificar su mundo de él, como está dicho (Salmos 89): «el mundo con bondad se edificará» (Sifrá; Sanhedrín 58).
+20:18 Y hombre que se acueste con mujer en su dolencia y descubra su desnudez, su manantial descubrió, y ella descubrió el manantial de su sangre; serán cortados ambos de en medio de su pueblo.
+20:18.1 Descubrió [heerá] || Destapó; y así toda expresión de ervá, «desnudez», es descubrimiento; y la vav entra en la palabra para hacerla sustantivo, como zaavá, «temblor», de la formación de «y no se levantó ni se movió [za]» (Ester 5), y así ajavá, «hermandad», de la formación de aj, «hermano». Y sobre este «descubrir» discutieron nuestros maestros: hay quienes dicen que es el contacto, y hay quienes dicen que es el comienzo de la unión (Yevamot 55).
+20:19 La desnudez de la hermana de tu madre y de la hermana de tu padre no descubrirás; porque a su pariente descubrió, su culpa cargarán.
+20:19.1 La desnudez de la hermana de tu madre… || Repitió la Escritura su advertencia, para decir que advirtió sobre ellas, sea que son hermanas de su padre y de su madre por el padre, sea que son sus hermanas por la madre. Pero en cuanto a la desnudez de la esposa del hermano de su padre, no advirtió sino sobre la esposa del hermano de su padre por el padre (véase Yevamot 54).
+20:20 Y hombre que se acueste con su tía, la desnudez de su tío descubrió; su pecado cargarán, sin hijos morirán.
+20:20.1 Que se acueste con su tía || Este versículo vino a enseñar sobre el «ser cortado» que se dijo arriba, que es con el castigo de irse sin hijos.
+20:20.2 Sin hijos [aririm] || Como en el Targum, «sin hijo». Y semejante a ello, «y yo ando sin hijos [arirí]» (Génesis 15). Si tiene hijos, los entierra; si no tiene hijos, muere sin hijos. Por eso cambió en estos dos versículos: «sin hijos morirán», «sin hijos serán». «Sin hijos morirán»: si los tiene en la hora de la transgresión, no los tendrá cuando muera, porque los entierra en su vida. «Sin hijos serán»: si no los tiene en la hora de la transgresión, será todos sus días como es ahora (Sifrá; Yevamot 55).
+20:21 Y hombre que tome a la esposa de su hermano, cosa apartada es; la desnudez de su hermano descubrió, sin hijos serán.
+20:21.1 Cosa apartada [nidá] es || Esta unión es apartada y repugnante. Y nuestros maestros interpretaron que prohíbe en ella el descubrir como en la nidá, en la que el descubrir está explicado: «su manantial descubrió» (Yevamot 54).
+20:22 Guardarán todos mis estatutos y todas mis leyes, y los harán, y no los vomitará la tierra a la que Yo los traigo para habitar en ella.
+20:23 Y no andarán en los estatutos de la nación que Yo expulso de delante de ustedes, porque todo esto hicieron, y los aborrecí.
+20:23.1 Y los aborrecí [vaakuts] || Expresión de repugnancia, como en «estoy hastiada [katsti] de mi vida» (Génesis 27); como una persona que está hastiada de su comida (Sifrá).
+20:24 Y les dije: Ustedes heredarán su suelo, y Yo se lo daré a ustedes para heredarlo, tierra que mana leche y miel; Yo soy el Eterno, su Dios, que los separé de los pueblos.
+20:25 Separarán entre el animal puro y el impuro, y entre el ave impura y la pura, y no harán detestables sus almas con el animal, ni con el ave, ni con nada que se mueve sobre el suelo, que separé para ustedes como impuro.
+20:25.1 Separarán entre el animal puro y el impuro || No hace falta decir entre la vaca y el asno, pues están separados y se reconocen; sino entre lo puro para ti y lo impuro para ti: entre al que se le degolló la mayor parte del conducto y al que se le degolló la mitad. ¿Y cuánto hay entre la mayor parte y la mitad? El ancho de un cabello (Sifrá).
+20:25.2 Que separé para ustedes como impuro || Para prohibir.
+20:26 Serán para mí santos, porque santo soy Yo, el Eterno; y los separé de los pueblos para que sean míos.
+20:26.1 Y los separé de los pueblos para que sean míos || Si están separados de ellos, son míos; y si no, son de Nevujadnetsar y sus compañeros. Rabí Elazar ben Azaryá dice: ¿de dónde que no diga una persona: «Mi alma está hastiada de la carne de cerdo, no quiero vestir mezcla de lana y lino», sino que diga: «Quiero, ¿y qué haré, si mi Padre que está en los cielos lo decretó sobre mí?»? La Escritura enseña: «y los separé de los pueblos para que sean míos»: que su separación de ellos sea por mi Nombre; que se aparta de la transgresión y recibe sobre sí el yugo del reinado de los Cielos (Sifrá).
+20:27 Y hombre o mujer en quienes haya espíritu de ov o de adivino, morirán; con piedra los apedrearán, su sangre está en ellos».
+20:27.1 En quienes haya ov… || Aquí se dijo de ellos muerte, y arriba, ser cortados: con testigos y advertencia, con lapidación; a propósito y sin advertencia, con ser cortados; y por error, ofrenda por el pecado. Y así en todos los reos de muerte de los que se dijo «ser cortado».

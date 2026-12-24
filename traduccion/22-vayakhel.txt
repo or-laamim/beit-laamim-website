@@ -1,0 +1,167 @@
+# Vayakhel · Éxodo 35:1–38:20
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+35:1 Congregó Moshé a toda la congregación de los hijos de Israel y les dijo: «Estas son las cosas que mandó el Eterno hacer:
+35:1.1 Congregó Moshé || Al día siguiente de Yom Kipur, cuando bajó del monte. Y es expresión causativa, pues no reúne a las personas con las manos, sino que ellas se reúnen por su palabra. Y su Targum es «e hizo reunir».
+35:2 Seis días se hará obra, y en el séptimo día habrá para ustedes santidad, Shabat de descanso para el Eterno; todo el que haga en él obra morirá.
+35:2.1 Seis días || Les adelantó la advertencia del Shabat al mandato de la obra del Mishkán, para decir que no desplaza el Shabat (Mejiltá).
+35:3 No encenderán fuego en ninguna de sus moradas en el día de Shabat».
+35:3.1 No encenderán fuego || Hay de nuestros maestros quienes dicen: el encender fue apartado para una prohibición [simple]; y hay quienes dicen: para separar fue apartado (Shabat 70).
+35:3.1* «Para separar»: enseña que cada clase de trabajo hecho en Shabat cuenta por separado, y no todas juntas como una sola falta.
+35:4 Dijo Moshé a toda la congregación de los hijos de Israel, diciendo: «Esto es lo que mandó el Eterno, diciendo:
+35:4.1 Esto es lo que mandó el Eterno || A mí, «diciendo», a ustedes.
+35:5 Tomen de entre ustedes una ofrenda para el Eterno; todo generoso de corazón la traerá, la ofrenda del Eterno: oro, plata y cobre;
+35:5.1 Generoso de corazón || Porque su corazón lo mueve a dar, se llama generoso de corazón. Ya expliqué la donación del Mishkán y su obra en el lugar de su mandato.
+35:6 lana celeste, púrpura, carmesí, lino y pelo de cabra;
+35:7 pieles de carnero teñidas de rojo, pieles de tájash y maderas de acacia;
+35:8 aceite para la iluminación, y especias para el aceite de la unción y para el incienso aromático;
+35:9 piedras de shóham y piedras de engaste para el efod y para el pectoral.
+35:10 Y todo sabio de corazón entre ustedes vendrá y hará todo lo que mandó el Eterno:
+35:11 el Mishkán, su tienda y su cubierta, sus broches y sus tablas, sus barras, sus pilares y sus basas;
+35:11.1 El Mishkán || Los paños de abajo, los que se ven dentro de él, se llaman Mishkán.
+35:11.2 Su tienda || Es la tienda de paños de pelo de cabra, hecha para techo.
+35:11.3 Y su cubierta || La cubierta de pieles de carnero y de tájash.
+35:12 el arca y sus varas, la cubierta y la cortina de separación;
+35:12.1 Y la cortina de separación || La cortina que hace de división. Toda cosa que protege, sea por arriba, sea por enfrente, se llama masaj y sejaj. Y así, «Tú lo has cercado [sajta]» (Job 1); «he aquí que Yo cerco [saj] tu camino» (Oseas 2).
+35:13 la mesa y sus varas, todos sus utensilios y el pan de rostros;
+35:13.1 El pan de rostros || Ya expliqué: porque tenía rostros hacia aquí y hacia allá, que está hecho como una caja abierta.
+35:14 el candelabro de la iluminación, sus utensilios, sus lámparas y el aceite de la iluminación;
+35:14.1 Sus utensilios || Pinzas y palas.
+35:14.2 Sus lámparas || En laaz, לוצי״יש [luces]: los recipientes en que se ponen el aceite y las mechas.
+35:14.3 Y el aceite de la iluminación || También este necesita sabios de corazón, porque es distinto de los demás aceites, como se explica en Menajot (folio 86): lo deja madurar en la punta del olivo, y es machacado y puro.
+35:15 el altar del incienso y sus varas, el aceite de la unción, el incienso aromático y la cortina de la entrada, para la entrada del Mishkán;
+35:15.1 La cortina de la entrada || El velo que está delante del oriente, donde no había tablas ni paños.
+35:16 el altar de la ofrenda de elevación, la criba de cobre que tiene, sus varas y todos sus utensilios, la pila y su base;
+35:17 las cortinas del atrio, sus pilares y sus basas, y la cortina de la puerta del atrio;
+35:17.1 Sus pilares [amudav] y sus basas [adaneha] || He aquí que «atrio» se llama aquí en masculino y en femenino. Y así, muchas cosas.
+35:17.2 Y la cortina de la puerta del atrio || Un velo extendido hacia el lado del oriente, en los veinte codos del medio del ancho del atrio, que tenía cincuenta de ancho; y estaban cerrados de él quince codos hacia el lado del norte, y así hacia el sur, como está dicho: «y quince codos de cortinas para el costado».
+35:18 las estacas del Mishkán, las estacas del atrio y sus cuerdas;
+35:18.1 Las estacas || Para clavar y atar con ellas los extremos de los paños a la tierra, para que no se muevan con el viento.
+35:18.2 Sus cuerdas || Cordeles para atar.
+35:19 las vestiduras de serad para servir en el Santuario, las vestiduras de santidad para Aharón, el sacerdote, y las vestiduras de sus hijos para servir como sacerdotes».
+35:19.1 Las vestiduras de serad || Para cubrir el arca y la mesa, el candelabro y los altares en la hora de partir para los viajes.
+35:20 Salió toda la congregación de los hijos de Israel de delante de Moshé.
+35:21 Y vino todo hombre a quien elevó su corazón, y todo aquel a quien movió su espíritu a dar; trajeron la ofrenda del Eterno para la obra de la Tienda del encuentro, para todo su servicio y para las vestiduras de santidad.
+35:22 Vinieron los hombres con las mujeres; todo generoso de corazón trajo brazalete, arete, anillo y kumaz, todo objeto de oro; y todo hombre que presentó ofrenda mecida de oro al Eterno.
+35:22.1 Con las mujeres [al hanashim] || (Junto con las mujeres y cerca de ellas).
+35:22.2 Brazalete [jaj] || Es un adorno de oro, redondo, puesto en el brazo; y es la pulsera.
+35:22.3 Y kumaz || Es un objeto de oro puesto frente al lugar íntimo de la mujer. Y nuestros maestros explicaron el nombre kumaz: «aquí [kan] está el lugar [makom] de la impudicia [zimá]» (Shabat 64).
+35:23 Y todo hombre con quien se halló lana celeste, púrpura, carmesí, lino, pelo de cabra, pieles de carnero teñidas de rojo y pieles de tájash, los trajo.
+35:23.1 Y todo hombre con quien se halló || Lana celeste, o púrpura, o carmesí, o pieles de carnero, o de tájash: todos trajeron.
+35:24 Todo el que alzaba ofrenda de plata y cobre trajo la ofrenda del Eterno; y todo aquel con quien se hallaron maderas de acacia para toda la obra del servicio, las trajo.
+35:25 Toda mujer sabia de corazón hiló con sus manos, y trajeron lo hilado: la lana celeste, la púrpura, el carmesí y el lino.
+35:26 Y todas las mujeres a quienes elevó su corazón con sabiduría hilaron el pelo de cabra.
+35:26.1 Hilaron el pelo de cabra || Era un arte superior: que lo hilaban sobre el lomo de las cabras (Shabat 74).
+35:27 Los príncipes trajeron las piedras de shóham y las piedras de engaste para el efod y para el pectoral,
+35:27.1 Los príncipes trajeron || Dijo Rabí Natán: ¿qué vieron los príncipes para donar en la inauguración del altar al principio, y en la obra del Mishkán no donaron al principio? Sino que así dijeron los príncipes: «Que done la comunidad lo que done, y lo que falte, nosotros lo completaremos». Cuando la comunidad completó todo, como está dicho: «y la obra les era suficiente», dijeron los príncipes: «¿Qué nos toca hacer?». «Trajeron las piedras de shóham…». Por eso donaron en la inauguración del altar al principio. Y porque fueron perezosos al comienzo, se quitó una letra de su nombre: está escrito venhanesiím [sin yod] (Sifrí, Números 45).
+35:28 el perfume y el aceite, para la iluminación, para el aceite de la unción y para el incienso aromático.
+35:29 Todo hombre y mujer a quienes movió su corazón a traer para toda la obra que mandó el Eterno hacer por mano de Moshé: trajeron los hijos de Israel donación voluntaria al Eterno.
+35:30 Dijo Moshé a los hijos de Israel: «Miren, ha llamado el Eterno por nombre a Betsalel, hijo de Urí, hijo de Jur, de la tribu de Yehudá,
+35:30.1 Jur || Era hijo de Miryam.
+35:31 y lo llenó de espíritu de Dios, con sabiduría, con entendimiento, con conocimiento y con toda clase de obra,
+35:32 para idear diseños, para obrar en oro, en plata y en cobre,
+35:33 en talla de piedra para engastar y en talla de madera, para hacer toda clase de obra de diseño.
+35:34 Y puso en su corazón el enseñar, a él y a Aholiav, hijo de Ajisamaj, de la tribu de Dan.
+35:34.1 Y a Aholiav || De la tribu de Dan, de las más bajas de las tribus, de los hijos de las siervas; y lo igualó el Omnipresente a Betsalel en la obra del Mishkán, siendo este de las grandes tribus, para cumplir lo que está dicho: «ni distingue al noble frente al pobre» (Job 34).
+35:35 Los llenó de sabiduría de corazón para hacer toda obra de artesano, de tejedor artista, de bordador en lana celeste, en púrpura, en carmesí y en lino, y de tejedor; hacedores de toda obra e ideadores de diseños.
+36:1 Y harán Betsalel, Aholiav y todo hombre sabio de corazón en quien puso el Eterno sabiduría y entendimiento para saber hacer toda la obra del servicio del Santuario, según todo lo que mandó el Eterno».
+36:2 Llamó Moshé a Betsalel, a Aholiav y a todo hombre sabio de corazón en cuyo corazón puso el Eterno sabiduría, todo aquel a quien elevó su corazón para acercarse a la obra y hacerla.
+36:3 Tomaron de delante de Moshé toda la ofrenda que trajeron los hijos de Israel para la obra del servicio del Santuario, para hacerla; y ellos le traían aún donación voluntaria cada mañana.
+36:4 Vinieron todos los sabios que hacían toda la obra del Santuario, cada uno de la obra que estaba haciendo,
+36:5 y dijeron a Moshé, diciendo: «El pueblo trae mucho más de lo que basta para el servicio de la obra que mandó el Eterno hacer».
+36:5.1 Más de lo que basta para el servicio || Más de lo suficiente para la necesidad del servicio.
+36:6 Mandó Moshé, e hicieron pasar una voz por el campamento, diciendo: «Ni hombre ni mujer hagan más obra para la ofrenda del Santuario». Y fue detenido el pueblo de traer.
+36:6.1 Y fue detenido [vayikalé] || Expresión de impedir.
+36:7 Y la obra les era suficiente para toda la obra, para hacerla, y sobraba.
+36:7.1 Y la obra les era suficiente para toda la obra || Y la obra de traer era suficiente, para los que hacían el Mishkán, para toda la obra del Mishkán, para hacerla y para que sobrara.
+36:7.2 Y sobraba [vehoter] || Como en «y endureció [vehajbed] su corazón» (Éxodo 8) y «e hirieron [vehakot] a Moav» (2 Reyes 3).
+36:7.2* Una colecta que tuvo que detenerse porque había de más. La Torá deja constancia de ello.
+36:8 Hicieron todos los sabios de corazón, entre los que hacían la obra, el Mishkán: diez paños de lino torcido, lana celeste, púrpura y carmesí; con querubines, obra de tejedor artista, los hizo.
+36:9 El largo de un paño, veintiocho codos, y el ancho, cuatro codos por paño; una misma medida para todos los paños.
+36:10 Unió cinco paños uno con otro, y cinco paños unió uno con otro.
+36:11 Hizo lazos de lana celeste en el borde de un paño, en el extremo de la unión; así hizo en el borde del paño último de la segunda unión.
+36:12 Cincuenta lazos hizo en un paño, y cincuenta lazos hizo en el extremo del paño que está en la segunda unión; se correspondían los lazos uno con otro.
+36:13 Hizo cincuenta broches de oro y unió los paños uno con otro con los broches, y fue el Mishkán uno.
+36:14 Hizo paños de pelo de cabra para tienda sobre el Mishkán; once paños los hizo.
+36:15 El largo de un paño, treinta codos, y cuatro codos el ancho de un paño; una misma medida para los once paños.
+36:16 Unió cinco paños aparte, y seis paños aparte.
+36:17 Hizo cincuenta lazos en el borde del paño último de la unión, y cincuenta lazos hizo en el borde del paño de la segunda unión.
+36:18 Hizo cincuenta broches de cobre para unir la tienda, para que fuera una.
+36:19 Hizo una cubierta para la tienda, de pieles de carnero teñidas de rojo, y una cubierta de pieles de tájash por encima.
+36:20 Hizo las tablas para el Mishkán, de maderas de acacia, puestas de pie.
+36:21 Diez codos el largo de la tabla, y codo y medio el ancho de cada tabla.
+36:22 Dos espigas por tabla, unidas una con otra; así hizo para todas las tablas del Mishkán.
+36:23 Hizo las tablas para el Mishkán: veinte tablas para el lado del sur.
+36:24 Y cuarenta basas de plata hizo debajo de las veinte tablas: dos basas debajo de una tabla para sus dos espigas, y dos basas debajo de otra tabla para sus dos espigas.
+36:25 Y para el segundo costado del Mishkán, para el lado del norte, hizo veinte tablas,
+36:26 y sus cuarenta basas de plata: dos basas debajo de una tabla, y dos basas debajo de otra tabla.
+36:27 Y para el fondo del Mishkán, al occidente, hizo seis tablas.
+36:28 Y dos tablas hizo para las esquinas del Mishkán, en el fondo.
+36:29 Estaban ajustadas por abajo, y juntas terminaban en su cabeza, en una misma anilla; así hizo con las dos, para las dos esquinas.
+36:30 Eran ocho tablas, y sus basas de plata, dieciséis basas: dos basas debajo de cada tabla.
+36:31 Hizo barras de maderas de acacia: cinco para las tablas de un costado del Mishkán,
+36:32 cinco barras para las tablas del segundo costado del Mishkán, y cinco barras para las tablas del Mishkán en el fondo, al occidente.
+36:33 Hizo la barra del medio para que atravesara por dentro de las tablas, de extremo a extremo.
+36:34 Las tablas recubrió de oro, y sus anillas hizo de oro, como casas para las barras, y recubrió las barras de oro.
+36:35 Hizo la cortina de lana celeste, púrpura, carmesí y lino torcido; obra de tejedor artista la hizo, con querubines.
+36:36 Hizo para ella cuatro pilares de acacia y los recubrió de oro; sus ganchos, de oro; y fundió para ellos cuatro basas de plata.
+36:37 Hizo una cortina para la entrada de la tienda, de lana celeste, púrpura, carmesí y lino torcido, obra de bordador,
+36:38 y sus cinco pilares y sus ganchos; recubrió sus cabezas y sus aros de oro, y sus cinco basas eran de cobre.
+37:1 Hizo Betsalel el arca de maderas de acacia: dos codos y medio su largo, codo y medio su ancho y codo y medio su altura.
+37:1.1 Hizo Betsalel || Porque puso su alma en la obra más que los demás sabios, se llama por su nombre (Shemot Rabá).
+37:2 La recubrió de oro puro por dentro y por fuera, y le hizo una corona de oro alrededor.
+37:3 Fundió para ella cuatro anillas de oro sobre sus cuatro esquinas: dos anillas en un costado y dos anillas en el segundo costado.
+37:4 Hizo varas de maderas de acacia y las recubrió de oro.
+37:5 Metió las varas en las anillas, en los costados del arca, para llevar el arca.
+37:6 Hizo una cubierta de oro puro: dos codos y medio su largo, y codo y medio su ancho.
+37:7 Hizo dos querubines de oro; de una pieza batida los hizo, de los dos extremos de la cubierta:
+37:8 un querubín del extremo de un lado, y un querubín del extremo del otro lado; de la cubierta hizo los querubines, de sus dos extremos.
+37:9 Estaban los querubines con las alas extendidas hacia arriba, cubriendo con sus alas sobre la cubierta, y sus rostros, uno hacia otro; hacia la cubierta estaban los rostros de los querubines.
+37:10 Hizo la mesa de maderas de acacia: dos codos su largo, un codo su ancho y codo y medio su altura.
+37:11 La recubrió de oro puro y le hizo una corona de oro alrededor.
+37:12 Le hizo un marco de un palmo alrededor, e hizo una corona de oro para su marco alrededor.
+37:13 Fundió para ella cuatro anillas de oro y puso las anillas sobre las cuatro esquinas de sus cuatro patas.
+37:14 Frente al marco estaban las anillas, como casas para las varas, para llevar la mesa.
+37:15 Hizo las varas de maderas de acacia y las recubrió de oro, para llevar la mesa.
+37:16 Hizo los utensilios que van sobre la mesa: sus moldes, sus cucharas, sus soportes y las medias cañas con que se cubre, de oro puro.
+37:17 Hizo el candelabro de oro puro; de una pieza batida hizo el candelabro: su base y su caña, sus copas, sus botones y sus flores eran de él.
+37:18 Seis cañas salían de sus lados: tres cañas del candelabro de un lado, y tres cañas del candelabro del segundo lado.
+37:19 Tres copas en forma de almendra en una caña, botón y flor, y tres copas en forma de almendra en otra caña, botón y flor; así en las seis cañas que salían del candelabro.
+37:20 Y en el candelabro, cuatro copas en forma de almendra, sus botones y sus flores:
+37:21 un botón debajo de dos cañas, de él, un botón debajo de dos cañas, de él, y un botón debajo de dos cañas, de él, para las seis cañas que salían de él.
+37:22 Sus botones y sus cañas eran de él; todo, una sola pieza batida de oro puro.
+37:23 Hizo sus siete lámparas, sus pinzas y sus palas, de oro puro.
+37:24 De un talento de oro puro lo hizo, y todos sus utensilios.
+37:25 Hizo el altar del incienso de maderas de acacia: un codo su largo y un codo su ancho, cuadrado, y dos codos su altura; de él eran sus cuernos.
+37:26 Lo recubrió de oro puro, su techo, sus paredes alrededor y sus cuernos, y le hizo una corona de oro alrededor.
+37:27 Dos anillas de oro le hizo debajo de su corona, en sus dos ángulos, en sus dos lados, como casas para las varas, para llevarlo con ellas.
+37:28 Hizo las varas de maderas de acacia y las recubrió de oro.
+37:29 Hizo el aceite de la unción, santo, y el incienso aromático, puro, obra de perfumista.
+38:1 Hizo el altar de la ofrenda de elevación de maderas de acacia: cinco codos su largo y cinco codos su ancho, cuadrado, y tres codos su altura.
+38:2 Hizo sus cuernos sobre sus cuatro esquinas; de él eran sus cuernos; y lo recubrió de cobre.
+38:3 Hizo todos los utensilios del altar: las ollas, las palas, los tazones, los garfios y los braseros; todos sus utensilios hizo de cobre.
+38:4 Hizo para el altar una criba, obra de red, de cobre, debajo de su rodeo, por abajo, hasta su mitad.
+38:5 Fundió cuatro anillas en los cuatro extremos de la criba de cobre, como casas para las varas.
+38:6 Hizo las varas de maderas de acacia y las recubrió de cobre.
+38:7 Metió las varas en las anillas, en los costados del altar, para llevarlo con ellas; hueco, de planchas, lo hizo.
+38:7.1 Hueco, de planchas [nevuv lujot] || Nevuv es hueco. Y así, «y su grueso, cuatro dedos, hueco [navuv]» (Jeremías 52).
+38:7.2 Hueco, de planchas || Las planchas de maderas de acacia, a cada viento, y el hueco, en medio.
+38:8 Hizo la pila de cobre, con su base de cobre, con los espejos de las mujeres que se congregaban, que se congregaron a la entrada de la Tienda del encuentro.
+38:8.1 Con los espejos de las mujeres que se congregaban [hatsovot] || Las hijas de Israel tenían en su mano espejos, en los que se veían cuando se adornaban; y ni siquiera esos dejaron de traer a la donación del Mishkán. Y Moshé los despreciaba, porque están hechos para la inclinación al mal. Le dijo el Santo, bendito sea: «Recíbelos, porque estos son amados por mí más que todo; pues por medio de ellos levantaron las mujeres muchas huestes [tsevaot] en Egipto». Cuando sus maridos estaban cansados del trabajo agotador, iban y les llevaban comida y bebida y les daban de comer. Y tomaban los espejos, y cada una se veía con su marido en el espejo y lo atraía con palabras, diciendo: «Yo soy más hermosa que tú». Y con ello despertaban en sus maridos el deseo, y se unían a ellos, y concebían y daban a luz allí, como está dicho: «debajo del manzano te desperté» (Cantar de los Cantares 8). Y esto es lo que está dicho: «con los espejos de las que levantaban huestes [hatsovot]». Y se hizo de ellos la pila, que es para poner paz entre el hombre y su mujer: para dar de beber del agua que hay en ella a aquella de quien su marido tuvo celos y se apartó a solas. Y sabe que son espejos en sentido propio, pues está dicho: «y el cobre de la ofrenda mecida, setenta talentos…, e hizo con él…», y la pila y su base no se mencionaron allí. Aprendiste que el cobre de la pila no era del cobre de la ofrenda mecida. Así lo interpretó Rabí Tanjumá. Y así tradujo Onkelós, «con los espejos de las mujeres», y es el Targum de «espejos»; en laaz, מירורי״יש [miradores]. Y así encontramos «y los espejos [gilyonim]» (Isaías 3), que traducimos «espejos».
+38:8.1* Moshé vio vanidad; Dios vio a las mujeres que sostuvieron la vida de un pueblo esclavizado. Y de esos espejos pidió la pila.
+38:8.2 Que se congregaron || Para traer su donación.
+38:9 Hizo el atrio: para el lado del sur, las cortinas del atrio de lino torcido, cien codos;
+38:10 sus veinte pilares y sus veinte basas, de cobre; los ganchos de los pilares y sus aros, de plata.
+38:11 Y para el lado del norte, cien codos; sus veinte pilares y sus veinte basas, de cobre; los ganchos de los pilares y sus aros, de plata.
+38:12 Y para el lado del occidente, cortinas de cincuenta codos; sus diez pilares y sus diez basas; los ganchos de los pilares y sus aros, de plata.
+38:13 Y para el lado del oriente, donde sale el sol, cincuenta codos:
+38:14 cortinas de quince codos para el costado, sus tres pilares y sus tres basas;
+38:15 y para el segundo costado, de un lado y del otro de la puerta del atrio, cortinas de quince codos, sus tres pilares y sus tres basas.
+38:16 Todas las cortinas del atrio alrededor, de lino torcido.
+38:17 Las basas de los pilares, de cobre; los ganchos de los pilares y sus aros, de plata; el recubrimiento de sus cabezas, de plata; y ellos, con aros de plata, todos los pilares del atrio.
+38:18 La cortina de la puerta del atrio, obra de bordador, de lana celeste, púrpura, carmesí y lino torcido: veinte codos su largo, y la altura, en el ancho, cinco codos, frente a las cortinas del atrio;
+38:18.1 Frente a las cortinas del atrio || Como la medida de las cortinas del atrio.
+38:19 sus cuatro pilares y sus cuatro basas, de cobre; sus ganchos, de plata; y el recubrimiento de sus cabezas y sus aros, de plata.
+38:20 Y todas las estacas del Mishkán y del atrio alrededor, de cobre.

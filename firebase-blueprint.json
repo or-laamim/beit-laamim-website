@@ -1,0 +1,247 @@
+{
+  "entities": {
+    "UserStudyProfile": {
+      "title": "UserStudyProfile",
+      "description": "Private study profile and resume pointer for an authenticated Beit LaAmim student (no email PII stored).",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "lastStudiedSlug": {
+          "type": "string",
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9_\\-]*$"
+        },
+        "lastStudiedTitle": {
+          "type": "string",
+          "maxLength": 220
+        },
+        "lastStudiedType": {
+          "type": "string",
+          "enum": ["shiur", "lector", "ruta"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "createdAt", "updatedAt"]
+    },
+    "PathProgress": {
+      "title": "PathProgress",
+      "description": "Completed module IDs for a specific learning path.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "pathSlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "completedModules": {
+          "type": "array",
+          "description": "Bounded list of up to 30 completed module IDs."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "pathSlug", "completedModules", "updatedAt"]
+    },
+    "StudyBookmark": {
+      "title": "StudyBookmark",
+      "description": "A bookmarked shiur or reading guide saved by the student.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shiurSlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "shiurSlug", "title", "category", "createdAt"]
+    },
+    "StudyNote": {
+      "title": "StudyNote",
+      "description": "A personal notebook entry associated with a shiur or study topic.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shiurSlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shiurTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "shiurSlug", "shiurTitle", "content", "createdAt", "updatedAt"]
+    },
+    "ShiurCheckpoint": {
+      "title": "ShiurCheckpoint",
+      "description": "Completed reflection questions and personal synthesis per shiur.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shiurSlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "completedPrompts": {
+          "type": "array",
+          "description": "Bounded list of up to 10 checked reflection prompt IDs."
+        },
+        "reflection": {
+          "type": "string",
+          "maxLength": 3000
+        },
+        "completed": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "shiurSlug", "completedPrompts", "reflection", "completed", "updatedAt"]
+    },
+    "StudyHistoryEntry": {
+      "title": "StudyHistoryEntry",
+      "description": "Recently visited shiur or reader entry for Continue Studying.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shiurSlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 220
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["shiur", "lector", "split"]
+        },
+        "visitedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "shiurSlug", "title", "category", "mode", "visitedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserStudyProfile" },
+      "description": "Student private study profile and resume pointer."
+    },
+    "/users/{userId}/pathProgress/{pathSlug}": {
+      "schema": { "$ref": "#/entities/PathProgress" },
+      "description": "Per-path completed learning module IDs."
+    },
+    "/users/{userId}/bookmarks/{shiurSlug}": {
+      "schema": { "$ref": "#/entities/StudyBookmark" },
+      "description": "Student saved bookmarks."
+    },
+    "/users/{userId}/notes/{noteId}": {
+      "schema": { "$ref": "#/entities/StudyNote" },
+      "description": "Personal study notebook entries."
+    },
+    "/users/{userId}/checkpoints/{shiurSlug}": {
+      "schema": { "$ref": "#/entities/ShiurCheckpoint" },
+      "description": "Reflection prompt checkpoints per shiur."
+    },
+    "/users/{userId}/history/{shiurSlug}": {
+      "schema": { "$ref": "#/entities/StudyHistoryEntry" },
+      "description": "Recent study history for Continue Studying."
+    }
+  }
+}

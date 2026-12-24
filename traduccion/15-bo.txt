@@ -1,0 +1,322 @@
+# Bo · Éxodo 10:1–13:16
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+10:1 Dijo el Eterno a Moshé: «Ven ante el Faraón, porque Yo he hecho pesado su corazón y el corazón de sus siervos, para poner estas señales mías en medio de él,
+10:1.1 Dijo el Eterno a Moshé: «Ven ante el Faraón» || Y adviértele.
+10:1.2 Para poner [shití] || Mi poner: que Yo ponga.
+10:2 y para que cuentes a oídos de tu hijo y del hijo de tu hijo cómo me burlé de Egipto, y las señales que puse en ellos; y sabrán que Yo soy el Eterno».
+10:2.1 Me burlé [hit·alalti] || Me reí, como en «porque te has burlado [hit·alalt] de mí» (Números 22) y «¿acaso no, cuando se burló [hit·alel] de ellos?» (1 Samuel 6), dicho sobre Egipto. No es expresión de acción y de obras; si lo fuera, debía escribir olalti, como en «y haz [olel] con ellos como hiciste [olalta] conmigo» (Lamentaciones 1) y «que me fue hecho [olal]» (allí mismo).
+10:3 Vinieron Moshé y Aharón ante el Faraón y le dijeron: «Así dijo el Eterno, Dios de los hebreos: ¿Hasta cuándo te negarás a humillarte ante mí? Deja ir a mi pueblo, y que me sirvan.
+10:3.1 A humillarte [leanot] || Como lo traduce el Targum: «a someterte». Es de la formación de aní, «pobre»: te has negado a ser pobre y bajo ante mí.
+10:4 Porque, si te niegas a dejar ir a mi pueblo, he aquí que Yo traigo mañana langosta en tu territorio.
+10:5 Cubrirá el ojo de la tierra, y no se podrá ver la tierra; comerá el resto de lo que se salvó, lo que les quedó del granizo, y comerá todo árbol que les brota en el campo.
+10:5.1 El ojo de la tierra || El aspecto de la tierra.
+10:5.2 Y no se podrá || El que mira [no podrá] ver la tierra. Habló con expresión abreviada.
+10:6 Se llenarán tus casas, las casas de todos tus siervos y las casas de todos los egipcios, como no vieron tus padres ni los padres de tus padres, desde el día en que estuvieron sobre la tierra hasta este día». Y se volvió y salió de ante el Faraón.
+10:7 Los siervos del Faraón le dijeron: «¿Hasta cuándo nos será este por tropiezo? Deja ir a los hombres, y que sirvan al Eterno, su Dios. ¿Todavía no sabes que Egipto está perdido?».
+10:7.1 ¿Todavía no sabes [haterem tedá]? || ¿Aún no has sabido que Egipto está perdido?
+10:8 Hicieron volver a Moshé y a Aharón ante el Faraón, y él les dijo: «Vayan, sirvan al Eterno, su Dios. ¿Quiénes y quiénes son los que van?».
+10:8.1 Hicieron volver [vayushav] || Fueron devueltos por medio de un enviado: mandaron tras ellos y los hicieron volver ante el Faraón.
+10:9 Dijo Moshé: «Con nuestros jóvenes y con nuestros ancianos iremos; con nuestros hijos y con nuestras hijas, con nuestras ovejas y con nuestras vacas iremos, porque tenemos fiesta del Eterno».
+10:10 Él les dijo: «Así esté el Eterno con ustedes, como los dejaré ir a ustedes y a sus pequeños. Vean que hay mal frente a sus rostros.
+10:10.1 Como los dejaré ir a ustedes y a sus pequeños || ¿Y además voy a dejar ir también a las ovejas y a las vacas, como dijeron?
+10:10.2 Vean que hay mal frente a sus rostros || Como lo traduce el Targum. Y oí un midrash de agadá: hay una estrella que se llama Raá [«mal»]. Les dijo el Faraón: «Veo en mi astrología que esa estrella sube al encuentro de ustedes en el desierto, y es señal de sangre y de matanza». Y cuando Israel pecó con el becerro y el Santo, bendito sea, quiso matarlos, dijo Moshé en su plegaria: «¿Por qué habrían de decir los egipcios: "Con Raá los sacó"?» (Éxodo 32). Esto es lo que él les había dicho: «Vean que Raá está frente a sus rostros». Enseguida, «el Eterno se retractó del mal [raá]» y convirtió aquella sangre en sangre de circuncisión, pues Yehoshúa los circuncidó. Y esto es lo que se dijo: «hoy he quitado de sobre ustedes el oprobio de Egipto» (Josué 5), pues [los egipcios] les decían: «Vemos sangre sobre ustedes en el desierto».
+10:10.2* El Targum entiende: «Vean que el mal que piensan hacer se volverá contra ustedes». El midrash juega con que raá, «mal», sea también el nombre de una estrella.
+10:11 No será así. Vayan ahora los hombres y sirvan al Eterno, porque eso es lo que ustedes piden». Y los echó de ante el Faraón.
+10:11.1 No será así || Como dijeron, llevar a los pequeños con ustedes; sino: vayan los hombres y sirvan al Eterno.
+10:11.2 Porque eso es lo que ustedes piden || Porque eso es lo que han pedido hasta ahora: «ofrezcamos sacrificios a nuestro Dios»; y no es costumbre de los pequeños ofrecer sacrificios.
+10:11.3 Y los echó || Es una expresión abreviada, y no explicó quién es el que echa.
+10:12 Dijo el Eterno a Moshé: «Extiende tu mano sobre la tierra de Egipto por la langosta, y que suba sobre la tierra de Egipto y coma toda la hierba de la tierra, todo lo que dejó el granizo».
+10:12.1 Por la langosta || A causa de la plaga de la langosta.
+10:13 Extendió Moshé su vara sobre la tierra de Egipto, y el Eterno condujo un viento del este en la tierra todo aquel día y toda la noche. Llegó la mañana, y el viento del este trajo la langosta.
+10:13.1 Y el viento del este || El viento oriental trajo la langosta porque venía de frente, ya que Egipto estaba al suroeste [de la tierra de Israel], como se explica en otro lugar.
+10:14 Subió la langosta sobre toda la tierra de Egipto y se posó en todo el territorio de Egipto, muy pesada. Antes de ella no hubo langosta así, como ella, y después de ella no habrá otra así.
+10:14.1 Y después de ella no habrá otra así || Y de la que hubo en los días de Yoel, de la que se dijo «como él no ha habido desde siempre» (Joel 2), aprendemos que fue más pesada que la de Moshé. [La de Yoel] fue por medio de muchas especies, que estuvieron juntas: arbé, yélek, jasil y gazam. Pero la de Moshé fue de una sola especie, y como ella no hubo ni habrá.
+10:14.1* Las cuatro palabras son nombres hebreos de langostas. Rashí concilia dos versículos que parecen decir lo mismo de dos plagas distintas: una fue la mayor de varias especies juntas; la otra, la mayor de una sola.
+10:15 Cubrió el ojo de toda la tierra, y se oscureció la tierra. Comió toda la hierba de la tierra y todo el fruto de los árboles que había dejado el granizo, y no quedó nada verde en los árboles ni en la hierba del campo, en toda la tierra de Egipto.
+10:15.1 Nada verde [yérek] || Hoja verde; en laaz, וירדו״רא [verdura].
+10:16 Se apresuró el Faraón a llamar a Moshé y a Aharón, y dijo: «He pecado contra el Eterno, su Dios, y contra ustedes.
+10:17 Ahora, perdona, te ruego, mi pecado solo esta vez, y supliquen al Eterno, su Dios, que aparte de mí al menos esta muerte».
+10:18 Salió de ante el Faraón y suplicó al Eterno.
+10:19 El Eterno hizo girar un viento del mar, muy fuerte, que levantó la langosta y la clavó en el Mar de Suf. No quedó una sola langosta en todo el territorio de Egipto.
+10:19.1 Un viento del mar || Un viento occidental.
+10:19.2 En el Mar de Suf || Digo yo que el Mar de Suf estaba en parte al occidente, frente a todo el lado sur, y también al oriente de la tierra de Israel. Por eso el viento del mar [occidental] clavó la langosta en el Mar de Suf, que quedaba frente a él. Y así encontramos, acerca de los límites [de la tierra], que mira hacia el lado oriental, como está dicho: «desde el Mar de Suf hasta el mar de los filisteos» (más adelante, 23:31), de oriente a occidente; pues el mar de los filisteos estaba al occidente, como está dicho de los filisteos: «los que habitan la franja del mar, nación de los kereteos» (Sofonías 2).
+10:19.3 No quedó una sola langosta || Ni siquiera las saladas, las que habían salado de ellas [para comerlas].
+10:20 El Eterno endureció el corazón del Faraón, y no dejó ir a los hijos de Israel.
+10:21 Dijo el Eterno a Moshé: «Extiende tu mano hacia los cielos, y haya oscuridad sobre la tierra de Egipto, una oscuridad que oscurezca más».
+10:21.1 Una oscuridad que oscurezca más [veyamesh jóshej] || Que oscurezca sobre ellos una oscuridad mayor que la oscuridad de la noche; la oscuridad de la noche se hará más densa y oscurecerá todavía más.
+10:21.2 Que oscurezca [veyamesh] || Como veyaamesh. Tenemos muchas palabras a las que les falta la álef: como el sonido de la álef no se reconoce tanto, la Escritura no es estricta con su falta. Por ejemplo, «y no acampará [yahel] allí un árabe» (Isaías 13), como yaahel, no extenderá su tienda; y así «y me ceñiste [vatazreni] de fuerza» (2 Samuel 22), como vataazreni. Y Onkelós lo tradujo como expresión de apartar, igual que «no se apartará [yamush]»: «después de que se aparte la oscuridad de la noche», cuando se acerque la luz del día. Pero la palabra no queda bien asentada con la vav de veyamesh, porque está escrita después de «y haya oscuridad». Y un midrash de agadá la explica como expresión de «palpando [memashesh] al mediodía» (Deuteronomio 28): era doble, redoblada y espesa, hasta el punto de que tenía cuerpo.
+10:21.2* Rashí pesa tres lecturas de una sola palabra: «oscurecer más», «apartarse» y «palparse». Descarta la segunda por la gramática de la frase, aunque sea la del Targum.
+10:22 Extendió Moshé su mano hacia los cielos, y hubo oscuridad de tinieblas en toda la tierra de Egipto por tres días.
+10:22.1 Tres días || Un trío de días; en laaz, טרציינ״א. Y así, «siete días» en todo lugar: שטיי״נא de días [un septenario].
+10:22.2 Y hubo oscuridad de tinieblas por tres días || Una oscuridad de tinieblas en la que nadie vio a su hermano durante aquellos tres días. Y hubo además otros tres días de oscuridad redoblada sobre esta, en que nadie se levantó de su lugar: el que estaba sentado no podía ponerse de pie, y el que estaba de pie no podía sentarse. ¿Y por qué trajo sobre ellos oscuridad? Porque había en Israel, en aquella generación, malvados que no querían salir, y murieron en los tres días de tinieblas, para que los egipcios no vieran su caída y dijeran: «También ellos son golpeados como nosotros». Y además, porque los israelitas buscaron y vieron sus utensilios; y cuando salían y les pedían, y ellos decían «no tenemos nada en nuestra mano», les respondía: «Yo lo vi en tu casa, y está en tal lugar» (Shemot Rabá).
+10:23 Nadie vio a su hermano ni se levantó nadie de su lugar por tres días; pero todos los hijos de Israel tenían luz en sus moradas.
+10:24 Llamó el Faraón a Moshé y dijo: «Vayan, sirvan al Eterno; solo sus ovejas y sus vacas queden. También sus pequeños irán con ustedes».
+10:24.1 Queden [yutzag] || Queden puestas en su lugar.
+10:25 Dijo Moshé: «También tú pondrás en nuestra mano sacrificios y ofrendas que se queman, y los haremos para el Eterno, nuestro Dios.
+10:25.1 También tú pondrás || No te basta con que nuestro ganado vaya con nosotros: también de lo tuyo darás.
+10:26 También nuestro ganado irá con nosotros; no quedará una pezuña, porque de él tomaremos para servir al Eterno, nuestro Dios, y nosotros no sabemos con qué serviremos al Eterno hasta que lleguemos allá».
+10:26.1 Una pezuña [parsá] || La planta del pie; en laaz, פלנ״טא [planta].
+10:26.2 No sabemos con qué serviremos || Cuán pesado será el servicio. Quizá pida más de lo que tenemos en nuestra mano.
+10:27 El Eterno endureció el corazón del Faraón, y no quiso dejarlos ir.
+10:28 El Faraón le dijo: «Vete de mí. Cuídate, no vuelvas a ver mi rostro, porque el día en que veas mi rostro morirás».
+10:29 Dijo Moshé: «Así has hablado: no volveré a ver más tu rostro».
+10:29.1 Así has hablado || Has hablado bien, y has hablado a su tiempo. Es verdad que no volveré a ver tu rostro (Mejiltá y Shemot Rabá).
+11:1 Dijo el Eterno a Moshé: «Una plaga más traeré sobre el Faraón y sobre Egipto; después los dejará ir de aquí. Cuando los deje ir, por completo los echará de aquí.
+11:1.1 Por completo [kalá] || Como en el Targum, gemirá, «enteramente». Kalá es como kalil, «del todo»: a todos ustedes los dejará ir.
+11:2 Habla, te ruego, a oídos del pueblo, y que cada hombre pida a su compañero y cada mujer a su compañera objetos de plata y objetos de oro».
+11:2.1 Habla, te ruego || La palabra na no es sino expresión de ruego. Te ruego, adviérteles sobre esto, para que no diga aquel justo, Avraham: «"Los servirán y los afligirán" (Génesis 15) lo cumplió en ellos; "y después saldrán con grandes bienes" (allí mismo) no lo cumplió en ellos».
+11:3 El Eterno puso la gracia del pueblo a los ojos de los egipcios. También el hombre Moshé era muy grande en la tierra de Egipto, a los ojos de los siervos del Faraón y a los ojos del pueblo.
+11:4 Dijo Moshé: «Así dijo el Eterno: Como a la mitad de la noche, Yo salgo en medio de Egipto,
+11:4.1 Dijo Moshé: «Así dijo el Eterno» || Cuando estaba de pie ante el Faraón le fue dicha esta profecía, pues desde que salió de ante él no volvió a ver su rostro.
+11:4.2 Como a la mitad de la noche [kajatsot] || Cuando la noche se divida. Kajatsot es como «al subir [baalot]» (1 Reyes 18) y «al encenderse [bajarot] su ira contra nosotros» (Salmos 124). Este es su sentido simple, para asentarlo sobre sus fundamentos, pues jatsot no es un sustantivo que signifique «mitad». Pero nuestros maestros lo interpretaron como «alrededor de la medianoche», y dijeron que Moshé dijo kajatsot, que significa cerca de ella, antes o después, y no dijo bajatsot, «a la medianoche», no fuera que los astrólogos del Faraón se equivocaran y dijeran: «Moshé es un mentiroso» (Berajot 4).
+11:4.2* La hora que Dios conoce con exactitud, Moshé la anuncia con un «como a»: si los astrólogos calculaban mal, dirían que quien falló fue él.
+11:5 y morirá todo primogénito en la tierra de Egipto, desde el primogénito del Faraón, que se sienta sobre su trono, hasta el primogénito de la sierva que está detrás del molino, y todo primogénito de animal.
+11:5.1 Hasta el primogénito del cautivo || ¿Por qué fueron golpeados los cautivos? Para que no dijeran: «Su dios reclamó la ofensa hecha a ellos y trajo el castigo sobre Egipto».
+11:5.1* Las palabras «el primogénito del cautivo» no están en este versículo, sino en 12:29, donde se cumple el anuncio.
+11:5.2 Desde el primogénito del Faraón hasta el primogénito de la sierva || Todos los que eran menos que el primogénito del Faraón y más que el primogénito de la sierva quedaban incluidos. ¿Y por qué fueron golpeados los hijos de las siervas? Porque también ellos los hacían trabajar y se alegraban de su angustia.
+11:5.3 Y todo primogénito de animal || Porque les daban culto. Cuando el Santo, bendito sea, cobra de una nación, cobra también de sus dioses.
+11:6 Habrá un gran clamor en toda la tierra de Egipto, como el que no hubo y como el que no volverá a haber.
+11:7 Pero contra ninguno de los hijos de Israel afilará un perro su lengua, ni contra hombre ni contra animal, para que sepan que el Eterno distingue entre Egipto e Israel.
+11:7.1 No afilará [yejeratz] un perro su lengua || Digo yo que es expresión de afilar: no la afilará. Y así: «no afiló [jaratz] contra los hijos de Israel, contra nadie, su lengua» (Josué 10): no la afiló; «entonces te aguzarás [tejeratz]» (2 Samuel 5:24): te afilarás; «trillo cortante [jarutz]» (Isaías 41): afilado; «los pensamientos del diligente [jarutz]» (Proverbios 21): del hombre agudo y perspicaz; «y la mano de los diligentes [jarutzim] enriquece» (allí, 10): los agudos, comerciantes perspicaces.
+11:7.2 Distingue [yaflé] || Separa.
+11:8 Bajarán a mí todos estos siervos tuyos y se postrarán ante mí, diciendo: "Sal tú y todo el pueblo que está a tus pies"; y después saldré». Y salió de ante el Faraón con ardor de ira.
+11:8.1 Bajarán todos estos siervos tuyos || Dio honor a la realeza. Pues al final fue el Faraón mismo quien bajó a él de noche «y dijo: "Levántense, salgan de en medio de mi pueblo"» (Éxodo 12); pero Moshé no le dijo desde el principio «y bajarás a mí y te postrarás ante mí».
+11:8.2 Que está a tus pies || Los que van tras tu consejo y tu andar.
+11:8.3 Y después saldré || Con todo el pueblo, de tu tierra.
+11:8.4 Y salió de ante el Faraón || Cuando terminó sus palabras, salió de delante de él.
+11:8.5 Con ardor de ira || Porque le había dicho: «No vuelvas a ver mi rostro» (Éxodo 10).
+11:9 Dijo el Eterno a Moshé: «No los escuchará el Faraón, para que se multipliquen mis prodigios en la tierra de Egipto».
+11:9.1 Para que se multipliquen mis prodigios || La plaga de los primogénitos, la división del Mar de Suf y el sacudir a los egipcios [en el mar].
+11:10 Moshé y Aharón hicieron todos estos prodigios ante el Faraón; y el Eterno endureció el corazón del Faraón, y no dejó ir a los hijos de Israel de su tierra.
+11:10.1 Moshé y Aharón hicieron… || Ya nos escribió esto en todos los prodigios, y no lo repitió aquí sino para unirlo al pasaje que sigue.
+12:1 Dijo el Eterno a Moshé y a Aharón en la tierra de Egipto, diciendo:
+12:1.1 Dijo el Eterno a Moshé y a Aharón || Puesto que Aharón actuó y se esforzó en los prodigios igual que Moshé, le dio este honor en el primer mandamiento: lo incluyó con Moshé en la palabra.
+12:1.2 En la tierra de Egipto || Fuera de la ciudad. ¿O acaso fue dentro de la ciudad? La Escritura enseña: «cuando salga de la ciudad…» (arriba, 9:29). Si una plegaria, que es leve, no la elevó dentro de la ciudad, la palabra divina, que es grave, ¿no será con más razón? ¿Y por qué no habló con él dentro de la ciudad? Porque estaba llena de ídolos.
+12:2 «Este mes será para ustedes cabeza de los meses; será para ustedes el primero de los meses del año.
+12:2.1 Este mes [hajódesh hazé] || Le mostró la luna en su renovación [jidush] y le dijo: «Cuando la luna se renueve, será para ti comienzo de mes» (Mejiltá). Pero ningún versículo sale de su sentido simple: le habló del mes de Nisán. Este será cabeza en el orden de la cuenta de los meses, de modo que Iyar se llame segundo y Siván, tercero.
+12:2.1* Jódesh significa «mes» y comparte raíz con jadash, «nuevo». Con esta palabra comienza el calendario judío, que se cuenta por la luna.
+12:2.2 Este || Moshé tuvo dificultad con el nacimiento de la luna: en qué medida debe verse para que sea apta de ser santificada. Y Él le mostró con el dedo la luna en el firmamento y le dijo: «Como esta, mira y santifica» (allí mismo). ¿Y cómo se la mostró? ¿Acaso no hablaba con él solo de día? Pues está dicho: «y fue el día en que habló el Eterno» (Éxodo 6), «el día en que mandó» (Levítico 7), «desde el día en que mandó el Eterno y en adelante» (Números 15). Sino que este pasaje le fue dicho cerca de la puesta del sol, y se la mostró al oscurecer.
+12:3 Hablen a toda la congregación de Israel, diciendo: El diez de este mes, que tome cada uno un cordero por casa paterna, un cordero por casa.
+12:3.1 Hablen a toda la congregación || ¿Y acaso hablaba Aharón? ¿No está dicho ya: «tú hablarás»? Sino que se daban honor el uno al otro y se decían el uno al otro: «Enséñame», y la palabra salía de entre los dos como si los dos hablaran (Mejiltá).
+12:3.2 Hablen a toda la congregación de Israel, diciendo: El diez del mes || Hablen hoy, en el comienzo del mes, para que lo tomen el diez del mes.
+12:3.3 De este || El Pésaj de Egipto se tomaba el diez, y no el Pésaj de las generaciones [siguientes] (Pesajim 96).
+12:3.4 Un cordero por casa paterna || Por una familia. Si eran muchos, ¿bastaría un cordero para todos? La Escritura enseña: «un cordero por casa» (Mejiltá).
+12:4 Y si la casa es poca para un cordero, lo tomarán él y su vecino cercano a su casa, según el número de personas; cada uno según lo que coma se contarán para el cordero.
+12:4.1 Y si la casa es poca para un cordero || Y si son pocos para un cordero, que no pueden comerlo entero y llegaría a sobrar, «lo tomarán él y su vecino…». Este es su significado según el sentido simple. Y hay en él, además, un midrash: enseña que, después de haberse contado para él, pueden disminuir, retirarse de él y contarse para otro cordero. Pero, si vienen a retirarse y disminuir, sea «por el cordero» [mihyot misé]: que disminuyan mientras el cordero todavía existe, estando en vida, y no desde que fue degollado (Pesajim 89).
+12:4.2 Según el número [bemijsat] || Cuenta. Y así: «la cuenta [mijsat] de tu tasación» (Levítico 27).
+12:4.3 Según lo que coma || El que es apto para comer. Excluye al enfermo y al anciano que no pueden comer la medida de una aceituna (Mejiltá).
+12:4.4 Se contarán [tajosu] || [Como en el Targum:] «se inscribirán».
+12:5 Cordero íntegro, macho, nacido en el año, será para ustedes; de las ovejas o de las cabras lo tomarán.
+12:5.1 Íntegro || Sin defecto.
+12:5.2 Nacido en el año [ben shaná] || Durante todo su [primer] año se llama ben shaná; es decir, que nació en ese año.
+12:5.3 De las ovejas o de las cabras || O de esta o de aquella, pues también la cabra se llama sé, como está dicho: «y sé de cabras» (Deuteronomio 14).
+12:6 Lo tendrán en guarda hasta el día catorce de este mes, y lo degollará toda la asamblea de la congregación de Israel entre las tardes.
+12:6.1 Lo tendrán en guarda || Es expresión de examen, pues requiere que se examine si tiene defecto cuatro días antes de degollarlo (Pesajim 96). ¿Y por qué adelantó su toma cuatro días a su degüello, lo que no mandó en el Pésaj de las generaciones? Rabí Matiá ben Jarash decía: he aquí que dice «pasé junto a ti y te vi, y he aquí que tu tiempo era tiempo de amores» (Ezequiel 16). Llegó [el tiempo del] juramento que juré a Avraham, de redimir a sus hijos; y no tenían en su mano mandamientos en que ocuparse para ser redimidos, como está dicho: «y tú estabas desnuda y descubierta» (allí mismo). Y les dio dos mandamientos: la sangre del Pésaj y la sangre de la circuncisión, pues se circuncidaron aquella noche, como está dicho «revolcándote en tus sangres» (allí mismo): en dos sangres. Y dice: «también tú, por la sangre de tu pacto, solté a tus presos de la fosa en que no hay agua» (Zacarías 9). Y como estaban hundidos en la idolatría, les dijo: «Retiren y tomen para ustedes»: retiren sus manos de los ídolos y tomen para ustedes ovejas para el mandamiento (Mejiltá).
+12:6.1* «Desnuda» significa aquí sin mandamientos. Antes de sacarlos, Dios les da algo que hacer: la redención empieza con un acto de ellos.
+12:6.2 Y lo degollará… || ¿Y acaso todos lo degüellan? Sino que de aquí [se aprende] que el enviado de una persona es como ella misma (Kidushín 41).
+12:6.3 La asamblea de la congregación de Israel || Asamblea, congregación e Israel. De aquí dijeron: los sacrificios de Pésaj de la comunidad se degüellan en tres grupos, uno tras otro. Entraba el primer grupo, se cerraban las puertas del atrio, etc., como se enseña en Pesajim (folio 64).
+12:6.4 Entre las tardes [bein haarbáyim] || Desde las seis horas en adelante se llama «entre las tardes», porque el sol se inclina hacia el lugar de su puesta para anochecer. Y me parece que la expresión «entre las tardes» [designa] las horas que hay entre el atardecer del día y el atardecer de la noche. El atardecer del día es al comienzo de la séptima hora, desde que se inclinan las sombras de la tarde; y el atardecer de la noche, al comienzo de la noche. Érev es expresión de penumbra y oscuridad, como en «se oscureció [arvá] toda alegría» (Isaías 24).
+12:6.4* Las horas se cuentan desde la salida del sol: la sexta es el mediodía. «Entre las tardes» va del mediodía a la noche.
+12:7 Tomarán de la sangre y la pondrán sobre las dos jambas y sobre el dintel, en las casas en que lo coman.
+12:7.1 Tomarán de la sangre || Esto es la recepción de la sangre. ¿Acaso con la mano? La Escritura enseña: «que está en el recipiente» (Mejiltá).
+12:7.2 Las jambas || Son las [piezas] verticales, una de este lado de la entrada y otra de aquel.
+12:7.3 El dintel [mashkof] || El de arriba, contra el que golpea [shokef] la puerta cuando la cierran; en laaz, לינטי״ל [dintel]. Shekifá es expresión de golpear, como en «el sonido de una hoja que se agita» (Levítico 26), [que el Targum traduce] «que golpea [deshakif]», y «magulladura», [que traduce] mashkofei.
+12:7.4 En las casas en que lo coman || Y no en el dintel y las jambas del pajar y del establo, donde no se vive (ver Mejiltá).
+12:8 Comerán la carne en esa noche, asada al fuego, con matsot; con hierbas amargas la comerán.
+12:8.1 La carne || Y no los tendones ni los huesos (allí mismo).
+12:8.2 Con matsot; con hierbas amargas || Toda hierba amarga se llama maror. Y les mandó comer amargo en recuerdo de «y les amargaron la vida» (Éxodo 1).
+12:9 No coman de él crudo ni cocido, cocido en agua, sino asado al fuego: su cabeza con sus patas y con sus entrañas.
+12:9.1 No coman de él crudo [na] || A lo que no está asado todo lo necesario lo llaman na en lengua árabe.
+12:9.2 Ni cocido, cocido || Todo esto está bajo la advertencia de «no coman».
+12:9.3 En agua || ¿De dónde [aprendemos] los demás líquidos? La Escritura enseña: «ni cocido, cocido», de cualquier modo (Pesajim 41).
+12:9.4 Sino asado al fuego || Arriba lo decretó con un mandamiento positivo, y aquí añadió sobre él una prohibición: «no coman de él… sino asado al fuego».
+12:9.5 Su cabeza con sus patas || Lo asa todo entero, con su cabeza, con sus patas y con sus entrañas; y pone sus intestinos dentro de él después de enjuagarlos (allí, 74). La expresión «con [al] sus entrañas» es como «según [al] sus huestes» (Éxodo 6), que equivale a «en sus huestes», tal como son. También esto: tal como es, toda su carne completa.
+12:10 No dejarán de él hasta la mañana; y lo que quede de él hasta la mañana, en el fuego lo quemarán.
+12:10.1 Y lo que quede de él hasta la mañana || ¿Qué enseña «hasta la mañana» por segunda vez? Pone una mañana sobre otra mañana: pues «mañana» significa desde la hora en que sale el sol, y la Escritura viene a adelantar que está prohibido comerlo desde que sube el alba. Esto es según su significado. Y hay además otro midrash: enseña que no se quema en día de fiesta, sino al día siguiente. Interprétalo así: «lo que quede de él» en la primera mañana, «hasta la [segunda] mañana» esperarás y lo quemarás (Mejiltá).
+12:11 Y así lo comerán: ceñida su cintura, sus sandalias en sus pies y su bastón en su mano; y lo comerán con prisa. Es Pésaj para el Eterno.
+12:11.1 Ceñida su cintura || Preparados para el camino.
+12:11.2 Con prisa [bejipazón] || Expresión de alarma y rapidez, como en «y David se apresuraba [nejpaz] a irse» (1 Samuel 23) y «que habían arrojado los arameos en su prisa [bejofzam]» (2 Reyes 7).
+12:11.3 Es Pésaj para el Eterno || El sacrificio se llama Pésaj por el salto y el paso [pesijá]: porque el Santo, bendito sea, saltaba las casas de Israel de entre las casas de los egipcios; brincaba de un egipcio a otro egipcio, y el israelita que estaba en medio se salvaba. Y ustedes, hagan todos sus servicios para el nombre del Cielo a manera de salto y brinco, en recuerdo de su nombre, que se llama Pésaj. Y también פשק״א [Pascua] es expresión de paso.
+12:12 Pasaré por la tierra de Egipto en esa noche y golpearé a todo primogénito en la tierra de Egipto, desde el hombre hasta el animal, y en todos los dioses de Egipto haré juicios. Yo, el Eterno.
+12:12.1 Pasaré || Como un rey que pasa de lugar en lugar (Mejiltá); y en un solo paso y en un solo instante todos son golpeados.
+12:12.2 A todo primogénito en la tierra de Egipto || También a los primogénitos de otros [pueblos] que estaban en Egipto. ¿Y de dónde [aprendemos] que también a los primogénitos egipcios que estaban en otros lugares? La Escritura enseña: «al que golpeó a Egipto en sus primogénitos» (Salmos 136).
+12:12.3 Desde el hombre hasta el animal || Por el que comenzó primero con la transgresión empieza el castigo (Mejiltá).
+12:12.4 Y en todos los dioses de Egipto || El de madera se pudre, y el de metal se deshace y se derrama por tierra (allí mismo).
+12:12.5 Haré juicios. Yo, el Eterno || Yo mismo, y no por medio de un enviado.
+12:13 La sangre será para ustedes por señal sobre las casas en que ustedes están: veré la sangre y pasaré por encima de ustedes, y no habrá en ustedes golpe que destruya cuando Yo golpee en la tierra de Egipto.
+12:13.1 La sangre será para ustedes por señal || Para ustedes por señal, y no para otros por señal (allí mismo). De aquí [se aprende] que no pusieron la sangre sino por dentro.
+12:13.2 Veré la sangre || Todo está descubierto ante Él. Sino que dijo el Santo, bendito sea: «Pongo mis ojos en ver que ustedes se ocupan de mis mandamientos, y paso por encima de ustedes» (allí mismo).
+12:13.3 Pasaré por encima [ufasajti] || Tendré compasión. Y se le parece «perdonará [pasóaj] y librará» (Isaías 31). Y yo digo: toda pesijá es expresión de salto y brinco. «Pasaré por encima»: iba saltando de las casas de Israel a las casas de los egipcios, que vivían los unos entre los otros. Y así, «saltan [poskim] sobre las dos ramas» (1 Reyes 18). Y así todos los cojos [pisjim]: andan como quien va brincando. Y así «pasóaj y librará»: lo hace saltar y lo libra de entre los que mueren.
+12:13.4 Y no habrá en ustedes golpe || Pero lo hay en Egipto. Si había un egipcio en casa de un israelita, ¿acaso se salvaría? La Escritura enseña: «no habrá en ustedes golpe», pero lo habrá en el egipcio que está en las casas de ustedes. Si había un israelita en casa de un egipcio, oiría yo que sería golpeado como él. La Escritura enseña: «no habrá en ustedes golpe» (Mejiltá).
+12:14 Este día será para ustedes por recuerdo, y lo celebrarán como fiesta para el Eterno; por sus generaciones, como estatuto eterno, lo celebrarán.
+12:14.1 Por recuerdo || Para las generaciones.
+12:14.2 Y lo celebrarán || El día que es para ti por recuerdo, ese lo celebras. Pero todavía no hemos oído cuál es el día del recuerdo. La Escritura enseña: «recuerda este día en que salieron» (Éxodo 13). Aprendemos que el día de la salida es el día del recuerdo. ¿Y qué día salieron? La Escritura enseña: «al día siguiente del Pésaj salieron» (Números 33). Di, pues, que el día quince de Nisán es el de la fiesta, porque la noche del quince comieron el Pésaj y por la mañana salieron (Mejiltá).
+12:14.3 Por sus generaciones… || Oiría yo el mínimo de «generaciones», que son dos. La Escritura enseña: «como estatuto eterno lo celebrarán» (allí mismo).
+12:15 Siete días comerán matsot; pero en el primer día harán cesar la levadura de sus casas, porque todo el que coma jamets, será cortada esa persona de Israel, desde el primer día hasta el séptimo día.
+12:15.1 Siete días || שטיינ״א de días [un septenario].
+12:15.2 Siete días comerán matsot || Y en otro lugar dice: «seis días comerás matsot» (Deuteronomio 16). Enseña sobre el séptimo día de Pésaj que no es obligatorio comer matsá, con tal que no se coma jamets. ¿De dónde [aprendemos] que también los seis son opcionales? La Escritura enseña: «seis días». Es esta una regla en la Torá: algo que estaba en una generalidad y salió de la generalidad para enseñar, no salió para enseñar solo sobre sí mismo, sino para enseñar sobre toda la generalidad. Así como el séptimo es opcional, también los seis son opcionales. ¿Acaso también la primera noche es opcional? La Escritura enseña: «al anochecer comerán matsot»; la Escritura lo fijó como obligación (Pesajim 120).
+12:15.2* Así queda la práctica: comer matsá es obligación la primera noche; el resto de los días lo obligatorio es no comer jamets.
+12:15.3 Pero en el primer día harán cesar la levadura || Desde la víspera de la fiesta. Y se llama «primero» porque está antes de los siete; pues encontramos que lo anterior se llama «primero»: «¿Naciste primero [rishón] que Adam?» (Job 15), ¿naciste antes que Adam? ¿O acaso es el primero de los siete? La Escritura enseña: «no degollarás sobre jamets…» (Éxodo 34): no degollarás el Pésaj mientras el jamets todavía existe (Pesajim 5).
+12:15.4 Esa persona || Cuando lo hace por su voluntad y con su conocimiento; excluye al que fue forzado (Mejiltá).
+12:15.5 De Israel || Oiría yo que será cortada de Israel y podrá irse a otro pueblo. La Escritura enseña en otro lugar: «de delante de mí» (Levítico 22), en todo lugar que es mi dominio.
+12:16 En el primer día, convocación de santidad, y en el séptimo día, convocación de santidad será para ustedes. Ninguna obra se hará en ellos; solo lo que coma cada persona, eso solo se hará para ustedes.
+12:16.1 Convocación de santidad [mikrá kódesh] || Mikrá es un sustantivo: llámalo santo, para comida, bebida y vestido (Mejiltá).
+12:16.2 No se hará en ellos || Ni siquiera por medio de otros (allí mismo).
+12:16.3 Eso solo || «Eso», y no lo que sirve para prepararlo, si puede hacerse desde la víspera de la fiesta (Beitsá 28).
+12:16.4 Cada persona [néfesh] || Incluso para un animal. ¿Acaso también para los de otras naciones? La Escritura enseña: «para ustedes» (Mejiltá).
+12:17 Guardarán las matsot, porque en este mismo día saqué sus huestes de la tierra de Egipto; y guardarán este día por sus generaciones, como estatuto eterno.
+12:17.1 Guardarán las matsot || Que no lleguen a fermentar. De aquí dijeron: si se hincha, que la golpee con agua fría. Rabí Yoshiyá dice: no leas «las matsot», sino «los mandamientos [mitsvot]». Así como no se deja fermentar la matsá, no se deja fermentar el mandamiento: si llega a tu mano, hazlo enseguida (allí mismo).
+12:17.1* En hebreo, matsot y mitsvot se escriben con las mismas letras: מצות. De ahí la enseñanza de no dejar que un mandamiento «se fermente» por aplazarlo.
+12:17.2 Y guardarán este día || De obra.
+12:17.3 Por sus generaciones, como estatuto eterno || Porque no se dijo «generaciones» y «estatuto eterno» sobre la obra, sino sobre la celebración. Por eso volvió a repetirlo aquí: para que no digas que la advertencia «ninguna obra se hará» no se dijo para las generaciones, sino solo para aquella generación.
+12:18 En el primero, el día catorce del mes, al anochecer, comerán matsot, hasta el día veintiuno del mes, al anochecer.
+12:18.1 Hasta el día veintiuno || ¿Por qué se dijo? ¿No está dicho ya «siete días»? Porque se dijo «días», ¿de dónde [aprendemos] las noches? La Escritura enseña: «hasta el día veintiuno…» (Mejiltá).
+12:19 Siete días no se hallará levadura en sus casas, porque todo el que coma algo leudado, será cortada esa persona de la congregación de Israel, sea extranjero o nativo de la tierra.
+12:19.1 No se hallará en sus casas || ¿De dónde [aprendemos] los territorios? La Escritura enseña: «en todo tu territorio» (Éxodo 13). ¿Qué enseña entonces «en sus casas»? Así como tu casa está en tu dominio, también tu territorio, que esté en tu dominio. Excluye el jamets de alguien de otra nación que está en poder de un israelita, si este no aceptó responsabilidad por él (Mejiltá).
+12:19.2 Porque todo el que coma algo leudado || Para castigar con ser cortado por [comer] la levadura. ¿Y no castigó ya por el jamets? Sino para que no digas: por el jamets, que es apto para comer, castigó; por la levadura, que no es apta para comer, no castigará. Y si hubiera castigado por la levadura y no por el jamets, yo diría: por la levadura, que hace fermentar a otros, castigó; por el jamets, que no hace fermentar a otros, no castigará. Por eso se dijeron los dos (Mejiltá).
+12:19.3 Sea extranjero o nativo de la tierra || Como el milagro fue hecho para Israel, fue necesario incluir a los conversos (allí mismo).
+12:20 Nada leudado comerán; en todas sus moradas comerán matsot».
+12:20.1 Nada leudado comerán || Advertencia sobre comer levadura.
+12:20.2 Nada leudado || Para incluir su mezcla.
+12:20.3 En todas sus moradas comerán matsot || Esto viene a enseñar que [la matsá] debe ser apta para comerse en todas sus moradas. Excluye el segundo diezmo y los panes de la ofrenda de gratitud (Mejiltá).
+12:21 Llamó Moshé a todos los ancianos de Israel y les dijo: «Retiren y tomen para ustedes ovejas para sus familias, y degüellen el Pésaj.
+12:21.1 Retiren [mishjú] || El que tiene ovejas, que retire de lo suyo.
+12:21.2 Y tomen || El que no tiene, que tome del mercado (allí mismo).
+12:21.3 Para sus familias || Un cordero por casa paterna.
+12:22 Tomarán un manojo de hisopo, lo mojarán en la sangre que está en el recipiente y tocarán el dintel y las dos jambas con la sangre que está en el recipiente; y ustedes, que nadie salga de la entrada de su casa hasta la mañana.
+12:22.1 Hisopo || Una especie de planta que tiene tallos.
+12:22.2 Un manojo de hisopo || Tres tallos se llaman manojo (Shabat 109).
+12:22.3 Que está en el recipiente [basaf] || En la vasija, como en «copas [sipot] de plata».
+12:22.4 Con la sangre que está en el recipiente || ¿Por qué volvió a repetirlo? Para que no digas: una sola inmersión para las tres aplicaciones. Por eso se dice otra vez «que está en el recipiente»: que cada aplicación sea de la sangre que está en el recipiente; por cada toque, una inmersión (Mejiltá).
+12:22.5 Y ustedes, que nadie salga… || Dice que, una vez que se ha dado permiso al destructor para dañar, no distingue entre el justo y el malvado (allí mismo). Y la noche es el dominio de los que dañan, como está dicho: «en ella se arrastran todas las fieras del bosque» (Salmos 104).
+12:23 El Eterno pasará para golpear a Egipto; verá la sangre sobre el dintel y sobre las dos jambas, y el Eterno pasará por encima de la entrada y no dejará que el destructor entre en sus casas a golpear.
+12:23.1 Pasará por encima [ufasaj] || Tendrá compasión. Y puede decirse: saltará.
+12:23.2 Y no dejará que el destructor || No le dará posibilidad de entrar, como en «y no le permitió Dios hacerme mal» (Génesis 31).
+12:24 Guardarán esta cosa como estatuto para ti y para tus hijos, para siempre.
+12:25 Y será que, cuando entren en la tierra que el Eterno les dará, como habló, guardarán este servicio.
+12:25.1 Y será que, cuando entren en la tierra || La Escritura hizo depender este servicio de su entrada en la tierra. En el desierto no estuvieron obligados sino a un solo Pésaj, el que hicieron en el segundo año, por orden divina.
+12:25.2 Como habló || ¿Y dónde habló? «Los traeré a la tierra…» (Éxodo 6).
+12:26 Y será que, cuando les digan sus hijos: "¿Qué es este servicio para ustedes?",
+12:27 dirán: "Es sacrificio de Pésaj para el Eterno, que pasó por encima de las casas de los hijos de Israel en Egipto, cuando golpeó a Egipto y salvó nuestras casas"». Y el pueblo se inclinó y se postró.
+12:27.1 Y el pueblo se inclinó || Por la noticia de la redención, por la entrada en la tierra y por la noticia de los hijos que tendrían.
+12:27.1* La pregunta «¿Qué es este servicio para ustedes?» es, en la tradición, la del hijo malvado. Aun así, el pueblo se inclina: tener hijos que pregunten ya es una buena noticia.
+12:28 Fueron e hicieron los hijos de Israel; como el Eterno mandó a Moshé y a Aharón, así hicieron.
+12:28.1 Fueron e hicieron los hijos de Israel || ¿Y acaso ya lo habían hecho? ¿No se les dijo esto desde el comienzo del mes? Sino que, como lo aceptaron sobre sí, la Escritura se lo cuenta como si lo hubieran hecho (Mejiltá).
+12:28.2 Fueron e hicieron || También el ir contó la Escritura, para dar recompensa por el ir y recompensa por el hacer (allí mismo).
+12:28.3 Como el Eterno mandó a Moshé y a Aharón || Para decir la alabanza de Israel, que no dejaron caer nada de todos los mandamientos de Moshé y Aharón. ¿Y qué es «así hicieron»? También Moshé y Aharón hicieron así (allí mismo).
+12:29 Y fue a la mitad de la noche: el Eterno golpeó a todo primogénito en la tierra de Egipto, desde el primogénito del Faraón, que se sienta sobre su trono, hasta el primogénito del cautivo que está en la casa del pozo, y a todo primogénito de animal.
+12:29.1 Y el Eterno || En todo lugar en que se dice «y el Eterno», es Él y su tribunal; porque la vav es expresión de añadidura, como quien dice «fulano y mengano».
+12:29.2 Golpeó a todo primogénito || También al de otra nación que estaba en Egipto (Mejiltá).
+12:29.3 Desde el primogénito del Faraón || También el Faraón era primogénito, y quedó de entre los primogénitos. Sobre él dice: «para mostrarte mi poder» (Éxodo 9), en el Mar de Suf (Mejiltá).
+12:29.4 Hasta el primogénito del cautivo || Porque se alegraban de la desgracia de Israel. Y además, para que no dijeran: «Nuestro dios trajo el castigo». Y el primogénito de la sierva estaba incluido, pues contó desde el más importante de todos hasta el menor, y el primogénito de la sierva es más importante que el primogénito del cautivo.
+12:30 Se levantó el Faraón de noche, él y todos sus siervos y todo Egipto, y hubo un gran clamor en Egipto, porque no había casa en que no hubiera un muerto.
+12:30.1 Se levantó el Faraón || De su cama.
+12:30.2 De noche || Y no como acostumbran los reyes, a las tres horas del día (allí mismo).
+12:30.3 Él || Primero, y después «sus siervos». Enseña que él iba dando vueltas por las casas de sus siervos y los hacía levantar (allí mismo).
+12:30.4 Porque no había casa en que no hubiera un muerto || Donde había un primogénito, murió. Donde no había primogénito, el mayor de la casa se llama primogénito, como está dicho: «también Yo lo pondré por primogénito» (Salmos 89). Otra explicación: había egipcias que eran infieles a sus maridos y daban a luz de hombres solteros, y tenían así muchos primogénitos; a veces, cinco una sola mujer, cada uno primogénito de su padre.
+12:31 Llamó a Moshé y a Aharón de noche y dijo: «Levántense, salgan de en medio de mi pueblo, también ustedes, también los hijos de Israel, y vayan, sirvan al Eterno como han hablado.
+12:31.1 Llamó a Moshé y a Aharón de noche || Dice que iba dando vueltas por las puertas de la ciudad y gritaba: «¿Dónde se aloja Moshé? ¿Dónde se aloja Aharón?» (Mejiltá).
+12:31.2 También ustedes || Los hombres.
+12:31.3 También los hijos de Israel || Los pequeños.
+12:31.4 Y vayan, sirvan al Eterno como han hablado || Todo como ustedes dijeron, y no como dije yo. Queda anulado «no dejaré ir»; queda anulado «quiénes y quiénes son los que van»; queda anulado «solo sus ovejas y sus vacas queden».
+12:32 También sus ovejas y también sus vacas tomen, como han hablado, y váyanse; y bendíganme también a mí».
+12:32.1 También sus ovejas y también sus vacas tomen || ¿Y qué es «como han hablado»? «También tú pondrás en nuestra mano sacrificios y ofrendas que se queman» (Éxodo 10). Tomen como han hablado.
+12:32.2 Y bendíganme también a mí || Recen por mí, para que no muera, pues soy primogénito.
+12:33 Los egipcios apremiaron al pueblo, para apresurarse a dejarlos ir de la tierra, porque dijeron: «Todos nosotros morimos».
+12:33.1 Todos nosotros morimos || Dijeron: «No es como el decreto de Moshé, pues él dijo "y morirá todo primogénito", y aquí mueren también los que no lo son, cinco o diez en una sola casa».
+12:34 El pueblo levantó su masa antes de que fermentara, con sus artesas envueltas en sus vestidos, sobre su hombro.
+12:34.1 Antes de que fermentara || Los egipcios no los dejaron detenerse lo suficiente para que fermentara.
+12:34.2 Sus artesas [misharotam] || Las sobras de matsá y de hierbas amargas.
+12:34.2* La palabra puede entenderse como «artesas» de amasar. Rashí la lee, con el Targum, desde shear, «lo que queda».
+12:34.3 Sobre su hombro || Aunque llevaban consigo muchos animales, amaban el mandamiento.
+12:35 Los hijos de Israel hicieron conforme a la palabra de Moshé, y pidieron a los egipcios objetos de plata, objetos de oro y vestidos.
+12:35.1 Conforme a la palabra de Moshé || La que les dijo en Egipto: «y que cada hombre pida a su compañero».
+12:35.2 Y vestidos || También estos les importaban más que la plata y el oro: lo que viene después en el versículo es lo más importante.
+12:36 El Eterno puso la gracia del pueblo a los ojos de los egipcios, y les dieron lo que pedían; y despojaron a Egipto.
+12:36.1 Y les dieron lo que pedían || Aun lo que no les pedían se lo daban: «¿Dices uno? Toma dos y vete».
+12:36.2 Y despojaron || [Como en el Targum:] «y vaciaron».
+12:37 Partieron los hijos de Israel de Ramsés a Sucot, unos seiscientos mil a pie, los hombres, sin contar los pequeños.
+12:37.1 De Ramsés a Sucot || Había ciento veinte millas, y llegaron allí en un momento, como está dicho: «y los llevé sobre alas de águilas» (Éxodo 19).
+12:37.2 Los hombres || De veinte años para arriba (Shir Hashirim Rabá 3:6).
+12:38 También una gran mezcla subió con ellos, y ovejas y vacas, ganado muy abundante.
+12:38.1 Una gran mezcla [érev rav] || Una mezcla de naciones, de conversos.
+12:39 Cocieron la masa que habían sacado de Egipto en tortas de matsá, porque no había fermentado, pues fueron echados de Egipto y no pudieron detenerse; y tampoco se habían hecho provisiones.
+12:39.1 Tortas de matsá || Una torta cocida de matsá. La masa que no fermentó se llama matsá.
+12:39.2 Y tampoco se habían hecho provisiones || Para el camino. Dice la alabanza de Israel: no dijeron «¿Cómo saldremos al desierto sin provisiones?», sino que tuvieron fe y fueron. Esto es lo que se explica en los Profetas: «Recuerdo a tu favor la bondad de tu juventud, el amor de tus bodas, tu ir tras de mí en el desierto, en tierra no sembrada» (Jeremías 2). ¿Qué recompensa se explica después? «Israel es santo para el Eterno…».
+12:40 Y la estancia de los hijos de Israel, que habitaron en Egipto, fue de cuatrocientos treinta años.
+12:40.1 Que habitaron en Egipto || Después de las demás estancias que habitaron como extranjeros en tierra que no era suya.
+12:40.2 Cuatrocientos treinta años || Entre todo. Desde que nació Yitzjak hasta entonces hubo cuatrocientos: desde que Avraham tuvo descendencia se cumplió «extranjera será tu descendencia». Y treinta años pasaron desde que se decretó el decreto del pacto entre las partes hasta que nació Yitzjak. Y es imposible decir que fue solo en la tierra de Egipto, pues Kehat fue de los que vinieron con Yaakov. Sal y calcula todos sus años, todos los años de Amram, su hijo, y los ochenta de Moshé: no encontrarás tantos. Y forzosamente Kehat vivió muchos años antes de bajar a Egipto; muchos de los años de Amram quedan incluidos en los años de Kehat, y muchos de los ochenta de Moshé quedan incluidos en los años de Amram. Así que no encontrarás cuatrocientos desde la llegada a Egipto, y te ves obligado a decir, a la fuerza, que también las demás estancias se llamaron peregrinación, incluso en Jevrón, como está dicho: «donde peregrinaron Avraham y Yitzjak» (Génesis 35). Y dice: «la tierra de sus peregrinaciones, en la que habitaron como extranjeros» (Éxodo 6). Por eso debes decir: «extranjera será tu descendencia», desde que tuvo descendencia. Y cuando cuentes cuatrocientos años desde que nació Yitzjak, encontrarás desde su llegada a Egipto hasta su salida doscientos diez. Y esta es una de las cosas que cambiaron para el rey Talmay (Meguilá 9).
+12:40.2* El rey Talmay es Ptolomeo. Según el Talmud, los sabios que le tradujeron la Torá al griego añadieron aquí «y en las demás tierras», para que la cuenta no pareciera un error.
+12:41 Y fue al cabo de cuatrocientos treinta años; y fue en ese mismo día: salieron todas las huestes del Eterno de la tierra de Egipto.
+12:41.1 Y fue al cabo de cuatrocientos treinta años; y fue en ese mismo día || Dice que, cuando llegó el término, el Omnipresente no los detuvo ni un parpadeo. El quince de Nisán vinieron los ángeles del servicio a Avraham para darle la noticia; el quince de Nisán nació Yitzjak, y el quince de Nisán se decretó el decreto del pacto entre las partes.
+12:42 Noche de guarda es para el Eterno, para sacarlos de la tierra de Egipto. Es esta noche del Eterno, guarda para todos los hijos de Israel por sus generaciones.
+12:42.1 Noche de guarda || Que el Santo, bendito sea, guardaba y esperaba, para cumplir su promesa de «sacarlos de la tierra de Egipto».
+12:42.2 Es esta noche del Eterno || Es la noche de la que dijo a Avraham: «En esta noche Yo redimiré a tus hijos» (Mejiltá).
+12:42.3 Guarda para todos los hijos de Israel por sus generaciones || Está guardada, desde siempre, de los que dañan, conforme a lo que está dicho: «y no dejará que el destructor…» (Pesajim 109).
+12:43 Dijo el Eterno a Moshé y a Aharón: «Este es el estatuto del Pésaj: ningún hijo de extraño comerá de él.
+12:43.1 Este es el estatuto del Pésaj || El catorce de Nisán les fue dicho este pasaje.
+12:43.2 Ningún hijo de extraño [ben nejar] || Aquel cuyas obras se hicieron extrañas para su Padre que está en los cielos. Y se incluyen tanto el de otra nación como el israelita apóstata (Mejiltá).
+12:44 Y todo siervo de un hombre, adquirido por dinero, lo circuncidarás; entonces comerá de él.
+12:44.1 Lo circuncidarás; entonces comerá de él || Su amo. Dice que la [falta de] circuncisión de sus siervos le impide comer del Pésaj: palabras de Rabí Yehoshúa. Rabí Eliézer dice: la circuncisión de sus siervos no le impide comer del Pésaj. Si es así, ¿qué enseña «entonces comerá de él»? El siervo.
+12:45 El residente y el jornalero no comerán de él.
+12:45.1 El residente || Es el extranjero residente [guer toshav].
+12:45.2 Y el jornalero || Es el de otra nación. ¿Y qué enseña? ¿No son incircuncisos, y está dicho «ningún incircunciso comerá de él»? Sino, por ejemplo, un árabe circuncidado o un gabaonita circuncidado, que es residente o jornalero (allí mismo).
+12:46 En una sola casa se comerá; no sacarás de la casa nada de la carne afuera, y ningún hueso quebrarán en él.
+12:46.1 En una sola casa se comerá || En un solo grupo: que los que se contaron para él no se hagan dos grupos y lo repartan. ¿Dices que en un solo grupo, o no es sino en una sola casa, según su significado, y enseña que, si comenzaron y estaban comiendo en el patio y cayeron lluvias, no entrarán en la casa? La Escritura enseña: «en las casas en que lo coman». De aquí [se aprende] que el que come puede comer en dos lugares.
+12:46.2 No sacarás de la casa || Del grupo.
+12:46.3 Y ningún hueso quebrarán en él || El que es apto para comer. Por ejemplo, si tiene carne en la medida de una aceituna, hay en él [prohibición de] quebrar hueso; si no tiene carne en la medida de una aceituna, no hay en él [prohibición de] quebrar hueso.
+12:47 Toda la congregación de Israel lo hará.
+12:47.1 Toda la congregación de Israel lo hará || ¿Por qué se dijo? Porque dice del Pésaj de Egipto «un cordero por casa paterna», que se contaron para él por familias. ¿Acaso también el Pésaj de las generaciones es así? La Escritura enseña: «toda la congregación de Israel lo hará».
+12:48 Y cuando peregrine contigo un extranjero y haga Pésaj para el Eterno, se le circuncidará todo varón, y entonces se acercará a hacerlo y será como nativo de la tierra; y ningún incircunciso comerá de él.
+12:48.1 Y haga Pésaj || ¿Acaso todo el que se convierte hará Pésaj de inmediato? La Escritura enseña: «y será como nativo de la tierra». Así como el nativo, el catorce, también el converso, el catorce (allí mismo).
+12:48.2 Y ningún incircunciso comerá de él || Para incluir a aquel cuyos hermanos murieron a causa de la circuncisión, que no es rebelde en cuanto a la circuncisión y no se aprende de «ningún hijo de extraño comerá de él» (allí mismo).
+12:49 Una sola Torá habrá para el nativo y para el extranjero que peregrina en medio de ustedes».
+12:49.1 Una sola Torá… || Para igualar al converso con el nativo también en los demás mandamientos de la Torá (allí mismo).
+12:50 Lo hicieron todos los hijos de Israel; como el Eterno mandó a Moshé y a Aharón, así hicieron.
+12:51 Y fue en ese mismo día: el Eterno sacó a los hijos de Israel de la tierra de Egipto, según sus huestes.
+13:1 Habló el Eterno a Moshé, diciendo:
+13:2 «Conságrame todo primogénito, el que abre toda matriz entre los hijos de Israel, en el hombre y en el animal; mío es».
+13:2.1 El que abre [péter] toda matriz || El que abrió primero la matriz, como en «suelta [poter] aguas el comienzo de la contienda» (Proverbios 17); y así, «abren [yaftiru] los labios» (Salmos 22): abrirán los labios.
+13:2.2 Mío es || Para mí mismo los adquirí, por haber golpeado a los primogénitos de Egipto.
+13:3 Dijo Moshé al pueblo: «Recuerda este día en que salieron de Egipto, de la casa de siervos, porque con fuerza de mano los sacó el Eterno de aquí; y no se comerá jamets.
+13:3.1 Recuerda este día || Enseña que se menciona la salida de Egipto todos los días.
+13:4 Hoy salen ustedes, en el mes de la primavera.
+13:4.1 En el mes de la primavera [aviv] || ¿Y acaso no sabíamos en qué mes? Sino que así les dijo: «Vean la bondad que les hizo, que los sacó en un mes que es apto para salir: ni calor, ni frío, ni lluvias». Y así dice: «saca a los presos en prosperidad [bakosharot]» (Salmos 68): en un mes que es apto [kasher] para salir (Mejiltá).
+13:5 Y será que, cuando el Eterno te traiga a la tierra del kenaaneo, del jeteo, del emoreo, del jiveo y del yevuseo, que juró a tus padres darte, tierra que mana leche y miel, harás este servicio en este mes.
+13:5.1 A la tierra del kenaaneo… || Aunque no contó sino cinco pueblos, se entienden las siete naciones, pues todas están incluidas en «kenaaneo»; y había una de las familias de Kenaan a la que no se le dio otro nombre que kenaaneo.
+13:5.2 Juró a tus padres || De Avraham dice: «en aquel día hizo el Eterno un pacto con Avram…» (Génesis 15). De Yitzjak dice: «peregrina en esta tierra» (allí, 26). Y de Yaakov dice: «la tierra sobre la que estás acostado» (allí, 28).
+13:5.3 Que mana leche y miel || La leche mana de las cabras, y la miel mana de los dátiles y de los higos.
+13:5.4 Este servicio || El del Pésaj. ¿Y no está dicho ya arriba «y será que, cuando entren en la tierra…»? ¿Por qué volvió a repetirlo? Por algo que se añadió en él. En el primer pasaje se dijo: «y será que, cuando les digan sus hijos: "¿Qué es este servicio para ustedes?"»; del hijo malvado habla la Escritura, que se sacó a sí mismo de la comunidad. Y aquí: «y contarás a tu hijo»; del hijo que no sabe preguntar habla. Y la Escritura te enseña que tú le abras [la conversación] con palabras de agadá, que atraen el corazón (Mejiltá).
+13:6 Siete días comerás matsot, y en el séptimo día, fiesta para el Eterno.
+13:7 Matsot se comerán los siete días; no se te verá jamets ni se te verá levadura en todo tu territorio.
+13:8 Y contarás a tu hijo en aquel día, diciendo: "Por esto hizo el Eterno conmigo cuando salí de Egipto".
+13:8.1 Por esto || Para que yo cumpla sus mandamientos, como estos de Pésaj, matsá y hierbas amargas.
+13:8.2 Hizo el Eterno conmigo || Insinuó una respuesta para el hijo malvado, diciendo: «hizo el Eterno conmigo», y no contigo; que, si hubieras estado allí, no habrías merecido ser redimido (Mejiltá).
+13:8.2* De estos versículos nace el pasaje de los cuatro hijos en la Hagadá de Pésaj.
+13:9 Y será para ti por señal sobre tu mano y por recuerdo entre tus ojos, para que la Torá del Eterno esté en tu boca; porque con mano fuerte te sacó el Eterno de Egipto.
+13:9.1 Y será para ti por señal || La salida de Egipto será para ti por señal.
+13:9.2 Sobre tu mano y por recuerdo entre tus ojos || Que escribas estos pasajes y los ates en la cabeza y en el brazo.
+13:9.3 Sobre tu mano || Sobre la mano izquierda. Por eso yadjá está escrito de forma plena en el segundo pasaje: para interpretar en él «la mano que es débil [yad kehá]» (Menajot 36).
+13:10 Guardarás este estatuto a su tiempo, de año en año.
+13:10.1 De año en año [miyamim yamima] || De un año a otro año (allí mismo).
+13:11 Y será que, cuando el Eterno te traiga a la tierra del kenaaneo, como te juró a ti y a tus padres, y te la dé,
+13:11.1 Y será que, cuando te traiga || Hay entre nuestros maestros quienes aprendieron de aquí que no fueron consagrados los primogénitos nacidos en el desierto. Y el que dice que fueron consagrados explica así esta entrada: si lo cumplen en el desierto, merecerán entrar en la tierra y lo cumplirán allí.
+13:11.2 Te juró || ¿Y dónde te juró? «Los traeré a la tierra por la que alcé…» (Éxodo 6).
+13:11.3 Y te la dé || Que sea a tus ojos como si te la hubiera dado en ese mismo día, y no sea a tus ojos como herencia de los padres.
+13:12 apartarás para el Eterno todo el que abre la matriz, y todo primer parto de los animales que tengas; los machos serán para el Eterno.
+13:12.1 Apartarás [vehaavartá] || Vehaavartá no es sino expresión de separar. Y así dice: «y pasarán [vehaavartem] su herencia a su hija» (Números 27) (Mejiltá).
+13:12.2 Primer parto [shéguer] de los animales || El abortado, que su madre soltó [shigrató] y envió antes de su tiempo. Y te enseñó la Escritura que es santo como primogénito, para eximir al que viene después de él. También el que no es abortado se llama shéguer, como en «el parto [shéguer] de tus vacas» (Deuteronomio 7); pero este no vino sino a enseñar sobre el abortado, pues ya escribió «todo el que abre la matriz». Y si dijeras que también se incluye el primogénito de un animal impuro, vino y lo explicó en otro lugar: «de tus vacas y de tus ovejas» (Deuteronomio 15). Puede explicarse de otra manera: en «apartarás todo el que abre la matriz», la Escritura habla del primogénito del hombre.
+13:13 Todo primer nacido de asno lo redimirás con un cordero; y si no lo redimes, lo desnucarás. Y todo primogénito de hombre, entre tus hijos, lo redimirás.
+13:13.1 Primer nacido de asno || Y no el primer nacido de los demás animales impuros. Es un decreto de la Escritura, porque los primogénitos de Egipto fueron comparados con asnos. Y además, porque ayudaron a Israel en su salida: no hubo ninguno de Israel que no tomara muchos asnos de Egipto, cargados de la plata y del oro de los egipcios.
+13:13.2 Lo redimirás con un cordero || Da un cordero al cohén. El primer nacido de asno queda permitido para su uso, y el cordero es profano en mano del cohén (Bejorot 9).
+13:13.3 Lo desnucarás || Lo desnuca con un hacha, por detrás, y lo mata. Él hizo perder al cohén su dinero; por eso pierda [también] su dinero (allí, 10).
+13:13.4 Y todo primogénito de hombre, entre tus hijos, lo redimirás || Su redención quedó fijada en otro lugar en cinco sela (Números 18).
+13:14 Y será que, cuando tu hijo te pregunte mañana: "¿Qué es esto?", le dirás: "Con fuerza de mano nos sacó el Eterno de Egipto, de la casa de siervos.
+13:14.1 Cuando tu hijo te pregunte mañana || Hay un mañana que es ahora, y hay un mañana que es después de un tiempo, como este, y como «no digan mañana sus hijos a los nuestros» (Josué 22), de los hijos de Gad y los hijos de Reuvén.
+13:14.2 ¿Qué es esto? || Este es el niño simple, que no sabe profundizar su pregunta; habla de forma cerrada y pregunta: «¿Qué es esto?». Y en otro lugar dice: «¿Qué son los testimonios, los estatutos y las leyes…?» (Deuteronomio 6); esa es la pregunta del hijo sabio. Habló la Torá frente a cuatro hijos: el malvado, el que no sabe preguntar, el que pregunta de forma cerrada y el que pregunta con sabiduría (Mejiltá).
+13:15 Y fue que, cuando el Faraón se endureció para no dejarnos ir, el Eterno mató a todo primogénito en la tierra de Egipto, desde el primogénito del hombre hasta el primogénito del animal. Por eso yo sacrifico para el Eterno todo macho que abre la matriz, y a todo primogénito de mis hijos redimo".
+13:16 Y será por señal sobre tu mano y por totafot entre tus ojos, porque con fuerza de mano nos sacó el Eterno de Egipto».
+13:16.1 Y por totafot || Los tefilín. Y porque son cuatro compartimentos se llaman totafot: tat, en katpi, es dos; pat, en afriki, es dos (Sanhedrín 4). Y Menajem lo clasificó con «y haz gotear [vehatef] hacia el sur» (Ezequiel 21) y «no prediquen [tatifu]» (Miqueas 2), expresión de hablar, como «por recuerdo»: pues quien los ve atados entre los ojos recordará el milagro y hablará de él.

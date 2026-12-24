@@ -1,0 +1,220 @@
+# Masé · Números 33:1–36:13
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+33:1 Estas son las jornadas de los hijos de Israel que salieron de la tierra de Egipto por sus ejércitos, por mano de Moshé y Aharón.
+33:1.1 Estas son las jornadas || ¿Por qué se escribieron estas jornadas? Para hacer saber las bondades del Omnipresente: que, aunque decretó sobre ellos moverlos y hacerlos errar por el desierto, no digas que erraban y se movían de jornada en jornada todos los cuarenta años y no tenían descanso. Que he aquí que no hay aquí sino cuarenta y dos jornadas. Saca de ellas catorce, que todas fueron en el primer año, antes del decreto, desde que partieron de Ramsés hasta que vinieron a Ritmá, que desde allí fueron enviados los espías, como está dicho: «y después partió el pueblo de Jatserot…» (Números 12), «envía para ti hombres…» (allí, 13); y aquí (versículo 18) dice: «partieron de Jatserot y acamparon en Ritmá»; aprendiste que está en el desierto de Parán. Y saca todavía de allí ocho jornadas que fueron después de la muerte de Aharón, desde el monte Hor hasta las llanuras de Moav, en el año cuarenta. Resulta que todos los treinta y ocho años no partieron sino veinte jornadas. Esto es de la obra de Rabí Moshé. Y Rabí Tanjumá interpretó otra interpretación: una parábola: un rey cuyo hijo estaba enfermo, y lo llevó a un lugar lejano para curarlo. Cuando volvían, empezó su padre a contar todas las jornadas. Le dijo: «Aquí dormimos, aquí tuvimos frío, aquí te dolió la cabeza…».
+33:1.1* La lista de paradas parece un mapa seco. Rashí la lee como la voz de un padre que recuerda el viaje con su hijo.
+33:2 Escribió Moshé sus salidas por sus jornadas, por boca del Eterno; y estas son sus jornadas por sus salidas.
+33:3 Partieron de Ramsés en el mes primero, a los quince días del mes primero; al día siguiente del Pésaj salieron los hijos de Israel con mano alzada, a los ojos de todo Egipto,
+33:4 y Egipto enterraba a los que golpeó el Eterno entre ellos, a todo primogénito; y en sus dioses hizo el Eterno juicios.
+33:4.1 Y Egipto enterraba || Ocupados en su duelo.
+33:5 Partieron los hijos de Israel de Ramsés y acamparon en Sucot.
+33:6 Partieron de Sucot y acamparon en Etam, que está en el extremo del desierto.
+33:7 Partieron de Etam, y volvió hacia Pi Hajirot, que está frente a Baal Tsefón, y acamparon ante Migdol.
+33:8 Partieron de ante Hajirot y pasaron por en medio del mar hacia el desierto; anduvieron camino de tres días por el desierto de Etam y acamparon en Mará.
+33:9 Partieron de Mará y vinieron a Elim; y en Elim había doce fuentes de agua y setenta palmeras, y acamparon allí.
+33:10 Partieron de Elim y acamparon junto al Mar de Suf.
+33:11 Partieron del Mar de Suf y acamparon en el desierto de Sin.
+33:12 Partieron del desierto de Sin y acamparon en Dofká.
+33:13 Partieron de Dofká y acamparon en Alush.
+33:14 Partieron de Alush y acamparon en Refidim, y no había allí agua para que bebiera el pueblo.
+33:15 Partieron de Refidim y acamparon en el desierto de Sinaí.
+33:16 Partieron del desierto de Sinaí y acamparon en Kivrot Hataavá.
+33:17 Partieron de Kivrot Hataavá y acamparon en Jatserot.
+33:18 Partieron de Jatserot y acamparon en Ritmá.
+33:18.1 Y acamparon en Ritmá || Por la mala lengua de los espías, como está dicho: «¿Qué te dará y qué te añadirá, lengua engañosa? Flechas de valiente, afiladas, con brasas de retama [retamim]» (Salmos 120).
+33:19 Partieron de Ritmá y acamparon en Rimón Pérets.
+33:20 Partieron de Rimón Pérets y acamparon en Livná.
+33:21 Partieron de Livná y acamparon en Risá.
+33:22 Partieron de Risá y acamparon en Kehelatá.
+33:23 Partieron de Kehelatá y acamparon en el monte Shéfer.
+33:24 Partieron del monte Shéfer y acamparon en Jaradá.
+33:25 Partieron de Jaradá y acamparon en Makhelot.
+33:26 Partieron de Makhelot y acamparon en Tájat.
+33:27 Partieron de Tájat y acamparon en Téraj.
+33:28 Partieron de Téraj y acamparon en Mitká.
+33:29 Partieron de Mitká y acamparon en Jashmoná.
+33:30 Partieron de Jashmoná y acamparon en Moserot.
+33:31 Partieron de Moserot y acamparon en Benei Yaakán.
+33:32 Partieron de Benei Yaakán y acamparon en Jor Haguidgad.
+33:33 Partieron de Jor Haguidgad y acamparon en Yotvatá.
+33:34 Partieron de Yotvatá y acamparon en Avroná.
+33:35 Partieron de Avroná y acamparon en Etsión Guéver.
+33:36 Partieron de Etsión Guéver y acamparon en el desierto de Tsin, que es Kadesh.
+33:37 Partieron de Kadesh y acamparon en el monte Hor, en el extremo de la tierra de Edom.
+33:38 Subió Aharón, el sacerdote, al monte Hor por boca del Eterno y murió allí, en el año cuarenta de la salida de los hijos de Israel de la tierra de Egipto, en el mes quinto, el primero del mes.
+33:38.1 Por boca del Eterno || Enseña que murió con un beso.
+33:39 Y Aharón tenía ciento veintitrés años cuando murió en el monte Hor.
+33:40 Oyó el kenaaneo, rey de Arad, que habitaba en el Néguev, en la tierra de Kenaan, la venida de los hijos de Israel.
+33:40.1 Oyó el kenaaneo || Para enseñarte que la muerte de Aharón es lo que oyó: que se retiraron las nubes de la gloria, y creyó que se dio permiso de pelear contra Israel; por eso volvió y lo escribió (Rosh Hashaná 3).
+33:41 Partieron del monte Hor y acamparon en Tsalmoná.
+33:42 Partieron de Tsalmoná y acamparon en Punón.
+33:43 Partieron de Punón y acamparon en Ovot.
+33:44 Partieron de Ovot y acamparon en Iyei Haavarim, en el límite de Moav.
+33:44.1 En Iyei Haavarim || Expresión de ruinas y montones, como en «en montón [i] del campo» (Miqueas 1), «pusieron a Yerushalaim en ruinas [iyim]» (Salmos 79).
+33:45 Partieron de Iyim y acamparon en Divón Gad.
+33:46 Partieron de Divón Gad y acamparon en Almón Divlatáyima.
+33:47 Partieron de Almón Divlatáyima y acamparon en los montes de Avarim, ante Nevó.
+33:48 Partieron de los montes de Avarim y acamparon en las llanuras de Moav, junto al Yardén de Yerijó.
+33:49 Acamparon junto al Yardén, desde Bet Hayeshimot hasta Avel Hashitim, en las llanuras de Moav.
+33:49.1 Desde Bet Hayeshimot hasta Avel Hashitim || De aquí aprendiste la medida del campamento de Israel: doce mil; que dijo Rabá bar bar Janá: «Yo vi aquel lugar…» (Eruvín 55).
+33:49.2 Avel Hashitim || La llanura de Shitim, Avel es su nombre.
+33:50 Habló el Eterno a Moshé en las llanuras de Moav, junto al Yardén de Yerijó, diciendo:
+33:51 «Habla a los hijos de Israel y diles: Cuando ustedes pasen el Yardén a la tierra de Kenaan,
+33:51.1 Cuando ustedes pasen el Yardén… y expulsarán… || ¿Y no fueron advertidos varias veces sobre esto? Sino que así les dijo Moshé: «Cuando pasen el Yardén en seco, con esa condición pasen; y si no, vendrán aguas y los inundarán a ustedes». Y así encontramos que les dijo Yehoshúa (Josué 4) mientras estaban todavía en el Yardén (Sotá 34).
+33:52 expulsarán a todos los habitantes de la tierra de ante ustedes, y harán perecer todas sus piedras labradas; todas sus imágenes fundidas harán perecer, y todos sus altares altos destruirán;
+33:52.1 Expulsarán [vehorashtem] || Y desterrarán.
+33:52.2 Sus piedras labradas [maskiyotam] || Como en el Targum, «el lugar de su postrarse»; porque cubrían [mesakejín] el suelo con un piso de piedras de mármol para postrarse sobre ellas con manos y pies extendidos, como está escrito: «y piedra labrada [maskit] no pondrán en su tierra para postrarse sobre ella» (Levítico 26).
+33:52.3 Fundidas [masejotam] || Como en el Targum, «de su metal».
+33:53 y tomarán posesión de la tierra y habitarán en ella, porque a ustedes di la tierra para heredarla.
+33:53.1 Y tomarán posesión de la tierra || La vaciarán de sus habitantes, y entonces «habitarán en ella»: podrán sostenerse en ella; y si no, no podrán sostenerse en ella.
+33:54 Heredarán la tierra por suerte, según sus familias: al numeroso aumentarán su heredad, y al poco disminuirás su heredad; adonde le salga la suerte allí, suyo será; según las tribus de sus padres heredarán.
+33:54.1 Adonde le salga allí || Este es un versículo abreviado: al lugar «adonde le salga allí la suerte, suyo será».
+33:54.2 Según las tribus de sus padres || Según la cuenta de los que salieron de Egipto (Bavá Batrá 117). Otra explicación: en doce límites, como el número de las tribus.
+33:55 Y si no expulsan a los habitantes de la tierra de ante ustedes, los que dejen de ellos serán estacas en sus ojos y espinas en sus costados, y los hostigarán sobre la tierra en que ustedes habitan;
+33:55.1 Los que dejen de ellos || Serán para ustedes un mal.
+33:55.2 Estacas [sikim] en sus ojos || Estacas que sacan sus ojos; el Targum de «estacas» es sikayá.
+33:55.3 Y espinas [tsninim] || Lo resuelven los que resuelven como expresión de un cerco de espinas que los cubre a ustedes, para cerrarlos y encerrarlos, que nadie salga ni entre.
+33:55.4 Y los hostigarán || Como en el Targum.
+33:56 y será que, como pensé hacerles a ellos, haré a ustedes».
+34:1 Habló el Eterno a Moshé, diciendo:
+34:2 «Manda a los hijos de Israel y diles: Cuando ustedes entren a la tierra de Kenaan, esta es la tierra que les caerá como heredad, la tierra de Kenaan según sus límites.
+34:2.1 Esta es la tierra que les caerá… || Porque muchos mandamientos rigen en la Tierra y no rigen fuera de la Tierra, fue necesario escribir los bordes de los límites de sus lados alrededor, para decirte: de estos límites hacia dentro rigen los mandamientos (véase Guitín 8).
+34:2.2 Les caerá || Porque se repartió por suerte, el reparto se llama con expresión de caer. Y el Midrash de Agadá dice: porque el Santo, bendito sea, hizo caer a los príncipes de las siete naciones del cielo y los ató ante Moshé. Le dijo: «Mira, ya no hay en ellos fuerza» (véase Tanjumá).
+34:3 Tendrán el lado del Néguev desde el desierto de Tsin, junto a Edom; y será para ustedes el límite del sur desde el extremo del Mar de la Sal, al oriente;
+34:3.1 Tendrán el lado del Néguev || El lado del sur, que va del oriente al occidente.
+34:3.2 Desde el desierto de Tsin || Que está junto a Edom, empieza el ángulo sudoriental de la tierra de las nueve tribus. ¿Cómo? Tres tierras están asentadas al sur de la tierra de Israel, una junto a la otra: parte de la tierra de Egipto, la tierra de Edom toda y la tierra de Moav toda. La tierra de Egipto, en el ángulo sudoccidental, como está dicho en este pasaje: «desde Atsmón hacia el arroyo de Egipto, y sus salidas serán al mar». Y el arroyo de Egipto andaba frente a toda la tierra de Egipto, como está dicho (Josué 13): «desde el Shijor, que está frente a Egipto», y separa entre la tierra de Egipto y la tierra de Israel. Y la tierra de Edom, junto a ella, hacia el oriente; y la tierra de Moav, junto a la tierra de Edom, al final del sur, al oriente. Y cuando salió Israel de Egipto, si el Omnipresente hubiera querido acercar su entrada a la tierra, los habría hecho pasar el Nilo hacia el norte, y habrían entrado a la tierra de Israel; y no hizo así. Y esto es lo que está dicho (Éxodo 13): «y no los guió Dios por el camino de la tierra de los pelishteos», que ellos habitan junto al mar, al occidente de la tierra de Kenaan, como el asunto que está dicho de los pelishteos (Sofonías 2): «habitantes de la región del mar, nación de keretitas». Y no los guió por aquel camino, sino que los hizo rodear y los sacó por el camino del sur al desierto; y es el que llamó Yejezkel (Ezequiel 20) «el desierto de los pueblos», porque había varias naciones asentadas a su lado. Y anduvieron junto al sur, del occidente hacia el oriente, siempre, hasta que vinieron al sur de la tierra de Edom; y pidieron al rey de Edom que los dejara pasar por su tierra y entrar en la tierra por el camino de su anchura, y no quiso; y tuvieron que rodear todo el sur de Edom, hasta venir al sur de la tierra de Moav, como está dicho (Jueces 11): «y también al rey de Moav envió, y no quiso». Y anduvieron todo el sur de Moav hasta su final, y de allí volvieron su rostro al norte, hasta que rodearon todo su borde oriental, a su anchura. Y cuando acabaron su oriente, hallaron la tierra de Sijón y Og, que habitaban al oriente de la tierra de Kenaan, y el Yardén separa entre ellos. Y esto es lo que está dicho en Yiftaj (allí mismo): «y anduvo por el desierto y rodeó la tierra de Edom y la tierra de Moav, y vino por donde nace el sol a la tierra de Moav». Y conquistaron la tierra de Sijón y Og, que estaba al norte de la tierra de Moav, y se acercaron hasta el Yardén; y está frente al ángulo noroccidental de la tierra de Moav. Resulta que la tierra de Kenaan, que está del otro lado del Yardén, al occidente, tenía su ángulo sudoriental junto a Edom.
+34:4 rodeará para ustedes el límite por el sur de la subida de Akrabim y pasará a Tsin, y serán sus salidas al sur de Kadesh Barnea; saldrá a Jatsar Adar y pasará a Atsmón;
+34:4.1 Rodeará para ustedes el límite por el sur de la subida de Akrabim || Todo lugar en que se dijo «rodeará» o «saldrá» enseña que el borde no era igual, sino que va y sale hacia fuera. Sale el borde y se tuerce hacia el norte del mundo, en diagonal, al occidente; y pasa el borde al sur de la subida de Akrabim. Resulta que la subida de Akrabim está dentro del borde.
+34:4.2 Y pasará a Tsin [tsina] || A Tsin, como en «a Egipto» [mitsráyma].
+34:4.3 Y serán sus salidas || Sus extremos, al sur de Kadesh Barnea.
+34:4.4 Saldrá a Jatsar Adar || Se extiende el borde y se ensancha hacia el norte del mundo, y se prolonga todavía en diagonal al occidente, y viene a Jatsar Adar, y de allí a Atsmón, y de allí al arroyo de Egipto. Y la expresión «y rodeará» dicha aquí es porque escribió «y saldrá a Jatsar Adar»: que empezó a ensancharse desde que pasó Kadesh Barnea; y la anchura de aquella franja que sobresalía hacia el norte era desde Kadesh Barnea hasta Atsmón; y de allí en adelante se acortó el borde y rodeó hacia el sur, y vino al arroyo de Egipto, y de allí hacia el occidente, al Mar Grande, que es el borde occidental de toda la tierra de Israel. Resulta que el arroyo de Egipto está en el ángulo sudoccidental.
+34:5 y rodeará el límite desde Atsmón hacia el arroyo de Egipto, y serán sus salidas al mar.
+34:5.1 Y serán sus salidas al mar || Al borde del occidente: que ya no hay límite del sur que se alargue hacia el occidente de allí en adelante.
+34:6 Y el límite occidental: será para ustedes el Mar Grande y su límite; este será para ustedes el límite occidental.
+34:6.1 Y el límite occidental || Y el borde occidental, ¿cuál es?
+34:6.2 Será para ustedes el Mar Grande || Por borde.
+34:6.3 Y su límite || Las islas que están dentro del mar, también ellas son del límite; y son islas que llaman איזל״ש [islas].
+34:7 Y este será para ustedes el límite norte: desde el Mar Grande se inclinarán para ustedes hacia el monte Hor;
+34:7.1 El límite norte || El borde norte.
+34:7.2 Desde el Mar Grande se inclinarán para ustedes hacia el monte Hor || Que está en el ángulo noroccidental, y su cabeza baja y entra dentro del mar, y hay de la anchura del mar hacia dentro de él y hacia fuera de él.
+34:7.3 Se inclinarán [tetaú] || Se inclinarán para desviarse del occidente al norte, hacia el monte Hor.
+34:7.4 Se inclinarán [tetaú] || Expresión de rodear, como en «a la cámara [ta] de los corredores» (1 Reyes 14), «y las cámaras [taéi] del portón» (Ezequiel 40): el alero que llaman אפנדי״ץ [apéndice], que rodea y se inclina.
+34:8 desde el monte Hor se inclinarán hasta la entrada de Jamat, y serán las salidas del límite a Tsedad;
+34:8.1 Desde el monte Hor || Rodearán y andarán por el borde del norte hacia el oriente, y encontrarán la entrada de Jamat: es Antioquía.
+34:8.2 Las salidas del límite || Los finales del límite. Todo lugar en que se dijo «las salidas del límite», o el borde se acaba allí del todo y no pasa más adelante en absoluto, o de allí se extiende y se ensancha y sale hacia atrás para prolongarse más adelante en diagonal, más que la primera anchura; y en cuanto a la anchura de la primera medida lo llamó «salidas», que allí se acabó aquella medida.
+34:9 saldrá el límite a Zifrón, y serán sus salidas Jatsar Enán; este será para ustedes el límite norte.
+34:9.1 Y serán sus salidas Jatsar Enán || Era el final del borde norte, y resulta que Jatsar Enán está en el ángulo nororiental; y de allí «trazarán para ustedes» hacia el borde oriental.
+34:10 Trazarán para ustedes el límite oriental desde Jatsar Enán a Shefam;
+34:10.1 Trazarán [vehitavitem] || Expresión de rodear e inclinarse, como «se inclinarán» [tetaú].
+34:10.2 A Shefam || En el borde oriental, y de allí a Rivlá.
+34:11 y bajará el límite desde Shefam a Rivlá, al oriente de Ayin; y bajará el límite y golpeará en el hombro del mar de Kinéret, al oriente;
+34:11.1 Al oriente de Ayin || Nombre de un lugar, y el borde va por su oriente. Resulta que Ayin está dentro del borde, y es de la tierra de Israel.
+34:11.2 Y bajará el límite || Siempre que el límite va del norte al sur, va bajando.
+34:11.3 Y golpeará en el hombro del mar de Kinéret, al oriente || Que esté el mar de Kinéret dentro del límite, al occidente, y el límite, al oriente del mar de Kinéret. Y de allí baja al Yardén; y el Yardén se prolonga y viene del norte al sur en diagonal, se inclina hacia el oriente, se acerca hacia la tierra de Kenaan frente al mar de Kinéret, y se prolonga hacia el oriente de la tierra de Israel hasta que cae en el Mar de la Sal; y de allí se acaba el límite en sus salidas al Mar de la Sal, desde el que empezó el borde del ángulo sudoriental. He aquí que la rodeaste por sus cuatro lados.
+34:12 bajará el límite al Yardén, y serán sus salidas el Mar de la Sal. Esta será para ustedes la tierra, según sus límites alrededor».
+34:13 Mandó Moshé a los hijos de Israel, diciendo: «Esta es la tierra que heredarán por suerte, que mandó el Eterno dar a las nueve tribus y a la mitad de la tribu;
+34:14 porque tomó la tribu de los hijos del reuvenita según sus casas paternas, y la tribu de los hijos del gadita según sus casas paternas, y la mitad de la tribu de Menashé tomaron su heredad;
+34:15 las dos tribus y la mitad de la tribu tomaron su heredad de este lado del Yardén de Yerijó, al frente, al oriente».
+34:15.1 Al frente [kedma], al oriente || Hacia el rostro del mundo, que están en el oriente; que el lado oriental se llama «rostro», y el occidental se llama «espalda»; por eso el sur está a la derecha y el norte a la izquierda.
+34:16 Habló el Eterno a Moshé, diciendo:
+34:17 «Estos son los nombres de los hombres que heredarán para ustedes la tierra: Elazar, el sacerdote, y Yehoshúa bin Nun;
+34:17.1 Que heredarán para ustedes || Por causa de ustedes. Cada príncipe es tutor de su tribu, y reparte la heredad de la tribu a las familias y a los hombres, y escoge para cada uno una parte digna; y lo que ellos hagan estará hecho como si los hubieran hecho enviados. Y no es correcto explicar este «para ustedes» como todo «para ustedes» de la Escritura; que, si fuera así, debía escribir «harán heredar [yanjilu] para ustedes». «Heredarán» [yinjalú] significa que ellos heredan por ustedes, por causa de ustedes y en lugar de ustedes, como en «el Eterno peleará por ustedes» (Éxodo 14).
+34:18 y un príncipe, un príncipe por tribu tomarán para heredar la tierra.
+34:18.1 Para heredar la tierra || Que la herede y la reparta en lugar de ustedes.
+34:19 Y estos son los nombres de los hombres: de la tribu de Yehudá, Kalev, hijo de Yefuné;
+34:20 y de la tribu de los hijos de Shimón, Shemuel, hijo de Amihud;
+34:21 de la tribu de Binyamín, Elidad, hijo de Kislón;
+34:22 y de la tribu de los hijos de Dan, un príncipe, Bukí, hijo de Yoglí;
+34:23 de los hijos de Yosef: de la tribu de los hijos de Menashé, un príncipe, Janiel, hijo de Efod;
+34:24 y de la tribu de los hijos de Efráyim, un príncipe, Kemuel, hijo de Shiftán;
+34:25 y de la tribu de los hijos de Zevulún, un príncipe, Elitsafán, hijo de Parnaj;
+34:26 y de la tribu de los hijos de Yisajar, un príncipe, Paltiel, hijo de Azán;
+34:27 y de la tribu de los hijos de Asher, un príncipe, Ajihud, hijo de Shelomí;
+34:28 y de la tribu de los hijos de Naftalí, un príncipe, Pedahel, hijo de Amihud».
+34:29 Estos son a los que mandó el Eterno hacer heredar a los hijos de Israel en la tierra de Kenaan.
+34:29.1 Hacer heredar a los hijos de Israel || Que ellos la hagan heredar a ustedes según sus repartos.
+35:1 Habló el Eterno a Moshé en las llanuras de Moav, junto al Yardén de Yerijó, diciendo:
+35:2 «Manda a los hijos de Israel que den a los levitas, de la heredad de su posesión, ciudades para habitar; y ejido para las ciudades, alrededor de ellas, darán a los levitas.
+35:2.1 Y ejido [migrash] || Un espacio, un lugar liso fuera de la ciudad, alrededor, para que sea hermosura de la ciudad; y no tienen permiso de construir allí casa, ni de plantar viña, ni de sembrar siembra.
+35:3 Serán las ciudades para que ellos habiten, y sus ejidos serán para su ganado, para sus bienes y para toda su vida.
+35:3.1 Y para toda su vida || Para todas sus necesidades.
+35:4 Y los ejidos de las ciudades que darán a los levitas: desde el muro de la ciudad hacia fuera, mil codos alrededor.
+35:4.1 Mil codos alrededor || Y después de esto dice «dos mil codos». ¿Cómo es esto? Dos mil les da alrededor, y de ellos, los mil de dentro, para ejido, y los de fuera, para campos y viñas.
+35:5 Medirán fuera de la ciudad el lado oriental, dos mil codos; el lado sur, dos mil codos; el lado occidental, dos mil codos; y el lado norte, dos mil codos, y la ciudad en medio; esto será para ellos los ejidos de las ciudades.
+35:6 Y las ciudades que darán a los levitas: las seis ciudades de refugio que darán para que huya allí el homicida, y además de ellas darán cuarenta y dos ciudades.
+35:7 Todas las ciudades que darán a los levitas: cuarenta y ocho ciudades, ellas y sus ejidos.
+35:8 Y las ciudades que darán de la posesión de los hijos de Israel: del numeroso aumentarán, y del poco disminuirán; cada uno, según su heredad que hereden, dará de sus ciudades a los levitas».
+35:9 Habló el Eterno a Moshé, diciendo:
+35:10 «Habla a los hijos de Israel y diles: Cuando ustedes pasen el Yardén a la tierra de Kenaan,
+35:11 prepararán para ustedes ciudades; ciudades de refugio serán para ustedes, y huirá allí el homicida que golpeó un alma por error.
+35:11.1 Prepararán [vehikritem] || No hay hakrayá sino expresión de preparar; y así dice: «porque lo dispuso [hikrá] el Eterno, tu Dios, ante mí» (Génesis 27).
+35:12 Serán para ustedes las ciudades refugio del redentor, y no morirá el homicida hasta que esté de pie ante la congregación para el juicio.
+35:12.1 Del redentor || De ante el redentor de la sangre, que es pariente del asesinado.
+35:13 Y las ciudades que darán, seis ciudades de refugio serán para ustedes.
+35:13.1 Seis ciudades de refugio || Dice que, aunque separó Moshé en su vida tres ciudades del otro lado del Yardén, no daban refugio hasta que fueron escogidas las tres que dio Yehoshúa en la tierra de Kenaan (Sifrí; Makot 9).
+35:14 Tres ciudades darán de este lado del Yardén, y tres ciudades darán en la tierra de Kenaan; ciudades de refugio serán.
+35:14.1 Tres ciudades… || Aunque en la tierra de Kenaan hay nueve tribus y aquí no hay sino dos y media, igualó el número de sus ciudades de refugio, porque en Guilad eran muchos los homicidas, como está escrito (Oseas 6): «Guilad, ciudad de los que obran iniquidad, manchada de sangre» (allí mismo).
+35:15 Para los hijos de Israel, para el extranjero y para el residente en medio de ellos serán estas seis ciudades refugio, para que huya allí todo el que golpee un alma por error.
+35:16 Y si con utensilio de hierro lo golpeó, y murió, homicida es; morir, morirá el homicida.
+35:16.1 Y si con utensilio de hierro lo golpeó || Esto no habla del que mata por error, que está junto a él, sino del que mata a propósito. Y viene a enseñar que el que mata con cualquier cosa, tiene que haber en ella medida suficiente para matar, como está dicho en todas ellas: «con que pueda morir», que traducimos «que haya en ella lo suficiente para que muera con ella», fuera del hierro: que está descubierto y sabido ante el Santo, bendito sea, que el hierro mata con cualquier tamaño, aun una aguja; por eso no puso la Torá en él medida, para escribir de él «con que pueda morir». Y si dices que del que mata por error habla la Escritura, he aquí que dice abajo: «o con cualquier piedra con que pueda morir, sin verlo…»: enseñó sobre los dichos arriba que del que mata a propósito habla la Escritura.
+35:17 Y si con piedra de mano con que pueda morir lo golpeó, y murió, homicida es; morir, morirá el homicida.
+35:17.1 Con piedra de mano || Que hay en ella lo que llena la mano (Sifrí).
+35:17.2 Con que pueda morir || Que hay en ella medida para matar, como en el Targum. Porque está dicho: «y golpeó un hombre a su compañero con piedra» (Éxodo 21), y no dio en ella medida, ¿acaso de cualquier tamaño? Por eso se dijo: «con que pueda morir».
+35:18 O si con utensilio de madera de mano con que pueda morir lo golpeó, y murió, homicida es; morir, morirá el homicida.
+35:18.1 O con utensilio de madera de mano || Porque está dicho (allí mismo): «y cuando golpee un hombre a su siervo o a su sierva con vara», ¿acaso de cualquier tamaño? Por eso se dijo: «con madera con que pueda morir»: que haya en ella lo suficiente para matar (Sifrí).
+35:19 El redentor de la sangre, él hará morir al homicida; cuando lo encuentre, él lo hará morir.
+35:19.1 Cuando lo encuentre || Aun dentro de las ciudades de refugio.
+35:20 Y si con odio lo empujó, o lanzó sobre él algo con acecho, y murió,
+35:20.1 Con acecho [bitsdiyá] || Como en el Targum, «con emboscada»: acechando.
+35:21 o con enemistad lo golpeó con su mano, y murió, morir, morirá el que golpeó; homicida es. El redentor de la sangre hará morir al homicida cuando lo encuentre.
+35:22 Pero si de repente, sin enemistad, lo empujó, o lanzó sobre él cualquier utensilio sin acecho,
+35:22.1 De repente || Por fuerza mayor. Y su Targum es «al estar junto»: que estaba junto a él y no tuvo tiempo de cuidarse de él.
+35:23 o con cualquier piedra con que pueda morir, sin verlo, la hizo caer sobre él, y murió, y él no era su enemigo ni buscaba su mal,
+35:23.1 O con cualquier piedra con que pueda morir || Lo golpeó.
+35:23.2 Sin verlo || Que no lo vio.
+35:23.3 La hizo caer sobre él || De aquí dijeron: el que mata en modo de bajada, se exilia; en modo de subida, no se exilia (Makot 7).
+35:24 juzgará la congregación entre el que golpeó y el redentor de la sangre según estas normas;
+35:25 librará la congregación al homicida de la mano del redentor de la sangre, y lo hará volver la congregación a su ciudad de refugio adonde huyó, y habitará en ella hasta la muerte del sumo sacerdote que fue ungido con el aceite santo.
+35:25.1 Hasta la muerte del sumo sacerdote || Que él viene a hacer reposar la Presencia divina en Israel y a alargar sus días, y el homicida viene a apartar la Presencia divina de Israel y acorta los días de la vida: no es digno de estar ante el sumo sacerdote (Sifrí). Otra explicación: porque el sumo sacerdote debía orar para que no ocurriera este tropiezo a Israel en su vida (véase Makot 11).
+35:25.1* También quien guía responde un poco por lo que sucede en su comunidad, aunque no lo haya hecho él.
+35:25.2 Que lo ungió con el aceite santo || Según su sentido simple, es de los versículos abreviados, que no explicó quién lo ungió, sino como «al que ungió el que lo ungió con el aceite santo». Y nuestros maestros lo interpretaron en el tratado de Makot (allí mismo) como prueba de una cosa: para enseñar que, si antes de que terminara su juicio murió el sumo sacerdote y nombraron a otro en su lugar, y después de esto terminó su juicio, vuelve con la muerte del segundo, como está dicho: «que lo ungió». ¿Y acaso él unge al sacerdote, o el sacerdote lo unge a él? Sino para traer al que fue ungido en sus días, que lo hace volver con su muerte.
+35:26 Y si salir, sale el homicida del límite de su ciudad de refugio adonde huyó,
+35:27 y lo halla el redentor de la sangre fuera del límite de su ciudad de refugio, y mata el redentor de la sangre al homicida, no tiene sangre.
+35:27.1 No tiene sangre || He aquí que es como el que mata a un muerto, que no tiene sangre.
+35:28 Porque en su ciudad de refugio habitará hasta la muerte del sumo sacerdote; y después de la muerte del sumo sacerdote volverá el homicida a la tierra de su posesión.
+35:29 Y serán estas para ustedes estatuto de juicio por sus generaciones, en todas sus moradas.
+35:29.1 En todas sus moradas || Enseñó que el Sanhedrín pequeño rige fuera de la Tierra todo el tiempo que rige en la tierra de Israel (Makot 7).
+35:30 Todo el que golpee un alma, por boca de testigos se matará al homicida; y un solo testigo no responderá contra un alma para que muera.
+35:30.1 Todo el que golpee un alma… || El que venga a matarlo por haber golpeado el alma (véase Sifrí).
+35:30.2 Por boca de testigos se matará || Que atestigüen que a propósito y con advertencia lo mató.
+35:31 No tomarán rescate por el alma del homicida que es malvado, digno de muerte, sino que morir, morirá.
+35:31.1 No tomarán rescate || No quedará libre con dinero (Ketubot 37).
+35:32 Y no tomarán rescate por el que huyó a su ciudad de refugio, para que vuelva a habitar en la tierra, hasta la muerte del sacerdote.
+35:32.1 Y no tomarán rescate por el que huyó [lanús] a su ciudad de refugio || Por el que huyó a la ciudad de refugio, que mató por error: no queda libre del exilio con dinero, dando rescate «para que vuelva a habitar en la tierra» antes de que muera el sacerdote (allí mismo).
+35:32.2 Por el que huyó [lanús] || Como lanás; como en «los que vuelven [shuvei] de la guerra» (Miqueas 2), que volvieron de la guerra; y así, «los afligidos [nuguei] por el tiempo señalado» (Sofonías 3); y así, «porque circuncidados [mulim] estaban» (Josué 5). Así como dices shuv del que ya volvió, y mul del que ya fue circuncidado, así dirás lanús del que ya huyó, y lo llama nus, es decir, fugitivo. Y si dices que lanús es «para huir», y lo explicas: «no tomarán rescate por el que tiene que huir», para librarlo del exilio (véase Sifrí), no sé cómo dirá «para que vuelva a habitar en la tierra»: he aquí que todavía no huyó; ¿y de dónde volverá?
+35:33 No harán culpable a la tierra en que ustedes están, porque la sangre hace culpable a la tierra; y a la tierra no se le expiará por la sangre que se derramó en ella, sino con la sangre del que la derramó.
+35:33.1 No harán culpable [tajanifu] || No harán malvada; como en el Targum, «no harán culpable».
+35:34 No hagas impura la tierra en que ustedes habitan, en medio de la cual Yo habito; porque Yo, el Eterno, habito en medio de los hijos de Israel».
+35:34.1 En medio de la cual Yo habito || Que no me hagan habitar en su impureza.
+35:34.2 Porque Yo, el Eterno, habito en medio de los hijos de Israel || Aun en el tiempo en que están impuros, la Presencia divina está entre ellos (Sifrí).
+36:1 Se acercaron las cabezas de los padres de la familia de los hijos de Guilad, hijo de Majir, hijo de Menashé, de las familias de los hijos de Yosef, y hablaron ante Moshé y ante los príncipes, cabezas de los padres de los hijos de Israel,
+36:2 y dijeron: «A mi señor mandó el Eterno dar la tierra como heredad, por suerte, a los hijos de Israel; y a mi señor se le mandó, por el Eterno, dar la heredad de Tselofjad, nuestro hermano, a sus hijas.
+36:3 Y si son para uno de los hijos de las tribus de los hijos de Israel como mujeres, será quitada su heredad de la heredad de nuestros padres y se añadirá a la heredad de la tribu a la que pertenezcan, y de la suerte de nuestra heredad será quitada.
+36:3.1 Y se añadirá a la heredad de la tribu || Que he aquí que su hijo la hereda, y el hijo se da genealogía por la tribu de su padre.
+36:4 Y si hay jubileo para los hijos de Israel, se añadirá su heredad a la heredad de la tribu a la que pertenezcan, y de la heredad de la tribu de nuestros padres será quitada su heredad».
+36:4.1 Y si hay jubileo || De aquí decía Rabí Yehudá: va a cesar el jubileo (Sifrá, Levítico 2).
+36:4.2 Y si hay jubileo || Es decir: esta no es una venta que vuelva en el jubileo, que la herencia no vuelve; y aunque haya jubileo, no volverá la heredad a su tribu, y resulta que se añadió «a la heredad de la tribu a la que pertenezcan».
+36:5 Mandó Moshé a los hijos de Israel, por boca del Eterno, diciendo: «Bien habla la tribu de los hijos de Yosef.
+36:6 Esta es la palabra que mandó el Eterno para las hijas de Tselofjad, diciendo: De quien sea bueno a sus ojos sean mujeres; pero de la familia de la tribu de su padre serán mujeres.
+36:7 Y no se trasladará heredad de los hijos de Israel de tribu a tribu, porque cada uno a la heredad de la tribu de sus padres se unirán los hijos de Israel.
+36:8 Y toda hija que herede heredad, de las tribus de los hijos de Israel, de uno de la familia de la tribu de su padre será mujer, para que hereden los hijos de Israel cada uno la heredad de sus padres.
+36:8.1 Y toda hija que herede heredad || Que no tuvo hijo su padre.
+36:9 Y no se trasladará heredad de una tribu a otra tribu, porque cada una a su heredad se unirán las tribus de los hijos de Israel».
+36:10 Como mandó el Eterno a Moshé, así hicieron las hijas de Tselofjad:
+36:11 fueron Majlá, Tirtsá, Joglá, Milká y Noá, hijas de Tselofjad, de los hijos de sus tíos mujeres;
+36:11.1 Majlá, Tirtsá… || Aquí las contó según su grandeza, una sobre otra en años; y se casaron según el orden de su nacimiento. Y en toda la Escritura las contó según su sabiduría; y dice que son iguales, esta como esta (véase Bavá Batrá 120).
+36:12 de las familias de los hijos de Menashé, hijo de Yosef, fueron mujeres, y fue su heredad para la tribu de la familia de su padre.
+36:13 Estos son los mandamientos y las normas que mandó el Eterno por mano de Moshé a los hijos de Israel en las llanuras de Moav, junto al Yardén de Yerijó.

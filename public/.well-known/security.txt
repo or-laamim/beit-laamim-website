@@ -1,0 +1,4 @@
+Contact: https://beit-laamim.vercel.app/contacto
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://beit-laamim.vercel.app/.well-known/security.txt

@@ -1,0 +1,338 @@
+# Vayishlaj · Génesis 32:4–36:43
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+32:4 Envió Yaakov mensajeros delante de él a Esav, su hermano, a la tierra de Seír, al campo de Edom,
+32:4.1 Envió Yaakov mensajeros [malajim] || Ángeles de verdad (Bereshit Rabá).
+32:4.2 A la tierra de Seír [artsa Seír] || A la tierra de Seír. A toda palabra que necesita una lámed al comienzo le puso la Escritura una he al final.
+32:5 y les mandó, diciendo: «Así dirán a mi señor, a Esav: "Así dijo tu siervo Yaakov: Con Laván residí, y me tardé hasta ahora;
+32:5.1 Residí [garti] || No me hice príncipe ni importante, sino residente extranjero [guer]. No vale la pena que me odies por la bendición de tu padre, que me bendijo: «sé señor de tus hermanos», que he aquí que no se cumplió en mí. Otra explicación: garti en guematria es 613 [taryag]; es decir: con Laván residí, y los 613 mandamientos guardé, y no aprendí de sus malas obras.
+32:6 y tengo buey y asno, ovejas, y siervo y sierva; y envié a contarlo a mi señor, para hallar gracia a tus ojos"».
+32:6.1 Y tengo buey y asno || Mi padre me dijo: «del rocío del cielo y de lo grueso de la tierra»; esto no es ni del cielo ni de la tierra.
+32:6.2 Buey y asno || Es el modo de la gente decir de muchos bueyes «buey»: una persona dice a su compañero en la noche: «Cantó el gallo», y no dice «cantaron los gallos».
+32:6.3 Y envié a contarlo a mi señor || Para hacer saber que vengo a ti.
+32:6.4 Para hallar gracia a tus ojos || Que estoy en paz contigo y busco tu amor.
+32:7 Volvieron los mensajeros a Yaakov, diciendo: «Vinimos a tu hermano, a Esav, y también viene a tu encuentro, y cuatrocientos hombres con él».
+32:7.1 Vinimos a tu hermano, a Esav || El que decías «es mi hermano»; pero él se porta contigo como Esav, el malvado: todavía está en su odio (Bereshit Rabá 80).
+32:8 Temió Yaakov mucho y se angustió; y partió al pueblo que estaba con él, y a las ovejas, las vacas y los camellos, en dos campamentos.
+32:8.1 Temió y se angustió || Temió, no fuera que lo mataran; y se angustió, no fuera que él matara a otros (Bereshit Rabá y Tanjumá).
+32:8.1* Es una de las líneas más altas de Rashí: a Yaakov le duele tanto tener que matar como morir.
+32:9 Y dijo: «Si viene Esav a un campamento y lo hiere, será el campamento que quede para escape».
+32:9.1 A un campamento y lo hiere || Majané [«campamento»] sirve en expresión masculina y en expresión femenina: «si acampa contra mí un campamento» (Salmos 27), he aquí femenina; «este campamento» (Génesis 33), masculina. Y así hay otras cosas que sirven en expresión masculina y en expresión femenina: «el sol salió sobre la tierra» (Génesis 19:23), «de un extremo del cielo es su salida» (Salmos 19), he aquí expresión masculina; «y el sol brilló sobre las aguas» (2 Reyes 3), he aquí expresión femenina. Y así «viento»: «y he aquí que un viento grande vino», he aquí expresión femenina, «y tocó las cuatro esquinas de la casa» (Job 1), he aquí expresión masculina; «y un viento grande y fuerte que arranca montes» (1 Reyes 19), he aquí expresión masculina y expresión femenina. Y así «fuego»: «y un fuego salió de ante el Eterno» (Números 16), expresión femenina; «fuego llameante» (Salmos 104), expresión masculina.
+32:9.2 Será el campamento que quede para escape || A su pesar, porque pelearé con él. Se preparó para tres cosas: para el regalo, para la oración y para la guerra. Para el regalo: «y pasó la ofrenda ante él»; para la oración: «Dios de mi padre Avraham»; para la guerra: «será el campamento que quede para escape».
+32:10 Y dijo Yaakov: «Dios de mi padre Avraham y Dios de mi padre Yitzjak, el Eterno, que me dices: "Vuelve a tu tierra y a tu lugar de nacimiento, y te haré bien":
+32:10.1 Y Dios de mi padre Yitzjak || ¿Y más allá dice «y el Temor de Yitzjak»? Y además, ¿qué es que volvió a mencionar el Nombre único? Tenía que escribir: «el que me dice: "Vuelve a tu tierra…"». Sino que así dijo Yaakov ante el Santo, bendito sea: «Dos promesas me prometiste: una cuando salí de la casa de mi padre, de Beer Sheva, que me dijiste: "Yo soy el Eterno, Dios de Avraham, tu padre, y Dios de Yitzjak", y allí me dijiste: "y te guardaré en todo lo que vayas". Y en la casa de Laván me dijiste (Génesis 31): "Vuelve a la tierra de tus padres y a tu lugar de nacimiento, y estaré contigo", y allí te revelaste a mí con el Nombre único solo, como está dicho: "Dijo el Eterno a Yaakov: Vuelve a la tierra de tus padres…". Con estas dos promesas vengo yo ante Ti».
+32:11 pequeño soy para todas las bondades y para toda la verdad que hiciste con tu siervo; porque con mi bastón pasé este Yardén, y ahora llegué a ser dos campamentos.
+32:11.1 Pequeño soy para todas las bondades || Se disminuyeron mis méritos por las bondades y la verdad que hiciste conmigo; por eso temo: quizá desde que me prometiste me dañé con pecado, y me causará ser entregado en la mano de Esav (Shabat 32).
+32:11.2 Y para toda la verdad || La verdad de tus palabras, que me guardaste todas las promesas que me prometiste.
+32:11.3 Porque con mi bastón || No había conmigo ni plata, ni oro, ni ganado, sino mi bastón solo. Y el Midrash de Agadá: puso su bastón en el Yardén, y se partió el Yardén.
+32:12 Líbrame, por favor, de la mano de mi hermano, de la mano de Esav, porque yo le temo, no sea que venga y me hiera, madre con hijos.
+32:12.1 De la mano de mi hermano, de la mano de Esav || De la mano de mi hermano, que no se porta conmigo como hermano, sino como Esav, el malvado.
+32:13 Y Tú dijiste: "Hacer bien, te haré bien, y pondré tu descendencia como la arena del mar, que no se contará de tanta"».
+32:13.1 Hacer bien, te haré bien || «Hacer bien», por tu mérito; «te haré bien», por el mérito de tus padres (Bereshit Rabá).
+32:13.2 Y pondré tu descendencia como la arena del mar || ¿Y dónde le dijo así? ¿Y no le dijo sino: «y será tu descendencia como el polvo de la tierra» (allí, 28)? Sino que le dijo: «porque no te dejaré hasta que haya hecho lo que hablé de ti» (allí mismo); y a Avraham le dijo: «multiplicar, multiplicaré tu descendencia como las estrellas del cielo y como la arena que está a la orilla del mar».
+32:14 Y pasó la noche allí aquella noche, y tomó de lo que venía en su mano una ofrenda para Esav, su hermano:
+32:14.1 De lo que venía en su mano || En su poder; y así, «y tomó toda su tierra de su mano» (Números 21). Y el Midrash de Agadá: «de lo que venía en su mano»: piedras buenas y perlas, que una persona ata en un atado y las lleva en su mano. (Otra explicación: «de lo que venía en su mano»: de lo no consagrado, que separó diezmo, como dices: «diezmar, lo diezmaré para Ti», y después tomó la ofrenda.)
+32:15 cabras doscientas, y machos cabríos veinte; ovejas doscientas, y carneros veinte;
+32:15.1 Cabras doscientas, y machos cabríos veinte || Doscientas cabras necesitan veinte machos cabríos. Y así todos: los machos, según la necesidad de las hembras. Y en Bereshit Rabá se interpreta de aquí el tiempo de la unión que está dicho en la Torá: los desocupados, cada día; los trabajadores, dos veces por semana; los arrieros de asnos, una por semana; los camelleros, una cada treinta días; los marineros, una cada seis meses. Y no sé ajustar este Midrash con exactitud. Pero me parece que aprendimos de aquí que el tiempo de la unión no es igual en toda persona, sino según el esfuerzo puesto sobre ella: que encontramos aquí que entregó a cada macho cabrío diez cabras, y así a cada carnero; porque están libres de trabajo, es su modo multiplicar la unión y dar concepción a diez hembras; y la hembra, desde que concibió, no recibe macho. Y los toros, que se ocupan en trabajo, no entregó al macho sino cuatro hembras; y al asno, que va por camino lejano, dos hembras por macho; y a los camellos, que van por camino más lejano, una hembra por macho.
+32:16 camellas que amamantan y sus crías, treinta; vacas cuarenta, y toros diez; asnas veinte, y asnos diez.
+32:16.1 Camellas que amamantan, treinta, y sus crías || Con ellas. Y el Midrash de Agadá: uvnehem es «sus constructores» [banaehem]: macho frente a hembra; y porque es recatado en la unión, no lo publicó la Escritura (Bereshit Rabá).
+32:16.2 Y asnos [vayarim] || Asnos machos.
+32:17 Y dio en la mano de sus siervos rebaño, rebaño aparte, y dijo a sus siervos: «Pasen delante de mí, y pongan espacio entre rebaño y rebaño».
+32:17.1 Rebaño, rebaño aparte || Cada especie por sí misma.
+32:17.2 Pasen delante de mí || Camino de un día o menos, y yo vendré tras ustedes.
+32:17.3 Y pongan espacio || Un rebaño delante de su compañero, lo que alcanza el ojo, para saciar el ojo de aquel malvado y asombrarlo por lo mucho del regalo.
+32:18 Y mandó al primero, diciendo: «Cuando te encuentre Esav, mi hermano, y te pregunte, diciendo: "¿De quién eres tú, y adónde vas, y de quién son estos que van delante de ti?",
+32:18.1 ¿De quién eres tú? [lemí atá] || De quién eres tú, quién te envía; y el Targum es: «¿de quién eres tú?».
+32:18.2 ¿Y de quién son estos que van delante de ti? || Y estos que van delante de ti, ¿de quién son? ¿A quién es enviada esta ofrenda? La lámed sirve a la cabeza de la palabra en lugar de «de», como «y todo lo que tú ves, mío [li] es» (Génesis 31:43), de mí es; «del Eterno [laShem] es la tierra y lo que la llena» (Salmos 24), del Eterno.
+32:19 dirás: "De tu siervo, de Yaakov; ofrenda es, enviada a mi señor, a Esav, y he aquí que también él viene tras nosotros"».
+32:19.1 Dirás: «De tu siervo, de Yaakov» || A lo primero primero, y a lo último al final: a lo que preguntaste «¿de quién eres tú?», «de tu siervo Yaakov soy yo», y su Targum es «de tu siervo, de Yaakov»; y a lo que preguntaste «¿y de quién son estos que van delante de ti?», «ofrenda es, enviada…».
+32:19.2 Y he aquí que también él || Yaakov.
+32:20 Y mandó también al segundo, también al tercero, también a todos los que iban tras los rebaños, diciendo: «Como esta cosa hablarán a Esav, cuando lo hallen,
+32:21 y dirán: "También, he aquí que tu siervo Yaakov viene tras nosotros"»; porque dijo: «Aplacaré su rostro con la ofrenda que va delante de mí, y después de esto veré su rostro; quizá alzará mi rostro».
+32:21.1 Aplacaré su rostro [ajaperá fanav] || Anularé su enojo. Y así, «y será anulado [vejupar] el pacto de ustedes con la muerte» (Isaías 28), «no podrás apartarla [kaperá]» (allí, 47). Y me parece que toda kapará que está junto a pecado y falta y junto a rostro, todas son expresión de limpiar y de quitar, y es lengua aramea; y hay mucho en el Talmud: «y se limpió [jafar] las manos», «quiere limpiarse las manos en aquel hombre». Y también en la lengua de la Escritura los tazones sagrados se llaman «kefurei de oro» (Esdras 1), porque el kohén limpia sus manos en ellos, en el borde del tazón.
+32:22 Y pasó la ofrenda ante él, y él pasó aquella noche en el campamento.
+32:22.1 Ante él [al panav] || Como «delante de él». Y así, «violencia y robo se oye en ella ante mí [al panai] siempre» (Jeremías 6); y así, «los que me enojan ante mi rostro» (Isaías 65). Y el Midrash de Agadá: al panav, también él estaba con enojo, que tenía que hacer todo esto (Bereshit Rabá).
+32:23 Y se levantó aquella noche y tomó a sus dos mujeres, a sus dos siervas y a sus once hijos, y pasó el vado del Yabok.
+32:23.1 Y a sus once hijos || ¿Y Diná, dónde estaba? La puso en una caja y cerró ante ella, para que no pusiera Esav en ella sus ojos. Y por eso fue castigado Yaakov, porque la negó a su hermano: quizá lo habría hecho volver a lo bueno; y cayó en la mano de Shejem (Bereshit Rabá).
+32:23.1* El Midrash culpa a Yaakov, nunca a Diná. Y lo que hizo Shejem es solo culpa de Shejem.
+32:23.2 Yabok || Nombre del río.
+32:24 Los tomó y los hizo pasar el arroyo, e hizo pasar lo que tenía.
+32:24.1 Lo que tenía || Los animales y los muebles. Se hizo a sí mismo como un puente: tomaba de aquí y ponía aquí (Bereshit Rabá).
+32:25 Quedó Yaakov solo, y luchó un hombre con él hasta subir el alba.
+32:25.1 Quedó Yaakov || Olvidó unos frascos pequeños y volvió por ellos (Julín 91).
+32:25.2 Y luchó [vayeavek] un hombre || Menajem explicó: «y se empolvó un hombre», expresión de polvo [avak], que levantaban polvo con sus pies por sus movimientos. Y a mí me parece que es expresión de «y se ató», y es lengua aramea: «después de que se ataron [davikú] a ella», «y le ata un lazo», expresión de nudo: que así es el modo de dos que se esfuerzan por hacer caer uno a otro, que lo abraza y lo ata con sus brazos. Y explicaron nuestros maestros, de bendita memoria, que era el ángel de Esav (Bereshit Rabá).
+32:26 Y vio que no podía con él, y tocó la palma de su muslo; y se desprendió la palma del muslo de Yaakov cuando luchaba con él.
+32:26.1 Y tocó la palma [kaf] de su muslo || El hueso del muslo que está clavado en la cadera se llama kaf, porque la carne que hay sobre él es como una especie de cuchara [kaf] de olla.
+32:26.2 Y se desprendió [vateka] || Fue arrancada del lugar de su unión; y se le parece «no sea que se desprenda [teká] mi alma de ti» (Jeremías 6), expresión de quitar. Y en la Mishná, «para arrancar [lekaakea] sus huevos», para arrancar sus raíces.
+32:27 Y dijo: «Envíame, porque subió el alba». Y dijo: «No te enviaré si no me bendices».
+32:27.1 Porque subió el alba || Y tengo que decir cántico de día (Julín 91).
+32:27.2 Me bendices || Reconóceme las bendiciones con que me bendijo mi padre, que Esav reclama contra ellas.
+32:28 Le dijo: «¿Cuál es tu nombre?». Y dijo: «Yaakov».
+32:29 Y dijo: «No Yaakov se dirá más tu nombre, sino Israel; porque te hiciste fuerte con Dios y con hombres, y pudiste».
+32:29.1 No Yaakov || No se dirá más que las bendiciones te vinieron con astucia [okvá] y engaño, sino con señorío [serará] y a rostro descubierto. Y al final el Santo, bendito sea, se revelará a ti en Bet El y cambiará tu nombre, y allí te bendecirá; y yo estaré allí y te las reconoceré. Y esto es lo que está escrito: «y se hizo fuerte contra el ángel y pudo; lloró y le suplicó» (Oseas 12): lloró el ángel y le suplicó. ¿Y qué le suplicó? «En Bet El lo hallará, y allí hablará con nosotros»: espérame hasta que hable con nosotros allí. Y no quiso Yaakov, y a su pesar se las reconoció; y esto es «y lo bendijo allí»: que le suplicaba que esperara, y no quiso.
+32:29.2 Y con hombres || Esav y Laván.
+32:29.3 Y pudiste || Con ellos.
+32:29.3* El nombre Israel no nace de una victoria sobre otro pueblo, sino de una noche de lucha en soledad de la que se sale cojeando y bendecido.
+32:30 Preguntó Yaakov y dijo: «Declara, por favor, tu nombre». Y dijo: «¿Para qué preguntas por mi nombre?». Y lo bendijo allí.
+32:30.1 ¿Para qué preguntas? || No tenemos nombre fijo: cambian nuestros nombres, todo según el mandato del servicio de la misión a que somos enviados (Bereshit Rabá).
+32:31 Llamó Yaakov el nombre del lugar Peniel, «porque vi a Dios rostro a rostro, y se salvó mi alma».
+32:32 Y le brilló el sol cuando pasó Penuel, y él cojeaba de su muslo.
+32:32.1 Y le brilló el sol || Es expresión de la gente: «Cuando llegamos a tal lugar, nos alumbró el alba»; este es su sentido simple. Y el Midrash de Agadá: «y le brilló», para su necesidad, para curar su cojera, como dices: «sol de justicia, y curación en sus alas» (Malaquías 3). Y aquellas horas que se apresuró a ponerse por él cuando salió de Beer Sheva, se apresuró a brillar por él.
+32:32.2 Y él cojeaba || Estaba cojeando cuando brilló el sol.
+32:33 Por eso no comen los hijos de Israel el nervio ciático que está sobre la palma del muslo hasta el día de hoy, porque tocó la palma del muslo de Yaakov, en el nervio ciático.
+32:33.1 El nervio ciático [guid hanashé] || ¿Por qué se llama su nombre guid hanashé? Porque se movió [nashá] de su lugar y subió; y es expresión de saltar. Y así, «se fue [nashtá] su fuerza» (Jeremías 51); y así, «porque me hizo olvidar [nashani] Dios toda mi fatiga» (Génesis 41).
+33:1 Alzó Yaakov sus ojos y vio, y he aquí que Esav venía, y con él cuatrocientos hombres; y repartió a los hijos entre Leá y Rajel y las dos siervas.
+33:2 Y puso a las siervas y a sus hijos primero, y a Leá y a sus hijos después, y a Rajel y a Yosef al final.
+33:2.1 Y a Leá y a sus hijos después || El último, el último, es el más querido.
+33:3 Y él pasó delante de ellos y se postró a tierra siete veces, hasta acercarse a su hermano.
+33:3.1 Pasó delante de ellos || Dijo: «Si viene aquel malvado a pelear, que pelee conmigo primero».
+33:4 Corrió Esav a su encuentro y lo abrazó, y cayó sobre su cuello y lo besó; y lloraron.
+33:4.1 Y lo abrazó || Se revolvieron sus misericordias cuando lo vio postrarse con todas estas postraciones.
+33:4.2 Y lo besó || Está con puntos encima. Y hay quienes discuten en esta cosa en la Baraita de Sifré: hay quienes interpretaron estos puntos: que no lo besó con todo su corazón. Dijo Rabí Shimón ben Yojai: Es halajá sabida que Esav odia a Yaakov; sino que se conmovieron sus misericordias en aquella hora, y lo besó con todo su corazón (Sifré, Números).
+33:4.2* Se suele citar solo la mitad. La frase de Rabí Shimón, que vivió bajo la persecución romana, termina en un beso de todo corazón: ningún odio es una ley de la que no se pueda salir.
+33:5 Alzó sus ojos y vio a las mujeres y a los hijos, y dijo: «¿Quiénes son estos tuyos?». Y dijo: «Los hijos con que agració Dios a tu siervo».
+33:5.1 ¿Quiénes son estos tuyos? || ¿Quiénes son estos, para ser tuyos?
+33:6 Y se acercaron las siervas, ellas y sus hijos, y se postraron.
+33:7 Y se acercó también Leá, y sus hijos, y se postraron; y después se acercó Yosef, y Rajel, y se postraron.
+33:7.1 Se acercó Yosef, y Rajel || En todas, las madres se acercan antes que los hijos; pero en Rajel, Yosef se acercó antes que ella. Dijo: «Mi madre es de hermosa forma; no sea que cuelgue en ella sus ojos aquel malvado. Me pondré frente a ella y le impediré mirarla». De aquí mereció Yosef la bendición de «sobre el ojo» [49:22].
+33:8 Y dijo: «¿Qué es para ti todo este campamento que encontré?». Y dijo: «Para hallar gracia a los ojos de mi señor».
+33:8.1 ¿Qué es para ti todo este campamento? || ¿Qué es todo el campamento que encontré, que es tuyo? Es decir, ¿para qué lo tienes? El sentido simple del versículo es sobre los que llevaban la ofrenda. Y su Midrash: grupos de ángeles encontró, que lo empujaban a él y a sus hombres, y les decían: «¿De quién son ustedes?». Y ellos les decían: «De Esav». Y ellos decían: «Golpeen, golpeen». Y estos decían: «Déjenlo: es el hijo de Yitzjak»; y no les hacían caso. «Es el hijo del hijo de Avraham»; y no hacían caso. «Es el hermano de Yaakov». Les decían: «Si es así, de los nuestros son ustedes».
+33:9 Dijo Esav: «Tengo mucho; hermano mío, sea tuyo lo que es tuyo».
+33:9.1 Sea tuyo lo que es tuyo || Aquí le reconoció las bendiciones (Bereshit Rabá).
+33:10 Dijo Yaakov: «No, por favor; si, por favor, hallé gracia a tus ojos, toma mi ofrenda de mi mano; porque por eso vi tu rostro como ver el rostro de Dios, y me aceptaste.
+33:10.1 No, por favor || No me digas así, por favor.
+33:10.2 Si, por favor, hallé gracia a tus ojos, toma mi ofrenda de mi mano; porque por eso vi tu rostro… || Porque es digno y conveniente para ti que recibas mi ofrenda, por haber visto tu rostro, que es importante para mí como ver el rostro del ángel: que vi a tu ángel; y además, porque te contentaste en perdonar mi falta. ¿Y por qué le mencionó la visión del ángel? Para que temiera de él y dijera: «Vio ángeles y se salvó; no podré con él desde ahora».
+33:10.3 Y me aceptaste [vatirtseni] || Te apaciguaste conmigo. Y así toda expresión de ratsón [«aceptación»] de la Escritura es expresión de apaciguar; אפייצימנ״טו [apaciguamiento] en laaz. «Porque no será de aceptación para ustedes» (Levítico 22): las ofrendas vienen para apaciguar y para hacer aceptar. Y así, «los labios del justo saben lo aceptable» (Proverbios 10): saben apaciguar y hacer aceptar.
+33:11 Toma, por favor, mi bendición que te fue traída, porque me agració Dios, y porque tengo todo». Y le insistió, y la tomó.
+33:11.1 Mi bendición || Mi ofrenda. Esta ofrenda que viene por ver el rostro, y de tiempo en tiempo, no viene sino para preguntar por la paz. Y toda bendición que es por ver el rostro, como «y bendijo Yaakov al Faraón» (Génesis 47:7), «hagan conmigo bendición», de Sanjeriv (2 Reyes 18), y así, «para preguntarle por la paz y para bendecirlo», de Toí, rey de Jamat (2 Samuel 8), todas son expresión de bendición de paz, que llaman en laaz שלו״איר [saludar]; también esta, «mi bendición», מו״ן שלו״ד [mi saludo].
+33:11.2 Que te fue traída || No te cansaste con ella, y yo me fatigué para hacerla llegar, hasta que vino a tu mano (Bereshit Rabá).
+33:11.3 Me agració [janani] || La primera nun lleva daguesh, porque sirve en lugar de dos nun: que tenía que decir jananani, que no hay janán sin dos nun, y la tercera es de servicio, como «me hizo» [asani], «me dotó» [zevadani].
+33:11.4 Tengo todo || Todo lo que me satisface. Y Esav habló con expresión de orgullo: «tengo mucho», mucho más de lo que necesito.
+33:12 Y dijo: «Partamos y vayamos, y yo iré a tu lado».
+33:12.1 Partamos [nisá] || Como «oye» [shemaá], «perdona» [selajá], que es como shemá, selaj; también aquí, nisá es como nesá [«parte»], y la nun es de la raíz de la palabra. Y el Targum de Onkelós es: «parte e iremos»: Esav dijo a Yaakov: «Parte de aquí e iremos».
+33:12.2 Y yo iré a tu lado || Al igual que tú. Este favor te haré: que alargaré los días de mi camino para ir despacio, como tú necesitas; y esto es «a tu lado», al igual que tú.
+33:13 Y le dijo: «Mi señor sabe que los hijos son tiernos, y las ovejas y las vacas que crían están a mi cargo; y si las apremian un día, morirán todas las ovejas.
+33:13.1 Que crían, a mi cargo || Las ovejas y las vacas, que están criando, están puestas a mi cargo para guiarlas despacio.
+33:13.2 Que crían [alot] || Que crecen a sus crías; expresión de «niño [olel] y lactante» (Lamentaciones 2), «niño [ul] de días» (Isaías 65), «y dos vacas que crían [alot]» (1 Samuel 6); y en laaz אנפנטיי״ש [con crías].
+33:13.3 Y si las apremian un día || Cansándolas en el camino con la carrera, «morirán todas las ovejas».
+33:13.4 Y las apremian [udfakum] || Como «la voz de mi amado llama [dofek]» (Cantar de los Cantares), golpea en la puerta.
+33:14 Pase, por favor, mi señor delante de su siervo, y yo me guiaré despacio, al pie de la labor que va delante de mí y al pie de los hijos, hasta que llegue a mi señor, a Seír».
+33:14.1 Pase, por favor, mi señor || No alargues, por favor, los días de tu ida; pasa según tu camino, aun si te alejas.
+33:14.2 Me guiaré [etnahalá] || Como etnahel; la he está de más, como «bajaré» [erdá], «oiré» [eshmeá].
+33:14.3 Despacio [leití] || Mi despacio, expresión de calma: «que van despacio», «despacio [leat] por mí con el joven» (2 Samuel 18). En leití, la lámed es de la raíz, y no es de servicio: me guiaré con mi calma.
+33:14.4 Al pie de la labor || Según la necesidad del andar de los pies de la labor que me toca llevar.
+33:14.5 Y al pie de los hijos || Según sus pies, lo que ellos pueden andar.
+33:14.6 Hasta que llegue a mi señor, a Seír || Le alargó el camino, que no pensaba ir sino hasta Sucot; dijo: «Si piensa hacerme mal, esperará hasta que venga yo a él». Y no fue. ¿Y cuándo irá? En los días del Mashíaj (Bereshit Rabá), como está dicho: «y subirán salvadores al monte Tsiyón para juzgar al monte de Esav» (Abdías 1). Y hay muchos Midrashim de Agadá para este pasaje.
+33:15 Dijo Esav: «Dejaré, por favor, contigo del pueblo que está conmigo». Y dijo: «¿Para qué esto? Halle yo gracia a los ojos de mi señor».
+33:15.1 Y dijo: «¿Para qué esto?» || ¿Me harás este favor, que no necesito?
+33:15.2 Halle yo gracia a los ojos de mi señor || Y no me pagues ahora ninguna recompensa.
+33:16 Y volvió aquel día Esav por su camino a Seír.
+33:16.1 Y volvió aquel día Esav por su camino || Esav solo; y los cuatrocientos hombres que fueron con él se le escaparon uno por uno. ¿Y dónde les pagó el Santo, bendito sea? En los días de David, como está dicho: «sino cuatrocientos jóvenes que montaron en los camellos» (1 Samuel 30) (Bereshit Rabá).
+33:16.1* Cuatrocientos hombres deciden, cada uno por su cuenta, no participar. Para el Midrash, eso merece recompensa siglos después.
+33:17 Y Yaakov partió a Sucot y construyó para sí una casa, y para su ganado hizo cabañas; por eso llamó el nombre del lugar Sucot.
+33:17.1 Y construyó para sí una casa || Se quedó allí dieciocho meses: verano, invierno y verano (Meguilá 17). «Cabañas» [sucot], verano; «casa», invierno; «cabañas», verano.
+33:18 Y vino Yaakov entero a la ciudad de Shejem, que está en la tierra de Kenaan, cuando vino de Padán Aram, y acampó ante la ciudad.
+33:18.1 Entero || Entero en su cuerpo, que se curó de su cojera; entero en su riqueza, que no le faltó nada de todo aquel regalo; entero en su Torá, que no olvidó su estudio en la casa de Laván (Shabat 33).
+33:18.2 Ciudad de Shejem || Como «a la ciudad»; y como esto, «hasta que ellas vinieron Bet Léjem» (Rut 1).
+33:18.3 Cuando vino de Padán Aram || Como una persona que dice a su compañero: «Salió Fulano de entre dos leones y vino entero»; también aquí, vino entero de Padán Aram, de Laván y de Esav, que se le juntaron en el camino.
+33:19 Y compró la parcela del campo en que extendió su tienda, de la mano de los hijos de Jamor, padre de Shejem, por cien kesitá.
+33:19.1 Kesitá || Una meá [moneda]. Dijo Rabí Akivá: Cuando fui a las ciudades del mar, llamaban a la meá kesitá. (Y su Targum es jurfán, «buenas», que pasan en todo lugar, como «que pasa entre los mercaderes».)
+33:20 Y levantó allí un altar, y lo llamó El Elohé Israel.
+33:20.1 Y lo llamó El Elohé Israel [«Dios es el Dios de Israel»] || No que el altar se llame Dios de Israel, sino que, porque estuvo el Santo, bendito sea, con él y lo libró, llamó el nombre del altar por el milagro, para que fuera la alabanza del Omnipresente recordada al llamar el nombre; es decir: el que es Dios, que es el Santo, bendito sea, él es para mí por Dios, que mi nombre es Israel. Y así encontramos en Moshé: «y llamó su nombre el Eterno es mi estandarte» (Éxodo 17): no que el altar se llame el Eterno, sino que por el milagro llamó el nombre del altar, para recordar la alabanza del Santo, bendito sea: el Eterno, él es mi estandarte. Y nuestros maestros interpretaron que el Santo, bendito sea, llamó a Yaakov El (Meguilá 18). Y las palabras de la Torá, «como martillo que parte la roca» (véase Shabat 88), se dividen en varios sentidos; y yo vine a asentar el sentido simple del versículo.
+34:1 Salió Diná, hija de Leá, que dio a luz a Yaakov, a ver a las hijas de la tierra.
+34:1.1 Hija de Leá || ¿Y no hija de Yaakov? Sino que, por su salida, se llama hija de Leá, que también ella era de las que salen (Bereshit Rabá), como está dicho: «y salió Leá a su encuentro». (Y de ella dijeron el refrán: «como la madre, así la hija».)
+34:1.1* Leá salió para dar a luz a Yisajar, y fue alabada por ello. Salir a ver a las muchachas del lugar no es culpa: la Torá pone el mal entero en quien la tomó.
+34:2 La vio Shejem, hijo de Jamor el jiveo, príncipe de la tierra; y la tomó y se acostó con ella y la afligió.
+34:2.1 Y se acostó con ella || Según el modo de ella.
+34:2.2 Y la afligió || No según el modo de ella (Bereshit Rabá).
+34:3 Y se apegó su alma a Diná, hija de Yaakov, y quiso a la joven, y habló al corazón de la joven.
+34:3.1 Al corazón de la joven || Palabras que se asientan en el corazón: «Ve: tu padre, por una parcela pequeña de campo, cuánta riqueza gastó; yo te tomaré por mujer, y comprarás la ciudad y todos sus campos».
+34:4 Dijo Shejem a Jamor, su padre, diciendo: «Tómame a esta niña por mujer».
+34:5 Y Yaakov oyó que había impurificado a Diná, su hija; y sus hijos estaban con su ganado en el campo, y calló Yaakov hasta que vinieron.
+34:6 Salió Jamor, padre de Shejem, a Yaakov, para hablar con él.
+34:7 Y los hijos de Yaakov vinieron del campo cuando oyeron; y se entristecieron los hombres, y se encendió en ellos mucha ira, porque infamia hizo en Israel, acostarse con la hija de Yaakov, y así no se hace.
+34:7.1 Y así no se hace || Forzar a las vírgenes: que las naciones se cercaron a sí mismas contra la inmoralidad por causa del diluvio (Bereshit Rabá).
+34:7.1* Es una ley de la humanidad entera, dice Rashí, anterior a la entrega de la Torá: a ninguna mujer de ningún pueblo se la fuerza.
+34:8 Habló Jamor con ellos, diciendo: «Shejem, mi hijo: se prendó su alma de la hija de ustedes; dénsela, por favor, por mujer.
+34:8.1 Se prendó || Quiso.
+34:9 Y emparenten con nosotros: sus hijas nos darán, y nuestras hijas tomarán para ustedes.
+34:10 Y con nosotros habitarán, y la tierra estará ante ustedes: habiten y comercien en ella, y tomen posesión en ella».
+34:11 Y dijo Shejem al padre de ella y a sus hermanos: «Halle yo gracia a sus ojos, y lo que me digan daré.
+34:12 Aumenten mucho sobre mí dote y regalo, y daré como me digan; y denme a la joven por mujer».
+34:12.1 Dote [móhar] || El contrato de matrimonio.
+34:13 Respondieron los hijos de Yaakov a Shejem y a Jamor, su padre, con astucia, y hablaron, porque había impurificado a Diná, su hermana,
+34:13.1 Con astucia || Con sabiduría.
+34:13.2 Porque había impurificado || La Escritura dice que no era engaño, que he aquí que impurificó a Diná, su hermana (Bereshit Rabá).
+34:14 y les dijeron: «No podremos hacer esta cosa, dar a nuestra hermana a un hombre que tiene prepucio, porque es vergüenza para nosotros.
+34:14.1 Vergüenza es || Una mancha es entre nosotros: el que viene a avergonzar a su compañero, él le dice: «Incircunciso eres tú», o «hijo de incircunciso». Jerpá en todo lugar es insulto.
+34:15 Pero con esto consentiremos con ustedes: si son como nosotros, circuncidándose entre ustedes todo varón,
+34:15.1 Consentiremos con ustedes || Nos contentaremos con ustedes, expresión de «y consintieron [vayeotu]» (2 Reyes 12).
+34:15.2 Circuncidándose [lehimol] || Para ser circuncidado. No es expresión de «hacer», sino expresión de «ser hecho».
+34:16 daremos nuestras hijas a ustedes, y sus hijas tomaremos para nosotros, y habitaremos con ustedes y seremos un solo pueblo.
+34:16.1 Daremos [venatanu] || La segunda nun lleva daguesh, porque sirve en lugar de dos nun: venatanenu.
+34:16.2 Y sus hijas tomaremos para nosotros || Encuentras en la condición que dijo Jamor a Yaakov, y en la respuesta de los hijos de Yaakov a Jamor, que colgaron la importancia en los hijos de Yaakov, para tomar de las hijas de Shejem las que escogieran para ellos, y sus hijas les darían según su propio parecer; como está escrito: «daremos nuestras hijas», según nuestro parecer, «y sus hijas tomaremos para nosotros», como todo lo que queramos. Y cuando hablaron Jamor y Shejem, su hijo, a los habitantes de su ciudad, dieron vuelta a las palabras: «sus hijas tomaremos para nosotros por mujeres, y nuestras hijas les daremos», para contentarlos, para que consintieran en circuncidarse.
+34:17 Y si no nos oyen para circuncidarse, tomaremos a nuestra hija y nos iremos».
+34:18 Y fueron buenas sus palabras a los ojos de Jamor y a los ojos de Shejem, hijo de Jamor.
+34:19 Y no tardó el joven en hacer la cosa, porque quería a la hija de Yaakov; y él era el más honrado de toda la casa de su padre.
+34:20 Vino Jamor, y Shejem, su hijo, a la puerta de su ciudad, y hablaron a los hombres de su ciudad, diciendo:
+34:21 «Estos hombres son pacíficos con nosotros; que habiten en la tierra y comercien en ella, y la tierra, he aquí que es amplia de manos ante ellos. A sus hijas tomaremos para nosotros por mujeres, y a nuestras hijas les daremos.
+34:21.1 Pacíficos [shelemim] || En paz y con corazón entero.
+34:21.2 Y la tierra, he aquí que es amplia de manos || Como una persona cuya mano es amplia y generosa; es decir, no perderán nada: mucha mercancía viene acá y no tiene compradores.
+34:22 Pero con esto consentirán con nosotros los hombres en habitar con nosotros, en ser un solo pueblo: circuncidándose entre nosotros todo varón, como ellos están circuncidados.
+34:22.1 Circuncidándose [behimol] || Al ser circuncidado.
+34:23 Su ganado, sus bienes y todos sus animales, ¿acaso no serán nuestros? Solo consintamos con ellos, y habitarán con nosotros».
+34:23.1 Solo consintamos con ellos || En esta cosa, y por medio de esto «habitarán con nosotros».
+34:24 Oyeron a Jamor y a Shejem, su hijo, todos los que salían a la puerta de su ciudad; y se circuncidó todo varón, todos los que salían a la puerta de su ciudad.
+34:25 Y fue al tercer día, estando ellos doloridos, que tomaron dos hijos de Yaakov, Shimón y Leví, hermanos de Diná, cada uno su espada, y vinieron sobre la ciudad confiada, y mataron a todo varón;
+34:25.1 Dos hijos de Yaakov || Hijos suyos eran; y aun así se portaron Shimón y Leví como los demás hombres que no son hijos suyos, que no tomaron consejo de él (Bereshit Rabá).
+34:25.2 Hermanos de Diná || Porque se entregaron a sí mismos por ella, fueron llamados hermanos de ella.
+34:25.3 Confiada || Porque estaban doloridos. Y el Midrash de Agadá: confiados estaban en la fuerza del anciano [Yaakov] (Bereshit Rabá).
+34:26 y a Jamor y a Shejem, su hijo, mataron a filo de espada, y tomaron a Diná de la casa de Shejem y salieron.
+34:27 Los hijos de Yaakov vinieron sobre los muertos y saquearon la ciudad, porque habían impurificado a su hermana.
+34:27.1 Sobre los muertos || Para despojar a los muertos.
+34:28 Sus ovejas, sus vacas y sus asnos, y lo que había en la ciudad y lo que había en el campo, tomaron;
+34:29 y toda su riqueza, y a todos sus niños y a sus mujeres cautivaron y saquearon, y todo lo que había en las casas.
+34:29.1 Su riqueza [jelam] || Sus bienes. Y así, «hizo para mí esta riqueza» (Deuteronomio 8), «e Israel hace proezas [jáyil]» (Números 24), «y dejarán a otros su riqueza» (Salmos 49).
+34:29.2 Cautivaron [shavú] || Expresión de cautividad; por eso su acento está abajo [en la última sílaba].
+34:30 Dijo Yaakov a Shimón y a Leví: «Me enturbiaron, haciéndome odioso al habitante de la tierra, al kenaaneo y al perizeo; y yo soy de gente contada, y se reunirán sobre mí y me herirán, y seré destruido yo y mi casa».
+34:30.1 Me enturbiaron || Expresión de aguas turbias: no está clara mi mente ahora (Berajot 25). Y la Agadá: clara estaba la vasija, y la enturbiaron (Bereshit Rabá): era tradición en la mano de los kenaaneos que caerían en la mano de los hijos de Yaakov, sino que decían: «hasta que fructifiques y heredes la tierra» (Éxodo 23); por eso callaban.
+34:30.1* En su lecho de muerte Yaakov volverá sobre este día: «maldita su ira, porque es fuerte» (49:7). La Torá condena la violación y no bendice la matanza.
+34:30.2 Gente contada || Hombres pocos.
+34:31 Y dijeron: «¿Como a ramera hará a nuestra hermana?».
+34:31.1 ¿Como a ramera? || Cosa sin dueño.
+34:31.2 A nuestra hermana [et ajotenu] || [El Targum:] «a nuestra hermana».
+35:1 Dijo Dios a Yaakov: «Levántate, sube a Bet El y habita allí, y haz allí un altar al Dios que se te apareció cuando huías de Esav, tu hermano».
+35:1.1 Levántate, sube || Porque te tardaste en el camino, fuiste castigado, y te vino esto de tu hija (Tanjumá).
+35:2 Dijo Yaakov a su casa y a todos los que estaban con él: «Quiten los dioses extraños que hay entre ustedes, y purifíquense y cambien sus vestidos,
+35:2.1 Los extraños || Que hay en su mano del botín de Shejem.
+35:2.2 Y purifíquense || De la idolatría.
+35:2.3 Y cambien sus vestidos || No sea que haya en su mano ropa de idolatría.
+35:3 y levantémonos y subamos a Bet El, y haré allí un altar al Dios que me respondió en el día de mi angustia y estuvo conmigo en el camino que anduve».
+35:4 Y dieron a Yaakov todos los dioses extraños que había en su mano, y los pendientes que había en sus orejas; y los escondió Yaakov debajo del terebinto que está junto a Shejem.
+35:4.1 El terebinto [elá] || Especie de árbol que no da fruto.
+35:4.2 Junto a [im] Shejem || Al lado de Shejem.
+35:5 Y partieron; y hubo un terror de Dios sobre las ciudades que estaban a su alrededor, y no persiguieron a los hijos de Yaakov.
+35:5.1 Terror || Miedo.
+35:6 Vino Yaakov a Luz, que está en la tierra de Kenaan, que es Bet El, él y todo el pueblo que estaba con él.
+35:7 Y construyó allí un altar, y llamó al lugar El Bet El, porque allí se le reveló Dios cuando huía de su hermano.
+35:7.1 El Bet El || El Santo, bendito sea, está en Bet El: la revelación de su Presencia está en Bet El. Hay palabra a la que le falta la bet que sirve a su cabeza, como «he aquí que él está, casa de Majir, hijo de Amiel» (2 Samuel 9), como «en casa de Majir»; «casa de tu padre» (Génesis 38:11), como «en casa de tu padre».
+35:7.2 Se le reveló [niglú, en plural] Dios || En muchos lugares hay nombre de divinidad y de señorío en expresión de plural, como «señor de Yosef [adonei]» (allí, 39), «si su dueño [bealav] está con él» (Éxodo 22), y no está dicho baaló. Y así la divinidad, que es expresión de juez y de autoridad, se menciona en expresión de plural; pero ninguno de los demás Nombres hallarás en expresión de plural.
+35:8 Murió Devorá, nodriza de Rivká, y fue sepultada al pie de Bet El, debajo de la encina; y llamó su nombre Alón Bajut.
+35:8.1 Murió Devorá || ¿Qué tiene que ver Devorá en la casa de Yaakov? Sino que, porque dijo Rivká a Yaakov: «y enviaré y te tomaré de allí», envió a Devorá a él, a Padán Aram, para que saliera de allí; y murió en el camino. De las palabras de Rabí Moshé haDarshán lo aprendí.
+35:8.2 Al pie de Bet El || La ciudad está asentada en el monte, y fue sepultada al pie del monte.
+35:8.3 Debajo de la encina [alón] || En lo bajo de la llanura: que había una llanura arriba, en la inclinación del monte, y la sepultura estaba abajo; y a la llanura de Bet El la llamaban alón. Y la Agadá: le fue anunciado allí un segundo duelo, que le contaron que su madre había muerto (Bereshit Rabá), y alón en lengua griega es «otro». Y porque escondieron el día de la muerte de ella, para que la gente no maldijera el vientre del que salió Esav, tampoco la Escritura lo publicó.
+35:9 Se apareció Dios a Yaakov otra vez, cuando vino de Padán Aram, y lo bendijo.
+35:9.1 Otra vez || Segunda vez en este lugar: una a su ida y una a su vuelta.
+35:9.2 Y lo bendijo || La bendición de los que están en duelo (Bereshit Rabá).
+35:9.2* Dios mismo da el pésame. De aquí aprendieron los maestros a consolar a quien está en duelo.
+35:10 Y le dijo Dios: «Tu nombre es Yaakov; no se llamará más tu nombre Yaakov, sino que Israel será tu nombre». Y llamó su nombre Israel.
+35:10.1 No se llamará más tu nombre Yaakov || Expresión de persona que viene con emboscada y astucia, sino expresión de príncipe [sar] y jefe.
+35:11 Y le dijo Dios: «Yo soy El Shaday; fructifica y multiplícate: una nación y una congregación de naciones será de ti, y reyes saldrán de tus lomos.
+35:11.1 Yo soy El Shaday || Que soy digno de bendecir, que las bendiciones son mías.
+35:11.2 Fructifica y multiplícate || Porque todavía no había nacido Binyamín, aunque ya estaba concebido de él.
+35:11.3 Una nación || Binyamín.
+35:11.4 Naciones || Menashé y Efráyim, que iban a salir de Yosef, y ellos están en la cuenta de las tribus (Bereshit Rabá).
+35:11.5 Y reyes || Shaúl e Ish Bóshet, que eran de la tribu de Binyamín (Bereshit Rabá), que todavía no habían nacido. (Y este versículo lo interpretó Avner cuando hizo reinar a Ish Bóshet. Y también las tribus lo interpretaron, y acercaron a Binyamín: como está escrito: «ninguno de nosotros dará su hija a Binyamín por mujer» (Jueces 21), y volvieron y dijeron: «Si no contara entre las tribus, no habría dicho el Santo, bendito sea, a Yaakov: "y reyes saldrán de tus lomos"».)
+35:11.6 Una nación y una congregación de naciones || (Que sus hijos iban a hacerse naciones, como la cuenta de las naciones, que son setenta pueblos; y así todo el Sanhedrín, setenta. Otra explicación: que sus hijos iban a ofrecer, en la hora en que estaban prohibidos los altares privados, como las naciones, en los días de Eliyahu.)
+35:12 Y la tierra que di a Avraham y a Yitzjak, a ti la daré, y a tu descendencia después de ti daré la tierra».
+35:13 Y subió Dios de sobre él, en el lugar donde habló con él.
+35:13.1 En el lugar donde habló con él || No sé qué nos enseña.
+35:14 Y levantó Yaakov un monumento en el lugar donde habló con él, un monumento de piedra, y vertió sobre él libación y derramó sobre él aceite.
+35:15 Y llamó Yaakov el nombre del lugar donde habló Dios con él, Bet El.
+35:16 Partieron de Bet El, y quedaba todavía un trecho de tierra para llegar a Efrat; y dio a luz Rajel, y se le hizo duro el dar a luz.
+35:16.1 Un trecho [kivrat] de tierra || Menajem lo explicó como expresión de «mucho» [kabir]: mucho camino. Y la Agadá: en el tiempo en que la tierra está hueca y agujereada como una criba [kevará] (Bereshit Rabá), que hay barbecho, el invierno pasó y el calor todavía no vino (allí, 7). Y este no es el sentido simple del versículo, que he aquí que de Naamán encontramos: «y se fue de él un trecho de tierra» (2 Reyes 5). Y digo yo que es nombre de una medida de terreno, como el camino de una parasá o más; como dices «yugada de viña» (Isaías 5), «parcela de campo» (Génesis 33), así en el camino de una persona se pone nombre de medida: «kivrat de tierra».
+35:17 Y fue, cuando se le hacía duro el dar a luz, que le dijo la partera: «No temas, porque también este es para ti un hijo».
+35:17.1 Porque también este || Añadido para ti sobre Yosef. Y nuestros maestros interpretaron: con cada tribu nació una melliza, y con Binyamín nació una melliza de más.
+35:18 Y fue, al salir su alma, porque murió, que llamó su nombre Ben Oní; y su padre lo llamó Binyamín.
+35:18.1 Ben Oní || Hijo de mi dolor.
+35:18.2 Binyamín || Me parece que es porque él solo nació en la tierra de Kenaan, que está al sur [yamín] cuando una persona viene de Aram Naharáyim, como está dicho: «en el Néguev, en la tierra de Kenaan» (Números 33), «yendo y partiendo hacia el Néguev» (Génesis 12).
+35:18.3 Binyamín || Hijo de la derecha [yamín], expresión de «el norte y el sur [yamín], Tú los creaste» (Salmos 89); por eso está completo [con yod]. [Otra explicación: Binyamín es «hijo de días» [yamim], que nació en el tiempo de su vejez, y está escrito con nun, como «al final de los días [hayamín]» (Daniel 12).]
+35:19 Murió Rajel, y fue sepultada en el camino de Efrat, que es Bet Léjem.
+35:20 Y levantó Yaakov un monumento sobre su sepultura; es el monumento de la sepultura de Rajel hasta hoy.
+35:21 Partió Israel y extendió su tienda más allá de Migdal Éder.
+35:22 Y fue, cuando moraba Israel en aquella tierra, que fue Reuvén y se acostó con Bilhá, concubina de su padre, y lo oyó Israel. Y fueron los hijos de Yaakov doce:
+35:22.1 Cuando moraba Israel en aquella tierra || Antes de que viniera a Jevrón, a Yitzjak, le sucedieron todas estas cosas.
+35:22.2 Y se acostó || Porque revolvió su lecho, se lo cuenta la Escritura como si se hubiera acostado con ella. ¿Y por qué revolvió y profanó su lecho? Que, cuando murió Rajel, tomó Yaakov su lecho, que estaba puesto siempre en la tienda de Rajel y no en las demás tiendas, y lo puso en la tienda de Bilhá. Vino Reuvén y reclamó la ofensa de su madre; dijo: «Si la hermana de mi madre era rival de mi madre, ¿la sierva de la hermana de mi madre será rival de mi madre?». Por eso lo revolvió (Shabat 55).
+35:22.3 Y fueron los hijos de Yaakov doce || Empieza el primer asunto: desde que nació Binyamín se completó el lecho, y desde ahora eran dignos de ser contados, y los contó. Y nuestros maestros interpretaron: para enseñarnos viene que todos ellos son iguales y todos ellos son justos, que no pecó Reuvén.
+35:23 los hijos de Leá: el primogénito de Yaakov, Reuvén, y Shimón, Leví, Yehudá, Yisajar y Zevulún;
+35:23.1 El primogénito de Yaakov || Aun en la hora de la falta lo llamó primogénito.
+35:23.2 El primogénito de Yaakov || Primogénito para la herencia, primogénito para el servicio, primogénito para la cuenta; y no fue dada la primogenitura a Yosef sino para el asunto de las tribus: que se hizo dos tribus.
+35:24 los hijos de Rajel: Yosef y Binyamín;
+35:25 y los hijos de Bilhá, sierva de Rajel: Dan y Naftalí;
+35:26 y los hijos de Zilpá, sierva de Leá: Gad y Asher. Estos son los hijos de Yaakov que le nacieron en Padán Aram.
+35:27 Vino Yaakov a Yitzjak, su padre, a Mamré, Kiryat haArbá, que es Jevrón, donde residieron Avraham y Yitzjak.
+35:27.1 Mamré || Nombre de la llanura.
+35:27.2 Kiryat haArbá || Nombre de la ciudad.
+35:27.3 Mamré, Kiryat haArbá || A la llanura de Kiryat Arbá. Y si dices: tenía que escribir «Mamré haKiryat Arbá»; así es el modo de la Escritura en toda cosa cuyo nombre es doble, como esta y como Bet Léjem, Avi Ézer, Bet El: si hay que poner en él una he, la pone a la cabeza de la segunda palabra: «Bet haLajmí» (1 Samuel 16), «en Ofrá de Avi haEzrí» (Jueces 6), «construyó Jiel, de Bet haElí» (1 Reyes 16).
+35:28 Y fueron los días de Yitzjak cien años y ochenta años.
+35:29 Expiró Yitzjak y murió, y fue reunido a su pueblo, anciano y satisfecho de días; y lo sepultaron Esav y Yaakov, sus hijos.
+35:29.1 Expiró Yitzjak || No hay antes ni después en la Torá: la venta de Yosef fue antes de la muerte de Yitzjak doce años; que he aquí que, cuando nació Yaakov, tenía Yitzjak sesenta años, como está dicho: «y Yitzjak tenía sesenta años…», y Yitzjak murió en el año ciento veinte de Yaakov: si sacas sesenta de ciento ochenta años, quedan ciento veinte. Y Yosef fue vendido a los diecisiete años, y aquel año era el año ciento ocho de Yaakov. ¿Cómo? A los sesenta y tres fue bendecido; catorce años se escondió en la casa de Éver, he aquí setenta y siete; y catorce sirvió por la mujer, y al final de los catorce nació Yosef, como está dicho: «y fue, cuando dio a luz Rajel a Yosef…», he aquí noventa y uno; y diecisiete hasta que fue vendido Yosef, he aquí ciento ocho. (Además se explica de la Escritura: desde que fue vendido Yosef hasta que vino Yaakov a Egipto hay veintidós años, como está dicho: «y Yosef tenía treinta años…», y siete años de hartura y dos años de hambre, he aquí veintidós; y está escrito: «los días de los años de mis residencias son ciento treinta años»: resulta que Yaakov, en la venta de él, tenía ciento ocho.)
+35:29.1* Como en el entierro de Avraham, los dos hermanos separados se encuentran junto a la sepultura de su padre.
+36:1 Y estos son los nacidos de Esav, que es Edom.
+36:2 Esav tomó a sus mujeres de las hijas de Kenaan: a Adá, hija de Elón el jiteo, y a Oholivamá, hija de Aná, hija de Tsivón el jiveo,
+36:2.1 Adá, hija de Elón || Es Bosmat, hija de Elón; y fue llamada Bosmat porque quemaba perfumes [besamim] a la idolatría.
+36:2.2 Oholivamá || Es Yehudit; y él puso por nombre a ella Yehudit, para decir que renegaba de la idolatría, para engañar a su padre.
+36:2.3 Hija de Aná, hija de Tsivón || Si es hija de Aná, no es hija de Tsivón: Aná era hijo de Tsivón, como está dicho: «y estos son los hijos de Tsivón: Ayá y Aná». Enseña que se unió Tsivón a su nuera, mujer de Aná, y salió Oholivamá de entre los dos. Y te hizo saber la Escritura que todos ellos eran hijos de uniones prohibidas.
+36:3 y a Bosmat, hija de Yishmael, hermana de Nevayot.
+36:3.1 Bosmat, hija de Yishmael || Y más allá la llama Majalat. Encontramos en la Agadá del Midrash del libro de Samuel: a tres les perdonan sus pecados: al prosélito que se convirtió, al que sube a la grandeza y al que toma mujer. Y aprendió la razón de aquí: por eso fue llamada Majalat, que fueron perdonados [nimjalú] los pecados de él.
+36:3.1* El «malvado» del Midrash también tiene un día en que se le perdona todo: el de su boda.
+36:3.2 Hermana de Nevayot || Porque él la casó con él desde que murió Yishmael, fue llamada por su nombre.
+36:4 Y dio a luz Adá a Esav a Elifaz, y Bosmat dio a luz a Reuel,
+36:5 y Oholivamá dio a luz a [Yeúsh] (Yeísh), a Yalam y a Kóraj. Estos son los hijos de Esav que le nacieron en la tierra de Kenaan.
+36:5.1 Y Oholivamá dio a luz… || Este Kóraj nació de unión prohibida, y era hijo de Elifaz, que se unió a la mujer de su padre, a Oholivamá, mujer de Esav: que he aquí que está contado con los jefes de Elifaz al final del asunto (Bereshit Rabá).
+36:6 Tomó Esav a sus mujeres, a sus hijos y a sus hijas, y a todas las almas de su casa, y su ganado, y todos sus animales y todos sus bienes que adquirió en la tierra de Kenaan, y fue a una tierra, de ante Yaakov, su hermano;
+36:6.1 Y fue a una tierra || A residir donde hallara.
+36:7 porque eran sus bienes muchos para habitar juntos, y no podía la tierra de sus residencias soportarlos, por causa de su ganado.
+36:7.1 Y no podía la tierra de sus residencias || Dar bastante pasto a los animales de ellos (Bereshit Rabá). Y el Midrash de Agadá: «de ante Yaakov, su hermano»: por el documento de deuda del decreto «que extranjera será tu descendencia», que estaba puesto sobre la descendencia de Yitzjak; dijo: «Me iré de aquí; no tengo parte ni en el regalo, que le fue dada esta tierra, ni en el pago del documento»; y por la vergüenza, que vendió su primogenitura.
+36:8 Y habitó Esav en el monte de Seír. Esav es Edom.
+36:9 Y estos son los nacidos de Esav, padre de Edom, en el monte de Seír.
+36:9.1 Y estos || Los nacidos que engendraron sus hijos ahora, desde que fue a Seír.
+36:10 Estos son los nombres de los hijos de Esav: Elifaz, hijo de Adá, mujer de Esav; Reuel, hijo de Bosmat, mujer de Esav.
+36:11 Y fueron los hijos de Elifaz: Temán, Omar, Tsefó, Gatam y Kenaz.
+36:12 Y Timná fue concubina de Elifaz, hijo de Esav, y dio a luz a Elifaz a Amalek. Estos son los hijos de Adá, mujer de Esav.
+36:12.1 Y Timná fue concubina || Para hacer saber la grandeza de Avraham, cuánto deseaban unirse a su descendencia. Esta Timná era hija de jefes, como está dicho: «y hermana de Lotán, Timná», y Lotán era de los jefes de los habitantes de Seír, de los joreos que habitaban en ella antes. Dijo: «No merezco casarme contigo; ojalá sea concubina». Y en Crónicas la cuenta entre los hijos de Elifaz: enseña que él se unió a la mujer de Seír, y salió Timná de entre ellos, y cuando creció se hizo su concubina; y esto es «y hermana de Lotán, Timná»; y no la contó con los hijos de Seír, porque era hermana de él por la madre y no por el padre.
+36:12.1* El Talmud (Sanhedrín 99) añade que Timná quiso convertirse y los patriarcas no la recibieron, y que de ese rechazo nació Amalek: «no debieron alejarla». Pocas advertencias hay más fuertes sobre cerrar la puerta a quien se acerca.
+36:13 Y estos son los hijos de Reuel: Nájat, Zéraj, Shamá y Mizá. Estos fueron los hijos de Bosmat, mujer de Esav.
+36:14 Y estos fueron los hijos de Oholivamá, hija de Aná, hija de Tsivón, mujer de Esav; y dio a luz a Esav a [Yeúsh] (Yeísh), a Yalam y a Kóraj.
+36:15 Estos son los jefes de los hijos de Esav. Los hijos de Elifaz, primogénito de Esav: el jefe Temán, el jefe Omar, el jefe Tsefó, el jefe Kenaz,
+36:15.1 Estos son los jefes de los hijos de Esav || Cabezas de familias.
+36:16 el jefe Kóraj, el jefe Gatam, el jefe Amalek. Estos son los jefes de Elifaz en la tierra de Edom; estos son los hijos de Adá.
+36:17 Y estos son los hijos de Reuel, hijo de Esav: el jefe Nájat, el jefe Zéraj, el jefe Shamá, el jefe Mizá. Estos son los jefes de Reuel en la tierra de Edom; estos son los hijos de Bosmat, mujer de Esav.
+36:18 Y estos son los hijos de Oholivamá, mujer de Esav: el jefe Yeúsh, el jefe Yalam, el jefe Kóraj. Estos son los jefes de Oholivamá, hija de Aná, mujer de Esav.
+36:19 Estos son los hijos de Esav, y estos son sus jefes: él es Edom.
+36:20 Estos son los hijos de Seír el joreo, habitantes de la tierra: Lotán, Shoval, Tsivón y Aná,
+36:20.1 Habitantes de la tierra || Que eran sus habitantes antes de que viniera Esav allá. Y nuestros maestros interpretaron (Shabat 85) que eran expertos en el asentamiento de la tierra: «Lo que llena esta caña es para olivos; lo que llena esta caña es para vides»: que probaban la tierra y sabían qué planta era digna de ella.
+36:21 Dishón, Étser y Dishán. Estos son los jefes del joreo, hijos de Seír, en la tierra de Edom.
+36:22 Y fueron los hijos de Lotán: Jorí y Hemam; y hermana de Lotán, Timná.
+36:23 Y estos son los hijos de Shoval: Alván, Manájat, Eval, Shefó y Onam.
+36:24 Y estos son los hijos de Tsivón: y Ayá y Aná. Es Aná, que halló los yemim en el desierto, cuando pastoreaba los asnos de Tsivón, su padre.
+36:24.1 Y Ayá y Aná || La vav está de más, y es como «Ayá y Aná». Y hay mucho en la Escritura: «dar y el santuario y el ejército para ser pisados» (Daniel 8), «se durmieron, y carro y caballo» (Salmos 76).
+36:24.2 Es Aná || El mencionado arriba, que es hermano de Tsivón; ¿y aquí lo llama su hijo? Enseña que se unió Tsivón a su madre y engendró a Aná.
+36:24.3 Los yemim || Mulos: hizo cubrir un asno a una yegua, y dio a luz un mulo. Y él era hijo de unión prohibida, y trajo al mundo cruces no aptas. ¿Y por qué se llama su nombre yemim? Que su terror [emá] está puesto sobre las criaturas; que dijo Rabí Janiná: «En mis días no me consultó nadie sobre un golpe de mula blanca, y vivió» (Julín 7). (¿Y no vemos que vive? No leas «y vivió», sino «y la hizo vivir [la herida]»: que el golpe no sanará jamás; en un Rashí antiguo.) Y no hacía falta que se nos escribieran las familias del joreo sino por Timná, y para hacer saber la grandeza de Avraham, como expliqué arriba.
+36:25 Y estos son los hijos de Aná: Dishón, y Oholivamá, hija de Aná.
+36:26 Y estos son los hijos de Dishán: Jemdán, Eshbán, Yitrán y Kerán.
+36:27 Estos son los hijos de Étser: Bilhán, Zaaván y Akán.
+36:28 Estos son los hijos de Dishán: Uts y Arán.
+36:29 Estos son los jefes del joreo: el jefe Lotán, el jefe Shoval, el jefe Tsivón, el jefe Aná,
+36:30 el jefe Dishón, el jefe Étser, el jefe Dishán. Estos son los jefes del joreo, según sus jefaturas, en la tierra de Seír.
+36:31 Y estos son los reyes que reinaron en la tierra de Edom antes de que reinara rey de los hijos de Israel.
+36:31.1 Y estos son los reyes… || Ocho fueron, y frente a ellos levantó Yaakov [otros ocho], y fue anulado el reino de Esav en sus días. Y estos son: Shaúl, Ish Bóshet, David, Shelomó, Rejavam, Aviyá, Asá, Yehoshafat. Y en los días de Yehoram, su hijo, está escrito: «en sus días se rebeló Edom de debajo de la mano de Yehudá, e hicieron reinar sobre ellos rey» (2 Reyes 8); y en los días de Shaúl está escrito: «y rey no había en Edom; un encargado era rey» (1 Reyes 22).
+36:32 Reinó en Edom Bela, hijo de Beor, y el nombre de su ciudad era Dinhavá.
+36:33 Murió Bela, y reinó en su lugar Yovav, hijo de Zéraj, de Botsrá.
+36:33.1 Yovav, hijo de Zéraj, de Botsrá || Botsrá es de las ciudades de Moav, como está dicho: «y sobre Keriyot y sobre Botsrá…» (Jeremías 48); y porque levantó rey para Edom, va a ser golpeada con ellos, como está dicho: «porque degüello tiene el Eterno en Botsrá» (Isaías 34).
+36:34 Murió Yovav, y reinó en su lugar Jusham, de la tierra del temaní.
+36:35 Murió Jusham, y reinó en su lugar Hadad, hijo de Bedad, el que hirió a Midyán en el campo de Moav; y el nombre de su ciudad era Avit.
+36:35.1 El que hirió a Midyán en el campo de Moav || Que vino Midyán sobre Moav a la guerra, y fue el rey de Edom a ayudar a Moav. Y de aquí nosotros aprendemos que Midyán y Moav peleaban uno con otro, y en los días de Bilam hicieron paz, para unirse contra Israel.
+36:36 Murió Hadad, y reinó en su lugar Samlá, de Masreká.
+36:37 Murió Samlá, y reinó en su lugar Shaúl, de Rejovot del río.
+36:38 Murió Shaúl, y reinó en su lugar Baal Janán, hijo de Ajbor.
+36:39 Murió Baal Janán, hijo de Ajbor, y reinó en su lugar Hadar, y el nombre de su ciudad era Paú; y el nombre de su mujer, Mehetavel, hija de Matred, hija de Me Zahav.
+36:39.1 Hija de Me Zahav [«¿qué es el oro?»] || ¿Qué es el oro? Era rico, y no era el oro importante a sus ojos para nada.
+36:40 Y estos son los nombres de los jefes de Esav, por sus familias, por sus lugares, por sus nombres: el jefe Timná, el jefe Alvá, el jefe Yetet,
+36:40.1 Y estos son los nombres de los jefes de Esav || Que fueron llamados por el nombre de sus provincias después de que murió Hadar y cesó de ellos el reino; y los primeros mencionados arriba son los nombres de sus nacidos. Y así está explicado en Crónicas: «y murió Hadad, y fueron los jefes de Edom: el jefe Timná…».
+36:41 el jefe Oholivamá, el jefe Elá, el jefe Pinón,
+36:42 el jefe Kenaz, el jefe Temán, el jefe Mivtsar,
+36:43 el jefe Magdiel, el jefe Iram. Estos son los jefes de Edom, según sus asentamientos, en la tierra de su posesión. Es Esav, padre de Edom.
+36:43.1 Magdiel || Es Roma.

@@ -1,0 +1,18 @@
+/* Panel con las 54 parashot. */
+.ciclo{display:grid;gap:36px}
+.ciclo h3{font:600 1.7rem/1.2 var(--font-serif);padding-bottom:10px;border-bottom:1px solid color-mix(in srgb,var(--color-gold) 55%,transparent)}
+.ciclo h3 span{font-family:var(--font-hebrew);font-size:.8em;color:var(--oro-texto);margin-inline-start:.3em}
+.ciclo ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:28px}
+.ciclo li{display:flex;align-items:flex-start;gap:8px;border-bottom:1px solid color-mix(in srgb,var(--color-navy) 11%,transparent);min-width:0}
+.ciclo li>a{flex:1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:14px 10px;border-radius:10px;transition:background-color .18s ease-out}
+.ciclo li>a:hover{background:var(--color-ivory)}
+.ciclo li[data-actual]>a{background:color-mix(in srgb,var(--color-gold) 17%,transparent)}
+.ciclo-nombre{font:600 1.32rem/1.25 var(--font-serif)}
+.ciclo-he{font-family:var(--font-hebrew);font-size:1.22rem;line-height:1.4;white-space:nowrap}
+.ciclo-rango{grid-column:1/-1;font-size:.88rem;color:var(--color-elegantgray);font-variant-numeric:lining-nums}
+.ciclo-marcas{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px;font-size:.84rem;color:var(--oro-texto)}
+.ciclo-marcas :is(b,i){font-style:normal;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+.ciclo-marcas b{color:var(--color-navy)}
+.ciclo-marcas svg{width:14px;height:14px}
+.ciclo li>button{margin-top:12px;min-height:44px;min-width:44px;padding:0 12px;font-size:.86rem;font-weight:550;border:1px solid color-mix(in srgb,var(--color-navy) 18%,transparent);border-radius:10px;cursor:pointer}
+.ciclo li>button:hover{border-color:var(--oro-texto)}

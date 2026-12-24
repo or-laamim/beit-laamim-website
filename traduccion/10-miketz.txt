@@ -1,0 +1,335 @@
+# Mikets · Génesis 41:1–44:17
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+41:1 Y fue, al cabo de dos años completos, que el Faraón soñaba, y he aquí que estaba de pie junto al Nilo.
+41:1.1 Y fue, al cabo [mikets] || Como en su Targum, «al final». Y toda expresión de kets es final.
+41:1.2 Junto al Nilo [yeor] || Todos los demás ríos no se llaman yeorim, fuera del Nilo, porque toda la tierra está hecha de canales y canales [yeorim] por mano de hombre, y el Nilo sube en medio de ellos y los riega; porque no bajan lluvias en Egipto de continuo como en las demás tierras.
+41:2 Y he aquí que del Nilo subían siete vacas, de hermosa vista y robustas de carne, y pastaban en el juncal.
+41:2.1 De hermosa vista || Señal es de los días de hartura, en que las criaturas se ven hermosas una a otra, que no es mezquino el ojo de una criatura con su compañera.
+41:2.1* Cuando hay para todos, dice Rashí, la gente se ve hermosa. La escasez también cambia la mirada.
+41:2.2 En el juncal [áju] || En el pantano, מריש״ק [marisma] en laaz; como «¿crecerá el áju?» (Job 8).
+41:3 Y he aquí que otras siete vacas subían tras ellas del Nilo, de mala vista y delgadas de carne, y se pusieron junto a las vacas en la orilla del Nilo.
+41:3.1 Y delgadas de carne || טינב״ש [delgadas] en laaz, expresión de delgado.
+41:4 Y comieron las vacas de mala vista y delgadas de carne a las siete vacas de hermosa vista y robustas. Y despertó el Faraón.
+41:4.1 Y comieron || Señal de que toda la alegría de la hartura será olvidada en los días del hambre.
+41:5 Se durmió y soñó por segunda vez, y he aquí que siete espigas subían en una misma caña, robustas y buenas.
+41:5.1 En una misma caña || טוד״ל [tallo] en laaz.
+41:5.2 Robustas || שיינ״ש [sanas] en laaz.
+41:6 Y he aquí que siete espigas delgadas y golpeadas por el viento del este brotaban tras ellas.
+41:6.1 Y golpeadas [shedufot] || הלייא״ש [quemadas por el viento] en laaz. [El Targum:] «golpeadas del este», batidas; expresión de dintel [mashkof], que es batido siempre por la puerta que golpea sobre él.
+41:6.2 Viento del este [kadim] || Viento oriental, que llaman בי״סא [cierzo] en laaz.
+41:7 Y tragaron las espigas delgadas a las siete espigas robustas y llenas. Y despertó el Faraón, y he aquí un sueño.
+41:7.1 Robustas || שיינ״ש [sanas] en laaz.
+41:7.2 Y he aquí un sueño || Y he aquí que se completó un sueño entero ante él, y necesitó de intérpretes.
+41:8 Y fue por la mañana que se agitó su espíritu, y envió y llamó a todos los magos de Egipto y a todos sus sabios; y les contó el Faraón su sueño, y no hubo quien se los interpretara al Faraón.
+41:8.1 Y se agitó [vatipáem] su espíritu || [El Targum:] «y se turbó su espíritu»: golpeaba dentro de él como una campana [paamón]. Y de Nevujadnetsar dice: «y se agitó [vatitpáem] su espíritu» (Daniel 2), porque hubo allí dos agitaciones: el olvido del sueño y el ocultarse de su interpretación (Bereshit Rabá).
+41:8.2 Los magos de [jartumé] || Los que se calientan [hanejarim] con huesos [timé] de muertos, que preguntan por los huesos. Timé son huesos en lengua aramea; y en la Mishná: «una casa que está llena de timyá» (Oholot, cap. 17), llena de huesos.
+41:8.3 Y no hubo quien se los interpretara al Faraón || Los interpretaban, pero no «al Faraón»: que no entraba la voz de ellos en sus oídos, y no tenía contento en su interpretación; que decían: «Siete hijas engendrarás y a siete hijas sepultarás» (Bereshit Rabá).
+41:9 Habló el jefe de los coperos al Faraón, diciendo: «Mis pecados recuerdo yo hoy.
+41:10 El Faraón se enojó contra sus siervos, y me puso en guarda en la casa del jefe de los degolladores, a mí y al jefe de los panaderos.
+41:11 Y soñamos un sueño en una misma noche, yo y él; cada uno según la interpretación de su sueño soñamos.
+41:11.1 Cada uno según la interpretación de su sueño || Un sueño digno de la interpretación que nos fue interpretada, y parecido a ella.
+41:12 Y allí estaba con nosotros un joven hebreo, siervo del jefe de los degolladores, y le contamos, y nos interpretó nuestros sueños: a cada uno, según su sueño, interpretó.
+41:12.1 Un joven hebreo, siervo || Malditos los malvados, que su bien no es completo: lo recuerda con expresión de desprecio.
+41:12.2 Un joven || Tonto, y no digno de grandeza.
+41:12.3 Hebreo || Ni siquiera conoce nuestra lengua.
+41:12.4 Siervo || Y está escrito en las leyes de Egipto que un siervo no reina ni viste vestidos de príncipes.
+41:12.4* Tres palabras bastan para dar las gracias y humillar a la vez: joven, extranjero, siervo. Rashí enseña a oír el desprecio dentro del favor.
+41:12.5 A cada uno, según su sueño || Según el sueño, y cercano a su asunto.
+41:13 Y fue, como nos interpretó, así fue: a mí me hizo volver a mi puesto, y a él lo colgó».
+41:13.1 Me hizo volver a mi puesto || El Faraón, el mencionado arriba, como dijo: «el Faraón se enojó contra sus siervos». He aquí un versículo corto de expresión, y no explicó quién hizo volver, porque no hace falta explicarlo: ¿quién hizo volver? Aquel en cuya mano está el hacer volver, y es el Faraón. Y así es el modo de todos los versículos cortos: sobre quien le toca hacer, dejan la cosa sin explicar.
+41:14 Envió el Faraón y llamó a Yosef, y lo hicieron correr de la cisterna; y se rasuró y cambió sus vestidos, y vino al Faraón.
+41:14.1 De la cisterna [bor] || De la cárcel, que está hecha como una especie de hoyo. Y así, todo bor de la Escritura es expresión de hoyo, y aun si no hay en él agua se llama bor; פוש״א [fosa] en laaz.
+41:14.2 Y se rasuró || Por la honra del reino (Bereshit Rabá).
+41:15 Dijo el Faraón a Yosef: «Un sueño soñé, e intérprete no hay para él; y yo oí de ti, diciendo: oyes un sueño para interpretarlo».
+41:15.1 Oyes un sueño para interpretarlo || Escuchas y entiendes un sueño para interpretarlo.
+41:15.2 Oyes || Expresión de entender y escuchar, como «oye Yosef» [42:23], «cuya lengua no oirás» [Deuteronomio 28]; אנטינ״דרא [entender] en laaz.
+41:16 Respondió Yosef al Faraón, diciendo: «No soy yo: Dios responderá la paz del Faraón».
+41:16.1 No soy yo [biladay] || No es mía la sabiduría, sino que «Dios responderá»: pondrá respuesta en mi boca, para la paz del Faraón.
+41:17 Habló el Faraón a Yosef: «En mi sueño, he aquí que estaba yo de pie en la orilla del Nilo;
+41:18 y he aquí que del Nilo subían siete vacas, robustas de carne y de hermosa forma, y pastaban en el juncal.
+41:19 Y he aquí que otras siete vacas subían tras ellas, pobres y de muy mala forma y flacas de carne; no he visto como ellas en toda la tierra de Egipto en maldad.
+41:19.1 Pobres [dalot] || Enflaquecidas, como «¿por qué estás tú así de flaco [dal]?», de Amnón (2 Samuel 13).
+41:19.2 Y flacas [rakot] de carne || Toda expresión de rakot de la Escritura es «faltas de carne»; y en laaz, בלוא״ש [flojas].
+41:20 Y comieron las vacas flacas y malas a las siete primeras vacas, las robustas,
+41:21 y vinieron a sus entrañas, y no se conoció que hubieran venido a sus entrañas, y su vista era mala como al comienzo. Y desperté.
+41:22 Y vi en mi sueño, y he aquí que siete espigas subían en una misma caña, llenas y buenas;
+41:23 y he aquí que siete espigas resecas, delgadas, golpeadas por el viento del este, brotaban tras ellas.
+41:23.1 Resecas [tsenumot] || Tsunmá en lengua aramea es roca: he aquí que son como madera sin humedad y duras como roca. Y su Targum: «de flor golpeadas»: no hay en ellas sino la flor, porque se vaciaron de la semilla.
+41:24 Y tragaron las espigas delgadas a las siete espigas buenas. Y lo dije a los magos, y no hay quien me lo declare».
+41:25 Dijo Yosef al Faraón: «El sueño del Faraón, uno es: lo que Dios hace, declaró al Faraón.
+41:26 Las siete vacas buenas, siete años son, y las siete espigas buenas, siete años son: un sueño es.
+41:26.1 Siete años y siete años || Todos ellos no son sino siete; y que se repitió el sueño dos veces es porque la cosa está preparada, como le explicó al final: «y por haberse repetido el sueño…». En los siete años buenos está dicho «declaró al Faraón», porque estaba cerca; y en los siete años de hambre está dicho «mostró al Faraón»: porque la cosa estaba apartada y lejos, cae en ella expresión de visión.
+41:27 Y las siete vacas flacas y malas que subían tras ellas, siete años son, y las siete espigas vacías, golpeadas por el viento del este, serán siete años de hambre.
+41:28 Esta es la palabra que hablé al Faraón: lo que Dios hace, mostró al Faraón.
+41:29 He aquí que siete años vienen de gran hartura en toda la tierra de Egipto.
+41:30 Y se levantarán siete años de hambre después de ellos, y será olvidada toda la hartura en la tierra de Egipto, y consumirá el hambre la tierra.
+41:30.1 Y será olvidada toda la hartura || Es la interpretación del tragar.
+41:31 Y no se conocerá la hartura en la tierra, por causa de aquella hambre después de eso, porque pesada será mucho.
+41:31.1 Y no se conocerá la hartura || Es la interpretación de «y no se conoció que hubieran venido a sus entrañas».
+41:32 Y por haberse repetido el sueño al Faraón dos veces, es porque está firme la cosa de parte de Dios, y se apresura Dios a hacerla.
+41:32.1 Firme || Preparada.
+41:33 Y ahora, vea el Faraón un hombre entendido y sabio, y póngalo sobre la tierra de Egipto.
+41:34 Haga el Faraón y encargue encargados sobre la tierra, y prepare [vejimesh] la tierra de Egipto en los siete años de la hartura.
+41:34.1 Y prepare [vejimesh] || Como en su Targum, «y aprestarán». Y así, «y armados [vajamushim]» (Éxodo 13).
+41:35 Y junten toda la comida de estos años buenos que vienen, y amontonen grano bajo la mano del Faraón, comida en las ciudades, y guarden.
+41:35.1 Toda la comida [ójel] || Es nombre de cosa; por eso su acento está en la álef, y vocalizado con pataj pequeño [segol]. Y ojel que es verbo, como «porque todo el que come [ojel] sebo» [Levítico 7], su acento está abajo, en la kaf, y vocalizado con kamats pequeño [tseré].
+41:35.2 Bajo la mano del Faraón || En su dominio y en sus depósitos.
+41:36 Y será la comida por depósito para la tierra, para los siete años del hambre que habrá en la tierra de Egipto, y no será cortada la tierra por el hambre».
+41:36.1 Y será la comida || La amontonada, como los demás depósitos: guardada para sostén de la tierra.
+41:37 Y fue buena la cosa a los ojos del Faraón y a los ojos de todos sus siervos.
+41:38 Dijo el Faraón a sus siervos: «¿Se hallará como este, un hombre en quien hay espíritu de Dios?».
+41:38.1 ¿Se hallará [hanimtsá] como este? || [El Targum:] «¿Hallaremos como este?»: si vamos y lo buscamos, ¿se hallará como él? Hanimtsá es expresión de asombro [pregunta]; y así toda he que sirve al comienzo de la palabra y está vocalizada con jataf pataj.
+41:39 Dijo el Faraón a Yosef: «Después de haberte hecho saber Dios todo esto, no hay entendido y sabio como tú.
+41:39.1 No hay entendido y sabio como tú || Para buscar «un hombre entendido y sabio», que dijiste, no hallaremos como tú.
+41:40 Tú estarás sobre mi casa, y por tu boca se proveerá todo mi pueblo; solo en el trono seré más grande que tú».
+41:40.1 Se proveerá [yishak] || [El Targum:] «será alimentado», será sustentado: todas las necesidades de mi pueblo serán hechas por medio de ti; como «armen con pureza [nashku var]» (Salmos 2); גרני״שון [abastecer] en laaz.
+41:40.2 Solo en el trono || Que me llamarán a mí rey.
+41:40.3 Trono || Expresión del nombre del reino, como «y engrandezca su trono más que el trono de mi señor, el rey» (1 Reyes 1).
+41:41 Dijo el Faraón a Yosef: «Mira, te he puesto sobre toda la tierra de Egipto».
+41:41.1 Te he puesto [natati] || [El Targum:] «te he nombrado»; y aun así es expresión de dar, como «y para ponerte [uletitejá] por encima» (Deuteronomio 26): sea para grandeza, sea para bajeza, cae sobre ello expresión de dar, como «los puse [natati] despreciados y bajos» (Malaquías 2).
+41:42 Quitó el Faraón su anillo de sobre su mano y lo puso sobre la mano de Yosef, y lo vistió con vestidos de lino fino, y puso el collar de oro sobre su cuello.
+41:42.1 Quitó el Faraón su anillo || Dar el anillo del rey es señal, para aquel a quien se lo da, de que será segundo a él en grandeza.
+41:42.2 Vestidos de lino fino || Cosa de importancia es en Egipto.
+41:42.3 Collar [revid] || Cadena; y porque está enlazado de anillos se llama revid. Y así, «con cobertores tendí [marvadim ravadti] mi lecho» (Proverbios 7): enlosé mi lecho de cobertores. En lengua de la Mishná: «rodeado de hileras [rovadín] de piedra», «sobre el róved que está en el Atrio»; y es el enlosado.
+41:43 Y lo hizo montar en el segundo carro que tenía, y llamaban delante de él: «¡Avrej!»; y lo puso sobre toda la tierra de Egipto.
+41:43.1 En el segundo carro || El segundo de su carro, el que va junto al suyo.
+41:43.2 Avrej || Como en su Targum: «Este es el padre [av] del rey». Rej, en lengua aramea (otra versión: romana), es rey; en [el capítulo] «Los socios»: «ni reja ni hijo de reja». Y en palabras de Agadá interpretó Rabí Yehudá: «Avrej»: este es Yosef, que es padre [av] en sabiduría y tierno [raj] en años. Le dijo Rabí Yosé, hijo de la damascena: «¿Hasta cuándo tuerces ante nosotros las Escrituras? Avrej no es sino expresión de rodillas [birkáyim]: que todos entraban y salían bajo su mano», como el asunto que está dicho: «y lo puso…».
+41:44 Dijo el Faraón a Yosef: «Yo soy el Faraón; y sin ti no alzará nadie su mano ni su pie en toda la tierra de Egipto».
+41:44.1 Yo soy el Faraón || Que hay poder en mi mano para decretar decretos sobre mi reino, y yo decreto que no alce nadie su mano «sin ti»: sin tu permiso. Otra explicación: «yo soy el Faraón»: yo seré rey, «y sin ti…»; y esto es como el modelo de «solo en el trono».
+41:44.2 Su mano ni su pie || Como en su Targum.
+41:45 Llamó el Faraón el nombre de Yosef Tsofnat Panéaj, y le dio por mujer a Asnat, hija de Potí Fera, sacerdote de On; y salió Yosef sobre la tierra de Egipto.
+41:45.1 Tsofnat Panéaj || El que explica lo oculto [tsefunot]. Y panéaj no tiene semejante en la Escritura.
+41:45.2 Potí Fera || Es Potifar; y fue llamado Potí Fera porque quedó castrado por sí mismo, porque codició a Yosef para acostarse con él como varón (Sotá 13).
+41:45.2* La tradición ve en Yosef a un esclavo expuesto al abuso de quien era su dueño, y a un Cielo que lo protege.
+41:46 Y Yosef tenía treinta años cuando estuvo ante el Faraón, rey de Egipto; y salió Yosef de ante el Faraón y pasó por toda la tierra de Egipto.
+41:47 E hizo la tierra, en los siete años de la hartura, a puñados.
+41:47.1 E hizo la tierra || Como en su Targum [«y juntaron los habitantes de la tierra»]; y la expresión no se arranca de la expresión de hacer.
+41:47.2 A puñados || Puñado sobre puñado, mano sobre mano, guardaban.
+41:48 Y juntó toda la comida de los siete años que hubo en la tierra de Egipto, y puso comida en las ciudades: la comida del campo de la ciudad que estaba a sus alrededores puso dentro de ella.
+41:48.1 La comida del campo de la ciudad que estaba a sus alrededores puso dentro de ella || Que cada tierra conserva sus frutos; y ponen en el grano tierra del lugar, y conserva el grano de pudrirse.
+41:49 Amontonó Yosef grano como la arena del mar, muchísimo, hasta que dejó de contar, porque no había número.
+41:49.1 Hasta que dejó de contar || Hasta que dejó, el que contaba, de contar; y he aquí que este es un versículo corto.
+41:49.2 Porque [ki] no había número || Por cuanto no había número; y he aquí que ki sirve en expresión de «porque».
+41:50 Y a Yosef le nacieron dos hijos antes de que viniera el año del hambre, que le dio a luz Asnat, hija de Potí Fera, sacerdote de On.
+41:50.1 Antes de que viniera el año del hambre || De aquí que está prohibido a una persona usar su lecho [la unión] en años de hambre (Taanit 11).
+41:50.1* No es rechazo de la vida, sino solidaridad: quien tiene pan comparte la pena de los que no lo tienen.
+41:51 Llamó Yosef el nombre del primogénito Menashé: «Porque me hizo olvidar [nashani] Dios toda mi fatiga y toda la casa de mi padre».
+41:52 Y el nombre del segundo llamó Efráyim: «Porque me hizo fructificar [hifrani] Dios en la tierra de mi aflicción».
+41:53 Y se acabaron los siete años de la hartura que hubo en la tierra de Egipto,
+41:54 y empezaron los siete años del hambre a venir, como dijo Yosef; y hubo hambre en todas las tierras, y en toda la tierra de Egipto había pan.
+41:55 Y tuvo hambre toda la tierra de Egipto, y clamó el pueblo al Faraón por pan; y dijo el Faraón a todo Egipto: «Vayan a Yosef; lo que les diga, hagan».
+41:55.1 Y tuvo hambre toda la tierra de Egipto || Que se pudrió su grano que guardaron, fuera del de Yosef.
+41:55.2 Lo que les diga, hagan || Porque les decía Yosef que se circuncidaran. Y cuando vinieron al Faraón diciendo: «Así nos dice», les dijo: «¿Y por qué no amontonaron grano? ¿Y no les pregonó que los años del hambre vienen?». Le dijeron: «Juntamos mucho, y se pudrió». Les dijo: «Si es así, todo lo que les diga, hagan: he aquí que decretó sobre el grano, y se pudrió; ¿qué, si decreta sobre nosotros y morimos?».
+41:56 Y el hambre estaba sobre toda la faz de la tierra; y abrió Yosef todo lo que había en ellos y vendió a Egipto; y se hizo fuerte el hambre en la tierra de Egipto.
+41:56.1 Sobre toda la faz de la tierra || ¿Quiénes son la faz de la tierra? Estos son los ricos.
+41:56.2 Todo lo que había en ellos || Como en su Targum: «en los que había grano».
+41:56.3 Y vendió [vayishbor] a Egipto || Shéver es expresión de vender y expresión de comprar. Aquí sirve en expresión de vender; «compren [shivrú] para nosotros un poco de comida» [43:2], expresión de comprar. Y no digas que no es sino en el grano, que también en el vino y la leche encontramos: «y vayan, compren [shivrú] sin plata y sin precio vino y leche» (Isaías 55).
+41:57 Y toda la tierra vino a Egipto a comprar, a Yosef, porque se hizo fuerte el hambre en toda la tierra.
+41:57.1 Y toda la tierra vino a Egipto || A Yosef, a comprar. Y si lo interpretas según su orden, tendría que haber escrito: «a comprar de Yosef».
+42:1 Vio Yaakov que había grano en Egipto, y dijo Yaakov a sus hijos: «¿Por qué se miran?».
+42:1.1 Vio Yaakov que había grano [shéver] en Egipto || ¿Y de dónde lo vio? ¿Y no es que no vio, sino que oyó, como está dicho: «he aquí que oí…»? ¿Y qué es «vio»? Vio en un espejo de santidad que todavía tenía esperanza [séver] en Egipto; y no era profecía de verdad, para hacerle saber claramente que este era Yosef.
+42:1.2 ¿Por qué se miran [titraú]? || ¿Por qué se muestran ante los hijos de Yishmael y ante los hijos de Esav como si estuvieran hartos? En aquella hora todavía tenían grano (Taanit 10). Y a mí me parece que su sentido simple es: «¿por qué se miran?»: ¿por qué serán tales que todos los miren y se asombren de ustedes, que no buscan comida para ustedes antes de que se acabe lo que hay en su mano? Y de boca de otros oí que es expresión de enflaquecer: ¿por qué estarán flacos por el hambre? Y se le parece «y el que sacia, también él será saciado [yoré]» (Proverbios 11).
+42:2 Y dijo: «He aquí que oí que hay grano en Egipto; bajen allá y compren para nosotros de allí, y viviremos y no moriremos».
+42:2.1 Bajen [redú] allá || Y no dijo «vayan»: aludió a los doscientos diez años que fueron esclavizados en Egipto, como la cuenta de redú [resh 200, dálet 4, vav 6].
+42:3 Bajaron los hermanos de Yosef, diez, a comprar grano de Egipto.
+42:3.1 Bajaron los hermanos de Yosef || Y no escribió «los hijos de Yaakov»: enseña que se arrepentían de su venta, y pusieron su corazón en conducirse con él en hermandad y en rescatarlo por todo el dinero que les fijaran.
+42:3.2 Diez || ¿Qué enseña la Escritura? ¿Y no está escrito «y a Binyamín, hermano de Yosef, no envió»? Sino que en el asunto de la hermandad estaban divididos en diez, que no era igual el amor de todos ni el odio de todos hacia él; pero en el asunto de comprar grano, todos tenían un solo corazón (Bereshit Rabá).
+42:4 Y a Binyamín, hermano de Yosef, no envió Yaakov con sus hermanos, porque dijo: «No sea que le suceda una desgracia».
+42:4.1 No sea que le suceda una desgracia || ¿Y en la casa no le puede suceder? Dijo Rabí Eliézer ben Yaakov: De aquí que el Satán acusa en la hora del peligro (Bereshit Rabá).
+42:5 Vinieron los hijos de Israel a comprar en medio de los que venían, porque había hambre en la tierra de Kenaan.
+42:5.1 En medio de los que venían || Se ocultaban para que no los reconocieran, porque les mandó su padre que no se mostraran todos por una misma puerta, sino que entrara cada uno por su puerta, para que no dominara en ellos el mal de ojo, que todos eran hermosos y todos fuertes.
+42:6 Y Yosef era el gobernante sobre la tierra, él era el que vendía a todo el pueblo de la tierra; y vinieron los hermanos de Yosef y se postraron ante él, rostro a tierra.
+42:6.1 Y se postraron ante él, rostro || Se tendieron ante él sobre sus rostros. Y así, toda postración es extender manos y pies.
+42:7 Vio Yosef a sus hermanos y los reconoció, y se hizo extraño a ellos y habló con ellos con dureza, y les dijo: «¿De dónde vinieron?». Y dijeron: «De la tierra de Kenaan, a comprar comida».
+42:7.1 Y se hizo extraño a ellos || Se hizo para ellos como un extranjero en las palabras, al hablar con dureza.
+42:8 Reconoció Yosef a sus hermanos, y ellos no lo reconocieron.
+42:8.1 Reconoció Yosef… || Porque los dejó con barba completa.
+42:8.2 Y ellos no lo reconocieron || Que salió de junto a ellos sin barba completa, y ahora vino con barba completa (Ketubot 27).
+42:8.3 Reconoció Yosef a sus hermanos || Y el Midrash de Agadá: cuando fueron entregados en su mano, reconoció que eran sus hermanos y tuvo misericordia de ellos; «y ellos no lo reconocieron» cuando cayó en la mano de ellos, para conducirse con él en hermandad.
+42:9 Recordó Yosef los sueños que soñó de ellos, y les dijo: «Espías son ustedes; a ver la desnudez de la tierra vinieron».
+42:9.1 Que soñó de ellos || Sobre ellos. Y supo que se cumplieron, que he aquí que se postraron ante él.
+42:9.2 La desnudez de la tierra || Lo descubierto de la tierra, de dónde es fácil de conquistar; como «su fuente descubrió [heerá]» (Levítico 20), y como «desnuda y descubierta [eryá]» (Ezequiel 16). Y así, toda ervá de la Escritura es expresión de descubrir. Y el Targum de Onkelós: «la brecha [bidká] de la tierra», como «la brecha [bédek] de la casa» (2 Reyes 12), lo dañado de la casa; pero no fue exacto en explicarlo según la expresión de la Escritura.
+42:10 Y le dijeron: «No, señor mío; y tus siervos vinieron a comprar comida.
+42:10.1 No, señor mío || No digas así, que he aquí que tus siervos vinieron a comprar comida.
+42:11 Todos nosotros, hijos de un solo hombre somos; rectos somos, no han sido tus siervos espías».
+42:11.1 Todos nosotros, hijos de un solo hombre somos || Brilló en ellos el espíritu santo y lo incluyeron con ellos, que también él era hijo de su padre.
+42:11.2 Rectos [kenim] || Verdaderos, como «rectamente [ken] hablaste» (Éxodo 10), «rectamente las hijas de Tselofjad hablan» (Números 27), «y su enojo, no son verdad [lo jen] sus jactancias» (Isaías 16).
+42:12 Y les dijo: «No, sino que la desnudez de la tierra vinieron a ver».
+42:12.1 Sino que la desnudez de la tierra vinieron a ver || Que he aquí que entraron por diez puertas de la ciudad. ¿Por qué no entraron por una sola puerta? (Bereshit Rabá).
+42:13 Y dijeron: «Doce son tus siervos, hermanos somos, hijos de un solo hombre en la tierra de Kenaan; y he aquí que el menor está con nuestro padre hoy, y el otro no está».
+42:13.1 Y dijeron: «Doce son tus siervos…» || Y por aquel uno que no está nos dispersamos por la ciudad para buscarlo.
+42:14 Les dijo Yosef: «Es lo que les hablé, diciendo: espías son ustedes.
+42:14.1 Es lo que les hablé || La cosa que hablé, que ustedes son espías, es la verdad y lo recto: esto es según su sentido simple. Y su Midrash: les dijo: «Y si lo encontraran, y les fijaran mucho dinero, ¿lo rescatarían?». Le dijeron: «Sí». Les dijo: «Y si les dijeran que no lo devolverán por ningún dinero, ¿qué harían?». Le dijeron: «Para esto vinimos: a matar o a ser matados». Les dijo: «Es lo que les hablé: a matar a la gente de la ciudad vinieron; adivino yo en mi copa que dos de ustedes destruyeron la gran ciudad de Shejem».
+42:15 En esto serán probados: por vida del Faraón, que no saldrán de aquí sino cuando venga su hermano menor acá.
+42:15.1 Por vida del Faraón || Si vive el Faraón. Cuando juraba en falso, juraba por la vida del Faraón.
+42:15.2 No saldrán de aquí || De este lugar.
+42:16 Envíen a uno de ustedes, y tome a su hermano, y ustedes quedarán presos; y serán probadas sus palabras, si la verdad está con ustedes; y si no, por vida del Faraón, que espías son ustedes».
+42:16.1 Si la verdad [haemet] está con ustedes || Si la verdad está con ustedes; por eso la he está vocalizada con pataj, que es como en expresión de pregunta. «Y si no» lo traen, «por vida del Faraón, que espías son ustedes».
+42:17 Y los juntó en guarda tres días.
+42:17.1 Guarda || La casa de los presos.
+42:18 Les dijo Yosef al tercer día: «Hagan esto y vivan; a Dios temo yo.
+42:19 Si rectos son ustedes, un hermano de ustedes quede preso en la casa de su guarda, y ustedes vayan, traigan grano para el hambre de sus casas;
+42:19.1 En la casa de su guarda || En la que ustedes están presos ahora.
+42:19.2 Y ustedes vayan, traigan || A la casa de su padre.
+42:19.3 Grano para el hambre de sus casas || Lo que compraron para el hambre de la gente de sus casas.
+42:20 y a su hermano menor traerán a mí, y serán creídas sus palabras, y no morirán». E hicieron así.
+42:20.1 Y serán creídas sus palabras || Serán verificadas y cumplidas; como «amén, amén» (Números 5), y como «sea creída, por favor, tu palabra» (1 Reyes 8).
+42:21 Y dijeron uno a su hermano: «De verdad, culpables somos por nuestro hermano, que vimos la angustia de su alma cuando nos suplicaba, y no oímos; por eso vino a nosotros esta angustia».
+42:21.1 De verdad [aval] || Como en su Targum, «en verdad». Y vi en Bereshit Rabá: es expresión del sur: aval, «ciertamente».
+42:21.1* Nadie los acusa; hablan solos. Lo que pesa después de veintidós años no es el precio, sino la súplica que no quisieron oír.
+42:21.2 Vino a nosotros || Su acento está en la bet, porque está en expresión de pasado: que ya vino; y su Targum: «vino a nosotros».
+42:22 Les respondió Reuvén, diciendo: «¿No les dije, diciendo: "No pequen contra el niño"? Y no oyeron. Y también su sangre, he aquí que es reclamada».
+42:22.1 Y también su sangre || Los et y los gam son inclusiones: su sangre, y también la sangre del anciano.
+42:23 Y ellos no sabían que oía Yosef, porque el intérprete estaba entre ellos.
+42:23.1 Y ellos no sabían que oía Yosef || Que entendía su lengua, y ante él hablaban así.
+42:23.2 Porque el intérprete estaba entre ellos || Porque cuando hablaban con él, estaba el intérprete entre ellos, que sabía la lengua hebrea y la lengua egipcia, e interpretaba las palabras de ellos a Yosef y las palabras de Yosef a ellos; por eso pensaban que Yosef no conocía la lengua hebrea.
+42:23.3 El intérprete || Este es Menashé.
+42:24 Se apartó de ellos y lloró; y volvió a ellos y les habló, y tomó de con ellos a Shimón y lo ató ante sus ojos.
+42:24.1 Se apartó de ellos || Se alejó de ellos, para que no lo vieran llorando.
+42:24.2 Y lloró || Porque oyó que se arrepentían.
+42:24.3 A Shimón || Él lo echó a la cisterna; él fue el que dijo a Leví: «He aquí que viene aquel, el dueño de los sueños» (Bereshit Rabá). Otra explicación: quiso Yosef separarlo de Leví, no fuera que los dos se aconsejaran para matarlo.
+42:24.4 Y lo ató ante sus ojos || No lo ató sino ante sus ojos; y cuando salieron, lo sacó y le dio de comer y de beber (Bereshit Rabá).
+42:25 Mandó Yosef, y llenaron sus vasijas de grano, y que devolvieran su plata, la de cada uno en su saco, y que les dieran provisión para el camino; y les hizo así.
+42:26 Cargaron su grano sobre sus asnos y se fueron de allí.
+42:27 Abrió uno su saco para dar forraje a su asno en la posada, y vio su plata, y he aquí que estaba en la boca de su costal.
+42:27.1 Abrió uno || Es Leví, que quedó solo de Shimón, su pareja.
+42:27.2 En la posada || En el lugar donde pasaron la noche.
+42:27.3 Su costal || Es saco.
+42:28 Y dijo a sus hermanos: «Fue devuelta mi plata, y también, he aquí que está en mi costal». Y salió su corazón, y temblaron uno a su hermano, diciendo: «¿Qué es esto que nos hizo Dios?».
+42:28.1 Y también, he aquí que está en mi costal || También la plata está en él, con el grano.
+42:28.2 ¿Qué es esto que nos hizo Dios? || Traernos a este pretexto: que no fue devuelta sino para buscar pretexto contra nosotros.
+42:29 Vinieron a Yaakov, su padre, a la tierra de Kenaan, y le contaron todo lo que les sucedió, diciendo:
+42:30 «Habló el hombre, señor de la tierra, con nosotros con dureza, y nos puso como espías de la tierra.
+42:31 Y le dijimos: "Rectos somos, no hemos sido espías.
+42:32 Doce hermanos somos, hijos de nuestro padre; uno no está, y el menor está hoy con nuestro padre en la tierra de Kenaan".
+42:33 Y nos dijo el hombre, señor de la tierra: "En esto sabré que rectos son ustedes: dejen conmigo a un hermano de ustedes, y para el hambre de sus casas tomen y vayan;
+42:34 y traigan a su hermano menor a mí, y sabré que no son espías, que rectos son ustedes; a su hermano les daré, y por la tierra andarán"».
+42:34.1 Y por la tierra andarán [tisjaru] || Darán vueltas. Y toda expresión de mercaderes [sojarim] y mercadería [sejorá] es porque rodean y dan vueltas tras la mercancía.
+42:35 Y fue, cuando ellos vaciaban sus sacos, y he aquí que el atado de la plata de cada uno estaba en su saco; y vieron los atados de su plata, ellos y su padre, y temieron.
+42:35.1 El atado de la plata || El nudo de su plata.
+42:36 Les dijo Yaakov, su padre: «A mí me han dejado sin hijos: Yosef no está, y Shimón no está, y a Binyamín tomarán; sobre mí fueron todas estas».
+42:36.1 A mí me han dejado sin hijos || Enseña que sospechó de ellos: quizá lo mataron o lo vendieron, como a Yosef.
+42:36.2 Dejado sin hijos [shikaltem] || Todo aquel cuyos hijos se perdieron se llama shakul.
+42:37 Dijo Reuvén a su padre, diciendo: «A mis dos hijos harás morir si no lo traigo a ti; ponlo en mi mano, y yo lo haré volver a ti».
+42:38 Y dijo: «No bajará mi hijo con ustedes, porque su hermano murió y él solo quedó; y si le sucede una desgracia en el camino por el que vayan, harán bajar mis canas con pena al sheol».
+42:38.1 No bajará mi hijo con ustedes || No aceptó las palabras de Reuvén. Dijo: «Un primogénito tonto es este: él dice que se haga morir a sus hijos; ¿y acaso son sus hijos, y no mis hijos?» (Bereshit Rabá).
+43:1 Y el hambre era pesada en la tierra.
+43:2 Y fue, cuando acabaron de comer el grano que trajeron de Egipto, que les dijo su padre: «Vuelvan, compren para nosotros un poco de comida».
+43:2.1 Cuando acabaron de comer || Yehudá les dijo: «Esperen al anciano, hasta que se acabe el pan de la casa» (Bereshit Rabá).
+43:2.2 Cuando acabaron || [El Targum:] «cuando terminaron». Y el que traduce «cuando tuvieron suficiente» se equivoca. «Cuando acabaron los camellos de beber» [24:22] se traduce «cuando tuvieron suficiente»: cuando bebieron lo suficiente, ese es el final de su beber; pero este «cuando acabaron de comer» es «cuando se terminó la comida», y traducimos: «cuando terminaron».
+43:3 Le dijo Yehudá, diciendo: «Advertir, nos advirtió el hombre, diciendo: "No verán mi rostro sin su hermano con ustedes".
+43:3.1 Advertir, nos advirtió [haed heid] || Expresión de advertencia, que por lo común la advertencia se le advierte ante testigos [edim]. Y así, «advertí a sus padres» (Jeremías 11), «baja, advierte al pueblo» (Éxodo 19).
+43:3.2 No verán mi rostro sin su hermano con ustedes || No me verán sin su hermano con ustedes. Y Onkelós tradujo: «sino cuando su hermano esté con ustedes»; asentó la cosa a su modo, y no fue exacto en traducir según la expresión de la Escritura.
+43:4 Si envías a nuestro hermano con nosotros, bajaremos y te compraremos comida;
+43:5 y si no lo envías, no bajaremos, porque el hombre nos dijo: "No verán mi rostro sin su hermano con ustedes"».
+43:6 Dijo Israel: «¿Por qué me hicieron mal, contando al hombre que tenían otro hermano?».
+43:7 Y dijeron: «Preguntar, preguntó el hombre por nosotros y por nuestro nacimiento, diciendo: "¿Todavía su padre vive? ¿Tienen hermano?". Y le contamos según estas palabras. ¿Saber, sabríamos que diría: "Hagan bajar a su hermano"?».
+43:7.1 Por nosotros y por nuestro nacimiento || Por nuestras familias. Y su Midrash: hasta la madera de nuestras cunas nos descubrió.
+43:7.2 Y le contamos || Que teníamos padre y hermano.
+43:7.3 Según estas palabras || Según sus preguntas que preguntó tuvimos que contar.
+43:7.4 Que [ki] diría || «Que diría»: ki sirve en expresión de im, e im sirve en expresión de asher. He aquí que este es uno de los usos de las cuatro expresiones en que sirve ki, y es im: que he aquí que este ki es como im, como «hasta que [im] hable mis palabras» (Génesis 24:33).
+43:8 Dijo Yehudá a Israel, su padre: «Envía al joven conmigo, y nos levantaremos e iremos, y viviremos y no moriremos, también nosotros, también tú, también nuestros niños.
+43:8.1 Y viviremos || Brilló en él el espíritu santo: por medio de esta ida vivirá tu espíritu, como está dicho: «y vivió el espíritu de Yaakov, su padre» (Génesis 45).
+43:8.2 Y no moriremos || De hambre. Binyamín, es duda si será apresado, duda si no será apresado; y nosotros, todos morimos de hambre si no vamos: mejor es que dejes la duda y tomes lo seguro.
+43:9 Yo salgo por fiador de él; de mi mano lo pedirás. Si no lo traigo a ti y lo pongo ante ti, habré pecado contra ti todos los días.
+43:9.1 Y lo pongo ante ti || Que no lo traeré a ti muerto, sino vivo.
+43:9.2 Habré pecado contra ti todos los días || Para el mundo venidero.
+43:9.2* Reuvén ofreció la vida de sus hijos, y su padre no lo aceptó; Yehudá se ofrece a sí mismo. De ahí la frase de los maestros: todo Israel es fiador uno del otro.
+43:10 Que, si no nos hubiéramos detenido, ya habríamos vuelto estas dos veces».
+43:10.1 Si no nos hubiéramos detenido || Por ti, ya habríamos vuelto con Shimón, y no te habrías angustiado todos estos días.
+43:11 Les dijo Israel, su padre: «Si es así, entonces hagan esto: tomen de lo alabado de la tierra en sus vasijas, y bajen al hombre un presente: un poco de bálsamo y un poco de miel, especias y ládano, pistachos y almendras.
+43:11.1 Entonces [efó] || Es expresión de más, para componer la palabra en lengua hebrea. Si es así, que me veo obligado a hacerlo, a enviarlo con ustedes, tengo que rodear y buscar dónde hay aquí [ayé po] arreglo y consejo para darles; y digo yo: «hagan esto».
+43:11.2 De lo alabado [mizimrat] de la tierra || [El Targum:] «de lo alabado en la tierra»: que todos cantan [mezamerim] por él cuando viene al mundo.
+43:11.3 Especias [nejot] || Cera.
+43:11.4 Pistachos [botnim] || No supe qué son. Y en la explicación alfabética de Rabí Majir vi פשט״ציאס [pistachos], y me parece que son duraznos.
+43:11.4* «No supe qué son». El maestro de todos los comentaristas lo escribe sin rodeos; también eso es Torá.
+43:12 Y el doble de plata tomen en su mano, y la plata que fue devuelta en la boca de sus costales harán volver en su mano; quizá fue error.
+43:12.1 Y el doble de plata || Dos veces lo que la primera.
+43:12.2 Tomen en su mano || Para comprar comida: quizá se encareció el precio.
+43:12.3 Quizá fue error || Quizá el encargado de la casa la olvidó sin querer.
+43:13 Y a su hermano tomen, y levántense, vuelvan al hombre.
+43:14 Y El Shaday les dé misericordia ante el hombre, y les envíe a su hermano, al otro, y a Binyamín; y yo, como quedé sin hijos, quedé sin hijos».
+43:14.1 Y El Shaday || Desde ahora no les falta nada sino oración: he aquí que yo oro por ustedes.
+43:14.2 El Shaday || Que basta [shedái] en dar su misericordia, y hay suficiente [kedé] poder en su mano para dar, les dé misericordia: este es su sentido simple. Y su Midrash: el que dijo al mundo «¡basta!» [dai], diga «¡basta!» a mis angustias; que no tuve quietud desde mi juventud: la angustia de Laván, la angustia de Esav, la angustia de Rajel, la angustia de Diná, la angustia de Yosef, la angustia de Shimón, la angustia de Binyamín.
+43:14.3 Y les envíe [veshilaj] || «Y les suelte», como en su Targum: lo suelte de sus ataduras; expresión de «libre lo enviará» (Éxodo 21). Y no cae en el Targum expresión de «enviar», que he aquí que allá van ellos, a él.
+43:14.4 A su hermano || Este es Shimón.
+43:14.5 Al otro || El espíritu santo fue lanzado en él, para incluir a Yosef (Bereshit Rabá).
+43:14.6 Y yo || Hasta que vuelvan, estaré sin hijos por la duda.
+43:14.7 Como quedé sin hijos || De Yosef y de Shimón.
+43:14.8 Quedé sin hijos || De Binyamín.
+43:15 Tomaron los hombres este presente, y el doble de plata tomaron en su mano, y a Binyamín; y se levantaron y bajaron a Egipto, y estuvieron ante Yosef.
+43:15.1 Y a Binyamín || Traducimos en el Targum: «y condujeron a Binyamín», porque no son iguales tomar la plata y tomar a la persona en lengua aramea: en cosa que se toma con la mano traducimos «y tomó», y en cosa que se toma conduciendo con palabras traducimos «y condujo».
+43:16 Vio Yosef con ellos a Binyamín, y dijo al que estaba sobre su casa: «Trae a los hombres a la casa, y degüella degüello y prepara, porque conmigo comerán los hombres al mediodía».
+43:16.1 Y degüella [utvóaj] degüello y prepara || Como «y degollar degüello y preparar». Y tevóaj no es expresión de mandato, que tendría que decir utvaj.
+43:16.2 Al mediodía [batsohoráyim] || Este se traduce en el Targum «en la comida» [shiruta], que es expresión de primera comida en lengua aramea, y en laaz דיזנ״ר [comida]. Y hay mucho en el Talmud: «echó al perro su comida», «partió sobre toda la comida». Pero todo otro Targum de tsohoráyim es «mediodía» [tihará].
+43:17 E hizo el hombre como dijo Yosef, y trajo el hombre a los hombres a la casa de Yosef.
+43:18 Y temieron los hombres porque fueron traídos a la casa de Yosef, y dijeron: «Por el asunto de la plata que volvió en nuestros costales al comienzo somos traídos nosotros, para rodar sobre nosotros y para caer sobre nosotros, y para tomarnos a nosotros por siervos, y a nuestros asnos».
+43:18.1 Y temieron los hombres || Está escrito con dos yud; y su Targum: «y temieron».
+43:18.2 Porque fueron traídos a la casa de Yosef || Y no es el modo de los demás que vienen a comprar grano pasar la noche en la casa de Yosef, sino en las posadas de la ciudad. «Y temieron», que esto no era sino para juntarlos en guarda.
+43:18.3 Somos traídos nosotros || Dentro de esta casa.
+43:18.4 Para rodar [lehitgolel] || Para que ruede sobre nosotros el pretexto de la plata y para que caiga sobre nosotros. Y Onkelós, que tradujo «y para buscar pretexto contra nosotros», es expresión de «buscar cargos» [lehitolel], como traducimos «cargos de palabras» [Deuteronomio 22] «pretextos de palabras»; y no lo tradujo según la expresión de la Escritura. Y lehitgolel, que tradujo «para hacerse grande», es expresión de «la copa [gulat] de oro» (Eclesiastés 12), «y Hutsav fue descubierta [gultá], fue subida» (Nahúm 2), que es expresión de reino.
+43:19 Se acercaron al hombre que estaba sobre la casa de Yosef, y le hablaron a la entrada de la casa,
+43:20 y dijeron: «Por favor, señor mío: bajar, bajamos al comienzo a comprar comida;
+43:20.1 Por favor [bi], señor mío || Es expresión de ruego y súplicas; en lengua aramea, «biyá, biyá» (Yevamot 97; Sanhedrín 64).
+43:20.2 Bajar, bajamos || Bajada es para nosotros: acostumbrados estábamos a sustentar a otros; ahora nosotros necesitamos de ti (Bereshit Rabá).
+43:21 y fue, cuando vinimos a la posada, que abrimos nuestros costales, y he aquí que la plata de cada uno estaba en la boca de su costal, nuestra plata en su peso; y la hicimos volver en nuestra mano.
+43:22 Y otra plata bajamos en nuestra mano para comprar comida. No supimos quién puso nuestra plata en nuestros costales».
+43:23 Y dijo: «Paz a ustedes, no teman. Su Dios y el Dios de su padre les dio un tesoro en sus costales; su plata vino a mí». Y les sacó a Shimón.
+43:23.1 Su Dios || Por el mérito de ustedes; y si no basta el mérito de ustedes, «y el Dios de su padre»: por el mérito de su padre, «les dio un tesoro».
+43:24 Trajo el hombre a los hombres a la casa de Yosef, y dio agua, y lavaron sus pies, y dio forraje a sus asnos.
+43:24.1 Trajo el hombre || Traída tras traída: porque lo empujaban hacia afuera, hasta que le hablaron a la entrada de la casa; y desde que les dijo «paz a ustedes», lo siguieron y vinieron tras él.
+43:25 Y prepararon el presente hasta que viniera Yosef al mediodía, porque oyeron que allí comerían pan.
+43:25.1 Y prepararon || Dispusieron; lo adornaron con vasijas hermosas.
+43:26 Vino Yosef a la casa, y le trajeron el presente que tenían en su mano, a la casa, y se postraron ante él a tierra.
+43:26.1 A la casa || De la antesala a la sala.
+43:27 Y les preguntó por su paz, y dijo: «¿Está en paz su padre, el anciano que dijeron? ¿Todavía vive?».
+43:28 Y dijeron: «En paz está tu siervo, nuestro padre; todavía vive». Y se inclinaron (y se postró) [y se postraron].
+43:28.1 Y se inclinaron y se postraron || Por el preguntar por la paz. Inclinarse [kidá] es doblar la coronilla; postrarse es tenderse en tierra.
+43:29 Alzó sus ojos y vio a Binyamín, su hermano, hijo de su madre, y dijo: «¿Es este su hermano menor, que me dijeron?». Y dijo: «Dios te dé gracia, hijo mío».
+43:29.1 Dios te dé gracia, hijo mío || En las demás tribus oímos gracia: «que dio por gracia Dios a tu siervo» (Génesis 33); y Binyamín todavía no había nacido: por eso lo bendijo Yosef con gracia.
+43:30 Y se apresuró Yosef, porque se encendió su misericordia por su hermano, y buscó llorar; y vino al cuarto y lloró allí.
+43:30.1 Porque se encendió su misericordia || Le preguntó: «¿Tienes hermano de madre?». Le dijo: «Un hermano tenía, y no sé dónde está». «¿Tienes hijos?». Le dijo: «Tengo diez». Le dijo: «¿Cuál es su nombre?». Le dijo: «Bela, Béjer…». Dijo: «¿Cuál es el asunto de estos nombres?». Le dijo: «Todos ellos por el nombre de mi hermano y las angustias que lo hallaron: Bela, que fue tragado [nivlá] entre las naciones; Béjer, que era primogénito [bejor] de mi madre; Ashbel, que lo hizo cautivo Dios [shevaó El]; Guerá, que residió [gar] en posada; y Naamán, que era muy agradable [naim]; Ejí y Rosh: mi hermano [ají] era y mi cabeza [roshí] era; Mupim: de la boca [mipí] de mi padre aprendió; y Jupim: que no vio él mi palio [jupá], ni vi yo su palio; y Ard, que bajó [yarad] entre las naciones»; como está en el tratado Sotá. Al momento, se encendió su misericordia.
+43:30.1* Diez hijos, y en cada nombre un hermano perdido. Binyamín hizo de su familia una memoria.
+43:30.2 Se encendió [nijmerú] || Se calentó. Y en lengua de la Mishná: «sobre el montón caliente [kómer] de aceitunas»; y en lengua aramea: «por el calentarse [mijmar] de la carne». Y en la Escritura: «nuestra piel como horno se encendió [nijmaru]» (Lamentaciones 5): se calentó y se arrugó, arrugas y arrugas, «por los ardores del hambre». Así es el modo de toda piel: cuando la calientan, se arruga y se encoge.
+43:31 Lavó su rostro y salió, y se contuvo, y dijo: «Pongan pan».
+43:31.1 Y se contuvo [vayitapak] || Se esforzó. Y es expresión de «fuertes [afiké] escudos» (Job 41), fuerza; y así, «y el cinto de los fuertes [afikim] afloja» (allí mismo 12).
+43:32 Y le pusieron a él solo, y a ellos solos, y a los egipcios que comían con él, solos; porque no pueden los egipcios comer pan con los hebreos, porque abominación es para Egipto.
+43:32.1 Porque abominación es || Cosa odiosa es para Egipto comer con los hebreos. Y Onkelós dio una razón a la cosa.
+43:33 Y se sentaron ante él, el primogénito según su primogenitura y el menor según su menor edad; y se asombraron los hombres uno a su compañero.
+43:33.1 El primogénito según su primogenitura || Golpeaba en la copa y llamaba: «Reuvén, Shimón, Leví, Yehudá, Yisajar y Zevulún, hijos de una misma madre: reclínense en este orden, que es el orden de sus nacimientos». Y así a todos ellos. Cuando llegó a Binyamín, dijo: «Este no tiene madre, y yo no tengo madre: que se siente junto a mí».
+43:34 Y alzó porciones de ante él para ellos, y fue mayor la porción de Binyamín que las porciones de todos ellos, cinco partes. Y bebieron y se embriagaron con él.
+43:34.1 Porciones || Raciones.
+43:34.2 Cinco partes || Su parte con sus hermanos, y la porción de Yosef, y de Asnat, y de Menashé y de Efráyim.
+43:34.3 Y se embriagaron con él || Y desde el día en que lo vendieron no bebieron vino ellos ni él bebió vino; y aquel día bebieron (Bereshit Rabá).
+44:1 Y mandó al que estaba sobre su casa, diciendo: «Llena los costales de los hombres de comida, cuanto puedan cargar, y pon la plata de cada uno en la boca de su costal;
+44:2 y mi copa, la copa de plata, pondrás en la boca del costal del menor, y la plata de su grano». E hizo como la palabra de Yosef que habló.
+44:2.1 Mi copa || Un vaso largo, y lo llaman מדיר״נש [copa de madera] en laaz.
+44:3 La mañana alumbró, y los hombres fueron enviados, ellos y sus asnos.
+44:4 Ellos salieron de la ciudad, no se alejaron, y Yosef dijo al que estaba sobre su casa: «Levántate, persigue a los hombres; y los alcanzarás y les dirás: "¿Por qué pagaron mal en lugar de bien?
+44:5 ¿No es esta en la que bebe mi señor, y él adivinar, adivina con ella? Hicieron mal en lo que hicieron"».
+44:6 Y los alcanzó y les habló estas palabras.
+44:7 Y le dijeron: «¿Por qué hablará mi señor como estas palabras? Lejos de tus siervos hacer como esta cosa.
+44:7.1 Lejos [jalila] de tus siervos || Cosa profana [julín] es para nosotros, expresión de deshonra. Y el Targum: «compasión para tus siervos»: compasión de parte del Santo, bendito sea, haya sobre nosotros, de hacer esto. Y hay mucho en el Talmud: jas veshalom [«compasión y paz»].
+44:8 He aquí que la plata que hallamos en la boca de nuestros costales te la hicimos volver de la tierra de Kenaan; ¿y cómo robaríamos de la casa de tu señor plata u oro?
+44:8.1 He aquí que la plata que hallamos || Este es uno de los diez razonamientos de «con más razón» dichos en la Torá, y todos ellos están contados en Bereshit Rabá.
+44:9 Aquel de tus siervos con quien sea hallada, morirá; y también nosotros seremos siervos de mi señor».
+44:10 Y dijo: «También ahora, como las palabras de ustedes, así es: aquel con quien sea hallada será mi siervo, y ustedes serán inocentes».
+44:10.1 También ahora, como las palabras de ustedes || También esto, según la ley, en verdad es como las palabras de ustedes, que todos ustedes son culpables en la cosa: diez, que fue hallado un robo en la mano de uno de ellos, todos son apresados. Pero yo haré con ustedes más allá de la línea de la ley: «aquel con quien sea hallada será mi siervo».
+44:11 Se apresuraron y bajaron cada uno su costal a tierra, y abrieron cada uno su costal.
+44:12 Y buscó: por el mayor empezó y por el menor acabó; y fue hallada la copa en el costal de Binyamín.
+44:12.1 Por el mayor empezó || Para que no sintieran que sabía dónde estaba.
+44:13 Rasgaron sus vestidos, y cargó cada uno sobre su asno, y volvieron a la ciudad.
+44:13.1 Y cargó cada uno sobre su asno || Hombres de brazo eran, y no necesitaban ayudarse uno a otro a cargar.
+44:13.2 Y volvieron a la ciudad || Una metrópoli era, y él dice «a la ciudad», ¿una ciudad cualquiera? Sino que no era importante a sus ojos más que como una ciudad mediana, de diez personas, en el asunto de la guerra.
+44:14 Vino Yehudá con sus hermanos a la casa de Yosef, y él todavía estaba allí; y cayeron ante él a tierra.
+44:14.1 Todavía estaba allí || Que los esperaba.
+44:15 Les dijo Yosef: «¿Qué es esta obra que hicieron? ¿No supieron que adivinar, adivina un hombre como yo?».
+44:15.1 ¿No supieron que adivinar, adivina…? || ¿No supieron que un hombre importante como yo sabe adivinar, y saber por conocimiento, por razonamiento y por entendimiento, que ustedes robaron la copa?
+44:16 Dijo Yehudá: «¿Qué diremos a mi señor? ¿Qué hablaremos? ¿Y con qué nos justificaremos? Dios halló la falta de tus siervos; he aquí que somos siervos de mi señor, también nosotros, también aquel en cuya mano fue hallada la copa».
+44:16.1 Dios halló || Sabemos que no pecamos, pero de parte del Omnipresente fue, para traernos esto: halló el acreedor lugar para cobrar su documento de deuda.
+44:16.1* Yehudá es inocente de la copa y se sabe deudor de otra cosa. No discute la acusación falsa: reconoce la verdadera.
+44:16.2 Con qué nos justificaremos [nitstadak] || Expresión de justicia [tsédek]. Y así, toda palabra cuyo comienzo de raíz es tsadi, y viene a hablar en forma reflexiva o pasiva, pone una tet en lugar de la tav, y no la pone antes de la primera letra de la raíz de la palabra, sino en medio de las letras principales; como nitstadak, de la raíz tsédek; «y será mojado» [veyitstabá, Daniel 4], de la raíz tsavá; «y se hicieron pasar por embajadores» [vayitstayaru, Josué 9], de la raíz de «enviado [tsir] fiel»; «nos proveímos» [hitstayadnu, Josué 9], de la raíz de «provisión [tsedá] para el camino». Y la palabra cuyo comienzo es sámej o shin, cuando es reflexiva, la tav separa las letras principales; como «y se hará pesada [veyistabel] la langosta» (Eclesiastés 12), de la raíz saval; «miraba [mistakel] yo los cuernos» (Daniel 7); «y se guardan [veyishtamer] los estatutos de Omrí» (Miqueas 6), de la raíz shamar; «y el que se aparta del mal es despojado [mishtolel]» (Isaías 59), de la raíz de «lleva a los consejeros despojados [sholal]» (Job 12); «te levantas [mistolel] contra mi pueblo» (Éxodo 9), de la raíz de «camino no allanado [selulá]» (Jeremías 18).
+44:17 Y dijo: «Lejos de mí hacer esto. El hombre en cuya mano fue hallada la copa, él será mi siervo; y ustedes suban en paz a su padre».

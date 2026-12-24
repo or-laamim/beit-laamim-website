@@ -1,0 +1,91 @@
+# Nitzavim · Deuteronomio 29:9–30:20
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+29:9 «Ustedes están de pie hoy, todos ustedes, ante el Eterno, su Dios: sus cabezas, sus tribus, sus ancianos y sus oficiales, todo hombre de Israel,
+29:9.1 Ustedes están de pie || Enseña que los reunió Moshé ante el Santo, bendito sea, el día de su muerte, para hacerlos entrar en el pacto.
+29:9.2 Sus cabezas, sus tribus || Sus cabezas de sus tribus.
+29:9.3 Sus ancianos y sus oficiales || El más importante va antes, y después «todo hombre de Israel».
+29:10 sus niños, sus mujeres y tu extranjero que está en medio de tu campamento, desde el que corta tu leña hasta el que saca tu agua,
+29:10.1 Desde el que corta tu leña || Enseña que vinieron kenaaneos a convertirse en los días de Moshé, del modo en que vinieron los guivonitas en los días de Yehoshúa; y esto es lo dicho de los guivonitas (Josué 9): «e hicieron también ellos con astucia»; y los puso Moshé a cortar leña y a sacar agua (véase Tanjumá).
+29:10.1* Desde los jefes hasta quien carga la leña: el pacto se corta con todos de pie, y nadie está adentro más que otro.
+29:11 para que pases al pacto del Eterno, tu Dios, y a su juramento, que el Eterno, tu Dios, corta contigo hoy;
+29:11.1 Para que pases [leovrejá] || Para que tú seas el que pasa al pacto. Y no es correcto explicarlo como «para hacerte pasar», sino como «para que ustedes los hagan».
+29:11.2 Para que pases al pacto || Por el modo de pasar, así: los que cortaban pactos hacían una separación de aquí y una separación de aquí, y pasaban en medio, como está dicho: «el becerro que cortaron en dos, y pasaron entre sus partes» (Jeremías 34).
+29:12 para levantarte hoy para sí como pueblo, y Él será para ti Dios, como te habló y como juró a tus padres, a Avraham, a Yitzjak y a Yaakov.
+29:12.1 Para levantarte hoy para sí como pueblo || Tanto entra Él en molestia para sostenerte ante sí como pueblo.
+29:12.2 Y Él será para ti Dios || Porque te habló y juró a tus padres no cambiar a su descendencia por otra nación; por eso Él los ata con estos juramentos, para que no lo hagan enojar, ya que Él no puede separarse de ustedes. Hasta aquí expliqué el sentido simple del pasaje. Y el Midrash de Agadá: ¿por qué se juntó el pasaje «ustedes están de pie» a las maldiciones? Porque oyó Israel cien maldiciones menos dos, además de las cuarenta y nueve de Levítico, se les puso verde el rostro, y dijeron: «¿Quién podrá estar de pie ante estas?». Empezó Moshé a consolarlos: «ustedes están de pie hoy»: mucho hicieron enojar al Omnipresente, y no los exterminó, y he aquí que ustedes existen ante Él.
+29:12.3 Hoy || Como este día, que existe, y se oscurece y alumbra; así les alumbró, y así les va a alumbrar. Y las maldiciones y los sufrimientos los sostienen a ustedes y los ponen de pie ante Él. Y también el pasaje de arriba de este son palabras de consuelo: «ustedes vieron todo lo que hizo». Otra explicación: «ustedes están de pie»: porque salía Israel de un conductor a otro conductor, de Moshé a Yehoshúa, por eso hizo de ellos una reunión de pie, para animarlos. Y así hizo Yehoshúa (Josué 24), y así Shemuel (1 Samuel 12): «párense, y tendré juicio con ustedes», cuando salieron de su mano y entraron en la mano de Shaúl (véase Tanjumá).
+29:12.3* Como el día: a veces oscuro, a veces claro, y sigue siendo el mismo día. Es una de las imágenes más tiernas de Rashí para los tiempos difíciles.
+29:13 Y no con ustedes solos corto yo este pacto y este juramento,
+29:14 sino con el que está aquí con nosotros de pie hoy ante el Eterno, nuestro Dios, y con el que no está aquí con nosotros hoy.
+29:14.1 Y con el que no está aquí || Y también con las generaciones que van a ser.
+29:15 Porque ustedes saben cómo habitamos en la tierra de Egipto y cómo pasamos en medio de las naciones por las que pasaron,
+29:15.1 Porque ustedes saben… || Porque vieron a las naciones, y quizá el corazón de uno de ustedes lo movió a ir tras ellas, «no sea que haya en ustedes…»; por eso tengo que hacerlos jurar.
+29:16 y vieron sus cosas detestables y sus ídolos, madera y piedra, plata y oro, que están con ellas.
+29:16.1 Y vieron sus cosas detestables || Porque son asquerosos como cosas detestables [shekatsim].
+29:16.2 Sus ídolos [guilulim] || Que hieden y son asquerosos como el estiércol [galal].
+29:16.3 Madera y piedra || Los de madera y los de piedra los vieron al descubierto, porque el idólatra no teme que se los roben; pero los de plata y oro están «con ellas», en sus cámaras cerradas, porque temen que se los roben (Tanjumá).
+29:17 No sea que haya en ustedes hombre o mujer, familia o tribu, cuyo corazón se vuelva hoy del Eterno, nuestro Dios, para ir a servir a los dioses de aquellas naciones; no sea que haya en ustedes una raíz que haga crecer hiel y ajenjo;
+29:17.1 No sea que haya en ustedes || Quizá haya en ustedes.
+29:17.2 Cuyo corazón se vuelva hoy || De recibir sobre sí el pacto.
+29:17.3 Una raíz que haga crecer hiel y ajenjo || Raíz que cría hierba amarga como los tendones, que son amargos; es decir, hace crecer y multiplica maldad en medio de ustedes.
+29:18 y sea, cuando oiga las palabras de este juramento, que se bendiga en su corazón, diciendo: "Paz tendré, aunque ande según lo que ve mi corazón", para añadir lo hecho en embriaguez a lo hecho con sed.
+29:18.1 Que se bendiga en su corazón || Expresión de bendición: pensará en su corazón una bendición de paz para sí, diciendo: «No vendrán sobre mí estas maldiciones, sino "paz tendré"».
+29:18.2 Que se bendiga || בנדי״רא שו״יא [se bendecirá a sí mismo] en laaz; como «y se rapará» y «y orará» [verbos en que uno actúa sobre sí mismo].
+29:18.3 Según lo que ve [sherirut] mi corazón || Según el mirar de mi corazón, como (Números 24) «lo miro [ashurenu], y no está cerca»; es decir, lo que mi corazón ve hacer.
+29:18.4 Para añadir lo hecho en embriaguez || Porque le añadiré castigo por lo que hizo hasta aquí por error, que Yo se lo pasaba por alto; y ahora él causa que Yo los junte con lo hecho a propósito, y me cobre todo de él. Y así tradujo Onkelós: «para añadirle los pecados por error a los pecados a propósito»: que Yo le añada los errores sobre lo hecho a propósito.
+29:18.5 Embriaguez [ravá] || Por error: que lo hace como una persona ebria, que lo hace sin saber.
+29:18.6 Sed || Que lo hace sabiéndolo y con deseo.
+29:19 No querrá el Eterno perdonarlo, sino que entonces humeará la ira del Eterno y su celo contra aquel hombre, y reposará sobre él todo el juramento escrito en este libro, y borrará el Eterno su nombre de debajo del cielo.
+29:19.1 Humeará la ira [af] del Eterno || Por el enojo el cuerpo se calienta, y el humo sale de la nariz [af]. Y así (2 Samuel 22:9), «subió humo en su nariz». Y aunque no hay esto ante el Omnipresente, la Escritura hace oír al oído como está acostumbrado y puede oír, según el uso de la tierra.
+29:19.2 Y su celo || Expresión de furor, אנפרטמי״נט [enardecimiento]: se agarra de vestirse de venganza, y no pasa sobre su medida.
+29:20 Y lo separará el Eterno para mal de entre todas las tribus de Israel, según todos los juramentos del pacto escrito en este libro de la Torá.
+29:20.1 Escrito en este libro de la Torá || Y arriba [28:61] dice: «también toda enfermedad y todo golpe…, en el libro de esta Torá». «Esta» [hazot] es femenino, y se refiere a «Torá»; «este» [hazé] es masculino, y se refiere a «libro». Y por medio de la separación de los acentos se dividen en dos expresiones: en el pasaje de las maldiciones, la tipjá está puesta debajo de «en el libro», y «esta Torá» están unidos uno a otro; por eso dijo «esta». Y aquí la tipjá está puesta debajo de «la Torá»; resulta que «libro de la Torá» están unidos uno a otro; por eso cae después la expresión masculina, que la expresión cae sobre el libro.
+29:21 Y dirá la última generación, los hijos de ustedes que se levanten después de ustedes, y el de otra tierra que venga de tierra lejana, cuando vean los golpes de aquella tierra y sus enfermedades con que la hizo enfermar el Eterno,
+29:22 azufre y sal, quemada toda su tierra, que no se siembra ni hace brotar, ni sube en ella ninguna hierba, como el trastorno de Sedom y Amorá, Admá y Tsevoyim, que trastornó el Eterno en su ira y en su furor;
+29:23 y dirán todas las naciones: "¿Por qué hizo el Eterno así a esta tierra? ¿Qué es el ardor de esta gran ira?".
+29:24 Y dirán: "Porque abandonaron el pacto del Eterno, Dios de sus padres, que cortó con ellos cuando los sacó de la tierra de Egipto,
+29:25 y fueron y sirvieron a otros dioses y se postraron ante ellos, dioses que no conocieron y que no les había repartido.
+29:25.1 Que no conocieron || No conocieron en ellos poder de divinidad.
+29:25.2 Y que no les había repartido || No los dio como parte de ellos. Y Onkelós tradujo «y no les hicieron bien»: no les hicieron ningún bien. Y la expresión «no repartió»: aquel dios que escogieron para sí no les repartió ninguna heredad ni ninguna parte.
+29:26 Y se encendió la ira del Eterno contra aquella tierra, para traer sobre ella toda la maldición escrita en este libro.
+29:27 Y los arrancó el Eterno de sobre su tierra con ira, con furor y con gran enojo, y los arrojó a otra tierra, como este día".
+29:27.1 Y los arrancó el Eterno || Como en el Targum, «y los movió»; y así, «he aquí que los arranco de sobre su tierra» (Jeremías 12).
+29:28 Lo oculto es del Eterno, nuestro Dios, y lo revelado es para nosotros y para nuestros hijos para siempre, para hacer todas las palabras de esta Torá.
+29:28.1 Lo oculto es del Eterno, nuestro Dios || Y si dicen: «¿Qué hay en nuestra mano para hacer? Tú castigas a los muchos por los pensamientos de uno solo, como está dicho: "no sea que haya en ustedes hombre…", y después: "y vean los golpes de aquella tierra"; ¿y no es que nadie sabe lo escondido de su compañero?». No los castigo por lo oculto, que «es del Eterno, nuestro Dios», y Él se cobrará de aquel solo. Pero «lo revelado es para nosotros y para nuestros hijos», para quitar el mal de en medio de nosotros; y si no hacemos juicio con ellos, serán castigados los muchos. Hay puntos sobre «para nosotros y para nuestros hijos», para interpretar que tampoco por lo revelado castigó a los muchos hasta que pasaron el Yardén, desde que recibieron sobre sí el juramento en el monte Guerizim y en el monte Eval y se hicieron garantes unos de otros (Sotá 37; véase Sanhedrín 43).
+29:28.1* No nos toca perseguir lo que cada quien guarda en su interior: eso es de Dios. Lo nuestro es responder por lo que sí vemos y sí podemos cambiar.
+30:1 Y será, cuando vengan sobre ti todas estas cosas, la bendición y la maldición que puse ante ti, que las harás volver a tu corazón entre todas las naciones adonde te echó el Eterno, tu Dios,
+30:2 y volverás hasta el Eterno, tu Dios, y oirás su voz según todo lo que yo te mando hoy, tú y tus hijos, con todo tu corazón y con toda tu alma;
+30:3 y volverá el Eterno, tu Dios, con tus cautivos y tendrá misericordia de ti, y volverá y te reunirá de entre todos los pueblos adonde te dispersó el Eterno, tu Dios.
+30:3.1 Y volverá el Eterno, tu Dios, con tus cautivos || Debía escribir «y hará volver» a tus cautivos. Nuestros maestros aprendieron de aquí que, si se pudiera decir, la Presencia divina reposa con Israel en la angustia de su exilio; y cuando son redimidos, escribió la redención para sí mismo: que Él volverá con ellos. Y además se puede decir que es grande el día de la reunión de los exilios, y difícil, como si Él mismo tuviera que tomar con sus manos, realmente, a cada uno de su lugar, como lo que está dicho (Isaías 27): «y ustedes serán recogidos uno por uno, hijos de Israel». Y también en los exilios de las demás naciones encontramos así (Jeremías 48): «y haré volver a los cautivos de Moav».
+30:3.1* «Uno por uno»: Rashí imagina a Dios tomando de la mano a cada persona para traerla a casa. Nadie regresa como parte de un montón.
+30:4 Si están tus desterrados en el extremo del cielo, de allí te reunirá el Eterno, tu Dios, y de allí te tomará;
+30:5 y te hará entrar el Eterno, tu Dios, a la tierra que heredaron tus padres, y la heredarás, y te hará bien y te multiplicará más que a tus padres.
+30:6 Y circuncidará el Eterno, tu Dios, tu corazón y el corazón de tu descendencia, para amar al Eterno, tu Dios, con todo tu corazón y con toda tu alma, por causa de tu vida.
+30:7 Y pondrá el Eterno, tu Dios, todos estos juramentos sobre tus enemigos y sobre los que te odian, que te persiguieron.
+30:8 Y tú volverás y oirás la voz del Eterno, y harás todos sus mandamientos que yo te mando hoy.
+30:9 Y te hará abundar el Eterno, tu Dios, en toda obra de tu mano, en el fruto de tu vientre, en el fruto de tu ganado y en el fruto de tu tierra, para bien, porque volverá el Eterno a alegrarse sobre ti para bien, como se alegró sobre tus padres,
+30:10 cuando oigas la voz del Eterno, tu Dios, para guardar sus mandamientos y sus estatutos, lo escrito en este libro de la Torá, cuando vuelvas al Eterno, tu Dios, con todo tu corazón y con toda tu alma.
+30:11 Porque este mandamiento que yo te mando hoy no está oculto de ti, ni está lejos.
+30:11.1 No está oculto [niflet] de ti || No está cubierto de ti, como está dicho (Deuteronomio 17): «cuando te sea oculta [yipalé]», «cuando te sea cubierta»; (Lamentaciones 1) «y bajó a lo oculto [pelaím]», «y bajó a los escondites»: cubierta, encerrada en lo escondido.
+30:12 No está en el cielo, para decir: "¿Quién subirá por nosotros al cielo y lo tomará para nosotros, y nos lo hará oír, y lo haremos?".
+30:12.1 No está en el cielo || Que, si estuviera en el cielo, tendrías que subir tras él para aprenderlo.
+30:12.1* Quien quiere aprender, busca aunque esté lejos. Y la buena noticia es que no lo está.
+30:13 Ni está del otro lado del mar, para decir: "¿Quién pasará por nosotros al otro lado del mar y lo tomará para nosotros, y nos lo hará oír, y lo haremos?".
+30:14 Porque está muy cerca de ti la palabra, en tu boca y en tu corazón, para hacerla.
+30:14.1 Porque está muy cerca de ti || La Torá les fue dada por escrito y de boca.
+30:15 Mira, puse ante ti hoy la vida y el bien, la muerte y el mal,
+30:15.1 La vida y el bien || Esto depende de esto: si haces el bien, he aquí para ti vida; y si haces el mal, he aquí para ti la muerte. Y la Escritura va explicando cómo.
+30:16 que yo te mando hoy amar al Eterno, tu Dios, andar por sus caminos y guardar sus mandamientos, sus estatutos y sus normas; y vivirás y te multiplicarás, y te bendecirá el Eterno, tu Dios, en la tierra a la que tú entras para heredarla.
+30:16.1 Que yo te mando hoy amar || He aquí el bien; y de él depende «y vivirás y te multiplicarás», he aquí la vida.
+30:17 Y si se vuelve tu corazón y no oyes, y te extravías y te postras ante otros dioses y los sirves,
+30:17.1 Y si se vuelve tu corazón || He aquí el mal.
+30:18 les declaro hoy que perecer, perecerán; no alargarán días sobre la tierra a la que tú pasas el Yardén para entrar allí a heredarla.
+30:18.1 Que perecer, perecerán || He aquí la muerte.
+30:19 Pongo por testigos contra ustedes hoy al cielo y a la tierra: la vida y la muerte puse ante ti, la bendición y la maldición. Y escogerás la vida, para que vivas, tú y tu descendencia,
+30:19.1 Pongo por testigos contra ustedes hoy al cielo y a la tierra || Que existen para siempre; y cuando les suceda el mal, serán testigos de que yo les advertí de todo esto. Otra explicación: «pongo por testigos contra ustedes hoy al cielo…»: les dijo el Santo, bendito sea, a Israel: «Miren el cielo que creé para servirlos: ¿acaso cambió su medida? ¿Acaso no subió la rueda del sol del oriente y alumbró a todo el mundo, como lo que está dicho (Eclesiastés 1): "y sale el sol y se pone el sol"? Miren la tierra que creé para servirlos: ¿acaso cambió su medida? ¿Acaso la sembraron y no hizo brotar? ¿O acaso sembraron trigo e hizo subir cebada? Y si estos, que no fueron hechos ni para recompensa ni para pérdida, que si lo merecen no reciben recompensa y si pecan no reciben castigo, no cambiaron su medida, ustedes, que si lo merecen recibirán recompensa y si pecan recibirán castigo, con cuánta más razón» (Sifrí, Deuteronomio 32).
+30:19.2 Y escogerás la vida || Yo les enseño que escojan la parte de la vida, como una persona que dice a su hijo: «Escoge para ti una parte hermosa en mi heredad», y lo pone de pie sobre la parte hermosa y le dice: «Esta escógela para ti». Y de esto está dicho (Salmos 16): «el Eterno es la porción de mi parte y mi copa; Tú sostienes mi suerte»: pusiste mi mano sobre la buena suerte, para decir: «Esta toma para ti».
+30:19.2* Somos libres de escoger, y a la vez hay un Padre que nos lleva de la mano hasta la mejor parte y nos dice: esta.
+30:20 para amar al Eterno, tu Dios, oír su voz y apegarte a Él, porque Él es tu vida y el largo de tus días, para habitar sobre la tierra que juró el Eterno a tus padres, a Avraham, a Yitzjak y a Yaakov, darles».

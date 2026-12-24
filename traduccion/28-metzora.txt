@@ -1,0 +1,181 @@
+# Metzorá · Levítico 14:1–15:33
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+14:1 Habló el Eterno a Moshé, diciendo:
+14:2 «Esta será la ley del que tiene tsaráat, en el día de su purificación: será traído al sacerdote.
+14:2.1 Esta será la ley… || Enseña que no lo purifican de noche (Sifrá).
+14:3 Saldrá el sacerdote fuera del campamento, y verá el sacerdote; y si se curó la afección de tsaráat del afectado,
+14:3.1 Fuera del campamento || Fuera de los tres campamentos, adonde fue enviado en los días de su impureza definitiva.
+14:3.1* El sacerdote no espera a que el excluido regrese: sale él a buscarlo.
+14:4 mandará el sacerdote que se tomen para el que se purifica dos aves vivas, puras, madera de cedro, lana carmesí e hisopo.
+14:4.1 Vivas || Excluye a las que tienen un desgarro mortal.
+14:4.2 Puras || Excluye al ave impura. Porque las afecciones vienen por la mala lengua, que es obra de parloteo de palabras, por eso se necesitaron para su purificación aves, que parlotean siempre con gorjeo de voz (Arajín 16).
+14:4.3 Madera de cedro || Porque las afecciones vienen por la altivez de espíritu (allí mismo).
+14:4.4 Lana carmesí e hisopo || ¿Cuál es su remedio, para que se cure? Que se abaje de su orgullo como el gusano y como el hisopo.
+14:4.5 Madera de cedro || Una vara de cedro.
+14:4.6 Lana carmesí || Una lengua de lana teñida de carmesí.
+14:5 Mandará el sacerdote que se degüelle una de las aves en una vasija de barro, sobre aguas vivas.
+14:5.1 Sobre aguas vivas || Las pone primero en la vasija, para que la sangre del ave se reconozca en ellas. ¿Y cuántas son? Un cuarto [de log] (Sotá 16).
+14:6 El ave viva, la tomará a ella, y la madera de cedro, la lana carmesí y el hisopo, y los mojará, con el ave viva, en la sangre del ave degollada sobre las aguas vivas.
+14:6.1 El ave viva, la tomará a ella || Enseña que no la ata con ellos, sino que la aparta para sí misma. Pero la madera y el hisopo están envueltos juntos con la lengua de carmesí, como lo que está dicho: «y la madera de cedro, la lana carmesí y el hisopo»: un solo tomar para los tres. ¿Acaso, así como no está incluida en el atado, no estará incluida en el mojar? La Escritura enseña: «y los mojará, con el ave viva»: devolvió el ave a estar incluida en el mojar (Sifrá).
+14:7 Rociará sobre el que se purifica de la tsaráat siete veces, lo declarará puro y soltará el ave viva sobre el campo.
+14:8 Lavará el que se purifica sus ropas, rapará todo su pelo, se bañará en agua y será puro; después entrará en el campamento, y habitará fuera de su tienda siete días.
+14:8.1 Y habitará fuera de su tienda || Enseña que le está prohibida la relación conyugal (allí mismo).
+14:9 En el séptimo día rapará todo su pelo: su cabeza, su barba y las cejas de sus ojos; todo su pelo rapará; lavará sus ropas, bañará su carne en agua y será puro.
+14:9.1 Todo su pelo… || Una regla general, un detalle y una regla general: para incluir todo lugar en que el pelo está junto y se ve (Sotá 16).
+14:10 En el octavo día tomará dos corderos sin defecto, una cordera de un año sin defecto, tres décimas de flor de harina como ofrenda vegetal, mezclada con aceite, y un log de aceite.
+14:10.1 Y una cordera || Para ofrenda por el pecado.
+14:10.2 Y tres décimas || Para las libaciones de estos tres corderos; pues la ofrenda por el pecado y la ofrenda por la culpa del que tuvo tsaráat requieren libaciones (Menajot 91).
+14:10.3 Y un log de aceite || Para rociar de él siete veces, y para poner de él sobre el lóbulo de su oreja y para las aplicaciones de los pulgares.
+14:11 Pondrá el sacerdote que purifica al hombre que se purifica, y a ellos, ante el Eterno, a la entrada de la Tienda del encuentro.
+14:11.1 Ante el Eterno || En la puerta de Nicanor, y no en el patio mismo, porque le falta expiación (Kelim 1).
+14:12 Tomará el sacerdote uno de los corderos y lo acercará como ofrenda por la culpa, con el log de aceite, y los mecerá como ofrenda mecida ante el Eterno.
+14:12.1 Lo acercará como ofrenda por la culpa || Lo acercará dentro del patio en calidad de ofrenda por la culpa, para mecerlo, pues requiere mecerse vivo (Menajot 62).
+14:12.2 Y los mecerá || La ofrenda por la culpa y el log (allí, 61).
+14:13 Degollará el cordero en el lugar en que se degüella la ofrenda por el pecado y la ofrenda de elevación, en el lugar santo; porque como la ofrenda por el pecado, la ofrenda por la culpa es del sacerdote; santísima es.
+14:13.1 En el lugar en que se degüella… || Sobre el costado del altar, al norte. ¿Y qué enseña? ¿No está ya dicho en la ley de la ofrenda por la culpa, en el pasaje «Manda a Aharón», que la ofrenda por la culpa requiere degollarse al norte? Porque salió esta de las demás ofrendas por la culpa para ser juzgada con ponerla de pie, ¿acaso será su degüello en el lugar en que la ponen de pie? Por eso se dijo: «degollará… en el lugar en que se degüella…» (Sifrá).
+14:13.2 Porque como la ofrenda por el pecado || Porque como todas las ofrendas por el pecado, esta «ofrenda por la culpa es del sacerdote»: en todos los servicios que dependen del sacerdote igualó esta ofrenda por la culpa a la ofrenda por el pecado. Que no digas: «Puesto que salió su sangre de las demás ofrendas por la culpa, para ponerse sobre el lóbulo y los pulgares, no requerirá aplicaciones de sangre y partes para el altar». Por eso se dijo: «porque como la ofrenda por el pecado, la ofrenda por la culpa es del sacerdote». ¿Acaso su sangre se pondrá arriba, como la de la ofrenda por el pecado? La Escritura enseña…, en Torat Kohanim.
+14:14 Tomará el sacerdote de la sangre de la ofrenda por la culpa, y la pondrá el sacerdote sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho.
+14:14.1 El lóbulo [tenuj] || El borde del medio que hay en la oreja. La expresión tenuj no la conozco, y los que explican lo llaman טנד״רום [tendón].
+14:14.2 El pulgar [bohen] || El dedo grande.
+14:15 Tomará el sacerdote del log de aceite y verterá sobre la palma izquierda del sacerdote;
+14:16 mojará el sacerdote su dedo derecho del aceite que está sobre su palma izquierda, y rociará del aceite con su dedo siete veces ante el Eterno.
+14:16.1 Ante el Eterno || Frente a la casa del Santo de los Santos (Sifrá).
+14:17 Del resto del aceite que está sobre su palma pondrá el sacerdote sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho, sobre la sangre de la ofrenda por la culpa;
+14:18 y lo que quede del aceite que está sobre la palma del sacerdote lo pondrá sobre la cabeza del que se purifica; y expiará por él el sacerdote ante el Eterno.
+14:19 Hará el sacerdote la ofrenda por el pecado y expiará por el que se purifica de su impureza, y después degollará la ofrenda de elevación.
+14:20 Ofrecerá el sacerdote la ofrenda de elevación y la ofrenda vegetal en el altar; expiará por él el sacerdote, y será puro.
+14:20.1 Y la ofrenda vegetal || La ofrenda vegetal de las libaciones del animal.
+14:21 Y si es pobre y su mano no alcanza, tomará un cordero como ofrenda por la culpa, para mecerlo, para expiar por él, una décima de flor de harina mezclada con aceite para ofrenda vegetal, y un log de aceite,
+14:21.1 Una décima de flor de harina || Para este cordero, que es uno, traerá una décima para sus libaciones.
+14:21.2 Y un log de aceite || Para poner de él sobre los pulgares. Y el aceite de las libaciones de la ofrenda vegetal no necesitó la Escritura explicarlo.
+14:22 y dos tórtolas o dos pichones de paloma, lo que su mano alcance; uno será ofrenda por el pecado y el otro ofrenda de elevación.
+14:23 Los traerá en el octavo día para su purificación al sacerdote, a la entrada de la Tienda del encuentro, ante el Eterno.
+14:23.1 En el octavo día para su purificación || El octavo desde las aves y desde rociar con la madera de cedro, el hisopo y la lana carmesí.
+14:24 Tomará el sacerdote el cordero de la ofrenda por la culpa y el log de aceite, y los mecerá el sacerdote como ofrenda mecida ante el Eterno.
+14:25 Degollará el cordero de la ofrenda por la culpa, y tomará el sacerdote de la sangre de la ofrenda por la culpa y la pondrá sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho.
+14:26 Del aceite verterá el sacerdote sobre la palma izquierda del sacerdote,
+14:27 y rociará el sacerdote con su dedo derecho del aceite que está sobre su palma izquierda siete veces ante el Eterno;
+14:28 pondrá el sacerdote del aceite que está sobre su palma sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho, sobre el lugar de la sangre de la ofrenda por la culpa;
+14:28.1 Sobre el lugar de la sangre de la ofrenda por la culpa || Aunque se haya limpiado la sangre. Enseñó que no es la sangre la que lo causa, sino el lugar el que lo causa (Sifrá).
+14:29 y lo que quede del aceite que está sobre la palma del sacerdote lo pondrá sobre la cabeza del que se purifica, para expiar por él ante el Eterno.
+14:30 Hará una de las tórtolas o de los pichones de paloma, de lo que alcance su mano,
+14:31 lo que alcance su mano: uno como ofrenda por el pecado y el otro como ofrenda de elevación, con la ofrenda vegetal; y expiará el sacerdote por el que se purifica ante el Eterno.
+14:32 Esta es la ley de aquel en quien hay afección de tsaráat, cuya mano no alcanza en su purificación».
+14:33 Habló el Eterno a Moshé y a Aharón, diciendo:
+14:34 «Cuando vengan a la tierra de Kenaan, que Yo les doy en posesión, y ponga Yo una afección de tsaráat en una casa de la tierra de su posesión,
+14:34.1 Y ponga Yo una afección de tsaráat || Es para ellos una buena noticia que las afecciones vengan sobre ellos; porque los emoreos escondieron tesoros de oro en las paredes de sus casas todos los cuarenta años en que Israel estuvo en el desierto, y por la afección derriba la casa y los halla (Vayikrá Rabá 17).
+14:34.1* Derrumbar la casa parece la peor noticia, y detrás de la pared hay un tesoro. Rashí invita a esperar antes de llamar desgracia a una pérdida.
+14:35 vendrá el dueño de la casa y lo contará al sacerdote, diciendo: "Como una afección se me muestra en la casa".
+14:35.1 Como una afección se me muestra en la casa || Que, aunque sea un sabio y sepa que es ciertamente una afección, no decidirá la cosa con claridad para decir «una afección se me muestra», sino «como una afección se me muestra».
+14:36 Mandará el sacerdote que desocupen la casa antes de que venga el sacerdote a ver la afección, para que no se haga impuro todo lo que hay en la casa; y después vendrá el sacerdote a ver la casa.
+14:36.1 Antes de que venga el sacerdote… || Que, mientras el sacerdote no se ocupe de ella, no hay allí ley de impureza.
+14:36.2 Para que no se haga impuro todo lo que hay en la casa || Que, si no la desocupa, y viene el sacerdote y ve la afección, necesita encerrarla, y todo lo que hay dentro se hará impuro. ¿Y sobre qué se compadeció la Torá? Si es sobre los utensilios que se enjuagan, que los sumerja y se purificarán. Y si es sobre comidas y bebidas, que las coma en los días de su impureza. Luego, no se compadeció la Torá sino de las vasijas de barro, que no tienen purificación en la mikvé (Sifrá).
+14:36.2* La vasija de barro es lo más barato que hay en una casa. La Torá retrasa la inspección para que nadie pierda ni eso.
+14:37 Verá la afección, y si la afección está en las paredes de la casa, hundimientos verdosos o rojizos, y su aspecto es más bajo que la pared,
+14:37.1 Hundimientos [shekaarurot] || Hundidos en su aspecto (allí mismo).
+14:38 saldrá el sacerdote de la casa a la entrada de la casa y encerrará la casa siete días.
+14:39 Volverá el sacerdote en el séptimo día, y verá; y si se extendió la afección en las paredes de la casa,
+14:40 mandará el sacerdote que saquen las piedras en que está la afección, y las echen fuera de la ciudad, a un lugar impuro.
+14:40.1 Que saquen [vejiletsú] las piedras || Como en el Targum, «y sacarán»: las quitarán de allí, como en «y le quitará [vejaletsá] su sandalia» (Deuteronomio 25); expresión de quitar.
+14:40.2 A un lugar impuro || Un lugar en que no se usan cosas puras. Te enseñó la Escritura que estas piedras hacen impuro su lugar mientras están en él (Sifrá).
+14:41 Y la casa la raspará por dentro alrededor, y verterán la tierra que rasparon fuera de la ciudad, en un lugar impuro.
+14:41.1 Raspará [yaktsía] || En laaz, רדויי״ר [raer]; y en la expresión de la Mishná hay mucho de ello.
+14:41.2 Por dentro || Por el interior.
+14:41.3 Alrededor || Alrededor de la afección. En Torat Kohanim se interpreta así: que pele el revoque que está alrededor de las piedras de la afección.
+14:41.4 Rasparon [hiktsú] || Expresión de borde [katsé]: que rasparon en los bordes de la afección alrededor.
+14:42 Tomarán otras piedras y las traerán en lugar de las piedras, y otra tierra tomará y revocará la casa.
+14:43 Y si vuelve la afección y florece en la casa después de haber sacado las piedras, y después de haber raspado la casa, y después de haberla revocado,
+14:43.1 De haber raspado [hiktsot] || Expresión de ser hecho, y así «haberla revocado [hitóaj]». Pero en «haber sacado [jiléts] las piedras», la expresión se refiere a la persona que las sacó, y es de la forma intensiva, como «expió», «habló».
+14:43.2 Y si vuelve la afección… || ¿Acaso, si volvió en ella ese día, será impura? La Escritura enseña: «y volverá el sacerdote», «y si vuelve»: así como el volver que se dice allá es al final de una semana, también el volver que se dice aquí es al final de una semana (Sifrá).
+14:44 vendrá el sacerdote y verá; y si se extendió la afección en la casa, tsaráat punzante es en la casa: impura es.
+14:44.1 Vendrá el sacerdote y verá; y si se extendió || ¿Acaso la que vuelve no será impura sino si se extendió? Se dijo «tsaráat punzante» en las casas, y se dijo «tsaráat punzante» en las ropas: así como allí declaró impura la que vuelve, aunque no se extienda, también aquí declaró impura la que vuelve, aunque no se extienda. Si es así, ¿qué enseña «y si se extendió»? No es aquí el lugar de este versículo, sino que debía haberse escrito «y derribará la casa» después de «y si vuelve la afección». «Verá; y si se extendió», he aquí que no vino a enseñar sino sobre la afección que se mantuvo a sus ojos en la primera semana, y vino al final de la segunda semana y la halló que se extendió; pues no explicó la Escritura arriba nada sobre la que se mantuvo a sus ojos en la primera semana, y te enseñó aquí, con este «extenderse», que no habla sino de la que se mantuvo en la primera y se extendió en la segunda. ¿Y qué hará con ella? ¿Acaso la derribará, como está junto a él «y derribará la casa»? La Escritura enseña: «y volverá el sacerdote», «vendrá el sacerdote»: aprendamos el «venir» del «volver». Así como en el «volver» saca, raspa y revoca, y le da una semana, también en el «venir» saca, raspa y revoca, y le da una semana; y si vuelve, derriba; si no vuelve, es pura. ¿Y de dónde que, si se mantuvo en esta y en aquella, saca, raspa y revoca, y le da una semana? La Escritura enseña: «y si viene, vendrá». ¿De qué habla la Escritura? Si es de la que se extendió en la primera, ya está dicho; si es de la que se extendió en la segunda, ya está dicho. Luego, no dice «y si viene, vendrá» sino de la que vino al final de la primera semana, y vino al final de la segunda semana, y vio que no se extendió. Esta que se mantiene, ¿qué hará con ella? ¿Acaso quedará libre y se irá, como está escrito aquí «y declarará pura la casa»? La Escritura enseña: «porque se curó la afección»: no declaré pura sino a la curada. ¿Qué hará con ella? Se dice «venir» arriba y se dice «venir» abajo: así como en el de arriba saca, raspa y revoca, y le da una semana —pues aprendió por tradición que el volver es el venir—, también en el de abajo es así…, como se dice en Torat Kohanim. La conclusión de la cosa: no hay derribo sino en la afección que vuelve después de sacar, raspar y revocar; y la que vuelve no necesita extenderse. Y el orden de los versículos es así: «y si vuelve»; «y derribará»; «y el que entre en la casa»; «y el que coma en la casa»; «vendrá el sacerdote y verá; y si se extendió». Y habló la Escritura de la que se mantuvo en la primera, a la que da una segunda semana para encerrarla; y al final de la segunda semana de su encierro vino y vio que se extendió. ¿Y qué hará con ella? Saca, raspa y revoca, y le da una semana; si volvió, derriba; si no volvió, requiere aves. Pues no hay en las afecciones más de tres semanas (véase Sifrá).
+14:45 Derribará la casa, sus piedras, sus maderas y toda la tierra de la casa, y lo sacará fuera de la ciudad, a un lugar impuro.
+14:46 El que entre en la casa todos los días en que esté encerrada será impuro hasta la tarde;
+14:46.1 Todos los días en que esté encerrada || Y no los días en que peló su afección. ¿Acaso excluyo a la definitiva a la que peló su afección? La Escritura enseña: «todos los días».
+14:46.2 Será impuro hasta la tarde || Enseña que no hace impuras las ropas. ¿Acaso incluso si se demoró lo suficiente para comer media hogaza? La Escritura enseña: «y el que coma en la casa lavará sus ropas». No tengo sino el que come. El que se acuesta, ¿de dónde? La Escritura enseña: «y el que se acueste». No tengo sino el que come y el que se acuesta. El que no come ni se acuesta, ¿de dónde? La Escritura enseña: «lavará», «lavará», para incluir. Si es así, ¿por qué se dijo «el que coma» y «el que se acueste»? Para dar una medida al que se acuesta: lo suficiente para comer media hogaza (allí mismo).
+14:47 el que se acueste en la casa lavará sus ropas, y el que coma en la casa lavará sus ropas.
+14:48 Y si viene el sacerdote y ve que no se extendió la afección en la casa después de revocada la casa, declarará pura el sacerdote la casa, porque se curó la afección.
+14:48.1 Y si viene [bo yavó] || Al final de la segunda semana.
+14:48.2 Y ve que no se extendió || Este versículo vino a enseñar sobre la que se mantuvo a sus ojos en la primera y en la segunda. ¿Y qué hará con ella? ¿Acaso la declarará pura, según el sentido del versículo, «declarará pura el sacerdote la casa»? La Escritura enseña: «porque se curó la afección»: no declaré pura sino a la curada. Y no hay curada sino la casa que se raspó y se revocó y no volvió la afección; pero esta requiere sacar, raspar y revocar, y una tercera semana. Y así se interpreta el versículo: «y si viene, vendrá» en la segunda, «y ve que no se extendió», la revocará; y no hay revocar sin sacar y raspar. «Y después de revocada la casa, declarará pura el sacerdote la casa», si no volvió al final de la semana, «porque se curó la afección». Y si volvió, ya explicó sobre la que vuelve que requiere derribo.
+14:49 Tomará, para purificar la casa, dos aves, madera de cedro, lana carmesí e hisopo.
+14:50 Degollará una de las aves en una vasija de barro, sobre aguas vivas;
+14:51 tomará la madera de cedro, el hisopo, la lana carmesí y el ave viva, los mojará en la sangre del ave degollada y en las aguas vivas, y rociará hacia la casa siete veces.
+14:52 Purificará la casa con la sangre del ave, con las aguas vivas, con el ave viva, con la madera de cedro, con el hisopo y con la lana carmesí;
+14:53 y soltará el ave viva fuera de la ciudad, sobre el campo. Expiará por la casa, y será pura.
+14:54 Esta es la ley para toda afección de tsaráat y para el nétek,
+14:55 para la tsaráat de la ropa y de la casa,
+14:56 para la hinchazón, para la costra y para la mancha,
+14:57 para enseñar en el día de lo impuro y en el día de lo puro. Esta es la ley de la tsaráat».
+14:57.1 Para enseñar en el día de lo impuro || Qué día lo purifica y qué día lo hace impuro (véase Sifrá).
+15:1 Habló el Eterno a Moshé y a Aharón, diciendo:
+15:2 «Hablen a los hijos de Israel y díganles: Cualquier hombre, cuando tenga un flujo de su carne, su flujo impuro es.
+15:2.1 Cuando tenga un flujo || ¿Acaso el que tiene flujo de cualquier lugar será impuro? La Escritura enseña: «de su carne», y no de toda su carne. Después de que la Escritura distinguió entre carne y carne, merecí razonar: se hizo impuro el hombre con flujo, y se hizo impura la mujer con flujo. Así como la mujer con flujo, del lugar del que se hace impura con impureza leve —la del apartamiento—, se hace impura con impureza grave —la del flujo—, también el hombre con flujo, del lugar del que se hace impuro con impureza leve —la emisión—, se hace impuro con impureza grave —la del flujo— (allí mismo).
+15:2.2 Su flujo impuro es || Enseñó sobre la gota que hace impuro. El flujo se parece al agua de una masa de cebada, está suelto, y se parece a la clara de un huevo huero; la simiente está ligada, como la clara de un huevo que no está huero.
+15:3 Y esta será su impureza en su flujo: si su carne destila su flujo, o se selló su carne por su flujo, su impureza es.
+15:3.1 Destila [rar] || Expresión de saliva [rir]: que su carne hace fluir su flujo como saliva, que sale claro.
+15:3.2 O se selló || Que sale espeso y tapa la boca del miembro, y se cierra su carne por la gota de su flujo. Este es su sentido simple. Y su interpretación: contó el primer versículo dos veces y lo llamó impuro, como está dicho: «un flujo de su carne, su flujo impuro es»; y contó el segundo versículo tres veces y lo llamó impuro, como está dicho: «su impureza en su flujo: si su carne destila su flujo, o se selló su carne por su flujo, su impureza es». ¿Cómo es esto? Dos, para la impureza; y la tercera lo obliga a la ofrenda (Nidá 43; Meguilá 8a).
+15:4 Todo lecho en que se acueste el que tiene flujo será impuro, y todo objeto en que se siente será impuro.
+15:4.1 Todo lecho || El que es apto para acostarse. ¿Acaso incluso si está destinado a otra obra? La Escritura enseña: «en que se acueste»: no se dijo «en que se acostó», sino «en que se acueste», el que está siempre destinado a eso. Queda fuera aquel de quien le dicen: «Levántate, y haremos nuestra obra».
+15:4.2 En que se siente || No se dijo «se sentó», sino «en que se siente»: el que está siempre destinado a eso (Shabat 59).
+15:5 El hombre que toque su lecho lavará sus ropas, se bañará en agua y será impuro hasta la tarde;
+15:5.1 El hombre que toque su lecho || Enseñó sobre el lecho que es más grave que el contacto: que este se hace padre de impureza, para hacer impura a la persona de modo que haga impuras las ropas; y el contacto que no es lecho no es sino impureza derivada, y no hace impuros sino los alimentos y las bebidas (véase Sifrá).
+15:6 el que se siente sobre el objeto en que se siente el que tiene flujo lavará sus ropas, se bañará en agua y será impuro hasta la tarde;
+15:6.1 El que se siente sobre el objeto || Aunque no toque; aunque sean diez objetos uno sobre otro, todos hacen impuro en calidad de asiento. Y así en el lecho.
+15:7 el que toque la carne del que tiene flujo lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:8 Y si escupe el que tiene flujo sobre uno puro, este lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:8.1 Y si escupe el que tiene flujo sobre uno puro || Y lo tocó o lo llevó; pues la saliva hace impuro al llevarla (véase Nidá 55).
+15:9 Toda montura en que monte el que tiene flujo será impura;
+15:9.1 Toda montura || Aunque no se siente sobre ella, como el arzón de la silla, que llaman ארצו״ן [arzón], es impuro en calidad de montura; y la silla, que llaman סל״ויש [sellas], es impura con impureza de asiento (Eruvín 27).
+15:10 todo el que toque cualquier cosa que esté debajo de él será impuro hasta la tarde; y el que las lleve lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:10.1 Todo el que toque cualquier cosa que esté debajo de él || Del que tiene flujo. Vino y enseñó sobre la montura que el que la toca es impuro, y no requiere lavar las ropas; y es más grave en el lecho que en la montura.
+15:10.2 Y el que las lleve || Todo lo que se dice en el tema del que tiene flujo —su flujo, su saliva, su simiente, su orina, el lecho y la montura—, el llevarlo hace impura a la persona, de modo que haga impuras las ropas (véase Sifrá).
+15:11 Todo aquel a quien toque el que tiene flujo sin haber enjuagado sus manos en agua lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:11.1 Sin haber enjuagado sus manos en agua || Mientras no se sumergió de su impureza. Y aunque cesó su flujo y contó siete, y le falta la inmersión, hace impuro con todas sus impurezas. Y el que la Escritura expresara la inmersión del cuerpo del que tiene flujo con la expresión de enjuagar las manos es para enseñarte que los lugares ocultos no requieren que les entre agua, sino los miembros descubiertos, como las manos (Sifrá).
+15:12 La vasija de barro que toque el que tiene flujo se quebrará, y todo utensilio de madera se enjuagará en agua.
+15:12.1 La vasija de barro que toque el que tiene flujo || ¿Acaso incluso si la tocó por detrás…? Como se dice en Torat Kohanim, hasta «su contacto que es como todo él, he aquí que dice: es el moverla».
+15:13 Y cuando se purifique de su flujo el que tiene flujo, contará para sí siete días para su purificación, lavará sus ropas, bañará su carne en aguas vivas y será puro.
+15:13.1 Y cuando se purifique || Cuando cese (allí mismo).
+15:13.2 Siete días para su purificación || Siete días puros de la impureza del flujo: que no vea flujo, y todos ellos seguidos (Sifrá).
+15:14 En el octavo día tomará para sí dos tórtolas o dos pichones de paloma, y vendrá ante el Eterno, a la entrada de la Tienda del encuentro, y los dará al sacerdote.
+15:15 Los hará el sacerdote, uno como ofrenda por el pecado y el otro como ofrenda de elevación; y expiará por él el sacerdote ante el Eterno por su flujo.
+15:16 Y hombre del que salga emisión de simiente bañará en agua toda su carne y será impuro hasta la tarde;
+15:17 y toda ropa y toda piel sobre la que haya emisión de simiente se lavará en agua y será impura hasta la tarde.
+15:18 Y mujer con la que se acueste un hombre con emisión de simiente, se bañarán en agua y serán impuros hasta la tarde.
+15:18.1 Se bañarán en agua || Es decreto del Rey que la mujer se haga impura con la relación; y el motivo no es por tocar la simiente, pues es un contacto de lugares ocultos (Nidá 41b).
+15:19 Y mujer, cuando tenga flujo, siendo sangre el flujo de su carne, siete días estará en su apartamiento; todo el que la toque será impuro hasta la tarde.
+15:19.1 Cuando tenga flujo || ¿Acaso de cualquiera de sus miembros? La Escritura enseña: «y ella descubrió el manantial de su sangre»: no hay sangre que haga impuro sino la que viene del manantial.
+15:19.2 Siendo sangre el flujo de su carne || No se llama flujo su flujo para hacer impuro sino si es rojo (allí, 19).
+15:19.3 En su apartamiento [benidatah] || Como en «y del mundo lo apartarán [yeniduhu]» (Job 18): que está apartada del contacto de toda persona.
+15:19.3* Impureza, en este libro, no significa culpa ni suciedad. Es un estado ritual ligado al cuerpo, a la vida y a la pérdida de vida, y se dice por igual de hombres y de mujeres.
+15:19.4 Estará en su apartamiento || Aunque no viera sino una primera vez (Sifrá).
+15:20 Todo aquello en que se acueste en su apartamiento será impuro, y todo aquello en que se siente será impuro.
+15:21 Todo el que toque su lecho lavará sus ropas, se bañará en agua y será impuro hasta la tarde;
+15:22 y todo el que toque cualquier objeto en que ella se siente lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:23 Y si está sobre el lecho o sobre el objeto en que ella está sentada, al tocarlo será impuro hasta la tarde.
+15:23.1 Y si está sobre el lecho || El que se acuesta o se sienta sobre su lecho o sobre su asiento, aunque no la toque, también él está en la ley de la impureza que se dice en el versículo de arriba, que requiere lavar las ropas.
+15:23.2 Sobre el objeto || Para incluir la montura.
+15:23.3 Al tocarlo || No habla sino de la montura, que se incluyó de «sobre el objeto».
+15:23.4 Al tocarlo será impuro || Y no requiere lavar las ropas; pues el contacto de la montura no hace impura a la persona de modo que haga impuras las ropas (Kelim 23).
+15:24 Y si un hombre se acuesta con ella, y viene sobre él el apartamiento de ella, será impuro siete días, y todo lecho en que se acueste será impuro.
+15:24.1 Y viene sobre él el apartamiento de ella || ¿Acaso subirá según el paso de ella, que, si vino a ella en el quinto de su apartamiento, no será impuro sino tres días, como ella? La Escritura enseña: «será impuro siete días». ¿Y qué enseña «viene sobre él el apartamiento de ella»? Así como ella hace impura a la persona y a la vasija de barro, también él hace impura a la persona y a la vasija de barro (Sifrá; Nidá 33).
+15:25 Y mujer, cuando fluya el flujo de su sangre muchos días fuera del tiempo de su apartamiento, o cuando fluya más allá de su apartamiento, todos los días del flujo de su impureza será como en los días de su apartamiento: impura es.
+15:25.1 Muchos días || Tres días (Sifrá).
+15:25.2 Fuera del tiempo de su apartamiento || Después de que salieron los siete días de su apartamiento.
+15:25.3 O cuando fluya || Esos tres días.
+15:25.4 Más allá de su apartamiento || Separados de su apartamiento un día. Esta es la zavá, «la que tiene flujo», y su norma está fijada en este pasaje; y no es como la ley de la nidá, «la apartada». Pues esta requiere contar siete días limpios y una ofrenda; y la nidá no requiere contar días limpios, sino que «siete días estará en su apartamiento», vea o no vea. E interpretaron en este pasaje: once días hay entre el final de un apartamiento y el comienzo de otro apartamiento; que toda la que vea tres seguidos en estos once días será zavá.
+15:26 Todo lecho en que se acueste todos los días de su flujo será para ella como el lecho de su apartamiento, y todo objeto en que se siente será impuro, como la impureza de su apartamiento;
+15:27 y todo el que los toque será impuro, lavará sus ropas, se bañará en agua y será impuro hasta la tarde.
+15:28 Y si se purificó de su flujo, contará para sí siete días, y después será pura.
+15:29 En el octavo día tomará para sí dos tórtolas o dos pichones de paloma, y los traerá al sacerdote, a la entrada de la Tienda del encuentro.
+15:30 Hará el sacerdote uno como ofrenda por el pecado y el otro como ofrenda de elevación; y expiará por ella el sacerdote ante el Eterno por el flujo de su impureza.
+15:31 Apartarán a los hijos de Israel de su impureza, para que no mueran en su impureza al hacer impuro mi Mishkán, que está en medio de ellos.
+15:31.1 Apartarán [vehizartem] || No hay nezirá sino separación. Y así, «se apartaron [nazoru] hacia atrás» (Isaías 1); y así, «el apartado [nezir] de entre sus hermanos» (Génesis 49).
+15:31.2 Para que no mueran en su impureza || He aquí que el ser cortado del que hace impuro el Santuario se llama muerte.
+15:32 Esta es la ley del que tiene flujo y del que sale emisión de simiente para hacerse impuro con ella;
+15:32.1 Esta es la ley del que tiene flujo || El que vio una sola vez. ¿Y cuál es su ley?
+15:32.2 Y del que sale emisión de simiente || He aquí que es como el que tuvo una emisión: impuro con impureza hasta la tarde.
+15:33 y de la que está con dolencia en su apartamiento, y del que tiene su flujo, varón o hembra, y del hombre que se acueste con una impura».
+15:33.1 Y del que tiene su flujo || El que vio dos veces y el que vio tres veces, cuya ley está explicada arriba.

@@ -1,0 +1,180 @@
+# Behar · Levítico 25:1–26:2
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+25:1 Habló el Eterno a Moshé en el monte Sinaí, diciendo:
+25:1.1 En el monte Sinaí || ¿Qué tiene que ver el año de descanso [shemitá] con el monte Sinaí? ¿No se dijeron todos los mandamientos en Sinaí? Sino que, así como del año de descanso se dijeron sus reglas generales, sus detalles y sus pormenores en Sinaí, también de todos se dijeron sus reglas generales y sus pormenores en Sinaí. Así se enseña en Torat Kohanim. Y me parece que esta es su explicación: porque no encontramos que el descanso de las tierras se repitiera en las llanuras de Moav, en la repetición de la Torá, aprendimos que sus reglas generales y sus detalles se dijeron todos en Sinaí. Y vino la Escritura y enseñó aquí sobre toda palabra que se habló a Moshé, que de Sinaí fueron todas, sus reglas generales y sus pormenores, y volvieron y se repitieron en las llanuras de Moav.
+25:1.1* La pregunta de Rashí se volvió refrán en hebreo: «¿Qué tiene que ver la shemitá con el monte Sinaí?» se dice cuando alguien mezcla dos temas.
+25:2 «Habla a los hijos de Israel y diles: Cuando vengan a la tierra que Yo les doy, reposará la tierra un Shabat para el Eterno.
+25:2.1 Un Shabat para el Eterno || En nombre del Eterno, así como se dijo del Shabat de la creación (véase Sifrá).
+25:3 Seis años sembrarás tu campo, y seis años podarás tu viña y recogerás su producto;
+25:4 y en el séptimo año, Shabat de reposo será para la tierra, Shabat para el Eterno; tu campo no sembrarás y tu viña no podarás.
+25:4.1 Será para la tierra || Para los campos y para las viñas.
+25:4.2 No podarás || Que cortan sus sarmientos; y su Targum es «no cortarás». Y semejante a ello, «espinos cortados» (Isaías 33), «quemada en el fuego, cortada» (Salmos 80).
+25:5 Lo que nazca solo de tu siega no segarás, y las uvas de tu viña reservada no vendimiarás; año de reposo será para la tierra.
+25:5.1 Lo que nazca solo de tu siega || Aunque no la sembraste, y brotó de la semilla que cayó en ella en el tiempo de la siega; y se llama safíaj.
+25:5.2 No segarás || Para tomar posesión de ello como de otra siega, sino que será sin dueño, para todos.
+25:5.3 Tu viña reservada [nezireja] || Las uvas de las que reservaste [hinzarta] y apartaste a la gente, y no las declaraste sin dueño.
+25:5.4 No vendimiarás || Esas no las vendimias, sino de lo que está sin dueño.
+25:6 Y será el Shabat de la tierra para ustedes para comer: para ti, para tu siervo, para tu sierva, para tu jornalero y para tu residente que moran contigo;
+25:6.1 Y será el Shabat de la tierra… || Aunque te los prohibí, no te los prohibí para comer ni para obtener provecho, sino que no te conduzcas con ellos como dueño de casa: que todos sean iguales en ello, tú, tu jornalero y tu residente.
+25:6.1* Un año de cada siete, el dueño y el jornalero entran al mismo campo con el mismo derecho.
+25:6.2 El Shabat de la tierra para ustedes para comer || De lo que reposó comes, y no comes de lo guardado (Sifrá).
+25:6.3 Para ti, para tu siervo, para tu sierva || Porque está dicho: «y comerán los necesitados de tu pueblo» (Éxodo 23), ¿acaso estará prohibido comer a los ricos? La Escritura enseña: «para ti, para tu siervo, para tu sierva»: he aquí que los dueños, los siervos y las siervas se dicen aquí (Sifrá).
+25:6.4 Para tu jornalero y para tu residente || Incluso de las naciones (allí mismo).
+25:7 y para tu animal y para el animal silvestre que hay en tu tierra será todo su producto para comer.
+25:7.1 Y para tu animal y para el animal silvestre || Si el silvestre come, el doméstico, cuyo alimento está sobre ti, ¿no con más razón? ¿Qué enseña «y para tu animal»? Compara el doméstico con el silvestre: todo el tiempo que el silvestre come del campo, da de comer a tu animal de la casa; se acabó para el silvestre en el campo, acaba para tu animal de la casa (allí mismo; Taanit 6).
+25:8 Contarás para ti siete semanas de años, siete años siete veces, y serán para ti los días de las siete semanas de años cuarenta y nueve años;
+25:8.1 Semanas de años || Años de descanso. ¿Acaso hará siete años seguidos de descanso y hará el jubileo después de ellos? La Escritura enseña: «siete años siete veces»: he aquí que dice: cada año de descanso en su tiempo (Sifrá).
+25:8.2 Y serán para ti los días de las siete… || Te dice que, aunque no hiciste los años de descanso, haz el jubileo al final de cuarenta y nueve años. Y el sentido simple del versículo: te subirá la cuenta de los años de los descansos al número de cuarenta y nueve.
+25:9 y harás pasar toque de shofar en el mes séptimo, a los diez del mes; en el día de las expiaciones harán pasar el shofar por toda su tierra.
+25:9.1 Harás pasar || Expresión de «e hicieron pasar una voz por el campamento» (Éxodo 36), expresión de proclamar (Rosh Hashaná 34).
+25:9.2 En el día de las expiaciones || De lo que se entiende por «en el día de las expiaciones», ¿no sé yo que es a los diez del mes? Si es así, ¿por qué se dijo «a los diez del mes»? Sino para decirte: el toque de los diez del mes aparta al Shabat en toda su tierra, y el toque de Rosh Hashaná no aparta al Shabat en toda su tierra, sino solo en la casa de juicio (Sifrá).
+25:10 Santificarán el año cincuenta y proclamarán libertad en la tierra para todos sus habitantes; jubileo será para ustedes, y volverán cada uno a su posesión, y cada uno a su familia volverán.
+25:10.1 Santificarán || A su entrada lo santifican en la casa de juicio, y dicen: «Santificado es el año» (Rosh Hashaná 24).
+25:10.2 Y proclamarán libertad || Para los siervos, sea el de oreja perforada, sea el que no completó seis años desde que fue vendido. Dijo Rabí Yehudá: ¿qué es la expresión deror, «libertad»? Como quien habita en una morada…: que habita en todo lugar que quiere, y no está en poder de otros (Sifrá; Rosh Hashaná 9).
+25:10.2* «Proclamen libertad en la tierra para todos sus habitantes»: esta frase está grabada en la Campana de la Libertad de Filadelfia.
+25:10.3 Jubileo es || Este año está separado de los demás años por ponerle un nombre a él solo. ¿Y cuál es su nombre? Jubileo [yovel] es su nombre, por el toque del shofar.
+25:10.4 Y volverán cada uno a su posesión || Que los campos vuelven a sus dueños.
+25:10.5 Y cada uno a su familia volverán || Para incluir al de oreja perforada (Kidushín 15).
+25:11 Jubileo es, el año cincuenta será para ustedes; no sembrarán, no segarán lo que nazca solo ni vendimiarán sus viñas reservadas;
+25:11.1 Jubileo es, el año cincuenta || ¿Qué enseña? Porque está dicho «santificarán…», como se dice en Rosh Hashaná (folio 8) y en Torat Kohanim.
+25:11.2 Sus viñas reservadas || Las uvas guardadas; pero vendimias de las que están sin dueño. Así como se dijo en el séptimo, así se dijo en el jubileo. Resultan dos años santos junto uno a otro: el año cuarenta y nueve, de descanso, y el año cincuenta, jubileo.
+25:12 porque jubileo es, santo será para ustedes; del campo comerán su producto.
+25:12.1 Santo será para ustedes || Alcanza a lo que se paga por él, como lo consagrado. ¿Acaso saldrá ello a ser común? La Escritura enseña: «será»: en su ser estará (Sifrá; Sucá 40).
+25:12.2 Del campo comerán || Por medio del campo comes de la casa: que, si se acabó para el animal silvestre en el campo, tienes que quitarlo de la casa. Así como se dijo en el séptimo, así se dijo en el jubileo (Sifrá).
+25:13 En este año del jubileo volverán cada uno a su posesión.
+25:13.1 Volverán cada uno a su posesión || ¿Y no está ya dicho «volverán cada uno a su posesión»? Sino para incluir al que vende su campo y se levantó su hijo y lo rescató: que vuelve a su padre en el jubileo (allí mismo).
+25:14 Y cuando vendan algo a tu prójimo, o compres de mano de tu prójimo, no se engañen uno a otro.
+25:14.1 Y cuando vendan… || Según su sentido simple, como se entiende. Y además hay una interpretación: ¿de dónde que, cuando vendas, vendas a tu compañero israelita? La Escritura enseña: «y cuando vendan algo, a tu prójimo» vende. ¿Y de dónde que, si vienes a comprar, compres de tu compañero israelita? La Escritura enseña: «o compres, de mano de tu prójimo» (Sifrá).
+25:14.2 No se engañen || Es el engaño de dinero (Bavá Metsiá 58).
+25:15 Por el número de años después del jubileo comprarás de tu prójimo; por el número de años de producto te venderá.
+25:15.1 Por el número de años después del jubileo comprarás || Este es su sentido simple, para asentar el versículo en su modo: sobre el engaño vino a advertir. Cuando vendas o compres un terreno, sepan cuántos años hay hasta el jubileo; y según los años y los productos del campo que es apto para dar venderá el vendedor y comprará el comprador, pues al final se lo devolverá en el año del jubileo. Si hay pocos años, y este lo vende a precio caro, resulta engañado el comprador; y si hay muchos años, y comió de él muchos productos, resulta engañado el vendedor. Por eso hay que comprarlo según el tiempo. Y esto es lo que está dicho: «por el número de años de producto te venderá»: según la cuenta de los años de producto que estará en mano del comprador se lo venderás. Y nuestros maestros interpretaron de aquí que al que vende su campo no le está permitido rescatarlo en menos de dos años: que esté dos años en mano del comprador, de día a día, aunque haya tres productos en esos dos años, como cuando se lo vendió con el grano en pie. Y «años de» no sale de su sentido simple; es decir: un número de años de productos, y no de añublo. Y el mínimo de «años» son dos (Sifrá; Arajín 29).
+25:16 Según la multitud de los años aumentarás su precio, y según la poquedad de los años disminuirás su precio, porque un número de productos él te vende.
+25:16.1 Aumentarás su precio || Lo venderás caro.
+25:16.2 Disminuirás su precio || Disminuirás de su valor.
+25:17 Y no se maltraten uno a otro; temerás a tu Dios, porque Yo soy el Eterno, su Dios.
+25:17.1 Y no se maltraten uno a otro || Aquí advirtió sobre el maltrato de palabras: que no moleste a su compañero, ni le dé un consejo que no le conviene, según el modo y el provecho del que aconseja. Y si dices: «¿Quién sabe si pensé para mal?», por eso se dijo «temerás a tu Dios»: el que sabe los pensamientos, Él sabe. De toda cosa entregada al corazón, que no la reconoce sino el que tiene el pensamiento en su corazón, se dijo «temerás a tu Dios» (Sifrá; Bavá Metsiá 58).
+25:17.1* La Mishná da ejemplos: preguntar el precio sin intención de comprar, o recordarle a alguien su pasado. El Talmud lo considera más grave que el fraude: el dinero se devuelve, la herida no.
+25:18 Harán mis estatutos, y mis leyes guardarán y las harán, y habitarán sobre la tierra con seguridad.
+25:18.1 Y habitarán sobre la tierra con seguridad || Que por la culpa del año de descanso va Israel al destierro, como está dicho: «entonces la tierra compensará sus Shabatot…, y compensará sus Shabatot» (Levítico 26). Y los setenta años del destierro de Babel fueron frente a setenta años de descanso que habían anulado.
+25:19 Dará la tierra su fruto, comerán hasta saciarse y habitarán con seguridad sobre ella.
+25:19.1 Dará la tierra…, y habitarán con seguridad sobre ella || Que no se preocuparán por un año de sequía.
+25:19.2 Comerán hasta saciarse || También dentro de las entrañas habrá en ello bendición (véase Sifrá).
+25:20 Y si dicen: "¿Qué comeremos en el séptimo año? He aquí que no sembraremos ni recogeremos nuestro producto",
+25:20.1 Ni recogeremos || A la casa.
+25:20.2 Nuestro producto || Como el vino, los frutos del árbol y lo que nace solo, que vienen por sí mismos.
+25:21 mandaré mi bendición para ustedes en el sexto año, y hará el producto para los tres años.
+25:21.1 Para los tres años || Para una parte del sexto, desde Nisán hasta Rosh Hashaná; para el séptimo; y para el octavo, que sembrarán en el octavo en Marjeshván y segarán en Nisán.
+25:22 Sembrarán en el octavo año y comerán del producto viejo; hasta el noveno año, hasta que venga su producto, comerán lo viejo.
+25:22.1 Hasta el noveno año || Hasta la fiesta de Sucot del noveno, que es el tiempo de la venida del producto del octavo dentro de la casa; pues todos los días del verano estaban en el campo, en las eras, y en Tishrí es el tiempo de recogerlo a la casa. Y a veces necesitaba dar para cuatro años: en el sexto que está antes del séptimo descanso, en que están ociosos del trabajo de la tierra dos años seguidos, el séptimo y el jubileo. Y este versículo se dijo de todos los demás descansos.
+25:23 Y la tierra no se venderá para siempre, porque mía es la tierra, porque extranjeros y residentes son ustedes conmigo;
+25:23.1 Y la tierra no se venderá || Para poner una prohibición sobre el volver de los campos a los dueños en el jubileo: que el comprador no la retenga.
+25:23.2 Para siempre [litsmitut] || Para corte: para una venta cortada, perpetua.
+25:23.3 Porque mía es la tierra || No seas mezquino con ella, que no es tuya (Sifrá).
+25:23.3* Nadie es dueño de la tierra: estamos en ella como invitados. De esa idea salen el descanso, el jubileo y la ayuda al que cae.
+25:24 y en toda la tierra de su posesión darán rescate a la tierra.
+25:24.1 Y en toda la tierra de su posesión || Para incluir las casas y el siervo hebreo; y esta cosa se explica en Kidushín, en el primer capítulo (folio 21). Y según su sentido simple va junto al pasaje que le sigue: que al que vende su posesión le está permitido rescatarla después de dos años, él o su pariente, y el comprador no lo puede impedir.
+25:25 Cuando empobrezca tu hermano y venda de su posesión, vendrá su rescatador, el cercano a él, y rescatará lo vendido por su hermano.
+25:25.1 Cuando empobrezca tu hermano y venda || Enseña que a una persona no le está permitido vender su campo sino por apremio de pobreza (véase Sifrá).
+25:25.2 De su posesión || Y no toda. Enseñó una buena manera: que deje un campo para sí mismo.
+25:25.3 Y rescatará lo vendido por su hermano || Y el comprador no lo puede impedir.
+25:26 Y un hombre, cuando no tenga rescatador, y alcance su mano y halle lo suficiente para su rescate,
+25:26.1 Y un hombre, cuando no tenga rescatador || ¿Y acaso tienes una persona en Israel que no tenga rescatadores? Sino un rescatador que pueda rescatar lo que él vendió (Kidushín 21).
+25:27 contará los años de su venta y devolverá lo que sobra al hombre a quien vendió, y volverá a su posesión.
+25:27.1 Contará los años de su venta || «¿Cuántos años había hasta el jubileo? Tantos y tantos. ¿Y en cuánto te lo vendí? En tanto y tanto. Ibas a devolverlo en el jubileo; resulta que compraste un número de productos, según la cuenta de cada año. Lo comiste tres años, o cuatro; saca su valor de la cuenta y toma el resto». Y esto es «devolverá lo que sobra»: del precio de la compra sobre lo que comió; y lo dará al comprador.
+25:27.2 Al hombre a quien vendió || Este vendedor que vino a rescatarla.
+25:28 Y si no halló su mano lo suficiente para devolverle, estará lo que vendió en mano del que lo compró hasta el año del jubileo; saldrá en el jubileo, y volverá a su posesión.
+25:28.1 Lo suficiente para devolverle || De aquí [se aprende] que no rescata por mitades (Sifrá; Arajín 30).
+25:28.2 Hasta el año del jubileo || Que no entrará dentro de ese año nada, pues el jubileo libera en su comienzo (Sifrá; Arajín 28).
+25:29 Y hombre que venda una casa de morada en ciudad amurallada, tendrá su rescate hasta completarse el año de su venta; un año de días será su rescate.
+25:29.1 Una casa de morada en ciudad amurallada || Una casa dentro de una ciudad rodeada de muralla desde los días de Yehoshúa bin Nun (Sifrá).
+25:29.2 Tendrá su rescate || Porque está dicho del campo que puede rescatarlo desde dos años en adelante todo el tiempo que quiera, y dentro de los dos primeros años no puede rescatarlo, fue necesario detallar en esta que es al revés: que, si quiso rescatarla en el primer año, la rescata; y después de esto no la rescata.
+25:29.3 Será su rescate || De la casa.
+25:29.4 De días || Los días de un año completo se llaman «días»; y así, «que se quede la joven con nosotros días» (Génesis 24).
+25:30 Y si no se rescata hasta cumplírsele un año entero, quedará la casa que está en la ciudad que tiene muralla para siempre para el que la compró, por sus generaciones; no saldrá en el jubileo.
+25:30.1 Quedará la casa… para siempre || Salió del poder del vendedor y está en el poder del comprador.
+25:30.2 Que tiene muralla [asher lo jomá] || Leemos lo con vav, «que tiene» [y está escrito con álef, «que no tiene»]. Dijeron nuestros maestros, de bendita memoria: aunque ahora no la tiene, puesto que la tuvo antes. Y «ciudad» es de género femenino, y debía escribir la, «a ella»; pero, puesto que necesitó escribir «no» adentro, fijaron en la tradición lo, «a él»: esto cae junto a esto.
+25:30.3 No saldrá en el jubileo || Dijo Rav Safrá: si la alcanzó el jubileo dentro de su año, no saldrá (véase Arajín 31).
+25:31 Pero las casas de las aldeas que no tienen muralla alrededor, como campo de la tierra se contarán; rescate tendrán, y en el jubileo saldrán.
+25:31.1 Las casas de las aldeas [jatserim] || Como en el Targum, «abiertas»: ciudades abiertas, sin muralla. Y hay muchas en el libro de Yehoshúa: «las ciudades y sus aldeas» (Josué 13), «en sus aldeas y en sus campamentos» (Génesis 25).
+25:31.2 Como campo de la tierra se contarán || Son como los campos, que se rescatan hasta el jubileo y salen en el jubileo a los dueños, si no fueron rescatados.
+25:31.3 Rescate tendrán || Enseguida, si quiere. Y en esto es mejor su fuerza que la fuerza de los campos, pues los campos no se rescatan hasta dos años (Arajín 33).
+25:31.4 Y en el jubileo saldrán || De balde.
+25:32 Y las ciudades de los levitas, las casas de las ciudades de su posesión, rescate perpetuo tendrán los levitas.
+25:32.1 Y las ciudades de los levitas || Las cuarenta y ocho ciudades que se les dieron.
+25:32.2 Rescate perpetuo || Rescata enseguida, incluso antes de dos años. Si vendieron un campo de sus campos, los que se les dieron en los dos mil codos alrededor de las ciudades, o si vendieron una casa en una ciudad amurallada, rescatan siempre, y no queda definitiva al final de un año (allí mismo).
+25:33 Y lo que se compre de los levitas, saldrá la casa vendida y la ciudad de su posesión en el jubileo, porque las casas de las ciudades de los levitas son su posesión en medio de los hijos de Israel.
+25:33.1 Y lo que se compre [yigal] de los levitas || Y si compra una casa o una ciudad de ellos, saldrá en el jubileo esa venta de la casa o de la ciudad, y volverá al levita que la vendió, y no quedará definitiva como las demás casas de las ciudades amuralladas de Israel. Y este «rescatar» es expresión de compra. Otra explicación: porque está dicho «rescate perpetuo tendrán los levitas», ¿acaso no habló la Escritura sino del comprador israelita que compró una casa en las ciudades de los levitas, pero, si un levita compró de un levita, quedará definitiva? La Escritura enseña: «y lo que se rescate de los levitas»: también el que rescata de mano de un levita rescata con rescate perpetuo.
+25:33.2 Saldrá la casa vendida || Este es otro mandamiento: y si no la rescató, sale en el jubileo, y no queda definitiva al final de un año, como la casa de un israelita.
+25:33.3 Porque las casas de las ciudades de los levitas son su posesión || No tenían heredad de campos y viñas, sino ciudades para habitar y sus ejidos; por eso son para ellos en lugar de campos, y tienen rescate como los campos, para que no se les quite su heredad.
+25:34 Y el campo del ejido de sus ciudades no se venderá, porque posesión perpetua es para ellos.
+25:34.1 Y el campo del ejido de sus ciudades no se venderá || Venta del tesorero: que, si un levita consagró su campo y no lo rescató, y lo vendió el tesorero, no sale a los sacerdotes en el jubileo, como está dicho del israelita: «y si vendió el campo a otro hombre, no se rescatará más» (Levítico 27); sino que el levita rescata siempre.
+25:35 Y cuando empobrezca tu hermano y se le doble la mano junto a ti, lo sostendrás, sea extranjero o residente, y vivirá contigo.
+25:35.1 Lo sostendrás || No lo dejes que baje y caiga y sea difícil levantarlo, sino sostenlo desde la hora en que se le dobla la mano. ¿A qué se parece esto? A la carga que está sobre el asno: mientras está sobre el asno, uno solo la agarra y la sostiene; si cayó a tierra, cinco no la levantan.
+25:35.1* La mejor ayuda llega antes de la caída.
+25:35.2 Extranjero o residente || Aunque sea extranjero o residente. ¿Y quién es el residente? Todo el que recibió sobre sí no servir a los ídolos y come animales no degollados según la ley (véase Sifrá).
+25:36 No tomes de él interés ni aumento; temerás a tu Dios, y vivirá tu hermano contigo.
+25:36.1 Interés [néshej] ni aumento [tarbit] || Nuestros maestros los hicieron uno solo, y para que se transgreda por ello dos prohibiciones (Bavá Metsiá 60).
+25:36.2 Temerás a tu Dios || Porque la mente de la persona es atraída tras el interés, y es difícil apartarse de él, y se enseña a sí misma que está permitido por su dinero que estaba ocioso con él, necesitó decir «temerás a tu Dios». O el que atribuye su dinero a un no judío para prestarlo a un israelita con interés: he aquí que esta es una cosa entregada al corazón de la persona y a su pensamiento. Por eso necesitó decir «temerás a tu Dios» (allí, 61).
+25:37 Tu plata no le darás con interés, y con aumento no darás tu alimento.
+25:38 Yo soy el Eterno, su Dios, que los saqué de la tierra de Egipto para darles la tierra de Kenaan, para ser su Dios.
+25:38.1 Que los saqué… || Y distinguí entre el primogénito y el que no era primogénito; también Yo sé y cobro del que presta dinero a un israelita con interés y dice: «De un no judío es». Otra explicación: «que los saqué de la tierra de Egipto», con la condición de que reciban sobre ustedes mis mandamientos, aunque sean pesados para ustedes.
+25:38.2 Para darles la tierra de Kenaan || En recompensa de que reciban mis mandamientos.
+25:38.3 Para ser su Dios || Que de todo el que habita en la tierra de Israel Yo soy Dios, y todo el que sale de ella es como el que sirve a los ídolos (Sifrá; Ketubot 110).
+25:39 Y cuando empobrezca tu hermano junto a ti y se venda a ti, no lo harás servir servicio de siervo;
+25:39.1 Servicio de siervo || Un servicio de deshonra, en el que se lo reconozca como siervo: que no lleve sus cosas tras él a la casa de baños, ni le calce sus sandalias (véase Sifrá).
+25:40 como jornalero, como residente estará contigo; hasta el año del jubileo servirá contigo.
+25:40.1 Como jornalero, como residente || Con trabajo de la tierra y obra de oficio; como a los demás jornaleros trátalo.
+25:40.2 Hasta el año del jubileo || Si lo alcanzó el jubileo antes de seis años, el jubileo lo saca.
+25:41 Saldrá de contigo, él y sus hijos con él, volverá a su familia, y a la posesión de sus padres volverá.
+25:41.1 Él y sus hijos con él || Dijo Rabí Shimón: si él fue vendido, a sus hijos, ¿quién los vendió? Sino que de aquí [se aprende] que su señor está obligado al alimento de sus hijos (Kidushín 22).
+25:41.2 Y a la posesión de sus padres || Al honor de sus padres, y no se lo debe despreciar por esto (Sifrá; Makot 13).
+25:41.3 Posesión || Tenencia.
+25:42 Porque mis siervos son, que los saqué de la tierra de Egipto; no serán vendidos con venta de siervo.
+25:42.1 Porque mis siervos son || Mi documento es anterior (Sifrá).
+25:42.1* Nadie puede ser propiedad de otra persona, porque ya le pertenece a Dios. La libertad se apoya en eso.
+25:42.2 No serán vendidos con venta de siervo || Con pregón: «Aquí hay un siervo para vender»; ni lo pondrá de pie sobre la piedra de la venta (Sifrá).
+25:43 No te enseñorearás de él con dureza, y temerás a tu Dios.
+25:43.1 No te enseñorearás de él con dureza || Una obra que no es necesaria, para afligirlo. No le digas: «Caliéntame esta copa», y no la necesita; «cava debajo de la vid hasta que yo venga». Quizá digas: «No hay quien reconozca la cosa, si es necesaria o no, y le digo yo que es necesaria». He aquí que esta cosa está entregada a su corazón; por eso se dijo «y temerás» (allí mismo).
+25:44 Y tu siervo y tu sierva que tengas, de las naciones que están alrededor de ustedes, de ellos comprarán siervo y sierva;
+25:44.1 Y tu siervo y tu sierva que tengas || Si dices: «Si es así, ¿con qué me serviré? De mis siervos no me enseñoreo; de las naciones no heredo, pues me advertiste "no dejarás vivir a ninguna alma". ¿Quién, pues, me servirá?».
+25:44.1* El texto regula una institución que existía en todo el mundo antiguo. Los sabios la fueron limitando; Maimónides escribe que aun con ese siervo la persona recta debe ser compasiva, porque un mismo Dios formó a ambos (Leyes de los siervos 9:8).
+25:44.2 De las naciones || Ellos serán para ti siervos (allí mismo).
+25:44.3 Que están alrededor de ustedes || Y no las que están dentro del límite de su tierra, pues de ellas dije: «no dejarás vivir a ninguna alma».
+25:45 y también de los hijos de los residentes que moran con ustedes, de ellos comprarán, y de su familia que está con ustedes, que engendraron en su tierra; y serán para ustedes en posesión.
+25:45.1 Y también de los hijos de los residentes || Que vinieron de alrededor de ustedes a tomar mujeres en su tierra, y les dieron hijos: el hijo va tras el padre, y no está incluido en «no dejarás vivir», sino que te está permitido comprarlo como siervo (Kidushín 27).
+25:45.2 De ellos comprarán || A ellos los comprarán.
+25:46 Los tendrán como heredad para sus hijos después de ustedes, para heredar posesión; perpetuamente se servirán de ellos; pero de sus hermanos, los hijos de Israel, uno de otro, no te enseñorearás de él con dureza.
+25:46.1 Los tendrán como heredad para sus hijos || Ténganlos en su poder como heredad, para la necesidad de sus hijos después de ustedes. Y no es posible explicar «háganlos heredar a sus hijos»; que, si fuera así, debía escribir vehinjaltem. Vehitnajaltem es como vehitjazaktem, «y se afirmarán en».
+25:46.2 Uno de otro || Para incluir al príncipe con su pueblo y al rey con sus servidores: que no se enseñoreen con dureza.
+25:47 Y cuando alcance la mano de un extranjero residente junto a ti, y empobrezca tu hermano junto a él y se venda al extranjero residente junto a ti, o al tronco de la familia del extranjero,
+25:47.1 La mano de un extranjero residente || Extranjero que es residente; como en el Targum, «incircunciso residente». Y su final lo prueba: «y se venda al extranjero residente».
+25:47.2 Y cuando alcance la mano de un extranjero residente junto a ti || ¿Quién le causó que se enriqueciera? Su unión contigo.
+25:47.3 Y empobrezca tu hermano junto a él || ¿Quién le causó que empobreciera? Su unión con él, porque aprendió de sus obras.
+25:47.4 La familia del extranjero || Es el no judío. Cuando dice «al tronco», es el que se vende al ídolo mismo, para ser su servidor; y no para adorarlo, sino para cortar leña y sacar agua (Sifrá; Bavá Kamá 113).
+25:48 después de haberse vendido, rescate tendrá; uno de sus hermanos lo rescatará,
+25:48.1 Rescate tendrá || Enseguida; no lo dejes que se asimile.
+25:49 o su tío, o el hijo de su tío lo rescatará, o un pariente de su carne, de su familia, lo rescatará, o si alcanza su mano, se rescatará.
+25:50 Contará con el que lo compró desde el año en que se vendió a él hasta el año del jubileo, y será la plata de su venta según el número de años; como los días de un jornalero estará con él.
+25:50.1 Hasta el año del jubileo || Pues toda su compra no fue sino para hacerlo servir hasta el jubileo, ya que en el jubileo sale, como está dicho más abajo: «y saldrá en el año del jubileo». Y del no judío que está bajo tu mano habla la Escritura (Sifrá; Kidushín 16). Y aun así, no vendrás contra él con rodeos, por la profanación del Nombre (Bavá Kamá 113); sino que, cuando venga a rescatarse, será exacto en la cuenta: según lo que corresponde a cada año le descontará el no judío de su precio. Si hubo veinte años desde que se vendió hasta el jubileo, y lo compró por veinte mané, resulta que el no judío compró el servicio de un año por un mané; y si este se quedó con él cinco años y vino a rescatarse, le descontará cinco mané, y le dará el siervo quince mané. Y esto es «será la plata de su venta según el número de años».
+25:50.2 Como los días de un jornalero estará con él || La cuenta que corresponde a cada año contará, como si se hubiera contratado con él cada año por un mané, y le descontará.
+25:51 Si todavía hay muchos años, según ellos devolverá su rescate de la plata de su compra;
+25:51.1 Si todavía hay muchos años || Hasta el jubileo.
+25:51.2 Según ellos || Todo como lo expliqué.
+25:52 y si quedan pocos años hasta el año del jubileo, contará con él; según sus años devolverá su rescate.
+25:53 Como jornalero de año en año estará con él; no se enseñoreará de él con dureza a tus ojos.
+25:53.1 No se enseñoreará de él con dureza a tus ojos || Es decir: y tú viéndolo (Sifrá).
+25:54 Y si no se rescata por estos, saldrá en el año del jubileo, él y sus hijos con él.
+25:54.1 Y si no se rescata por estos || Por estos se rescata, y no se rescata a los seis (Kidushín 15).
+25:54.2 Él y sus hijos con él || El no judío está obligado al alimento de sus hijos.
+25:55 Porque míos son los hijos de Israel como siervos; mis siervos son, que los saqué de la tierra de Egipto; Yo soy el Eterno, su Dios.
+25:55.1 Porque míos son los hijos de Israel como siervos || Mi documento es anterior.
+25:55.2 Yo soy el Eterno, su Dios || Todo el que los somete abajo es como si sometiera arriba (Sifrá).
+26:1 No se harán ídolos, ni estatua ni pilar levantarán para ustedes, y piedra con figuras no pondrán en su tierra para postrarse sobre ella, porque Yo soy el Eterno, su Dios.
+26:1.1 No se harán ídolos || Frente al que se vendió al no judío: que no diga: «Puesto que mi señor descubre desnudeces, también yo como él; puesto que mi señor sirve a los ídolos, también yo como él; puesto que mi señor profana el Shabat, también yo como él». Por eso se dijeron estos versículos. Y también estos pasajes se dijeron en orden. Al principio advirtió sobre el séptimo año; y si codició dinero y se hizo sospechoso del séptimo año, su final es vender sus bienes muebles; por eso puso junto a ello «y cuando vendan algo» (¿qué está escrito allí? «O compres de mano de tu prójimo»: una cosa que se compra de mano en mano). No se arrepintió: al final vende su posesión. No se arrepintió: al final vende su casa. No se arrepintió: al final toma prestado con interés. Todas estas últimas son más duras que las primeras. No se arrepintió: al final se vende a sí mismo. No se arrepintió: no le basta venderse a un israelita, sino incluso a un no judío.
+26:1.2 Piedra con figuras [maskit] || Expresión de cubrir, como en «y cubriré [vesakotí] con mi palma» (Éxodo 33): que cubren el suelo con un piso de piedras.
+26:1.3 Para postrarse sobre ella || Incluso al Cielo; porque postrarse es extendiendo manos y pies, y prohibió la Torá hacerlo así fuera del Santuario (Meguilá 22).
+26:2 Mis Shabatot guardarán y mi Santuario temerán; Yo soy el Eterno».
+26:2.1 Yo soy el Eterno || Fiel para pagar recompensa.

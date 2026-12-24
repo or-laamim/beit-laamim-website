@@ -1,0 +1,383 @@
+# Bereshit · Génesis 1:1–6:8
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+1:1 En el comienzo de crear Dios el cielo y la tierra,
+1:1.1 En el comienzo [bereshit] || Dijo Rabí Yitzjak: No debía empezar la Torá sino desde «este mes será para ustedes» [Éxodo 12], que es el primer mandamiento que se mandó a Israel. ¿Y por qué razón abrió con «en el comienzo»? Porque «la fuerza de sus obras declaró a su pueblo, para darles la heredad de las naciones» (Salmos 111): que, si dicen las naciones del mundo a Israel: «Ustedes son ladrones, que conquistaron las tierras de siete naciones», ellos les dicen: «Toda la tierra es del Santo, bendito sea; Él la creó y la dio a quien le pareció recto. Por su voluntad se la dio a ellos, y por su voluntad la tomó de ellos y nos la dio a nosotros».
+1:1.1* Rashí abre su comentario preguntando por qué la Torá no empieza con una ley. Empieza por el mundo de todos: antes de cualquier pueblo, hay un Creador y una sola tierra, que no es propiedad de nadie más.
+1:1.2 En el comienzo de crear [bereshit bará] || No dice este versículo sino «interprétame», como lo interpretaron nuestros maestros: por la Torá, que se llama «comienzo de su camino» (Proverbios 8), y por Israel, que se llama «comienzo de su producto» (Jeremías 2). Y si vienes a explicarlo según su sentido simple, explícalo así: «en el comienzo de la creación del cielo y la tierra, cuando la tierra estaba desolada y vacía, y había oscuridad, dijo Dios: "Haya luz"». Y no vino el versículo a enseñar el orden de la creación, para decir que estos fueron primero; que, si viniera a enseñar así, debía escribir «al comienzo [barishoná] creó el cielo…», que no tienes reshit en la Escritura que no esté unido a la palabra que le sigue, como «en el comienzo [bereshit] del reinado de Yehoyakim» (allí, 27), «el comienzo de su reino» (Génesis 10), «el comienzo de tu grano» (Deuteronomio 18:4). También aquí dices bereshit bará Elohim como bereshit bero, «en el comienzo de crear». Y se le parece «comienzo de habló el Eterno por Hoshea» (Oseas 1), es decir, el comienzo del hablar del Santo, bendito sea, por Hoshea: «y dijo el Eterno a Hoshea…». Y si dices que vino a enseñar que estos fueron creados primero, y que su explicación es «en el comienzo de todo creó estos», y que tienes versículos que abrevian su expresión y quitan una palabra, como «porque no cerró las puertas de mi vientre» (Job 3), y no explicó quién cerró; y como «cargará la riqueza de Damasco» (Isaías 8), y no explicó quién la cargará; y como «¿acaso arará con bueyes?» (Amós 6), y no explicó «acaso arará una persona con bueyes»; y como «declara desde el comienzo el final» (Isaías 46), y no explicó «declara desde el comienzo de una cosa el final de una cosa»; si es así, asómbrate de ti mismo: que he aquí que las aguas fueron antes, que he aquí que está escrito «y el espíritu de Dios se cernía sobre la faz de las aguas», y todavía no reveló el versículo cuándo fue la creación de las aguas. He aquí que aprendiste que las aguas fueron antes que la tierra. Y además, que el cielo fue creado de fuego y de agua. A tu pesar, el versículo no enseñó nada del orden de lo anterior y lo posterior.
+1:1.2* Rashí lo dice sin rodeos: este capítulo no pretende darnos el orden en que apareció cada cosa. Nos dice de quién es el mundo y para qué.
+1:1.3 Crear Dios [Elohim] || Y no está dicho «creó el Eterno»: que al comienzo subió en su pensamiento crearlo con el atributo del juicio; vio que el mundo no se sostiene, y adelantó el atributo de la misericordia y lo asoció con el atributo del juicio. Y esto es lo que está escrito: «el día en que hizo el Eterno Dios tierra y cielo» [2:4].
+1:2 la tierra estaba desolada y vacía, y había oscuridad sobre la faz del abismo, y el espíritu de Dios se cernía sobre la faz de las aguas,
+1:2.1 Desolada y vacía [tohu vavohu] || Tohu es expresión de asombro y pasmo: que una persona se asombra y se pasma del vacío que hay en ella.
+1:2.2 Desolada [tohu] || אשטורדי״שון [aturdimiento] en laaz.
+1:2.3 Vacía [bohu] || Expresión de vaciedad y desolación.
+1:2.4 Sobre la faz del abismo || Sobre la faz de las aguas que estaban sobre la tierra.
+1:2.5 Y el espíritu de Dios se cernía || El trono de la gloria estaba de pie en el aire y se cernía sobre la faz de las aguas por el espíritu de la boca del Santo, bendito sea, y por su dicho, como una paloma que se cierne sobre el nido, אקוב״טיר [cubrir] en laaz.
+1:3 dijo Dios: «Haya luz». Y hubo luz.
+1:4 Vio Dios la luz, que era buena, y separó Dios entre la luz y la oscuridad.
+1:4.1 Vio Dios la luz, que era buena, y separó || También en esto necesitamos las palabras de la Agadá: vio que no es digna de que la usen los malvados, y la separó para los justos, para lo que está por venir. Y según su sentido simple, explícalo así: vio que era buena, y que no es bueno para ella y para la oscuridad que se usen mezcladas; y fijó a esta su límite en el día, y a esta su límite en la noche.
+1:5 Llamó Dios a la luz «día», y a la oscuridad llamó «noche». Y fue tarde y fue mañana, día uno.
+1:5.1 Día uno || Según el orden de la expresión del pasaje debía escribir «día primero», como está escrito en los demás días: segundo, tercero, cuarto. ¿Por qué escribió «uno»? Porque estaba el Santo, bendito sea, solo en su mundo, que no fueron creados los ángeles hasta el día segundo. Así se explica en Bereshit Rabá.
+1:6 Dijo Dios: «Haya una bóveda en medio de las aguas, y separe entre aguas y aguas».
+1:6.1 Haya una bóveda [rakía] || Que se fortalezca la bóveda. Que, aunque el cielo fue creado en el día primero, todavía estaba húmedo, y se cuajó en el segundo por la reprensión del Santo, bendito sea, al decir: «Haya una bóveda». Y esto es lo que está escrito (Job 26): «las columnas del cielo se debilitaban», todo el día primero; y en el segundo, «se pasmaron por su reprensión», como una persona que se pasma y se queda de pie por la reprensión del que la asusta.
+1:6.2 En medio de las aguas || En el centro de las aguas: que hay separación entre las aguas de arriba y la bóveda, como entre la bóveda y las aguas que están sobre la tierra. He aquí que aprendiste que están colgadas del dicho del Rey.
+1:7 Hizo Dios la bóveda y separó entre las aguas que estaban debajo de la bóveda y las aguas que estaban encima de la bóveda. Y fue así.
+1:7.1 Hizo Dios la bóveda || La arregló en su lugar, y este es su hacer, como «y hará [arreglará] sus uñas» (Deuteronomio 21).
+1:7.2 Encima de la bóveda || No está dicho «sobre la bóveda», sino «encima de la bóveda», porque están colgadas en el aire. ¿Y por qué no está dicho «que era bueno» en el día segundo? Porque no estaba acabada la obra de las aguas hasta el día tercero, y he aquí que empezó en ella el segundo; y una cosa que no está acabada no está en su plenitud y en su bien. Y en el tercero, en que se acabó la obra de las aguas y empezó y acabó otra obra, repitió en él «que era bueno» dos veces: una por el acabado de la obra del segundo, y una por el acabado de la obra del día.
+1:8 Llamó Dios a la bóveda «cielo». Y fue tarde y fue mañana, día segundo.
+1:8.1 Llamó Dios a la bóveda «cielo» [shamáyim] || «Carga agua» [sa máyim]; «allí hay agua» [sham máyim]; «fuego y agua» [esh umáyim]: que los mezcló uno con otro e hizo de ellos el cielo.
+1:9 Dijo Dios: «Júntense las aguas de debajo del cielo en un solo lugar, y véase lo seco». Y fue así.
+1:9.1 Júntense las aguas || Que estaban extendidas sobre la faz de toda la tierra, y las juntó en el océano, que es el mar grande entre todos los mares.
+1:10 Llamó Dios a lo seco «tierra», y a la reunión de las aguas llamó «mares». Y vio Dios que era bueno.
+1:10.1 Llamó «mares» || ¿Y no es un solo mar? Sino que no se parece el sabor del pescado que sube del mar en Ako al sabor del pescado que sube del mar en Hispania.
+1:11 Dijo Dios: «Vista la tierra verdor, hierba que siembre semilla, árbol de fruto que haga fruto según su especie, que su semilla esté en él, sobre la tierra». Y fue así.
+1:11.1 Vista la tierra verdor [deshe], hierba [ésev] || Ni deshe es lo mismo que ésev, ni ésev es lo mismo que deshe. Y no era propio de la lengua de la Escritura decir «vista hierba la tierra», que las especies de verdor son distintas, y cada una por sí misma se llama «la hierba tal»; y no es expresión del que habla decir «el verdor tal», que deshe es la vestidura de la tierra cuando se llena de hierbas.
+1:11.2 Vista la tierra verdor || Llénese y cúbrase con vestidura de hierbas. En lengua laaz el deshe se llama ארבריץ [herbaje], todas mezcladas; y cada raíz por sí misma se llama ésev.
+1:11.3 Que siembre semilla || Que crezca en ella su semilla, para sembrar de ella en otro lugar.
+1:11.4 Árbol de fruto || Que sea el sabor del árbol como el sabor del fruto. Y ella no hizo así, sino «y sacó la tierra… árbol que hace fruto», y no que el árbol fuera fruto. Por eso, cuando fue maldecido Adam por su culpa, también ella fue tomada en cuenta por su culpa y fue maldecida.
+1:11.5 Que su semilla esté en él || Son los granos de cada fruto, de los que brota el árbol cuando los plantan.
+1:12 Sacó la tierra verdor, hierba que siembra semilla según su especie, y árbol que hace fruto, que su semilla está en él, según su especie. Y vio Dios que era bueno.
+1:12.1 Sacó la tierra… || Aunque no está dicho «según su especie» de las hierbas en su mandato, oyeron que se mandó a los árboles sobre esto, y tomaron para sí un «con más razón», como se explica en la Agadá en «La matanza de los animales comunes» [Julín].
+1:13 Y fue tarde y fue mañana, día tercero.
+1:14 Dijo Dios: «Haya luminarias en la bóveda del cielo, para separar entre el día y la noche; y sean por señales, por tiempos señalados, por días y por años;
+1:14.1 Haya luminarias… || Desde el día primero fueron creadas, y en el cuarto les mandó colgarse en la bóveda. Y así todo lo nacido del cielo y de la tierra fue creado desde el día primero, y cada uno fue fijado en el día en que se decretó sobre él. Es lo que está escrito: «et el cielo», para incluir lo nacido de él; «y et la tierra», para incluir lo nacido de ella.
+1:14.2 Haya luminarias [meorot] || Está escrito sin vav [como «maldición», meerá], porque es día de maldición, en que cae el garrotillo en los niños. Es lo que se enseñó: en el cuarto ayunaban por el garrotillo, para que no cayera en los niños.
+1:14.3 Para separar entre el día y la noche || Desde que fue escondida la primera luz. Pero en los siete días de la creación sirvieron la luz y la oscuridad primeras juntas, tanto de día como de noche.
+1:14.4 Y sean por señales || Cuando las luminarias se eclipsan es mala señal para el mundo, como está dicho: «de las señales del cielo no se quiebren» (Jeremías 10): cuando hacen la voluntad del Santo, bendito sea, no tienen que preocuparse del castigo.
+1:14.5 Por tiempos señalados || Por lo que está por venir: que iba a mandarse a Israel sobre los tiempos señalados [las fiestas], y ellos se cuentan desde el nacimiento de la luna.
+1:14.6 Por días || El servicio del sol es medio día, y el servicio de la luna es su mitad: he aquí un día entero.
+1:14.7 Y por años || Al cabo de trescientos sesenta y cinco días (otra versión: y un cuarto de día) terminan su recorrido por las doce constelaciones que los sirven, y esto es un año; y vuelven y empiezan otra vez a rodear en la esfera como su primer recorrido.
+1:15 y sean por luminarias en la bóveda del cielo, para alumbrar sobre la tierra». Y fue así.
+1:15.1 Y sean por luminarias || También servirán para esto: que alumbren al mundo.
+1:16 Hizo Dios las dos luminarias grandes: la luminaria grande para dominio del día y la luminaria pequeña para dominio de la noche, y las estrellas.
+1:16.1 Las luminarias grandes || Iguales fueron creadas, y fue disminuida la luna porque acusó y dijo: «No es posible que dos reyes usen una sola corona».
+1:16.2 Y las estrellas || Porque disminuyó a la luna, aumentó sus huestes para apaciguar su ánimo.
+1:16.2* Hasta con la luna, Dios corrige y enseguida consuela.
+1:17 Y las puso Dios en la bóveda del cielo para alumbrar sobre la tierra,
+1:18 para dominar en el día y en la noche y para separar entre la luz y la oscuridad. Y vio Dios que era bueno.
+1:19 Y fue tarde y fue mañana, día cuarto.
+1:20 Dijo Dios: «Pululen las aguas de pululantes, ser vivo, y aves que vuelen sobre la tierra, sobre la faz de la bóveda del cielo».
+1:20.1 Ser vivo || Que haya en ellos vida.
+1:20.2 Pululantes [shérets] || Toda cosa viva que no es alta de la tierra se llama shérets: entre lo que vuela, como las moscas; entre los insectos, como las hormigas, los escarabajos y los gusanos; entre las criaturas, como la comadreja, el ratón, el lagarto y semejantes a ellos; y todos los peces.
+1:21 Creó Dios los grandes monstruos marinos y todo ser vivo que se mueve, de los que pulularon las aguas, según sus especies, y toda ave de ala según su especie. Y vio Dios que era bueno.
+1:21.1 Los monstruos marinos || Peces grandes que hay en el mar. Y en palabras de la Agadá, es el Leviatán y su pareja, que los creó macho y hembra, y mató a la hembra y la saló para los justos, para lo que está por venir: que, si hubieran fructificado y se hubieran multiplicado, no se sostendría el mundo ante ellos.
+1:21.2 Ser vivo || Que hay en él vida.
+1:22 Los bendijo Dios, diciendo: «Fructifiquen y multiplíquense, y llenen las aguas en los mares, y el ave se multiplique en la tierra».
+1:22.1 Los bendijo || Porque los disminuyen, y cazan de ellos y los comen, necesitaron bendición. Y también los animales necesitaron bendición; pero por la serpiente, que iba a ser maldecida, por eso no los bendijo, para que no estuviera ella incluida.
+1:22.2 Fructifiquen [perú] || Expresión de fruto [perí]; es decir, hagan frutos.
+1:22.3 Y multiplíquense || Si no hubiera dicho sino «fructifiquen», uno engendraría a uno y no más; y vino «y multiplíquense»: que uno engendre a muchos.
+1:23 Y fue tarde y fue mañana, día quinto.
+1:24 Dijo Dios: «Saque la tierra ser vivo según su especie: ganado, reptil y animal de la tierra según su especie». Y fue así.
+1:24.1 Saque la tierra || Es lo que expliqué: que todo fue creado desde el día primero, y no necesitaron sino sacarlos.
+1:24.2 Ser vivo || Que hay en él vida.
+1:24.3 Y reptil [rémes] || Son los pululantes, que son bajos y se mueven sobre la tierra, y parece como si se arrastraran, que no se reconoce su andar. Toda expresión de rémes y shérets es en nuestra lengua קונמו״בריש [que se mueven].
+1:25 Hizo Dios al animal de la tierra según su especie, al ganado según su especie y a todo reptil del suelo según su especie. Y vio Dios que era bueno.
+1:25.1 Hizo || Los arregló con su forma y con su estatura.
+1:26 Dijo Dios: «Hagamos al hombre a nuestra imagen, como nuestra semejanza, y dominen sobre el pez del mar, sobre el ave del cielo, sobre el ganado, sobre toda la tierra y sobre todo reptil que se mueve sobre la tierra».
+1:26.1 Hagamos al hombre || La humildad del Santo, bendito sea, aprendimos de aquí: porque el hombre es a semejanza de los ángeles, y tendrían celos de él, por eso se aconsejó con ellos. Y cuando juzga a los reyes, se aconseja con su corte, que así encontramos con Ajav, que le dijo Mijá: «Vi al Eterno sentado sobre su trono, y todo el ejército del cielo de pie ante Él, a su derecha y a su izquierda» (1 Reyes 22). ¿Y acaso hay derecha e izquierda ante Él? Sino que unos se inclinan a la derecha, para el mérito, y otros se inclinan a la izquierda, para la culpa. Y así, «por decreto de los vigilantes es la sentencia, y por dicho de los santos la petición» (Daniel 4). También aquí, de su corte tomó permiso. Les dijo: «Hay entre los de arriba quien es como mi semejanza; si no hay como mi semejanza entre los de abajo, he aquí que hay celos en la obra de la creación».
+1:26.2 Hagamos al hombre || Aunque no lo ayudaron en su formación, y hay lugar para que los herejes tomen dominio, no se detuvo el versículo de enseñar buena conducta y el atributo de la humildad: que el grande se aconseje y tome permiso del pequeño. Y si hubiera escrito «haré al hombre», no aprenderíamos que hablaba con su tribunal, sino consigo mismo. Y la respuesta a los herejes la escribió a su lado: «y creó [Dios] al hombre», y no escribió «y crearon».
+1:26.2* Prefirió el riesgo de ser mal entendido antes que dejar de enseñar humildad: hasta el más grande consulta a los pequeños.
+1:26.3 A nuestra imagen || Con nuestro molde.
+1:26.4 Como nuestra semejanza || Para entender y razonar.
+1:26.5 Y dominen [veyirdú] sobre el pez del mar || Hay en esta expresión la de dominar [ridui] y la de descender [yeridá]: si lo merece, domina sobre los animales y el ganado; si no lo merece, se hace bajo ante ellos, y el animal gobierna sobre él.
+1:27 Creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó.
+1:27.1 Creó Dios al hombre a su imagen || Con el molde hecho para él: que todo fue creado con el dicho, y él fue creado con las manos, como está dicho: «y pusiste sobre mí tu palma» (Salmos 139). Fue hecho con un sello, como la moneda que se hace por medio de un cuño, que llaman קוי״ן [cuño] en laaz. Y así dice: «se vuelve como el barro del sello» (Job 38).
+1:27.2 A imagen de Dios lo creó || Te explicó que aquella imagen arreglada para él es la imagen de la figura de su Formador.
+1:27.2* «El hombre», dice, y no un pueblo ni otro: toda persona lleva esa imagen.
+1:27.3 Varón y hembra los creó || Y más adelante dice: «y tomó uno de sus costados…» (Génesis 2). El Midrash de Agadá: lo creó de dos rostros en la primera creación, y después lo dividió. Y el sentido simple del versículo: aquí te hizo saber que fueron creados los dos en el sexto, y no te explicó cómo fue su creación, y te lo explicó en otro lugar.
+1:28 Los bendijo Dios, y les dijo Dios: «Fructifiquen y multiplíquense, llenen la tierra y sométanla; dominen sobre el pez del mar, sobre el ave del cielo y sobre todo animal que se mueve sobre la tierra».
+1:28.1 Y sométanla [vejivshuha] || Falta la vav, para enseñarte que el varón somete a la hembra, para que no sea salidora; y además para enseñarte que el varón, cuyo modo es conquistar, está mandado sobre el fructificar y multiplicarse, y no la mujer.
+1:28.1* Rashí trae aquí la costumbre y la ley de su tiempo. En el versículo, la bendición y el encargo se dicen a los dos juntos: «los bendijo», «les dijo».
+1:29 Dijo Dios: «He aquí que les di toda hierba que siembra semilla, que está sobre la faz de toda la tierra, y todo árbol en que hay fruto de árbol que siembra semilla: para ustedes será por comida;
+1:29.1 Para ustedes será por comida, y para todo animal de la tierra || Igualó con ellos al ganado y a los animales en cuanto a la comida, y no permitió a Adam y a su mujer matar una criatura y comer carne, sino que «toda hierba verde» comerían juntos todos. Y cuando vinieron los hijos de Noaj les permitió la carne, como está dicho: «todo lo que se mueve, que vive…, como la hierba verde», que permití al primer hombre, «les di todo» [9:3].
+1:30 y para todo animal de la tierra, para toda ave del cielo y para todo lo que se mueve sobre la tierra, en que hay ser vivo, toda hierba verde por comida». Y fue así.
+1:31 Vio Dios todo lo que hizo, y he aquí que era muy bueno. Y fue tarde y fue mañana, el día sexto.
+1:31.1 El día sexto || Añadió una he en «el sexto», en el acabado de la obra de la creación, para decir que puso condición con ellos: con tal de que reciba Israel sobre sí los cinco libros de la Torá. Otra explicación: «el día sexto»: todos estaban colgados en espera hasta «el día sexto», que es el seis de Siván, preparado para la entrega de la Torá.
+2:1 Fueron acabados el cielo y la tierra y todo su ejército.
+2:2 Acabó Dios en el día séptimo su obra que hizo, y cesó en el día séptimo de toda su obra que hizo.
+2:2.1 Acabó Dios en el día séptimo || Rabí Shimón dice: Carne y sangre, que no conoce sus tiempos y sus instantes, tiene que añadir de lo común a lo santo; el Santo, bendito sea, que conoce sus tiempos y sus instantes, entró en él como el grueso de un cabello, y pareció como si acabara en el mismo día. Otra explicación: ¿qué le faltaba al mundo? Descanso. Vino el Shabat, vino el descanso; se acabó y se terminó la obra.
+2:2.1* El descanso no es lo que sobra después del trabajo: es la última cosa que Dios creó, y sin ella el mundo estaba incompleto.
+2:3 Bendijo Dios el día séptimo y lo santificó, porque en él cesó de toda su obra que creó Dios para hacer.
+2:3.1 Bendijo… y lo santificó || Lo bendijo con el maná: que todos los días de la semana bajaba para ellos un ómer por cabeza, y en el sexto, pan doble; y lo santificó con el maná: que no bajó nada en Shabat. Y el versículo está escrito por lo que está por venir.
+2:3.2 Que creó Dios para hacer || La obra que era digna de hacerse en Shabat, la dobló y la hizo en el sexto, como se explica en Bereshit Rabá.
+2:4 Estos son los nacidos del cielo y de la tierra cuando fueron creados, el día en que hizo el Eterno Dios tierra y cielo.
+2:4.1 Estos || Los dichos arriba.
+2:4.2 Los nacidos del cielo y de la tierra cuando fueron creados [behibaream], el día en que hizo el Eterno || Te enseñó que todos fueron creados en el primero. Otra explicación: behibaream: «con la he los creó» [behé beraam], como está dicho: «porque en Yah, el Eterno, está la roca de los mundos» (Isaías 26): con estas dos letras del nombre [yod y he] formó dos mundos; y te enseñó aquí que este mundo fue creado con la he. Insinuó que [los malvados] bajarán abajo, a ver la fosa, como esta he, que está cerrada por todos los lados y abierta por abajo, para bajar por allí.
+2:5 Y todo arbusto del campo todavía no estaba en la tierra, y toda hierba del campo todavía no brotaba, porque no había hecho llover el Eterno Dios sobre la tierra, y hombre no había para trabajar el suelo;
+2:5.1 Todavía no estaba en la tierra || Todo térem de la Escritura es expresión de «todavía no», y no es expresión de «antes de», y no se puede hacer de él un verbo, para decir hitrim, como se dice hikdim [«adelantó»]. Y esto lo prueba, y también otro, «que todavía no [térem] temen» (Éxodo 9): aún no temen. Y también este explícalo «aún no estaba en la tierra»: cuando se acabó la creación del mundo en el sexto, antes de que fuera creado el hombre, «y toda hierba del campo todavía no brotaba»: aún no había brotado. Y en el tercero, en que está escrito «sacó la tierra», no salieron, sino que estuvieron de pie a la entrada del suelo hasta el día sexto.
+2:5.2 Porque no había hecho llover || ¿Y por qué razón no hizo llover? Porque «hombre no había para trabajar el suelo», y no había quien reconociera el bien de las lluvias; y cuando vino el hombre y supo que son una necesidad para el mundo, oró por ellas y bajaron, y brotaron los árboles y las hierbas.
+2:5.2* La lluvia estaba lista y esperaba a alguien que supiera agradecerla.
+2:5.3 El Eterno Dios || «El Eterno» es su nombre; «Dios», que es gobernante y juez sobre todo. Y así es la explicación de esto en todo lugar, según su sentido simple: el Eterno, que es Dios.
+2:6 y un vapor subía de la tierra y regaba toda la faz del suelo.
+2:6.1 Y un vapor subía || En cuanto a la creación del hombre: hizo subir el abismo y regó las nubes para remojar el polvo, y fue creado el hombre; como el que amasa, que pone agua y después amasa la masa. También aquí: «y regaba», y después «y formó».
+2:7 Formó el Eterno Dios al hombre, polvo del suelo, e insufló en su nariz aliento de vida, y fue el hombre un ser vivo.
+2:7.1 Formó [vayítser] || Dos formaciones [dos yod]: formación para este mundo y formación para la resurrección de los muertos. Pero en el ganado, que no se levanta a juicio, no se escribieron en su formación dos letras yod.
+2:7.2 Polvo del suelo || Juntó su polvo de todo el suelo, de los cuatro vientos: que en todo lugar en que muera, allí lo reciba para sepultura. Otra explicación: tomó su polvo del lugar del que está dicho «altar de tierra harás para mí» (Éxodo 20): «Ojalá le sea expiación y pueda sostenerse».
+2:7.2* Polvo de los cuatro rincones del mundo: nadie puede decir que su barro es mejor que el de otro (Sanhedrín 38).
+2:7.3 E insufló en su nariz || Lo hizo de los de abajo y de los de arriba: el cuerpo, de los de abajo, y el alma, de los de arriba. Porque en el día primero fueron creados cielo y tierra; en el segundo creó la bóveda, para los de arriba; en el tercero, «véase lo seco», para los de abajo; en el cuarto creó las luminarias, para los de arriba; en el quinto, «pululen las aguas», para los de abajo. Hizo falta en el sexto crear en él de los de arriba y de los de abajo; y si no, hay celos en la obra de la creación, que serían unos más que otros en la creación de un día.
+2:7.4 Un ser vivo || También el ganado y los animales se llaman «ser vivo», pero este del hombre es el más vivo de todos, que se le añadió conocimiento y habla.
+2:8 Plantó el Eterno Dios un huerto en Eden, al oriente, y puso allí al hombre que formó.
+2:8.1 Al oriente || En el oriente de Eden plantó el huerto. Y si dices: he aquí que ya está escrito «y creó al hombre…»: vi en la enseñanza de Rabí Eliézer, hijo de Rabí Yosé el galileo, sobre las treinta y dos reglas con que se interpreta la Torá, y esta es una de ellas: una regla general a la que sigue un hecho, este es el detalle de la primera. «Y creó al hombre»: esta es la regla general; dejó sin decir de dónde fue su creación y dejó sin decir sus hechos. Volvió y explicó: «y formó el Eterno Dios…», y le hizo brotar el huerto de Eden, y lo puso en el huerto de Eden, e hizo caer sobre él un sueño profundo. El que oye piensa que es otro hecho, y no es sino el detalle del primero. Y así con el ganado volvió y escribió: «y formó el Eterno… del suelo todo animal del campo», para explicar «y los trajo al hombre» para ponerles nombre, y para enseñar sobre las aves, que fueron creadas del lodo.
+2:9 Hizo brotar el Eterno Dios del suelo todo árbol agradable a la vista y bueno para comer, y el árbol de la vida en medio del huerto, y el árbol del conocimiento del bien y del mal.
+2:9.1 Hizo brotar || En cuanto al huerto habla el versículo.
+2:9.2 En medio del huerto || En el centro.
+2:10 Y un río salía de Eden para regar el huerto, y de allí se separaba y se hacía cuatro cabezas.
+2:11 El nombre del uno es Pishón; es el que rodea toda la tierra de Javilá, donde está el oro;
+2:11.1 Pishón || Es el Nilo, el río de Egipto. Y porque sus aguas se bendicen y suben y riegan la tierra se llama Pishón, como «y se multiplican [ufashu] sus jinetes» (Habacuc 1). Otra explicación: Pishón, porque hace crecer lino [pishtán], como está dicho de Egipto (Isaías 19): «y se avergonzarán los que trabajan el lino».
+2:12 y el oro de aquella tierra es bueno; allí está el bedólaj y la piedra de ónice.
+2:13 Y el nombre del segundo río es Guijón; es el que rodea toda la tierra de Kush.
+2:13.1 Guijón || Que iba y rugía, y su rugido era muy grande, como «cuando cornee [yigaj]» (Éxodo 21): que cornea y va y ruge.
+2:14 Y el nombre del tercer río es Jidékel; es el que va al oriente de Ashur. Y el cuarto río es el Eufrates.
+2:14.1 Jidékel || Que sus aguas son agudas [jadín] y ligeras [kalín].
+2:14.2 El Eufrates [Perat] || Que sus aguas fructifican [parín] y se multiplican y dan salud a la persona. Kush y Ashur todavía no existían, y el versículo los escribió por lo que estaba por venir.
+2:14.3 Al oriente de Ashur || Hacia el lado oriental de Ashur.
+2:14.4 Es el Eufrates || El más importante de todos, que se menciona por la tierra de Israel.
+2:15 Tomó el Eterno Dios al hombre y lo puso en el huerto de Eden para trabajarlo y para guardarlo.
+2:15.1 Tomó || Lo tomó con palabras hermosas y lo persuadió a entrar (Bereshit Rabá).
+2:16 Mandó el Eterno Dios al hombre, diciendo: «De todo árbol del huerto comer, comerás;
+2:17 y del árbol del conocimiento del bien y del mal no comerás, porque el día en que comas de él morir, morirás».
+2:18 Dijo el Eterno Dios: «No es bueno que el hombre esté solo; le haré una ayuda frente a él».
+2:18.1 No es bueno que… || Para que no digan: «Son dos autoridades: el Santo, bendito sea, es único entre los de arriba y no tiene pareja, y este es único entre los de abajo y no tiene pareja» (Bereshit Rabá).
+2:18.2 Una ayuda frente a él || Si lo merece, ayuda; si no lo merece, frente a él, para pelear.
+2:19 Formó el Eterno Dios del suelo todo animal del campo y toda ave del cielo, y los trajo al hombre para ver cómo lo llamaría; y todo lo que lo llamara el hombre, al ser vivo, ese es su nombre.
+2:19.1 Formó del suelo || Es la formación y es el hacer dicho arriba: «hizo Dios al animal de la tierra…»; sino que vino y explicó que las aves fueron creadas del lodo: porque dijo arriba que fueron creadas del agua, y aquí dijo que fueron creadas de la tierra (Julín 27). Y además te enseñó aquí que en la hora de su formación, enseguida, en aquel día, los trajo al hombre para ponerles nombre. Y en palabras de la Agadá, esta «formación» [yetsirá] es expresión de dominio y conquista, como «cuando sities [tatsur] una ciudad» (Deuteronomio 20): que los sometió bajo la mano del hombre (Bereshit Rabá).
+2:19.2 Y todo lo que lo llamara el hombre, al ser vivo… || Voltéalo y explícalo: todo ser vivo al que el hombre le pusiera nombre, ese es su nombre para siempre.
+2:20 Puso el hombre nombres a todo el ganado, al ave del cielo y a todo animal del campo; y para el hombre no halló ayuda frente a él.
+2:20.1 Y para el hombre no halló ayuda; e hizo caer el Eterno Dios un sueño profundo || Cuando los trajo, los trajo ante él, cada especie, macho y hembra. Dijo: «Todos tienen pareja, y yo no tengo pareja». Enseguida, «e hizo caer» (Bereshit Rabá).
+2:21 E hizo caer el Eterno Dios un sueño profundo sobre el hombre, y durmió; y tomó uno de sus costados y cerró con carne su lugar.
+2:21.1 De sus costados [mitsalotav] || De sus lados, como «y para el costado [tsela] del Santuario» (Éxodo 26). Esto es lo que dijeron: de dos rostros fueron creados (Eruvín 18).
+2:21.1* No una «costilla», sino un lado entero: dos mitades de una misma persona, puestas ahora una frente a la otra.
+2:21.2 Y cerró || El lugar del corte.
+2:21.3 Y durmió; y tomó || Para que no viera el trozo de carne del que fue creada, y ella se hiciera despreciable para él.
+2:22 Construyó el Eterno Dios el costado que tomó del hombre en mujer, y la trajo al hombre.
+2:22.1 Construyó || Como una construcción: ancha por abajo y angosta por arriba, para recibir al hijo; como un granero de trigo, que es ancho por abajo y angosto por arriba, para que no pese su carga sobre sus paredes.
+2:22.2 Construyó el costado en mujer || Para que fuera mujer, como «y lo hizo Guidón en efod» (Jueces 8), para que fuera efod.
+2:23 Y dijo el hombre: «Esta, esta vez, hueso de mis huesos y carne de mi carne. A esta se llamará mujer, porque del hombre fue tomada esta».
+2:23.1 Esta, esta vez || Enseña que buscó Adam entre todo el ganado y los animales, y no se tranquilizó su ánimo con ellos (Yevamot 63).
+2:23.2 A esta se llamará mujer [ishá], porque del hombre [ish]… || Una expresión cae sobre la otra. De aquí [se aprende] que fue creado el mundo con la lengua santa (Bereshit Rabá).
+2:24 Por eso dejará el hombre a su padre y a su madre, y se apegará a su mujer, y serán una sola carne.
+2:24.1 Por eso dejará el hombre || El espíritu santo dice así, para prohibir a los hijos de Noaj las uniones prohibidas (Sanhedrín 57).
+2:24.2 Una sola carne || El hijo se forma por medio de los dos, y allí se hace su carne una (allí, 58).
+2:25 Y estaban los dos desnudos, el hombre y su mujer, y no se avergonzaban.
+2:25.1 Y no se avergonzaban || Que no conocían el modo del recato, para distinguir entre el bien y el mal. Y aunque se le dio conocimiento para poner nombres, no se le dio el mal impulso hasta que comió del árbol, y entró en él el mal impulso, y supo qué hay entre el bien y el mal (Bereshit Rabá).
+3:1 Y la serpiente era astuta, más que todo animal del campo que hizo el Eterno Dios. Dijo a la mujer: «¿Acaso dijo Dios: "No coman de ningún árbol del huerto"?».
+3:1.1 Y la serpiente era astuta || ¿Qué tiene que ver esto aquí? Debía seguir: «e hizo para Adam y para su mujer túnicas de piel y los vistió». Sino que te enseñó por qué motivo saltó la serpiente sobre ellos: los vio desnudos y unidos a la vista de todos, y la deseó.
+3:1.2 Astuta, más que todo || Según su astucia y su grandeza fue su caída: «astuta, más que todo», «maldita, más que todo» (Bereshit Rabá).
+3:1.3 ¿Acaso dijo…? || «Quizá les dijo: "No coman de ningún…"». Y aunque los veía comer de los demás frutos, le multiplicó las palabras para que le respondiera, y llegar a hablar de aquel árbol.
+3:2 Dijo la mujer a la serpiente: «Del fruto de los árboles del huerto comeremos;
+3:3 y del fruto del árbol que está en medio del huerto dijo Dios: "No coman de él ni lo toquen, no sea que mueran"».
+3:3.1 Ni lo toquen || Añadió al mandato; por eso vino a quitar. Es lo que está dicho: «no añadas a sus palabras» (Proverbios 30).
+3:3.1* También exagerar lo prohibido hace daño: cuando la cerca se confunde con la ley, al caer la cerca parece que cayó todo.
+3:4 Dijo la serpiente a la mujer: «Morir, no morirán;
+3:4.1 Morir, no morirán || La empujó hasta que lo tocó. Le dijo: «Así como no hay muerte por tocar, así no hay muerte por comer» (Bereshit Rabá).
+3:5 porque sabe Dios que el día en que coman de él se abrirán sus ojos, y serán como Dios, conocedores del bien y del mal».
+3:5.1 Porque sabe || Todo artesano odia a los de su oficio: «Del árbol comió y creó el mundo» (Bereshit Rabá).
+3:5.2 Y serán como Dios || Formadores de mundos (Bereshit Rabá).
+3:6 Vio la mujer que el árbol era bueno para comer, y que era deseo para los ojos, y agradable el árbol para dar entendimiento; y tomó de su fruto y comió, y dio también a su marido con ella, y comió.
+3:6.1 Vio la mujer || Vio las palabras de la serpiente, le agradaron y le creyó (Bereshit Rabá).
+3:6.2 Que el árbol era bueno || Para ser como Dios.
+3:6.3 Y que era deseo para los ojos || Como le dijo: «se abrirán sus ojos».
+3:6.4 Y agradable para dar entendimiento || Como le dijo: «conocedores del bien y del mal».
+3:6.5 Y dio también a su marido || Para que no muriera ella y viviera él, y se casara con otra.
+3:6.6 También || Para incluir al ganado y a los animales.
+3:7 Se abrieron los ojos de los dos y supieron que estaban desnudos; y cosieron hojas de higuera y se hicieron ceñidores.
+3:7.1 Se abrieron… || En cuanto a la sabiduría habló el versículo, y no en cuanto a ver propiamente; y el final del versículo lo prueba.
+3:7.2 Y supieron que estaban desnudos || También el ciego sabe cuando está desnudo. Sino, ¿qué es «y supieron que estaban desnudos»? Un solo mandamiento tenían en su mano, y se desnudaron de él (Bereshit Rabá).
+3:7.3 Hojas de higuera || Es el árbol del que comieron: con la cosa con que se dañaron, con ella se repararon (Sanhedrín 70); pero los demás árboles les impidieron tomar de sus hojas. ¿Y por qué no se publicó cuál fue el árbol? Porque no quiere el Santo, bendito sea, afligir a una criatura: que no la avergüencen y digan: «Por este fue castigado el mundo». Midrash de Rabí Tanjumá.
+3:7.3* Si Dios cuida el nombre de un árbol para que no lo señalen, cuánto más hay que cuidar el nombre de una persona.
+3:8 Oyeron la voz del Eterno Dios que andaba en el huerto hacia el viento del día; y se escondió el hombre, y su mujer, de ante el Eterno Dios, en medio de los árboles del huerto.
+3:8.1 Oyeron || Hay muchos Midrashim de Agadá, y ya los ordenaron nuestros maestros en su lugar, en Bereshit Rabá y en los demás Midrashim; y yo no vine sino para el sentido simple de la Escritura y para la Agadá que asienta las palabras de la Escritura, cada cosa dicha en su lugar. «Oyeron»: ¿qué oyeron? Oyeron la voz del Santo, bendito sea, que andaba en el huerto.
+3:8.1* Aquí Rashí declara su método: el sentido simple, y del Midrash sólo lo que ayuda a leer el versículo.
+3:8.2 Hacia el viento del día || Hacia aquel lado en que el sol entra, y es el occidental: que hacia la tarde el sol está en el occidente; y ellos pecaron en la hora décima (Sanhedrín 38).
+3:9 Llamó el Eterno Dios al hombre y le dijo: «¿Dónde estás?».
+3:9.1 ¿Dónde estás? || Sabía dónde estaba, sino que [lo dijo] para entrar con él en palabras, para que no se asustara de responder si lo castigaba de repente (Bereshit Rabá). Y así a Kayin le dijo: «¿Dónde está Hével, tu hermano?» (Génesis 4); y así a Bilam: «¿Quiénes son estos hombres contigo?» (Números 22), para entrar con ellos en palabras; y así a Jizkiyahu, con los enviados de Merodaj Baladán.
+3:9.1* La primera pregunta de la Torá no es un reproche, es una puerta abierta.
+3:10 Y dijo: «Tu voz oí en el huerto, y temí, porque desnudo estoy, y me escondí».
+3:11 Y dijo: «¿Quién te declaró que estás desnudo? ¿Del árbol del que te mandé no comer de él comiste?».
+3:11.1 ¿Quién te declaró? || ¿De dónde sabes qué vergüenza hay en estar desnudo?
+3:11.2 ¿Del árbol? || Con asombro.
+3:12 Dijo el hombre: «La mujer que pusiste conmigo, ella me dio del árbol, y comí».
+3:12.1 Que pusiste conmigo || Aquí negó el bien [recibido] (Avodá Zará 5).
+3:13 Dijo el Eterno Dios a la mujer: «¿Qué es esto que hiciste?». Dijo la mujer: «La serpiente me engañó, y comí».
+3:13.1 Me engañó [hishiani] || Me hizo errar, como «que no los engañe [yashí] Jizkiyahu» (2 Crónicas 32).
+3:14 Dijo el Eterno Dios a la serpiente: «Porque hiciste esto, maldita tú más que todo el ganado y más que todo animal del campo; sobre tu vientre andarás y polvo comerás todos los días de tu vida.
+3:14.1 Porque hiciste esto || De aquí [se aprende] que no se busca el mérito del que incita. Que, si le hubiera preguntado: «¿Por qué hiciste esto?», podía responder: «Las palabras del Maestro y las palabras del alumno, ¿las palabras de quién se oyen?» (Sanhedrín 29).
+3:14.2 Más que todo el ganado y más que todo animal del campo || Si más que el ganado fue maldecida, ¿más que el animal no con más razón? Asentaron nuestros maestros esta interpretación en el tratado de Bejorot (folio 8), para enseñar que los días de preñez de la serpiente son siete años.
+3:14.3 Sobre tu vientre andarás || Patas tenía, y le fueron cortadas.
+3:15 Y enemistad pondré entre ti y la mujer, y entre tu descendencia y su descendencia: ella te golpeará la cabeza, y tú le golpearás el talón».
+3:15.1 Y enemistad pondré || Tú no te propusiste sino que muriera Adam, comiendo él primero, y casarte con Javá; y no viniste a hablar a Javá primero sino porque las mujeres son ligeras para dejarse persuadir y saben persuadir a sus maridos; por eso, «y enemistad pondré».
+3:15.2 Te golpeará [yeshufjá] || Te machacará (Sotá 9), como «y lo machaqué» (Deuteronomio 9), y su Targum es veshafit yaté.
+3:15.3 Y tú le golpearás [teshufenu] el talón || No tendrás estatura, y lo morderás en su talón, y también desde allí lo harás morir. Y la expresión teshufenu es como «sopló [nashaf] sobre ellos» (Isaías 40): cuando la serpiente viene a morder, sopla como un silbido. Y porque una expresión cae sobre la otra, se escribió expresión de soplar en los dos.
+3:16 A la mujer dijo: «Aumentar, aumentaré tu aflicción y tu preñez; con aflicción darás a luz hijos; y a tu marido será tu deseo, y él gobernará sobre ti».
+3:16.1 Tu aflicción || Esta es la pena de criar hijos (Eruvín 100).
+3:16.2 Y tu preñez || Esta es la pena del embarazo.
+3:16.3 Con aflicción darás a luz hijos || Esta es la pena del parto.
+3:16.4 Y a tu marido será tu deseo || Para la unión; y con todo, no tienes frente para pedírselo de boca, sino que «él gobernará sobre ti»: todo es de él y no de ti.
+3:16.4* Esto se dice como consecuencia de una ruptura, no como el ideal: así no era en el huerto, donde ella fue puesta «frente a él».
+3:16.5 Tu deseo [teshukatej] || Tu apetito, como «y su alma sedienta [shokeká]» (Isaías 29).
+3:17 Y a Adam dijo: «Porque oíste la voz de tu mujer y comiste del árbol del que te mandé, diciendo: "No comas de él", maldito el suelo por tu causa; con aflicción comerás de él todos los días de tu vida;
+3:17.1 Maldito el suelo por tu causa || Hará subir para ti cosas malditas, como moscas, pulgas y hormigas. Una parábola: como uno que sale a mala conducta, y la gente maldice los pechos de que mamó.
+3:18 espino y cardo hará brotar para ti, y comerás la hierba del campo;
+3:18.1 Espino y cardo hará brotar para ti || La tierra: cuando la siembres de clases de semillas, hará brotar espino y cardo, alcachofas y cardos comestibles, que se comen por medio de preparación (Betsá 34).
+3:18.2 Y comerás la hierba del campo || ¿Y qué maldición es esta? ¿Y no en la bendición le fue dicho: «he aquí que les di toda hierba que siembra semilla…»? Sino, ¿qué está dicho aquí al comienzo del asunto? «Maldito el suelo por tu causa; con aflicción comerás de él». Y después de la aflicción, «espino y cardo hará brotar para ti»: cuando la siembres de legumbres o de verduras de huerto, ella hará brotar para ti espinos y cardos y las demás hierbas del campo; y a tu pesar las comerás.
+3:19 con el sudor de tu nariz comerás pan, hasta que vuelvas al suelo, porque de él fuiste tomado; porque polvo eres, y al polvo volverás».
+3:19.1 Con el sudor de tu nariz || Después de que te molestes mucho en él.
+3:20 Llamó el hombre a su mujer Javá, porque ella fue madre de todo viviente.
+3:20.1 Llamó el hombre || Volvió el versículo a su primer asunto: «puso el hombre nombres»; y no interrumpió sino para enseñarte que por medio de poner nombres se le unió Javá, como está escrito: «y para el hombre no halló ayuda frente a él»; por eso, «e hizo caer un sueño profundo». Y porque escribió «y estaban los dos desnudos», le juntó el pasaje de la serpiente, para hacerte saber que, porque vio su desnudez y los vio unidos, la deseó, y vino sobre ellos con plan y con engaño.
+3:20.2 Javá || Cae sobre la expresión jayá [«viviente»]: que da vida a sus hijos; como dices «qué tiene [hové] el hombre» (Eclesiastés 2), con la expresión hayá.
+3:21 Hizo el Eterno Dios para Adam y para su mujer túnicas de piel y los vistió.
+3:21.1 Túnicas de piel || Hay palabras de Agadá que dicen: eran lisas como la uña y pegadas a su piel; y hay quien dice: una cosa que viene de la piel, como la lana de las liebres, que es suave y caliente, y les hizo de ella túnicas.
+3:21.1* Después del castigo, Dios mismo les cose ropa. No los manda desnudos al frío.
+3:22 Dijo el Eterno Dios: «He aquí que el hombre fue como único entre los suyos, para conocer el bien y el mal; y ahora, no sea que extienda su mano y tome también del árbol de la vida, y coma y viva para siempre».
+3:22.1 Fue como único entre los suyos [keajad miménu] || He aquí que él es único entre los de abajo, como Yo soy único entre los de arriba. ¿Y cuál es su unicidad? «Conocer el bien y el mal», lo que no es así en el ganado y los animales.
+3:22.2 Y ahora, no sea que extienda su mano || Y desde que viva para siempre, he aquí que está cerca de hacer errar a la gente tras él, y de que digan: «También él es dios». Y hay Midrashim de Agadá, pero no se asientan sobre su sentido simple.
+3:23 Lo envió el Eterno Dios del huerto de Eden, para trabajar el suelo del que fue tomado.
+3:24 Expulsó al hombre, e hizo morar al oriente del huerto de Eden a los querubines y la hoja de la espada que se voltea, para guardar el camino del árbol de la vida.
+3:24.1 Al oriente del huerto de Eden || En el lado oriental del huerto de Eden, fuera del huerto.
+3:24.2 A los querubines || Ángeles de destrucción.
+3:24.3 La espada que se voltea || Y ella tenía hoja [láhat] para asustarlo de entrar más al huerto. El Targum de láhat es shenán, como «sacó la hoja [shenaná]»; y en lengua laaz, לא״מא [la hoja]. Y hay Midrashim de Agadá, y yo no vengo sino para su sentido simple.
+4:1 Y Adam conoció a Javá, su mujer; y concibió y dio a luz a Kayin, y dijo: «Adquirí un hombre con el Eterno».
+4:1.1 Y Adam conoció || Ya antes del asunto de arriba, antes de que pecara y fuera echado del huerto de Eden; y así la preñez y el parto. Que, si hubiera escrito vayedá Adam [«conoció Adam»], se entendería que después de que fue echado tuvo hijos.
+4:1.2 Kayin || Por «adquirí» [kaniti].
+4:1.3 Con [et] el Eterno || Como «con el Eterno»: «Cuando me creó a mí y a mi marido, Él solo nos creó; pero en este, socios somos con Él» (Nidá 31).
+4:1.4 A Kayin… a su hermano, a Hével || Tres veces et son inclusiones: enseña que una melliza nació con Kayin, y con Hével nacieron dos; por eso está dicho «y volvió» [«añadió»] (Bereshit Rabá).
+4:2 Y volvió a dar a luz a su hermano, a Hével. Y fue Hével pastor de ovejas, y Kayin fue trabajador del suelo.
+4:2.1 Pastor de ovejas || Porque fue maldecido el suelo, se apartó de trabajarlo.
+4:3 Y fue, al cabo de días, que trajo Kayin del fruto del suelo una ofrenda al Eterno.
+4:3.1 Del fruto del suelo || De lo inferior. Y hay Agadá que dice que era semilla de lino.
+4:4 Y Hével trajo, también él, de los primogénitos de sus ovejas y de su grasa. Y se volvió el Eterno a Hével y a su ofrenda,
+4:4.1 Y se volvió [vayisha] || Se dirigió. Y así, «y a su ofrenda no se volvió»: no se dirigió. Y así, «y no se volverá [yishé]» (Isaías 17): no se dirigirá. Y así, «vuélvete [sheé] de él» (Job 14): dirígete lejos de él.
+4:4.2 Y se volvió || Bajó fuego y lamió su ofrenda.
+4:5 y a Kayin y a su ofrenda no se volvió. Y se encendió mucho Kayin, y cayó su rostro.
+4:6 Dijo el Eterno a Kayin: «¿Por qué te encendiste, y por qué cayó tu rostro?
+4:7 ¿No es que, si haces bien, serás perdonado? Y si no haces bien, a la puerta el pecado yace, y hacia ti es su deseo, y tú gobernarás sobre él».
+4:7.1 ¿No es que, si haces bien…? || Como su Targum es su explicación.
+4:7.2 A la puerta el pecado yace || A la puerta de tu sepulcro tu pecado está guardado.
+4:7.3 Y hacia ti es su deseo || Del pecado, y es el mal impulso: siempre anhela y desea hacerte tropezar.
+4:7.4 Y tú gobernarás sobre él || Si quieres, te harás más fuerte que él.
+4:7.4* Es quizá la frase más importante sobre la libertad humana en la Torá, y se dice a alguien que está a punto de fallar: todavía puedes.
+4:8 Dijo Kayin a Hével, su hermano; y fue, cuando estaban en el campo, que se levantó Kayin contra Hével, su hermano, y lo mató.
+4:8.1 Dijo Kayin a Hével || Entró con él en palabras de pelea y disputa, para buscar pretexto contra él y matarlo. Y hay en esto Midrashim de Agadá; pero este es el asiento del versículo.
+4:9 Dijo el Eterno a Kayin: «¿Dónde está Hével, tu hermano?». Y dijo: «No sé. ¿Acaso soy yo guardián de mi hermano?».
+4:9.1 ¿Dónde está Hével, tu hermano? || Para entrar con él en palabras tranquilas: quizá vuelva y diga: «Yo lo maté y pequé contra ti».
+4:9.2 No sé || Se hizo como quien roba la mente del de arriba.
+4:9.3 ¿Acaso soy yo guardián de mi hermano? || Es expresión de asombro; y así toda he vocalizada con jataf pataj.
+4:10 Y dijo: «¿Qué hiciste? La voz de las sangres de tu hermano clama a mí desde el suelo.
+4:10.1 Las sangres de tu hermano || Su sangre y la sangre de su descendencia. Otra explicación: que le hizo muchas heridas, porque no sabía de dónde sale su alma (Sanhedrín 37).
+4:10.1* De aquí enseña la Mishná: quien destruye una vida, destruye un mundo entero; y quien sostiene una vida, sostiene un mundo entero.
+4:11 Y ahora, maldito tú más que el suelo, que abrió su boca para recibir las sangres de tu hermano de tu mano.
+4:11.1 Maldito tú más que el suelo || Más de lo que fue ya maldecido él por su culpa; y también en esto añadió pecado.
+4:11.2 Que abrió su boca para recibir las sangres de tu hermano… || Y he aquí que le añado maldición hacia ti: «no volverá a dar su fuerza».
+4:12 Cuando trabajes el suelo, no volverá a darte su fuerza; errante y movedizo serás en la tierra».
+4:12.1 Errante y movedizo || No tienes permiso de vivir en un solo lugar.
+4:13 Dijo Kayin al Eterno: «¿Es grande mi culpa para cargarla?
+4:13.1 ¿Es grande mi culpa para cargarla? || Con asombro: «Tú cargas a los de arriba y a los de abajo, ¿y mi culpa es imposible de cargar?» (Bereshit Rabá).
+4:14 He aquí que me expulsaste hoy de sobre la faz del suelo, y de tu rostro me esconderé; y seré errante y movedizo en la tierra, y será que todo el que me halle me matará».
+4:15 Le dijo el Eterno: «Por eso, ¡todo el que mate a Kayin…! Al séptimo será vengado». Y puso el Eterno a Kayin una señal, para que no lo golpeara todo el que lo hallara.
+4:15.1 Por eso, ¡todo el que mate a Kayin…! || Este es uno de los versículos que abreviaron sus palabras, e insinuaron y no explicaron: «por eso, todo el que mate a Kayin» es expresión de amenaza: «Así se le hará, tal y tal es su castigo»; y no explicó su castigo.
+4:15.2 Al séptimo será vengado || «No quiero vengarme de Kayin ahora; al cabo de siete generaciones tomo mi venganza de él»: que se levantará Lémej, de los hijos de sus hijos, y lo matará. Y el final del versículo, que dijo «al séptimo será vengado», y es la venganza de Hével contra Kayin, nos enseñó que el comienzo del versículo es expresión de amenaza, para que ninguna criatura lo dañe. Y semejante a esto, «y dijo David: "Todo el que golpee al yevuseo y alcance el canal…"» (2 Samuel 5), y no explicó qué se le hará; pero habló el versículo con insinuación: todo el que golpee al yevuseo y alcance el canal, y se acerque a la puerta y la conquiste, «y a los ciegos…», y también a ellos los golpee, porque dijeron: «El ciego y el cojo están aquí, no entrará David dentro de la casa»: el que golpee a estos, yo lo haré jefe y capitán. Aquí abrevió sus palabras, y en Crónicas explicó: «será jefe y capitán».
+4:15.3 Y puso el Eterno a Kayin una señal || Le grabó una letra de su nombre en su frente. Otra versión: otra explicación: «todo el que me halle me matará»: el ganado y los animales; pero gente todavía no había de quien temiera, solo su padre y su madre, y de ellos no temía que lo mataran. Sino que dijo: «Hasta ahora mi miedo estaba sobre todos los animales», como está escrito: «y el temor de ustedes…» [9:2]; «y ahora, por esta culpa, no me temerán los animales y me matarán». Enseguida, «y puso el Eterno a Kayin una señal»: devolvió su temor sobre los animales.
+4:16 Salió Kayin de ante el Eterno y habitó en la tierra de Nod, al oriente de Eden.
+4:16.1 Salió Kayin || Salió con sumisión [fingida], como quien roba la mente del de arriba.
+4:16.2 En la tierra de Nod || En la tierra donde todos los desterrados se mueven [nadim].
+4:16.3 Al oriente de Eden || Allí fue desterrado su padre cuando fue expulsado del huerto de Eden, como está dicho: «e hizo morar al oriente del huerto de Eden», la guardia del camino de la entrada del huerto; que hay para aprender que estaba Adam allí. Y encontramos que el lado oriental recibe en todo lugar a los que mataron, como está dicho: «entonces separó Moshé…, hacia el nacimiento del sol» (Deuteronomio 4). Otra explicación: «en la tierra de Nod»: en todo lugar por donde andaba, la tierra temblaba debajo de él, y la gente decía: «Apártense de él: este es el que mató a su hermano».
+4:17 Conoció Kayin a su mujer, y concibió y dio a luz a Janoj. Y estaba construyendo una ciudad, y llamó el nombre de la ciudad como el nombre de su hijo, Janoj.
+4:17.1 Y estaba [Kayin] construyendo una ciudad, y llamó el nombre de la ciudad || En recuerdo de su hijo Janoj.
+4:18 Le nació a Janoj Irad, e Irad engendró a Mejuyael, y Mejiyael engendró a Metushael, y Metushael engendró a Lémej.
+4:18.1 E Irad engendró [yalad] || Hay lugar en que dice del varón holid, y hay lugar en que dice yalad: que esta raíz sirve con dos expresiones: el dar a luz de la mujer, ניש״טרא [nacer] en laaz, y el sembrar descendencia del hombre, אינזי״ראר [engendrar] en laaz. Cuando dice holid, en forma causativa, habla del dar a luz de la mujer: «Fulano hizo dar a luz a su mujer un hijo o una hija»; cuando dice yalad, habla del sembrar del hombre.
+4:19 Tomó para sí Lémej dos mujeres: el nombre de una era Adá, y el nombre de la segunda, Tsilá.
+4:19.1 Tomó para sí Lémej || No debía explicar todo esto, sino para enseñarnos, por el final del asunto, que cumplió el Santo, bendito sea, su promesa que dijo: «al séptimo será vengado» Kayin: se levantó Lémej, después de que engendró hijos e hizo la séptima generación, y mató a Kayin. Esto es lo que dijo: «porque a un hombre maté por mi herida…».
+4:19.2 Dos mujeres || Así era el modo de la generación del diluvio: una para fructificar y multiplicarse, y una para la unión. A la que era para la unión le daba de beber una copa de raíces para que fuera estéril, y la adornaba como a una novia y la alimentaba con delicias, y su compañera estaba despreciada y de duelo como una viuda. Y esto es lo que explicó Job: «maltrata a la estéril que no da a luz, y a la viuda no hace bien» (Job 24), como se explica en la Agadá del capítulo «Parte» (y en Bereshit Rabá).
+4:19.3 Adá || Es la de fructificar y multiplicarse, porque le era despreciable y apartada de junto a él: adá es el Targum de «apartada».
+4:19.4 Tsilá || Es la de la unión, porque se sentaba siempre a su sombra [tsiló]. Son palabras de Agadá, en Bereshit Rabá.
+4:20 Dio a luz Adá a Yaval; él fue padre del que habita en tienda y con ganado.
+4:20.1 Padre del que habita en tienda y con ganado [mikné] || Él fue el primero de los que pastorean ganado en los desiertos: habita en tiendas un mes aquí y un mes aquí, por el pasto de sus ovejas; y cuando se acaba el pasto en este lugar, va y clava su tienda en otro lugar. Y el Midrash de Agadá: construía casas para la idolatría, como dices «la imagen del celo que hace celar [hamakné]» (Ezequiel 8); y así su hermano tocaba arpa y flauta para cantar a la idolatría.
+4:21 Y el nombre de su hermano era Yuval; él fue padre de todo el que toca arpa y flauta.
+4:22 Y Tsilá, también ella, dio a luz a Túval Kayin, que afilaba todo lo de forjar cobre y hierro. Y la hermana de Túval Kayin era Naamá.
+4:22.1 Túval Kayin || Sazonó [tibel] el oficio de Kayin. Túval es expresión de condimento [tavlín]: sazonó y mejoró el oficio de Kayin, para hacer armas para los que matan.
+4:22.2 Que afilaba todo lo de forjar cobre y hierro || Afilaba el oficio del cobre y el hierro, como «afila [yiltosh] sus ojos contra mí» (Job 16). Jorésh no es expresión de poel [el que hace] con acento arriba, sino que está vocalizada con kamats katán y su acento está abajo; es decir, afilaba y pulía todos los utensilios del oficio del cobre y el hierro.
+4:22.3 Naamá || Es la mujer de Noaj.
+4:23 Dijo Lémej a sus mujeres: «Adá y Tsilá, oigan mi voz; mujeres de Lémej, presten oído a mi dicho: porque a un hombre maté por mi herida, y a un niño por mi golpe.
+4:23.1 Oigan mi voz || Que se apartaban de él de la unión, porque mató a Kayin y a Túval Kayin, su hijo: que Lémej era ciego y Túval Kayin lo guiaba, y vio a Kayin y le pareció un animal, y dijo a su padre que tirara con el arco, y lo mató. Y cuando supo que era Kayin, su abuelo, golpeó palma con palma y golpeó a su hijo entre ellas, y lo mató. Y sus mujeres se apartaban de él, y él las apaciguaba.
+4:23.2 Oigan mi voz || Para oírme en cuanto a la unión: «¿Y acaso al hombre que maté, "por mi herida" fue matado? ¿Y acaso yo lo herí a propósito, para que la herida se llame por mi nombre? ¿Y al niño que maté, "por mi golpe" fue matado?», es decir, por medio de mi golpe, con asombro. «¿Y no lo hice por error, y no a propósito? No es esta mi herida ni es este mi golpe».
+4:23.3 Herida || Golpe de espada o de flecha, מקא״דורה [magulladura] en laaz.
+4:24 Porque al séptimo será vengado Kayin, y Lémej, a los setenta y siete».
+4:24.1 Porque al séptimo será vengado Kayin || A Kayin, que mató a propósito, se le esperó hasta siete generaciones; a mí, que maté por error, ¿no con más razón se me esperarán muchos sietes?
+4:24.2 Setenta y siete || Expresión de muchos sietes tomó. Así interpretó Rabí Tanjumá. Y el Midrash Bereshit Rabá: no mató Lémej a nadie, y sus mujeres se apartaban de él desde que cumplieron con fructificar y multiplicarse, porque se decretó el decreto de acabar la descendencia de Kayin después de siete generaciones. Dijeron: «¿Para qué damos a luz para el espanto? Mañana viene el diluvio y lo arrasa todo». Y él les dijo: «¿Y acaso a un hombre maté por mi herida? ¿Acaso yo maté a Hével, que era hombre en estatura y niño en años, para que mi descendencia sea acabada por esa culpa? Y si a Kayin, que mató, se le esperó siete generaciones, a mí, que no maté, ¿no con más razón se me esperarán muchos sietes?». Y este es un «con más razón» de tontería: si es así, el Santo, bendito sea, no cobra su deuda ni cumple su palabra.
+4:25 Conoció Adam otra vez a su mujer, y dio a luz un hijo y llamó su nombre Shet: «Porque me puso Dios otra descendencia en lugar de Hével, porque lo mató Kayin».
+4:25.1 Conoció Adam… || Vino Lémej al primer hombre y se quejó de sus mujeres. Les dijo [Adam]: «¿Y acaso les toca a ustedes ser estrictas con el decreto del Omnipresente? Ustedes hagan su mandamiento, y Él hará lo suyo». Le dijeron: «Adórnate a ti mismo primero: ¿y no te apartaste de tu mujer hace ciento treinta años, desde que se castigó con la muerte por tu causa?». Enseguida, «conoció Adam…». ¿Y qué es «otra vez»? Para enseñar que se le añadió deseo a su deseo (Bereshit Rabá).
+4:26 Y a Shet, también a él, le nació un hijo, y llamó su nombre Enosh. Entonces se empezó a llamar con el nombre del Eterno.
+4:26.1 Entonces se empezó [hujal] || Expresión de lo profano [julín]: llamar los nombres de las personas y los nombres de los ídolos con el nombre del Santo, bendito sea, para hacerlos idolatría y llamarlos divinidades.
+5:1 Este es el libro de los nacidos de Adam. El día en que creó Dios a Adam, a semejanza de Dios lo hizo.
+5:1.1 Este es el libro de los nacidos de Adam || Esta es la cuenta de los nacidos de Adam. Y hay muchos Midrashim de Agadá.
+5:1.1* Ben Azay enseñó que este versículo es una gran regla de la Torá: todos vienen de una misma persona, hecha a semejanza de Dios (Sifrá, Kedoshim).
+5:1.2 El día en que creó… || Declara que el día en que fue creado engendró.
+5:2 Varón y hembra los creó, y los bendijo y llamó su nombre Adam, el día en que fueron creados.
+5:3 Vivió Adam ciento treinta años, y engendró a su semejanza, como su imagen, y llamó su nombre Shet.
+5:3.1 Ciento treinta años || Hasta aquí se apartó de la mujer (Bereshit Rabá).
+5:4 Y fueron los días de Adam después de engendrar a Shet ochocientos años, y engendró hijos e hijas.
+5:5 Y fueron todos los días que vivió Adam novecientos treinta años, y murió.
+5:6 Vivió Shet ciento cinco años, y engendró a Enosh.
+5:7 Vivió Shet después de engendrar a Enosh ochocientos siete años, y engendró hijos e hijas.
+5:8 Y fueron todos los días de Shet novecientos doce años, y murió.
+5:9 Vivió Enosh noventa años, y engendró a Kenán.
+5:10 Vivió Enosh después de engendrar a Kenán ochocientos quince años, y engendró hijos e hijas.
+5:11 Y fueron todos los días de Enosh novecientos cinco años, y murió.
+5:12 Vivió Kenán setenta años, y engendró a Mahalalel.
+5:13 Vivió Kenán después de engendrar a Mahalalel ochocientos cuarenta años, y engendró hijos e hijas.
+5:14 Y fueron todos los días de Kenán novecientos diez años, y murió.
+5:15 Vivió Mahalalel sesenta y cinco años, y engendró a Yéred.
+5:16 Vivió Mahalalel después de engendrar a Yéred ochocientos treinta años, y engendró hijos e hijas.
+5:17 Y fueron todos los días de Mahalalel ochocientos noventa y cinco años, y murió.
+5:18 Vivió Yéred ciento sesenta y dos años, y engendró a Janoj.
+5:19 Vivió Yéred después de engendrar a Janoj ochocientos años, y engendró hijos e hijas.
+5:20 Y fueron todos los días de Yéred novecientos sesenta y dos años, y murió.
+5:21 Vivió Janoj sesenta y cinco años, y engendró a Metushélaj.
+5:22 Anduvo Janoj con Dios después de engendrar a Metushélaj trescientos años, y engendró hijos e hijas.
+5:23 Y fueron todos los días de Janoj trescientos sesenta y cinco años.
+5:24 Anduvo Janoj con Dios, y no estuvo más, porque lo tomó Dios.
+5:24.1 Anduvo Janoj || Era justo, y ligero en su mente para volver a hacer maldad; por eso se apresuró el Santo, bendito sea, y lo quitó y lo hizo morir antes de su tiempo. Y esto es lo que cambió el versículo en su muerte, al escribir «y no estuvo más» en el mundo, para completar sus años (Bereshit Rabá).
+5:24.2 Porque lo tomó || Antes de su tiempo, como «he aquí que Yo tomo de ti lo agradable de tus ojos» (Ezequiel 24).
+5:25 Vivió Metushélaj ciento ochenta y siete años, y engendró a Lémej.
+5:26 Vivió Metushélaj después de engendrar a Lémej setecientos ochenta y dos años, y engendró hijos e hijas.
+5:27 Y fueron todos los días de Metushélaj novecientos sesenta y nueve años, y murió.
+5:28 Vivió Lémej ciento ochenta y dos años, y engendró un hijo.
+5:28.1 Y engendró un hijo [ben] || Que de él se construyó [nivná] el mundo (Bereshit Rabá).
+5:29 Y llamó su nombre Noaj, diciendo: «Este nos dará descanso de nuestra obra y de la aflicción de nuestras manos, del suelo que maldijo el Eterno».
+5:29.1 Este nos dará descanso [yenajamenu] || Hará descansar [yanaj] de nosotros la aflicción de nuestras manos. Hasta que vino Noaj no tenían arado, y él se los preparó; y la tierra sacaba espinos y cardos cuando sembraban trigo, por la maldición del primer hombre, y en los días de Noaj descansó. Y esto es yenajamenu. Y si no lo explicas así, no cae la razón de la expresión sobre el nombre, y tienes que llamar su nombre Menajem [«consolador»].
+5:30 Vivió Lémej después de engendrar a Noaj quinientos noventa y cinco años, y engendró hijos e hijas.
+5:31 Y fueron todos los días de Lémej setecientos setenta y siete años, y murió.
+5:32 Y tenía Noaj quinientos años, y engendró Noaj a Shem, a Jam y a Yéfet.
+5:32.1 Quinientos años || Dijo Rabí Yudán: ¿Por qué razón todas las generaciones engendraron a los cien años, y este a los quinientos? Dijo el Santo, bendito sea: «Si son malvados, perecerán en el agua, y será malo para este justo; y si son justos, lo molestaré con hacer muchas arcas». Detuvo su fuente, y no engendró hasta los quinientos años, para que Yéfet, el mayor de sus hijos, no fuera apto para castigos antes del diluvio (Bereshit Rabá), como está escrito: «porque el joven morirá de cien años» (Isaías 65): apto para castigo en lo que está por venir; y así antes de la entrega de la Torá.
+5:32.2 A Shem, a Jam y a Yéfet || ¿Y no es Yéfet el mayor? Sino que al comienzo interpretas al que es justo, y nació circuncidado, y de él salió Avraham…, en Bereshit Rabá.
+6:1 Y fue, cuando empezó el hombre a multiplicarse sobre la faz del suelo, y les nacieron hijas,
+6:2 que vieron los hijos de los dioses a las hijas del hombre, que eran buenas, y tomaron para sí mujeres de todas las que escogieron.
+6:2.1 Los hijos de los dioses [bené haelohim] || Los hijos de los jefes y de los jueces. Otra explicación: «los hijos de los dioses» son los ángeles príncipes que van en misión del Omnipresente; también ellos se mezclaban con ellas. Todo elohim de la Escritura es expresión de autoridad, y esto lo prueba: «y tú serás para él por elohim» (Éxodo 4), «mira que te puse por elohim» (allí, 7).
+6:2.2 Que eran buenas || Dijo Rabí Yudán: Está escrito tovat [en singular]: cuando la arreglaban, adornada para entrar a la jupá, entraba el poderoso y se unía a ella primero (Bereshit Rabá).
+6:2.3 De todas las que escogieron || También a la casada, también al varón y al animal.
+6:2.3* El pecado que Rashí describe primero es el abuso del poderoso: tomar a quien se quiere, sin preguntar.
+6:3 Dijo el Eterno: «No contenderá mi espíritu por el hombre para siempre, porque también él es carne; y serán sus días ciento veinte años».
+6:3.1 No contenderá mi espíritu por el hombre || No se quejará y peleará mi espíritu sobre mí por causa del hombre.
+6:3.2 Para siempre || Por largo tiempo. He aquí que mi espíritu contiende dentro de mí si destruir o si tener misericordia; no estará esta contienda en mi espíritu para siempre, es decir, por largo tiempo.
+6:3.3 Porque también [beshagam] él es carne || Como beshegam; es decir, porque también esto hay en él, que es carne, y con todo no se somete ante mí; ¿y qué, si fuera fuego o una cosa dura? Semejante a esto, «hasta que me levanté [shakamti], Devorá» (Jueces 5), como shekamti; y así, «que Tú [shaatá] hablas conmigo» (allí, 6), como sheatá; también beshagam es como beshegam.
+6:3.4 Y serán sus días… || Hasta ciento veinte años les alargaré mi ira, y si no se vuelven, traeré sobre ellos el diluvio. Y si dices: desde que nació Yéfet hasta el diluvio no hay sino cien años: no hay anterior ni posterior en la Torá (Pesajim 6); ya estaba decretado el decreto veinte años antes de que engendrara Noaj hijos; y así encontramos en Séder Olam. Hay muchos Midrashim de Agadá en «no contenderá», pero este es lo claro de su sentido simple.
+6:4 Los nefilim estaban en la tierra en aquellos días, y también después de esto, cuando venían los hijos de los dioses a las hijas del hombre y les daban hijos. Ellos son los valientes que desde siempre fueron hombres de nombre.
+6:4.1 Los nefilim || Porque cayeron [naflú] e hicieron caer [hipilu] al mundo; y en lengua hebrea es expresión de gigantes.
+6:4.2 En aquellos días || En los días de la generación de Enosh y de los hijos de Kayin (Bereshit Rabá).
+6:4.3 Y también después de esto || Aunque vieron la perdición de la generación de Enosh, que subió el océano e hizo desbordar un tercio del mundo, no se sometió la generación del diluvio para aprender de ellos.
+6:4.4 Cuando venían || Daban a luz gigantes como ellos.
+6:4.5 Los valientes || Para rebelarse contra el Omnipresente.
+6:4.6 Hombres de nombre || Los que fueron nombrados por nombres: Irad, Mejuyael, Metushael, que fueron nombrados por su perdición, que fueron borrados [nimjú] y debilitados [hutashu]. Otra explicación: hombres de desolación [shimamón], que desolaron el mundo.
+6:5 Vio el Eterno que era mucha la maldad del hombre en la tierra, y que todo impulso de los pensamientos de su corazón era solo malo todo el día.
+6:6 Y se consoló el Eterno de que hizo al hombre en la tierra, y se entristeció en su corazón.
+6:6.1 Y se consoló el Eterno de que hizo || Consuelo era ante Él que lo creó entre los de abajo: que, si hubiera sido de los de arriba, los habría hecho rebelarse (Bereshit Rabá).
+6:6.2 Y se entristeció || El hombre, «en su corazón» del Omnipresente: subió en el pensamiento del Omnipresente entristecerlo; este es el Targum de Onkelós. Otra explicación: «y se consoló»: se cambió el pensamiento del Omnipresente del atributo de la misericordia al atributo del juicio; subió en pensamiento ante Él qué hacer con el hombre que hizo en la tierra. Y así toda expresión de nijum de la Escritura es expresión de pensar de nuevo qué hacer: «ni hijo de hombre para que se arrepienta» (Números 23), «y por sus siervos se arrepentirá» (Deuteronomio 32), «y se arrepintió el Eterno del mal» (Éxodo 32), «me arrepiento de que hice reinar» (1 Samuel 15): todas son expresión de otro pensamiento.
+6:6.3 Y se entristeció en su corazón || Estuvo de duelo por la perdición de la obra de sus manos, como «el rey está triste por su hijo» (2 Samuel 19). Y esto lo escribí por la respuesta a los herejes: un no judío preguntó a Rabí Yehoshúa ben Korjá. Le dijo: «¿No admiten ustedes que el Santo, bendito sea, ve lo que va a nacer?». Le dijo: «Sí». Le dijo: «¿Y no está escrito "y se entristeció en su corazón"?». Le dijo: «¿Te nació alguna vez un hijo varón?». Le dijo: «Sí». Le dijo: «¿Y qué hiciste?». Le dijo: «Me alegré y alegré a todos». Le dijo: «¿Y no sabías que su final es morir?». Le dijo: «En la hora de la alegría, alegría; en la hora del duelo, duelo». Le dijo: «Así es la obra del Santo, bendito sea: aunque está revelado ante Él que su final será pecar y perecer, no se detuvo de crearlos, por los justos que se van a levantar de ellos».
+6:6.3* Un Dios que sabe lo que va a doler y aun así crea, como un padre o una madre que tiene un hijo.
+6:7 Dijo el Eterno: «Borraré al hombre que creé de sobre la faz del suelo, desde el hombre hasta el ganado, hasta el reptil y hasta el ave del cielo, porque me arrepiento de haberlos hecho».
+6:7.1 Dijo el Eterno: Borraré al hombre || Él es polvo, y traeré sobre él agua y lo borraré; por eso está dicho con expresión de borrar.
+6:7.2 Desde el hombre hasta el ganado || También ellos corrompieron su camino (Bereshit Rabá). Otra explicación: todo fue creado por causa del hombre; y ya que él se acaba, ¿qué necesidad hay de estos?
+6:7.3 Porque me arrepiento de haberlos hecho || Pensé qué hacer por haberlos hecho.
+6:8 Y Noaj halló gracia a los ojos del Eterno.

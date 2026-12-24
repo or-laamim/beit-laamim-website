@@ -1,0 +1,220 @@
+/* Mi Cuaderno: la mesa, el libro y sus papeles. Las páginas se miden en --u, la centésima parte del ancho del libro abierto. */
+.lb-mesa{--arriba:84px;--abajo:84px;--tinta:#16283c;--papel:#fbf6e9;--letra:"Mansalva","Noto Serif Hebrew Variable",cursive;--tam:1.78;--peso:400;
+ position:relative;flex:none;height:max(calc(100dvh - var(--barra-inferior)),640px);overflow:clip;color:var(--color-navy);
+ background:radial-gradient(90% 80% at 62% 38%,#f8f2e4 0,#ebdfc7 58%,#d9c8a6 100%)}
+.lb-mesa[data-letra=editorial]{--letra:"Cormorant Garamond Variable","Noto Serif Hebrew Variable",serif;--tam:2.12;--peso:500}
+.lb-mesa[data-letra=clara]{--letra:"Inter Variable","Noto Serif Hebrew Variable",sans-serif;--tam:1.55}
+
+/* ---------- el libro ---------- */
+.lb-escena{position:absolute;inset:0;z-index:1;opacity:0;transition:opacity .35s ease-out;user-select:none;-webkit-user-select:none}
+.lb-escena[data-listo]{opacity:1}
+.lb-escena:has(.encima){cursor:pointer}
+.lb-libro{position:absolute;z-index:2;pointer-events:none}
+.lb-alza{position:absolute;inset:0;transition:transform .18s ease-out;transform-origin:50% 60%}
+.lb-alza img{position:absolute;inset:0;width:100%;height:100%;max-width:none;visibility:hidden}
+.lb-libro.encima .lb-alza{transform:translateY(-5px) scale(1.025) rotate(-.8deg)}
+.lb-libro.ocupado .lb-alza{transition:none;transform:none}
+.lb-sello{position:absolute;left:0;top:0;width:500px;height:90px;transform-origin:0 0;pointer-events:none;font-family:var(--font-serif);font-weight:600;font-size:64px;line-height:90px;text-align:center;white-space:nowrap;overflow:hidden;color:#cfae62;text-shadow:0 -1px 1px #0006,0 1px 0 #ffffff1f}
+[data-color=cuero] .lb-sello{color:#3d2410;text-shadow:0 1px 0 #ffffff38}
+.lb-plano{position:absolute;z-index:3;perspective:2600px;visibility:hidden;pointer-events:none;touch-action:pan-y pinch-zoom}
+[data-estado=abierto] .lb-plano{pointer-events:auto}
+.lb-plano>div,.lb-tapa>div{position:absolute;inset:0;background-size:100% 100%;background-repeat:no-repeat}
+.lb-base{background-image:var(--lisa);clip-path:inset(0 0 var(--bb-r) calc(var(--gx) - 1px));isolation:isolate}
+.lb-cola-lisa,.lb-cola,.lb-cola-cerrada,.lb-liston-d{pointer-events:none}
+.lb-cola-lisa{background-image:var(--lisa);clip-path:inset(var(--pb) 0 0 0);opacity:0}
+.lb-cola{--b:calc(100% - var(--bb-r));background-image:var(--abierta);clip-path:polygon(0 var(--b),calc(var(--gx) - 2%) var(--b),calc(var(--gx) - 2%) var(--pb),calc(var(--gx) + 2%) var(--pb),calc(var(--gx) + 2%) var(--b),100% var(--b),100% 100%,0 100%);opacity:var(--cola,0)}
+.lb-liston-d{background-image:var(--abierta);opacity:var(--marca,0);clip-path:inset(0 calc(var(--gx-r) - 1.5%) var(--pb-r) calc(var(--gx) - 1px))}
+.lb-plano>.lb-cola-cerrada{background-image:var(--tapa);left:var(--dx);right:calc(-1*var(--dx));clip-path:inset(var(--cb) 0 0 0)}
+.lb-tapa{transform-origin:var(--gx) 50%;transform-style:preserve-3d;pointer-events:none}
+.lb-tapa>div{backface-visibility:hidden;-webkit-backface-visibility:hidden;filter:brightness(var(--luz,1))}
+.lb-tapa>.lb-frente{background-image:var(--tapa);left:var(--dx);right:calc(-1*var(--dx));clip-path:inset(0 0 var(--cb-r) 0)}
+.lb-tapa>.lb-dorso{background-image:var(--lisa);clip-path:inset(0 var(--gx-r) var(--bb-r) 0);transform-origin:var(--gx) 50%;transform:rotateY(180deg);isolation:isolate}
+[data-estado=abierto] .lb-dorso{pointer-events:auto}
+.lb-dorso::before,.lb-dorso::after{content:"";position:absolute;inset:0;background:var(--abierta) 0 0/100% 100% no-repeat;pointer-events:none}
+.lb-dorso::before{z-index:1;clip-path:inset(var(--pb) var(--gx-r) var(--bb-r) calc(var(--gx) - 1.5%))}
+.lb-dorso::after{clip-path:inset(0 var(--gx-r) var(--pb-r) calc(var(--gx) - 1.5%));opacity:var(--marca,0)}
+.lb-plano.marcado{--marca:1}
+.lb-plano[data-liston] :is(.lb-liston-d,.lb-dorso::after),.lb-plano[data-liston] .lb-dorso::after{opacity:0}
+.lb-plano[data-liston=d] .lb-liston-d,.lb-plano[data-liston=i] .lb-dorso::after{opacity:1}
+.lb-hueco{position:absolute}
+.lb-plano>.lb-taller{inset:auto;visibility:hidden;pointer-events:none;overflow:hidden}
+.lb-plano>.lb-tirar{inset:auto;left:48.4%;top:86.6%;width:6.4%;height:12.8%;z-index:7;cursor:pointer}
+[data-estado=abierto] .lb-hueco::after{content:"";position:absolute;bottom:calc(var(--u)*.25);width:calc(var(--u)*2.6);height:calc(var(--u)*2.6);pointer-events:none}
+.lb-hueco.der::after{right:calc(var(--u)*.25);border-top-left-radius:calc(var(--u)*1.2);background:linear-gradient(135deg,#e9dfc6 0,#fffaf0 26%,#efe6cf 44%,#cfc3a6 50%,#3c2c1840 50%,#3c2c180d 100%)}
+.lb-hueco.izq::after{left:calc(var(--u)*.25);border-top-right-radius:calc(var(--u)*1.2);background:linear-gradient(225deg,#e9dfc6 0,#fffaf0 26%,#efe6cf 44%,#cfc3a6 50%,#3c2c1840 50%,#3c2c180d 100%)}
+.vuela-d .lb-hueco.der::after,.vuela-i .lb-hueco.izq::after{display:none}
+.lb-plano>.lb-vuelo{display:none;pointer-events:none;z-index:5}
+.lb-plano>.lb-vuelo.on{display:block}
+.lb-vuelo>div,.v-solapa{position:absolute;inset:0}
+.v-actual{z-index:1}.v-liston{z-index:1;display:none}.v-sombra{z-index:2}.v-caida{z-index:3}.v-rizo{z-index:5}
+.v-solapa{transform-origin:0 0}
+.v-liston>div{position:absolute;inset:0;background:var(--abierta) 0 0/100% 100% no-repeat}
+.v-liston>.der{clip-path:inset(0 calc(var(--gx-r) - 1.5%) var(--pb-r) var(--gx))}
+.v-liston>.izq{clip-path:inset(0 var(--gx-r) var(--pb-r) calc(var(--gx) - 1.5%))}
+.lb-papel{position:absolute;overflow:hidden;background-image:var(--lisa);background-repeat:no-repeat}
+.lb-vuelo .lb-papel.izq{border-radius:calc(var(--u)*2.2) 0 0 calc(var(--u)*2.2)}
+.lb-vuelo .lb-papel.der{border-radius:0 calc(var(--u)*2.2) calc(var(--u)*2.2) 0}
+.v-sombra>div,.v-rizo>div{position:absolute;transform-origin:0 50%}
+.v-sombra>div{background:linear-gradient(to right,#261a0c57,#261a0c1f 35%,#261a0c00)}
+.v-rizo>div{background:linear-gradient(to right,#281c0e57 0,#ffffff80 13%,#ffffff1f 36%,#fff0 60%,#3c2c1800 82%,#3c2c1821 100%)}
+
+/* ---------- la hoja escrita ---------- */
+.lb-hoja{position:absolute;inset:0;overflow:hidden;isolation:isolate;color:var(--tinta);font-size:calc(var(--u)*1.5);line-height:calc(var(--u)*2.6);--dentro:calc(var(--u)*4.4);--fuera:calc(var(--u)*3.09)}
+.lb-hoja.izq{border-radius:calc(var(--u)*2.4) 0 0 calc(var(--u)*2.4)}
+.lb-hoja.der{border-radius:0 calc(var(--u)*2.4) calc(var(--u)*2.4) 0}
+.lb-hoja::before,.lb-hoja>*{position:absolute;left:var(--fuera);right:var(--dentro)}
+.lb-hoja.der::before,.lb-hoja.der>*{left:var(--dentro);right:var(--fuera)}
+.lb-hoja::before{content:"";z-index:-1;-webkit-mask-image:var(--sin,none);mask-image:var(--sin,none);pointer-events:none;top:calc(var(--u)*4);height:calc(var(--u)*2.6*var(--filas,17));
+ background:linear-gradient(to bottom,transparent calc(100% - 1px),#6052422e calc(100% - 1px)) 0 0/100% calc(var(--u)*2.6)}
+.lb-mesa[data-hoja=puntos] .lb-hoja::before{background:radial-gradient(circle,#60524259 calc(var(--u)*.08),transparent calc(var(--u)*.14)) 0 calc(var(--u)*1.3)/calc(var(--u)*1.35) calc(var(--u)*1.3)}
+.lb-mesa[data-hoja=cuadros] .lb-hoja::before{background:linear-gradient(to bottom,transparent calc(100% - 1px),#60524224 calc(100% - 1px)) 0 0/100% calc(var(--u)*1.3),linear-gradient(to right,transparent calc(100% - 1px),#60524224 calc(100% - 1px)) 0 0/calc(var(--u)*1.35) 100%}
+.lb-mesa[data-hoja=lisa] .lb-hoja::before,.lb-mesa[data-hoja] .lb-hoja.lb-portadilla::before{background:none}
+.lb-hoja button{min-width:0!important;min-height:0!important;font:inherit;color:inherit;text-align:start;cursor:pointer}
+.lb-hoja [data-nota]{cursor:pointer}
+.h-mes{font-family:var(--font-serif);font-weight:500;font-size:calc(var(--u)*3.7);line-height:calc(var(--u)*4.4);color:var(--tinta)}
+.h-fecha{display:flex;gap:calc(var(--u)*.9);align-items:baseline;white-space:nowrap;font-family:var(--font-sans);color:var(--color-ocre)}
+.lb-hoja .h-fecha{font-size:calc(var(--u)*1.32);line-height:calc(var(--u)*2.6)}
+.h-fecha b{font-weight:600}
+.h-fecha span{opacity:.88}
+.lb-hoja .h-origen{font-family:var(--font-serif);font-weight:600;font-size:calc(var(--u)*1.72);line-height:calc(var(--u)*2.6);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:underline;text-decoration-color:var(--color-gold);text-underline-offset:.22em}
+.h-texto{font-family:var(--letra);font-size:calc(var(--u)*var(--tam));font-weight:var(--peso);letter-spacing:0}
+.lb-renglon{height:calc(var(--u)*2.6);line-height:calc(var(--u)*2.6);white-space:nowrap}
+.h-cita{font:italic 500 calc(var(--u)*1.95)/calc(var(--u)*2.6) var(--font-serif);font-family:"Cormorant Garamond Variable","Noto Serif Hebrew Variable",serif;letter-spacing:0;padding:calc(var(--u)*1) calc(var(--u)*1.3) 0;isolation:isolate}
+.h-cita::before{content:"";position:absolute;z-index:-1;inset:calc(var(--u)*.45) calc(var(--u)*-.2) calc(var(--u)*.4);background:#fffdf7;box-shadow:0 calc(var(--u)*.15) calc(var(--u)*.7) #2d201238,0 0 0 1px #0000000a}
+.lb-cinta{position:absolute;left:50%;top:calc(var(--u)*-.55);width:calc(var(--u)*6.4);height:calc(var(--u)*1.7);translate:-50% 0;rotate:-1.6deg;background:#d8bd7bd1;box-shadow:0 1px 2px #0000001f;clip-path:polygon(0 8%,3% 0,6% 10%,9% 2%,100% 0,98% 22%,100% 40%,97% 58%,100% 78%,98% 100%,7% 92%,4% 100%,0 90%,2% 70%,0 48%,2% 28%)}
+.h-foto .marco{position:relative;display:block;margin-top:calc(var(--u)*1);padding:calc(var(--u)*.45);background:#fffefb;width:max-content;box-shadow:0 calc(var(--u)*.2) calc(var(--u)*.9) #2d20124d,0 0 0 1px #0000000d}
+.h-foto .lb-cinta{top:calc(var(--u)*-1)}
+.h-foto img{display:block;max-width:none;background:#f2f0ea}
+.lb-ausente{display:grid;place-items:center;text-align:center;padding:calc(var(--u)*1.5);background:#f1eada;font-family:var(--font-sans);white-space:normal;line-height:1.4}
+.h-marcas{font-family:var(--font-sans);font-size:calc(var(--u)*1.28);color:var(--color-ocre);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-hoja .h-libre{height:calc(var(--u)*7);display:flex;align-items:center;justify-content:center;gap:calc(var(--u)*.9);border:max(1px,calc(var(--u)*.14)) dashed #16283c5c;border-radius:calc(var(--u)*.5);font-family:var(--letra);font-size:calc(var(--u)*1.9);color:#16283cc2;margin-top:calc(var(--u)*.4)}
+.h-libre .mas{font-size:1.5em;color:var(--color-ocre)}
+.h-ayuda{bottom:calc(var(--u)*6);font-family:var(--font-sans);font-size:calc(var(--u)*1.35);line-height:1.55;color:#16283cc7}
+.lb-folio{bottom:calc(var(--u)*1.6);font-family:var(--font-serif);font-size:calc(var(--u)*1.5);line-height:1.2;color:#16283cb8;font-weight:600}
+.lb-hoja.der .lb-folio{text-align:right;right:calc(var(--u)*4)}.lb-hoja.izq .lb-folio{left:calc(var(--u)*4)}
+.lb-portadilla{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*1);text-align:center}
+.lb-hoja.lb-portadilla>*{position:static;max-width:calc(var(--u)*27)}
+.p-nombre{font-family:var(--font-serif);font-weight:500;font-size:calc(var(--u)*4.6);line-height:1.05;overflow-wrap:anywhere;text-wrap:balance}
+.p-hebreo{font-family:var(--font-hebrew);font-size:calc(var(--u)*2.6);line-height:1.4;color:var(--color-ocre)}
+.p-de{font-family:var(--letra);font-size:calc(var(--u)*1.9);margin-top:calc(var(--u)*2)}
+.p-dato{font-family:var(--font-sans);font-size:calc(var(--u)*1.35);color:#16283cc7}
+@media(hover:hover){.lb-hoja .h-libre:hover{background:#ffffff73;border-color:#16283c;color:var(--tinta)}.h-fecha:hover b{text-decoration:underline;text-underline-offset:.25em}}
+
+/* ---------- la mesa con el cuaderno cerrado ---------- */
+.lb-mesa-reposo{position:absolute;inset:0;z-index:2;pointer-events:none;max-width:1240px;margin:0 auto;padding:calc(var(--arriba) + 8px) 40px 24px;display:grid;grid-template:minmax(0,1fr) auto/minmax(0,5fr) minmax(0,7fr);column-gap:32px;transition:opacity .3s ease-out}
+.lb-mesa[data-abierto] .lb-mesa-reposo{opacity:0;visibility:hidden;transition:opacity .2s ease-out,visibility 0s .2s}
+.lb-mesa-reposo :is(button,h1,p){pointer-events:auto}
+.lb-mesa-texto{align-self:center}
+.lb-mesa h1{font:500 clamp(3.4rem,6.2vw,6rem)/.95 var(--font-serif);letter-spacing:-.02em}
+.lb-mesa-texto p{max-width:42ch;margin-top:18px;font-size:1.06rem;line-height:1.65}
+.lb-mesa-botones{display:flex;gap:10px;margin-top:26px}
+.lb-mesa-botones button,.lb-papelito .crear{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 24px;border:1px solid var(--color-navy);border-radius:4px;font-weight:600;transition:background-color .18s,color .18s}
+.lb-mesa-botones .abrir,.lb-papelito .crear{background:var(--color-navy);color:var(--color-warmwhite)}
+.lb-mesa svg,.lb-papelito svg,.lb-hoja-escribir svg{width:19px;height:19px;flex:none}
+.lb-mesa-hueco{min-width:0;min-height:0}
+.lb-estante{grid-column:1/-1;min-width:0}
+.lb-estante h2{font:600 1.3rem var(--font-serif)}
+.lb-estante ul{display:flex;gap:10px;overflow-x:auto;padding:8px 2px 10px;pointer-events:auto;scrollbar-width:thin;overscroll-behavior-x:contain}
+.lb-estante li{flex:none}
+.lb-estante button{display:flex;align-items:center;gap:8px;min-height:80px;padding:4px 18px 4px 6px;border-radius:10px;border:1px solid transparent;text-align:start;transition:background-color .18s}
+.lb-estante button[aria-pressed=true]{background:#fffcf6b8;border-color:var(--color-gold)}
+.lb-estante b{display:block;font-weight:600;font-size:.95rem;max-width:20ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lb-estante small{font-size:.84rem;color:#4b4a43}
+.lb-estante .nuevo{padding-inline:18px;border:1px dashed #10243a80}
+@media(hover:hover){.lb-estante button:hover{background:#fffcf680}.lb-mesa-botones button:hover,.lb-papelito .crear:hover{background:var(--color-gold);color:var(--color-navy)}}
+
+/* ---------- controles del libro abierto ---------- */
+.lb-mesa-barra{position:absolute;z-index:4;left:50%;bottom:14px;translate:-50% 0;display:flex;align-items:center;gap:2px;padding:5px;background:var(--color-warmwhite);border:1px solid #10243a26;border-radius:12px;box-shadow:0 8px 26px #3a2a1433;transition:opacity .25s ease-out,transform .25s ease-out;font-size:.9rem}
+.lb-mesa-barra[inert]{opacity:0;transform:translateY(14px);pointer-events:none}
+.lb-mesa-barra button{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:44px;min-height:44px;padding:0 11px;border-radius:8px;font-weight:550;transition:background-color .15s}
+.lb-mesa-barra button:disabled{opacity:.35;cursor:default}
+.lb-mesa-barra>span{white-space:nowrap;min-width:8.6em;text-align:center;font-variant-numeric:tabular-nums}
+.lb-mesa-barra i{width:1px;height:24px;background:#10243a26;margin:0 5px}
+.lb-mesa-barra .fuerte{background:var(--color-navy);color:var(--color-warmwhite)}
+@media(hover:hover){.lb-mesa-barra button:not(.fuerte):enabled:hover{background:var(--color-ivory)}}
+
+/* ---------- papeles sobre la mesa ---------- */
+.lb-papelito,.lb-hoja-escribir{margin:auto;padding:0;border:0;color:var(--color-navy);background:#fbf6e9;border-radius:6px;box-shadow:0 24px 70px #07182b80;max-width:none;animation:papel .28s cubic-bezier(.16,1,.3,1)}
+:is(.lb-papelito,.lb-hoja-escribir)::backdrop{background:#0b1b2c8c}
+@keyframes papel{from{opacity:0;transform:translateY(18px)}}
+.lb-papelito{width:min(460px,calc(100vw - 24px));max-height:min(760px,calc(100dvh - 24px));overflow:auto;overscroll-behavior:contain}
+.lb-papelito>div{padding:20px 24px 24px}
+.lb-papelito header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.lb-papelito h2,.lb-hoja-escribir h2{font:500 2rem/1.1 var(--font-serif)}
+.lb-papelito header button{width:44px;height:44px;display:grid;place-items:center;margin-right:-10px}
+.lb-papelito fieldset{margin-top:20px}
+.lb-papelito legend,.lb-campo,.lb-destinos label{font-size:.9rem;font-weight:600}
+.lb-campo{display:block}
+.lb-campo input,.lb-buscar,.lb-destinos select{display:block;width:100%;min-height:48px;margin-top:6px;padding:0 12px;font-size:1rem;font-weight:400;background:var(--color-warmwhite);border:1px solid #10243a59;border-radius:6px}
+.lb-buscar{display:flex;align-items:center;gap:10px;margin:0}
+.lb-buscar input{flex:1;min-width:0;min-height:44px;outline:0;background:none;font-size:1rem}
+.lb-buscar:focus-within{outline:2px solid #b7923d;outline-offset:2px}
+.lb-cubiertas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin-top:6px}
+.lb-cubiertas button{display:grid;justify-items:center;gap:2px;padding:4px 0 8px;font-size:.82rem;border:1px solid transparent;border-radius:8px}
+.lb-cubiertas button[aria-pressed=true]{border-color:var(--color-ocre);background:var(--color-warmwhite)}
+.lb-opciones{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.lb-opciones button,.lb-hoja-escribir .marcas button{min-height:44px;padding:0 14px;border:1px solid #10243a40;border-radius:6px}
+.lb-opciones button[aria-pressed=true],.lb-hoja-escribir .marcas button[aria-pressed=true]{background:var(--color-navy);color:var(--color-warmwhite);border-color:var(--color-navy)}
+[data-ver=mano]{font-family:"Mansalva",cursive;font-size:1.1rem}[data-ver=editorial]{font-family:var(--font-serif);font-size:1.2rem;font-weight:550}
+.lb-papelito .nota{margin-top:20px;font-size:.9rem;color:#4b4a43}
+.lb-papelito .quitar{margin-top:8px;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+.lb-papelito .crear{width:100%;margin-top:22px}
+.lb-papelito .crear:disabled,.lb-hoja-escribir .guardar:disabled{opacity:.45;cursor:default}
+.lb-papelito [role=alert]{margin-top:8px;font-size:.92rem;color:#8a2a22}
+.lb-indice{margin-top:12px}
+.lb-indice+p,.lb-buscar+p{margin-top:18px}
+.lb-indice button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;width:100%;padding:12px 2px;text-align:start;border-bottom:1px solid #10243a1f}
+.lb-indice span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:550 1.18rem/1.35 "Cormorant Garamond Variable","Noto Serif Hebrew Variable",serif}
+.lb-indice small{grid-row:2;font-size:.85rem;color:#4b4a43}
+.lb-indice b{grid-area:1/2/3;align-self:center;font-weight:500;font-variant-numeric:tabular-nums}
+
+.lb-hoja-escribir{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain}
+.lb-hoja-escribir form{padding:22px 28px 0}
+.lb-hoja-escribir header{display:flex;justify-content:space-between;gap:12px}
+.lb-hoja-escribir header p{font-size:.92rem;color:var(--color-ocre);margin-top:4px}
+.lb-hoja-escribir .icono{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:44px;min-height:46px;padding:0 10px;font-weight:550}
+.lb-hoja-escribir blockquote{position:relative;margin-top:16px;padding:12px 16px;max-height:9.5em;overflow:auto;background:#fffdf7;box-shadow:0 1px 6px #2d201233;font:italic 500 1.16rem/1.45 "Cormorant Garamond Variable","Noto Serif Hebrew Variable",serif}
+.lb-hoja-escribir blockquote small{display:block;font:500 .84rem var(--font-sans);color:var(--color-ocre);margin-top:4px}
+.lb-hoja-escribir figure{--u:9px;position:relative;width:max-content;max-width:100%;margin:22px auto 6px;padding:7px;background:#fffefb;box-shadow:0 2px 10px #2d201240}
+.lb-hoja-escribir figure img{display:block;max-height:210px;max-width:100%}
+.lb-hoja-escribir figure button{position:absolute;right:12px;bottom:12px;min-height:44px;padding:0 14px;background:var(--color-warmwhite);border-radius:6px;font-size:.9rem;font-weight:600}
+.lb-hoja-escribir textarea{display:block;width:100%;margin-top:12px;min-height:220px;resize:vertical;outline:0;border:0;padding:0 2px;color:#16283c;font-family:var(--letra);font-weight:var(--peso);font-size:calc(20px*var(--cuerpo));line-height:32px;background:linear-gradient(to bottom,transparent 31px,#6052422e 31px) 0 0/100% 32px local}
+.lb-hoja-escribir textarea::placeholder{color:#16283c99}
+.lb-hoja-escribir .aviso{min-height:1.4em;font-size:.88rem;color:var(--color-ocre);margin-top:4px}
+.lb-hoja-escribir .marcas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:.9rem}
+.lb-hoja-escribir .marcas button{padding:0 12px}
+.lb-hoja-escribir .marcas input{flex:1 1 130px;min-width:0;min-height:44px;padding:0 10px;font-size:1rem;background:none;border-bottom:1px solid #10243a59}
+.lb-destinos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.lb-destinos select{text-overflow:ellipsis}
+.lb-hoja-escribir footer{position:sticky;bottom:0;display:flex;align-items:center;gap:4px;margin:18px -28px 0;padding:12px 28px max(12px,env(safe-area-inset-bottom));background:#fbf6e9;border-top:1px solid #10243a1f}
+.lb-hoja-escribir .guardar{margin-left:auto;min-height:48px;padding:0 24px;background:var(--color-navy);color:var(--color-warmwhite);border-radius:4px;font-weight:600}
+.lb-seguro{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+.lb-seguro span{flex:1 1 200px}
+.lb-seguro button{min-height:46px;padding:0 16px;border:1px solid currentColor;border-radius:4px;font-weight:600}
+.lb-seguro button:first-of-type{background:#8a2a22;color:#fff;border-color:#8a2a22}
+
+@media(max-width:899px){
+ .lb-mesa{--arriba:78px}
+ .lb-mesa-reposo{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);padding-inline:24px;padding-bottom:10px}
+ .lb-mesa h1{font-size:clamp(3rem,13vw,4.6rem)}
+ .lb-mesa-texto p{margin-top:10px;font-size:1rem;line-height:1.5}.lb-mesa-botones{margin-top:16px}
+}
+@media(max-width:699px){
+ .lb-mesa{height:max(calc(100dvh - var(--barra-inferior)),540px)}
+ .lb-mesa-reposo{padding-inline:20px}
+ .lb-mesa-botones button{flex:1;padding:0 12px}
+ .lb-estante ul{margin-inline:-20px;padding-inline:20px;scrollbar-width:none}
+ .lb-estante button{min-height:66px}.lb-estante img{width:56px;height:56px}
+ .lb-mesa-barra{width:calc(100% - 16px);bottom:8px;justify-content:space-between}
+ .lb-mesa-barra i,.lb-mesa-barra button:not(.fuerte) span{display:none}
+ .lb-mesa-barra>span{position:absolute;width:1px;min-width:0;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .lb-mesa-barra button{padding:0 9px}
+ .lb-hoja-escribir{width:100vw;max-height:100dvh;margin:auto 0 0;border-radius:14px 14px 0 0}
+ .lb-hoja-escribir form{padding:16px 18px 0}.lb-hoja-escribir footer{margin-inline:-18px;padding-inline:18px}
+ .lb-hoja-escribir textarea{min-height:160px}
+ .lb-destinos{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-height:760px) and (max-width:699px){.lb-mesa-texto p:not([role]){display:none}}
+@media(max-height:560px){.lb-mesa-reposo{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.lb-papelito,.lb-hoja-escribir{animation:none}.lb-mesa *{transition:none!important}}
+@media(forced-colors:active){.lb-estante button[aria-pressed=true],.lb-opciones button[aria-pressed=true]{outline:2px solid Highlight}}

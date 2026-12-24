@@ -1,0 +1,9 @@
+{
+  "appId": "1:679821038873:web:2daa4c2b1007e039e82188",
+  "projectId": "beit-laamim",
+  "authDomain": "beit-laamim.firebaseapp.com",
+  "apiKey": "AIzaSyAmWidfYAA_3TmwUb4vc7C6W05rAf32yUk",
+  "firestoreDatabaseId": "(default)",
+  "messagingSenderId": "679821038873",
+  "storageBucket": "beit-laamim.firebasestorage.app"
+}

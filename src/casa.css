@@ -1,0 +1,91 @@
+/* Marco general: emblema, «Hoy en el Beit Midrash» y barra inferior. */
+.emblema{position:relative;display:block;overflow:hidden;flex:none}
+.emblema img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .15s cubic-bezier(.4,0,.2,1)}
+.emblema[data-tono] img{opacity:0}
+.emblema[data-tono=blanco] [data-de=blanco],.emblema[data-tono=azul] [data-de=azul]{opacity:1}
+@media(hover:hover){.group:hover>.emblema[data-tono] img{opacity:0}.group:hover>.emblema[data-tono] [data-de=dorado]{opacity:1}}
+/* Sobre claro, el dorado del texto es más oscuro: el emblema lo acompaña. */
+@media(hover:hover){.group:hover>.emblema[data-tono=azul] [data-de=dorado]{filter:brightness(.6)}}
+.hoy{background:var(--color-navy);color:var(--color-warmwhite);--oro-texto:var(--color-gold)}
+.hoy-marco{max-width:1400px;margin-inline:auto;padding:30px clamp(20px,3.4vw,48px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,3fr);gap:28px;align-items:center}
+.hoy h2{font:500 1.9rem/1.1 var(--font-serif)}
+.hoy-fecha p{margin-top:6px;color:var(--color-sand);font-size:.95rem}
+.hoy ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hoy li+li{border-inline-start:1px solid #ffffff2e}
+.hoy a{display:grid;grid-template-columns:minmax(0,1fr) 20px;align-items:center;padding:8px 26px;gap:1px 10px;min-height:88px;transition:color .2s}
+.hoy a>*{grid-column:1}
+.hoy a span{color:var(--color-gold);font-size:.88rem;font-weight:550}
+.hoy a strong{font:500 1.55rem/1.15 var(--font-serif)}
+.hoy strong,.hoy h2{font-variant-numeric:lining-nums}
+.hoy{scroll-margin-top:70px}
+.hoy a small{color:#dcd8cd;font-size:.88rem}
+.hoy a svg{grid-column:2;grid-row:1/4;width:20px;color:var(--color-gold);transition:transform .2s}
+.hoy a:hover strong{color:var(--color-gold)}
+.hoy a:hover svg{transform:translateX(4px)}
+.barra-inferior{display:none}
+@media(max-width:1023px){
+ :root:has(.barra-inferior){--barra-inferior:calc(60px + env(safe-area-inset-bottom))}
+ .barra-inferior{position:fixed;inset:auto 0 0;z-index:45;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));height:var(--barra-inferior);padding-bottom:env(safe-area-inset-bottom);background:var(--color-warmwhite);border-top:1px solid #10243a24;color:var(--color-elegantgray)}
+ .barra-inferior a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:.75rem;font-weight:550;touch-action:manipulation}
+ .barra-inferior svg{width:21px;height:21px;stroke-width:1.75}
+ .barra-inferior .activa{color:var(--color-navy);box-shadow:inset 0 2px 0 var(--color-gold)}
+ .con-barra{padding-bottom:var(--barra-inferior)}
+ [data-audio=beit]{bottom:var(--barra-inferior)!important}
+}
+@media(max-width:860px){
+ .hoy-marco{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:26px 14px}
+ .hoy ul{grid-template-columns:minmax(0,1fr)}
+ .hoy li,.hoy li+li{border:0;border-top:1px solid #ffffff2e}
+ .hoy a{padding:12px 0;min-height:76px}
+}
+@media print{.barra-inferior,.hoy{display:none!important}}
+/* Objetivos táctiles: 44 px reales en teléfono y tableta sin cambiar el diseño de escritorio. */
+@media(max-width:1023px),(pointer:coarse){
+ main :is(a.inline-flex,button),
+ main :is(a,button).uppercase,main [role=group]>button,main a.border-b,main button[aria-pressed]{min-height:44px}
+ main :is(a,button):is(.uppercase,.border-b):not(.flex,.inline-flex,.block,.grid,.flex-col,.w-full){display:inline-flex;align-items:center}
+ main button[aria-label]{min-width:44px}
+ main button:is(.p-1,.p-1\.5,.p-2){display:inline-flex;align-items:center;justify-content:center}
+ .buscar-estudio input{height:44px}
+ .linea7 a,main nav[aria-label] a:not(.uppercase){min-height:44px;display:inline-flex;align-items:center}
+}
+@media(min-width:640px) and (max-width:1180px){.acciones-lector :is(button,a){min-height:42px;min-width:42px;justify-content:center}}
+
+/* Sidurim: la muestra se ofrece con palabras; las páginas solo aparecen si se piden */
+.por-dentro{border-block:1px solid color-mix(in srgb,var(--color-navy) 14%,transparent);padding:38px 0}
+.por-dentro h2{font:500 clamp(2rem,4vw,2.9rem)/1.1 var(--font-serif);color:var(--color-navy)}
+.por-dentro p{max-width:60ch;margin:12px 0 22px;line-height:1.7;color:var(--color-elegantgray)}
+.por-dentro>div{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.por-dentro>div>*{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border:1px solid color-mix(in srgb,var(--color-navy) 22%,transparent);border-radius:10px;font-weight:550;cursor:pointer}
+.por-dentro>div>a:last-child{border-color:transparent;text-decoration:underline;text-underline-offset:5px;padding-inline:8px}
+.por-dentro .principal{background:var(--color-navy);color:var(--color-warmwhite)}
+.por-dentro svg,.exportar svg{width:17px;height:17px;flex:none}
+.por-dentro ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:26px 20px;margin-top:30px}
+.por-dentro li span{display:grid;grid-template-columns:1fr 1fr;box-shadow:0 8px 24px #10243a1f}
+.por-dentro li img{width:100%;aspect-ratio:3/4;object-fit:contain;object-position:top;background:#fff}
+.por-dentro li strong{display:block;font:600 1.2rem var(--font-serif);margin-top:12px}
+.por-dentro small{font-size:.85rem;color:var(--color-elegantgray)}
+/* Exportar cuaderno */
+.exportar{position:relative}
+.exportar>button{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 18px;background:var(--color-warmwhite);color:var(--color-navy);font-weight:600;font-size:.92rem;cursor:pointer}
+.exportar>div{position:absolute;z-index:30;top:52px;left:0;width:min(330px,calc(100vw - 48px));background:var(--color-warmwhite);color:var(--color-navy);border-radius:14px;padding:6px;box-shadow:0 18px 50px #0b1b2c59}
+.exportar>div button{display:flex;gap:14px;align-items:center;width:100%;text-align:start;padding:10px 12px;border-radius:10px;min-height:56px;cursor:pointer}
+.exportar>div button:hover,.exportar>div button:focus-visible{background:var(--color-ivory)}
+.exportar strong,.exportar small{display:block}.exportar small{font-size:.82rem;color:var(--color-elegantgray)}
+.exportar p{font-size:.9rem;color:var(--color-warmwhite)}
+.exportar p:not(:empty){margin-top:8px}
+.perspectiva{border-inline-start:2px solid var(--color-gold);padding:4px 0 4px 16px;line-height:1.65;color:var(--color-elegantgray);max-width:68ch}
+.perspectiva strong{color:var(--color-navy);font-weight:600}
+/* Capas: la fotografía avanza más despacio que el texto. Ligado al desplazamiento, sin JavaScript.
+   La línea de tiempo se nombra en la sección porque overflow:hidden la aislaría de la página. */
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  .superficie-oscura{view-timeline:--capa block}
+  .superficie-oscura>.absolute.inset-0:first-child>img{animation:capa-foto linear both;animation-timeline:--capa}
+  .inicio-capas section h2{animation:capa-entra ease-out backwards;animation-timeline:view();animation-range:entry 0% entry 90%}
+  .inicio-capas>section:first-of-type>.relative.z-10{animation:capa-sale linear both;animation-timeline:--capa;animation-range:exit 10% exit 90%}
+ }
+}
+@keyframes capa-foto{from{transform:scale(1.14) translateY(-5%)}to{transform:scale(1.14) translateY(5%)}}
+@keyframes capa-entra{from{opacity:.25;transform:translateY(26px)}}
+@keyframes capa-sale{to{opacity:.15;transform:translateY(70px)}}

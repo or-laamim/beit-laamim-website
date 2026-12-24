@@ -1,0 +1,219 @@
+# Tzav · Levítico 6:1–8:36
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+6:1 Habló el Eterno a Moshé, diciendo:
+6:2 «Manda a Aharón y a sus hijos, diciendo: Esta es la ley de la ofrenda de elevación: es la ofrenda de elevación, sobre su hoguera, sobre el altar, toda la noche hasta la mañana, y el fuego del altar arderá en él.
+6:2.1 Manda [tsav] a Aharón || Tsav no es sino expresión de apremio, para enseguida y para las generaciones. Dijo Rabí Shimón: sobre todo necesita la Escritura apremiar en un lugar en que hay pérdida de bolsillo (Sifrá).
+6:2.2 Esta es la ley de la ofrenda de elevación… || Este tema viene a enseñar sobre el quemar las grasas y los miembros, que es válido toda la noche; y a enseñar sobre las ofrendas no válidas: cuál, si subió, debe bajar, y cuál, si subió, no debe bajar. Pues todo «ley» [torá] viene para incluir, para decir: una misma ley para todas las que suben, incluso las no válidas: que, si subieron, no bajen (allí mismo).
+6:2.3 Es la ofrenda de elevación || Para excluir al animal que cubrió y al que fue cubierto [por una persona], y semejantes, cuya invalidez no ocurrió en lo santo, pues se invalidaron antes de venir al patio (allí, 8).
+6:3 Se vestirá el sacerdote su túnica de lino, y calzones de lino vestirá sobre su carne; alzará la ceniza en que el fuego consumió la ofrenda de elevación sobre el altar y la pondrá junto al altar.
+6:3.1 Su túnica [midó] de lino || Es la túnica. ¿Y qué enseña midó? Que sea a su medida [midá] (allí mismo).
+6:3.2 Sobre su carne || Que no haya nada que separe en medio (Zevajim 19).
+6:3.3 Alzará la ceniza || Tomaba una pala llena de lo consumido del interior y lo ponía al oriente de la rampa (Tamid 28).
+6:3.4 La ceniza en que el fuego consumió la ofrenda de elevación || Y la hizo ceniza; de esa ceniza alzará una parte «y la pondrá junto al altar».
+6:3.5 Sobre el altar || [Si halló miembros que todavía no se habían consumido, los devuelve sobre el altar, después de haber apartado las brasas hacia aquí y hacia allá y de haber tomado de las del interior, como está dicho: «la ofrenda de elevación sobre el altar»].
+6:4 Se quitará sus vestiduras y se pondrá otras vestiduras, y sacará la ceniza fuera del campamento, a un lugar puro.
+6:4.1 Se quitará sus vestiduras || Esto no es obligación, sino buenas maneras: que no ensucie, al sacar la ceniza, las vestiduras con las que sirve siempre. Con las ropas con que cocinó una olla para su señor, no mezcle una copa para su señor. Por eso «se pondrá otras vestiduras», inferiores a aquellas (Sifrá).
+6:4.1* Rashí llama a esto dérej érets, «buenas maneras»: hay una ropa para cocinar y otra para servir la copa.
+6:4.2 Y sacará la ceniza || La que está amontonada en el montón: cuando es mucha y no hay lugar para la hoguera, la sacan de allí. Y esto no es obligación de cada día, pero el apartar es obligación cada día (Tamid 28).
+6:5 El fuego sobre el altar arderá en él, no se apagará; encenderá sobre él el sacerdote leña cada mañana, dispondrá sobre él la ofrenda de elevación y quemará sobre él las grasas de las ofrendas de paz.
+6:5.1 El fuego sobre el altar arderá en él || Se multiplicaron aquí muchos «arder»: «sobre su hoguera», «y el fuego del altar arderá en él», «el fuego sobre el altar arderá en él», «fuego continuo arderá sobre el altar». Todos se interpretaron en el tratado de Yomá (folio 45), pues discutieron nuestros maestros sobre el número de las hogueras que había allí.
+6:5.2 Dispondrá sobre él la ofrenda de elevación || La ofrenda de elevación continua va primero (Menajot 49).
+6:5.3 Las grasas de las ofrendas de paz || Si traen allí ofrendas de paz. Y nuestros maestros aprendieron de aquí: «sobre él [aleha]»: sobre la ofrenda de elevación de la mañana completa [hashlem] todas las ofrendas. De aquí [se aprende] que no haya nada que se retrase después de la continua de la tarde (Sifrá).
+6:6 Fuego continuo arderá sobre el altar; no se apagará.
+6:6.1 Fuego continuo || El fuego del que se dice «continuo», aquel con que encienden las lámparas, del que está dicho: «para encender la lámpara continua» (Éxodo 27), también este de encima del altar exterior se encenderá (Yomá 45).
+6:6.2 No se apagará || El que apaga el fuego sobre el altar transgrede dos prohibiciones.
+6:7 Y esta es la ley de la ofrenda vegetal: que la acerquen los hijos de Aharón ante el Eterno, frente al altar.
+6:7.1 Y esta es la ley de la ofrenda vegetal || Una misma ley para todas, para que requieran el aceite y el incienso que se dicen en el tema. Que ¿acaso no tengo que requiera aceite e incienso sino la ofrenda vegetal de Israel, de la que se toma el puñado? La ofrenda vegetal de los sacerdotes, que es entera, ¿de dónde? La Escritura enseña: «la ley» (Sifrá).
+6:7.2 Que la acerquen || Es el llevarla junto al cuerno suroeste (allí mismo).
+6:7.3 Ante el Eterno || Es el occidente, que está hacia el lado de la Tienda del encuentro.
+6:7.4 Frente al altar || Es el sur, que es el rostro del altar, pues la rampa está puesta en ese viento (Sotá 14).
+6:8 Alzará de ella en su puñado, de la flor de harina de la ofrenda vegetal y de su aceite, y todo el incienso que está sobre la ofrenda vegetal, y quemará en el altar, aroma grato, su recuerdo para el Eterno.
+6:8.1 Alzará de ella || De lo que está junto: que esté la décima completa, de una vez, en la hora de tomar el puñado (Sifrá).
+6:8.2 En su puñado || Que no haga una medida para el puñado (allí mismo).
+6:8.3 De la flor de harina de la ofrenda vegetal y de su aceite || De aquí [se aprende] que toma el puñado del lugar en que abunda su aceite (Sotá 14).
+6:8.4 La ofrenda vegetal || Que no esté mezclada con otra (Sifrá).
+6:8.5 Y todo el incienso que está sobre la ofrenda vegetal, y quemará || Recoge su incienso después de tomar el puñado y lo quema. Y porque no lo explicó así sino en una de las ofrendas vegetales en Vayikrá, fue necesario repetir este pasaje, para incluir a todas las ofrendas vegetales según su norma.
+6:9 Lo que quede de ella lo comerán Aharón y sus hijos; sin levadura se comerá, en lugar santo; en el atrio de la Tienda del encuentro la comerán.
+6:9.1 En lugar santo || ¿Y cuál es? «En el atrio de la Tienda del encuentro».
+6:10 No se cocerá con levadura; como su porción la he dado de mis ofrendas de fuego; santísima es, como la ofrenda por el pecado y como la ofrenda por la culpa.
+6:10.1 No se cocerá con levadura; como su porción || También el resto está prohibido con levadura (Menajot 55).
+6:10.2 Como la ofrenda por el pecado y como la ofrenda por la culpa || La ofrenda vegetal del que pecó es como la ofrenda por el pecado; por eso, si tomó su puñado sin su intención, no es válida. La ofrenda vegetal voluntaria es como la ofrenda por la culpa; por eso, si tomó su puñado sin su intención, es válida (Sifrá).
+6:11 Todo varón de los hijos de Aharón la comerá; estatuto perpetuo por sus generaciones, de las ofrendas de fuego del Eterno; todo lo que las toque será santo».
+6:11.1 Todo varón || Aunque tenga un defecto. ¿Por qué se dijo? Si es para comer, ya está dicho: «el alimento de su Dios, de lo santísimo…» (Levítico 21); sino para incluir a los que tienen defecto en el reparto (Sifrá).
+6:11.2 Todo lo que las toque… || Cosas santas leves o cosas comunes que la toquen y absorban de ella.
+6:11.3 Será santo || Para ser como ella: que, si no es válida, se invalidarán; y si es válida, se comerán con la severidad de la ofrenda vegetal (allí mismo).
+6:12 Habló el Eterno a Moshé, diciendo:
+6:13 «Esta es la ofrenda de Aharón y de sus hijos, que ofrecerán al Eterno en el día en que sea ungido: la décima parte de una efá de flor de harina, ofrenda vegetal continua, la mitad por la mañana y la mitad por la tarde.
+6:13.1 Esta es la ofrenda de Aharón y de sus hijos || También los sacerdotes comunes ofrecen la décima de una efá en el día en que se inauguran para el servicio; pero el sumo sacerdote, cada día, como está dicho: «ofrenda vegetal continua… y el sacerdote ungido en su lugar, de sus hijos…, estatuto perpetuo».
+6:14 En sartén, con aceite se hará; escaldada la traerás; cocida varias veces, ofrenda vegetal en pedazos la ofrecerás, aroma grato para el Eterno.
+6:14.1 Escaldada [murbéjet] || Remojada en agua hirviendo todo lo necesario (allí mismo).
+6:14.2 Cocida varias veces [tufinei] || Cocida con muchas cocciones: después de escaldarla la cuece en el horno, y vuelve y la fríe en la sartén (Menajot 50).
+6:14.3 Ofrenda vegetal en pedazos || Enseña que requiere desmenuzarla.
+6:15 El sacerdote ungido en su lugar, de sus hijos, la hará; estatuto perpetuo para el Eterno; entera se quemará.
+6:15.1 Ungido en su lugar, de sus hijos || El ungido de entre sus hijos, en su lugar.
+6:15.2 Entera se quemará || No se toma de ella el puñado para que se coma su resto, sino que toda ella es entera. Y así, toda ofrenda vegetal voluntaria del sacerdote «entera será».
+6:16 Toda ofrenda vegetal de sacerdote entera será; no se comerá».
+6:16.1 Entera [kalil] || Toda ella por igual para lo Alto.
+6:17 Habló el Eterno a Moshé, diciendo:
+6:18 «Habla a Aharón y a sus hijos, diciendo: Esta es la ley de la ofrenda por el pecado: en el lugar en que se degüella la ofrenda de elevación se degollará la ofrenda por el pecado, ante el Eterno; santísima es.
+6:19 El sacerdote que la ofrece por el pecado la comerá; en lugar santo se comerá, en el atrio de la Tienda del encuentro.
+6:19.1 Que la ofrece por el pecado || El que hace sus servicios, por cuya mano llega a ser ofrenda por el pecado.
+6:19.2 Que la ofrece por el pecado la comerá || El que es apto para el servicio; queda fuera el impuro en la hora de rociar las sangres, que no participa en la carne. Y es imposible decir que prohíbe a los demás sacerdotes comerla, salvo al que rocía su sangre, pues está dicho más abajo: «todo varón de los sacerdotes la comerá» (Zevajim 99).
+6:20 Todo lo que toque su carne será santo; y lo que salpique de su sangre sobre la vestidura, aquello sobre lo que salpique lavarás en lugar santo.
+6:20.1 Todo lo que toque su carne || Todo alimento que la toque y absorba de ella.
+6:20.2 Será santo || Para ser como ella: si no es válida, se invalidará; y si es válida, se comerá con la severidad que hay en ella.
+6:20.3 Y lo que salpique de su sangre sobre la vestidura || Y si salpicó de su sangre sobre la vestidura, ese lugar de la sangre en la vestidura, sobre el que salpique, lo lavarás dentro del patio.
+6:20.4 Lo que salpique [yizé] || Que sea salpicado; como en «y no se extenderá [yité] su riqueza en la tierra» (Job 15): no será extendida.
+6:21 La vasija de barro en que se cueza se quebrará; y si en vasija de cobre se coció, se fregará y se enjuagará con agua.
+6:21.1 Se quebrará || Porque lo absorbido que se absorbió en ella se hace sobrante. Y lo mismo rige para todas las cosas santas.
+6:21.2 Se fregará [umorak] || Expresión de «los ungüentos [tamrukei] de las mujeres» (Ester 2); en laaz, אשקור״מנט [fregar].
+6:21.3 Se fregará y se enjuagará || Para que expulse lo que absorbió. Pero de la vasija de barro te enseñó la Escritura aquí que nunca sale de su defecto (Avodá Zará 34).
+6:22 Todo varón de los sacerdotes la comerá; santísima es.
+6:22.1 Todo varón de los sacerdotes la comerá || Luego aprendiste que «el que la ofrece por el pecado», que se dice arriba, no es para excluir a los demás sacerdotes, sino para excluir al que no es apto para ofrecerla.
+6:23 Y ninguna ofrenda por el pecado de cuya sangre se lleve a la Tienda del encuentro para expiar en el Santuario se comerá; en el fuego se quemará.
+6:23.1 Y ninguna ofrenda por el pecado… || Que, si metió de la sangre de la ofrenda por el pecado exterior hacia dentro, no es válida.
+6:23.2 Y ninguna [vejol] || Para incluir a las demás cosas santas (Sifrá).
+7:1 Y esta es la ley de la ofrenda por la culpa: santísima es.
+7:1.1 Santísima es || Ella se ofrece, y no se ofrece lo cambiado por ella (Sifrá).
+7:2 En el lugar en que degüellan la ofrenda de elevación degollarán la ofrenda por la culpa, y su sangre se rociará sobre el altar alrededor.
+7:2.1 Degollarán || Nos multiplicó muchos degüellos. Porque [no] encontramos ofrenda por la culpa en la comunidad, se dijo «degollarán», muchos, y lo unió a la ofrenda de elevación, para incluir la ofrenda de elevación de la comunidad en el norte.
+7:2.1* El texto hebreo que seguimos dice «encontramos»; el sentido pide «no encontramos», porque la comunidad no trae ofrenda por la culpa.
+7:3 Toda su grasa ofrecerá de ella: la cola y la grasa que cubre las entrañas,
+7:3.1 Toda su grasa… || Hasta aquí no se explicaron las partes en la ofrenda por la culpa; por eso fue necesario explicarlas aquí. Pero en la ofrenda por el pecado ya se explicaron en el pasaje de Vayikrá.
+7:3.2 La cola || Porque la ofrenda por la culpa no viene sino de carnero o cordero, y el carnero y el cordero tienen de más la cola.
+7:4 los dos riñones y la grasa que está sobre ellos, la que está sobre los flancos, y el lóbulo sobre el hígado; junto con los riñones lo quitará.
+7:5 Los quemará el sacerdote en el altar, ofrenda de fuego para el Eterno; ofrenda por la culpa es.
+7:5.1 Ofrenda por la culpa es || Hasta que se quite su nombre de ella. Enseñó sobre la ofrenda por la culpa cuyos dueños murieron o cuyos dueños fueron expiados: aunque está destinada a que su precio sea ofrenda de elevación para el «verano del altar», si la degolló sin especificar, no es válida como ofrenda de elevación antes de que se destine a pastar. Y no viene a enseñar sobre la ofrenda por la culpa que no sea válida sin su intención, como interpretaron «es» que está escrito en la ofrenda por el pecado; porque de la ofrenda por la culpa no se dijo «ofrenda por la culpa es» sino después de quemar las partes, y ella misma, si no se quemaron sus partes, es válida (Zevajim 5).
+7:6 Todo varón de los sacerdotes la comerá; en lugar santo se comerá; santísima es.
+7:6.1 Santísima es || En Torat Kohanim se interpreta.
+7:7 Como la ofrenda por el pecado, así la ofrenda por la culpa; una misma ley para ellas: el sacerdote que expíe con ella, de él será.
+7:7.1 Una misma ley para ellas || En esta cosa.
+7:7.2 El sacerdote que expíe con ella || El que es apto para expiar participa en ella. Excluye al que se sumergió ese día, al que le falta expiación y al que está de duelo ese día (Sifrá).
+7:8 Y el sacerdote que ofrezca la ofrenda de elevación de un hombre, la piel de la ofrenda de elevación que ofreció, del sacerdote, de él será.
+7:8.1 La piel de la ofrenda de elevación que ofreció, del sacerdote, de él será || Excluye al que se sumergió ese día, al que le falta expiación y al que está de duelo ese día, que no participan en las pieles (allí mismo).
+7:9 Toda ofrenda vegetal que se cueza en horno, y todo lo hecho en cazuela y en sartén, del sacerdote que la ofrece, de él será;
+7:9.1 Del sacerdote que la ofrece… || ¿Acaso de él solo? La Escritura enseña: «de todos los hijos de Aharón será». ¿Acaso de todos? La Escritura enseña: «del sacerdote que la ofrece». ¿Cómo es esto? De la casa paterna del día en que la ofrecen (allí mismo).
+7:10 y toda ofrenda vegetal, mezclada con aceite o seca, de todos los hijos de Aharón será, de cada uno como de su hermano.
+7:10.1 Mezclada con aceite || Es la ofrenda vegetal voluntaria.
+7:10.2 O seca || Es la ofrenda vegetal del que pecó y la ofrenda vegetal de los celos, en las que no hay aceite.
+7:11 Y esta es la ley del sacrificio de paz que se ofrezca al Eterno:
+7:12 si en agradecimiento lo ofrece, ofrecerá con el sacrificio de agradecimiento tortas sin levadura mezcladas con aceite, obleas sin levadura ungidas con aceite, y flor de harina escaldada, tortas mezcladas con aceite.
+7:12.1 Si en agradecimiento lo ofrece || Si es por dar gracias por un milagro que se le hizo, como los que bajan al mar, los que andan por desiertos, los presos en la cárcel y el enfermo que se curó, que necesitan dar gracias, pues está escrito de ellos: «den gracias al Eterno por su bondad y por sus maravillas a los hijos de los hombres, y sacrifiquen sacrificios de agradecimiento» (Salmos 107). Si por una de estas cosas hizo voto de esta ofrenda de paz, es ofrenda de paz de agradecimiento, y requiere el pan que se dice en el tema, y no se come sino por un día y una noche, como se explica aquí.
+7:12.1* De estos cuatro casos nace la bendición de Hagomel, que se sigue diciendo hoy después de un peligro.
+7:12.2 Ofrecerá con el sacrificio de agradecimiento || Cuatro clases de pan: tortas, obleas y escaldada, tres clases sin levadura, y está escrito: «con tortas de pan con levadura…». Y de cada clase, diez tortas. Así se explica en Menajot. Y su medida es de cinco seá de Yerushalaim, que son seis del desierto, veinte décimas (Menajot 76).
+7:12.3 Escaldada [murbéjet] || Pan remojado en agua hirviendo todo lo necesario.
+7:13 Con tortas de pan con levadura ofrecerá su ofrenda, con su sacrificio de paz de agradecimiento.
+7:13.1 Ofrecerá su ofrenda, con el sacrificio || Dice que el pan no es santo con santidad de cuerpo, para invalidarse por salir y por el que se sumergió ese día, y para no salir a lo común por rescate, hasta que se degüella el sacrificio (Sifrá).
+7:14 Ofrecerá de él uno de cada ofrenda como ofrenda alzada para el Eterno; del sacerdote que rocía la sangre de la ofrenda de paz, de él será.
+7:14.1 Uno de cada ofrenda || Un pan de cada clase tomará como ofrenda alzada para el sacerdote que hace su servicio, y el resto lo comen los dueños (Menajot 77). Y la carne es de los dueños, salvo el pecho y la pierna, como explica más abajo el mecer del pecho y la pierna en las ofrendas de paz; y la de agradecimiento se llama ofrenda de paz.
+7:15 La carne de su sacrificio de paz de agradecimiento, en el día de su ofrenda se comerá; no dejará de ella hasta la mañana.
+7:15.1 La carne de su sacrificio de paz de agradecimiento || Hay aquí muchas inclusiones, para incluir la ofrenda por el pecado, la ofrenda por la culpa, el carnero del nazir y la ofrenda festiva del catorce, para que se coman por un día y una noche (Sifrá).
+7:15.2 En el día de su ofrenda se comerá || Y como el tiempo de su carne es el tiempo de su pan.
+7:15.3 No dejará de ella hasta la mañana || Pero puede comerla toda la noche. Si es así, ¿por qué dijeron «hasta medianoche»? Para alejar a la persona de la transgresión (allí mismo).
+7:15.3* Una ofrenda grande, con cuarenta panes, y solo un día para comerla: por fuerza hay que invitar a muchos. El agradecimiento se comparte.
+7:16 Y si es voto o donación el sacrificio de su ofrenda, en el día en que ofrezca su sacrificio se comerá, y al día siguiente, y lo que quede de él, se comerá.
+7:16.1 Y si es voto o donación || Que no la trajo por dar gracias por un milagro: no requiere pan, y se come por dos días, como se explica en el tema.
+7:16.2 Y al día siguiente, y lo que quede de él || En el primero, «se comerá». Esta vav sobra, y hay muchas como ella en la Escritura, como «y estos son los hijos de Tsivón: y Ayá y Aná» (Génesis 36); «dar, y el Santuario y el ejército, a ser pisoteados» (Daniel 8).
+7:17 Lo que quede de la carne del sacrificio, en el tercer día en el fuego se quemará.
+7:18 Y si llega a comerse de la carne de su sacrificio de paz en el tercer día, no será aceptado; al que lo ofrece no le será contado; cosa invalidada será, y el alma que coma de ella cargará su culpa.
+7:18.1 Y si llega a comerse… || Del que piensa, al degollarlo, comerlo en el tercer día habla la Escritura. ¿Acaso, si comió de él en el tercero, se invalidará retroactivamente? La Escritura enseña: «al que lo ofrece no le será contado»: en la hora de ofrecerlo se invalida, y no se invalida en el tercero. Y así es su explicación: en la hora de su ofrecimiento no suba esto en el pensamiento; y si lo pensó, «cosa invalidada será» (Zevajim 29).
+7:18.2 Y el alma que coma de ella || Incluso dentro del tiempo, «cargará su culpa».
+7:19 La carne que toque cualquier cosa impura no se comerá; en el fuego se quemará. Y la carne, todo el que esté puro comerá carne.
+7:19.1 La carne || De la ofrenda sagrada de paz «que toque cualquier cosa impura no se comerá».
+7:19.2 Y la carne || Para incluir el miembro del que salió una parte: que lo de dentro está permitido (Sifrá).
+7:19.3 Todo el que esté puro comerá carne || ¿Qué enseña? Porque está dicho: «y la sangre de tus sacrificios será derramada…, y la carne comerás» (Deuteronomio 12), ¿acaso no comerán ofrendas de paz sino los dueños? Por eso se dijo: «todo el que esté puro comerá carne» (Sifrá).
+7:19.4 Y la carne, todo el que esté puro comerá carne || (Es decir: todo lo que te prohibí en la ofrenda por el pecado y la ofrenda por la culpa, que, si salieron fuera de las cortinas, están prohibidas, como está escrito: «en el atrio de la Tienda del encuentro la comerán» (Levítico 6), en esta carne te digo: «todo el que esté puro comerá carne», incluso en toda la ciudad).
+7:20 Y el alma que coma carne del sacrificio de paz que es del Eterno, con su impureza sobre ella, esa alma será cortada de su pueblo.
+7:20.1 Con su impureza sobre ella || De la impureza del cuerpo habla la Escritura; pero el puro que comió lo impuro no es castigado con ser cortado, sino con la advertencia de «la carne que toque cualquier cosa impura…». Y la advertencia del impuro que comió lo puro no está explicada en la Torá, sino que los sabios la aprendieron por analogía verbal. Tres veces se dice «ser cortado» de los que comen cosas santas con impureza del cuerpo; y las interpretaron nuestros maestros en Shevuot: una para lo general, una para lo particular, y una para enseñar sobre la ofrenda que sube y baja, que no se dijo sino por la impureza del Santuario y de sus cosas santas.
+7:21 Y un alma que toque cualquier cosa impura, impureza de persona, o animal impuro, o cualquier ser detestable impuro, y coma de la carne del sacrificio de paz que es del Eterno, esa alma será cortada de su pueblo».
+7:22 Habló el Eterno a Moshé, diciendo:
+7:23 «Habla a los hijos de Israel, diciendo: Ninguna grasa de toro, de cordero ni de cabra comerán.
+7:24 La grasa de animal muerto y la grasa de animal desgarrado se usará para toda obra, pero no la comerán.
+7:24.1 Se usará para toda obra || Vino y enseñó sobre la grasa que no hace impuro con la impureza de los animales muertos.
+7:24.2 Pero no la comerán || Dijo la Torá: venga la prohibición del animal muerto y del desgarrado y caiga sobre la prohibición de la grasa: que, si la comió, sea culpable también por la prohibición del animal muerto. Y no digas: no cae una prohibición sobre otra prohibición (Zevajim 70).
+7:25 Porque todo el que coma grasa del animal del que se ofrece ofrenda de fuego al Eterno, el alma que la coma será cortada de su pueblo.
+7:26 Ninguna sangre comerán en ninguna de sus moradas, de ave ni de animal.
+7:26.1 En ninguna de sus moradas || Porque es obligación de la persona y no es obligación de la tierra, rige en todas las moradas. Y en el tratado de Kidushín, en el primer capítulo, se explica por qué fue necesario decirlo.
+7:26.2 De ave ni de animal || Excluye la sangre de los peces y de las langostas (Keritot 20).
+7:27 Toda alma que coma cualquier sangre, esa alma será cortada de su pueblo».
+7:28 Habló el Eterno a Moshé, diciendo:
+7:29 «Habla a los hijos de Israel, diciendo: El que ofrezca su sacrificio de paz al Eterno traerá su ofrenda al Eterno de su sacrificio de paz.
+7:30 Sus manos traerán las ofrendas de fuego del Eterno: la grasa con el pecho traerá; el pecho, para mecerlo como ofrenda mecida ante el Eterno.
+7:30.1 Sus manos traerán… || Que esté la mano del dueño arriba, y la grasa y los pechos puestos en ella, y la mano del sacerdote abajo, y los mece (Menajot 61).
+7:30.2 Las ofrendas de fuego del Eterno || ¿Y cuáles son las ofrendas de fuego?
+7:30.3 La grasa con el pecho traerá || Cuando lo trae de la casa de los matarifes, pone la grasa sobre el pecho; y cuando lo pone en mano del sacerdote que mece, resulta el pecho arriba y la grasa abajo. Y esto es lo que se dice en otro lugar: «la pierna de la ofrenda alzada y el pecho de la ofrenda mecida, sobre las ofrendas de fuego de las grasas traerán, para mecer…» (Levítico 10). Y después de mecer lo da al sacerdote que quema, y resulta el pecho abajo. Y esto es lo que está dicho: «y pusieron las grasas sobre los pechos, y quemó las grasas en el altar» (allí, 9). Aprendimos que se necesitan para ello tres sacerdotes. Así se explica en Menajot.
+7:30.4 La grasa con el pecho traerá || Y el pecho, ¿para qué lo trae? Para mecerlo lo trae, y no para que sea de las ofrendas de fuego. Porque está dicho: «las ofrendas de fuego del Eterno: la grasa con el pecho», ¿acaso será también el pecho para el fuego? Por eso se dijo: «el pecho, para mecerlo…».
+7:31 Quemará el sacerdote la grasa en el altar, y será el pecho para Aharón y para sus hijos.
+7:31.1 Quemará el sacerdote la grasa || Y después, «será el pecho para Aharón». Aprendimos que la carne no se come mientras las partes están abajo del altar (Sifrá).
+7:32 La pierna derecha darán como ofrenda alzada al sacerdote, de sus sacrificios de paz.
+7:32.1 La pierna || Desde la articulación de la rodilla que se vende con la cabeza hasta la articulación del medio, que es la unión de la pata (Julín 134).
+7:33 El que ofrezca la sangre de la ofrenda de paz y la grasa, de los hijos de Aharón, de él será la pierna derecha como porción.
+7:33.1 El que ofrezca la sangre de la ofrenda de paz… || El que es apto para rociarla y para quemar sus grasas; queda fuera el impuro en la hora de rociar las sangres o en la hora de quemar las grasas, que no participa en la carne (Sifrá).
+7:34 Porque el pecho de la ofrenda mecida y la pierna de la ofrenda alzada he tomado de los hijos de Israel, de sus sacrificios de paz, y los he dado a Aharón, el sacerdote, y a sus hijos, por estatuto perpetuo de parte de los hijos de Israel».
+7:34.1 Mecida, alzada || Lleva y trae, sube y baja (Menajot 62).
+7:35 Esta es la porción de la unción de Aharón y la porción de la unción de sus hijos, de las ofrendas de fuego del Eterno, desde el día en que los acercó para servir como sacerdotes al Eterno;
+7:36 la que mandó el Eterno que les dieran, en el día en que los ungió, de parte de los hijos de Israel; estatuto perpetuo por sus generaciones.
+7:37 Esta es la ley de la ofrenda de elevación, de la ofrenda vegetal, de la ofrenda por el pecado, de la ofrenda por la culpa, de la investidura y del sacrificio de paz,
+7:37.1 De la investidura || Para el día de la inauguración del sacerdocio.
+7:38 que mandó el Eterno a Moshé en el monte Sinaí, en el día en que mandó a los hijos de Israel ofrecer sus ofrendas al Eterno, en el desierto de Sinaí.
+8:1 Habló el Eterno a Moshé, diciendo:
+8:2 «Toma a Aharón y a sus hijos con él, las vestiduras, el aceite de la unción, el toro de la ofrenda por el pecado, los dos carneros y el canasto de los panes sin levadura,
+8:2.1 Toma a Aharón || Este pasaje se dijo siete días antes de levantar el Mishkán, pues no hay anterior ni posterior en la Torá.
+8:2.2 Toma a Aharón || Tómalo con palabras y atráelo.
+8:2.3 El toro de la ofrenda por el pecado… || Son los que se dicen en el tema del mandato de la investidura, en «Y tú mandarás». Y ahora, en el primer día de la investidura, volvió y lo apremió en la hora del hecho.
+8:3 y congrega a toda la congregación a la entrada de la Tienda del encuentro».
+8:3.1 Congrega a la entrada de la Tienda del encuentro || Este es uno de los lugares en que lo pequeño contuvo a lo grande (Vayikrá Rabá 10).
+8:4 Hizo Moshé como le mandó el Eterno, y se congregó la congregación a la entrada de la Tienda del encuentro.
+8:5 Dijo Moshé a la congregación: «Esto es lo que mandó el Eterno hacer».
+8:5.1 Esto es || Las cosas que verán que hago delante de ustedes, me mandó hacerlas el Santo, bendito sea; y no digan: «Por su honor y por el honor de su hermano lo hace». Todo este tema lo expliqué en «Y tú mandarás».
+8:6 Acercó Moshé a Aharón y a sus hijos y los lavó con agua.
+8:7 Puso sobre él la túnica, lo ciñó con la faja, lo vistió con el manto y puso sobre él el efod; lo ciñó con el cinturón del efod y se lo ajustó con él.
+8:8 Puso sobre él el pectoral, y puso en el pectoral los Urim y los Tumim.
+8:8.1 Los Urim || El escrito del Nombre explícito.
+8:9 Puso el turbante sobre su cabeza, y puso sobre el turbante, hacia el frente, la lámina de oro, la diadema de santidad, como mandó el Eterno a Moshé.
+8:9.1 Y puso sobre el turbante || Los cordones de lana celeste fijados en la lámina los puso sobre el turbante; resulta la lámina colgada del turbante.
+8:10 Tomó Moshé el aceite de la unción, ungió el Mishkán y todo lo que había en él, y los santificó.
+8:11 Roció de él sobre el altar siete veces, y ungió el altar y todos sus utensilios, la pila y su base, para santificarlos.
+8:11.1 Roció de él sobre el altar || No sé dónde se le mandó sobre estas rociadas.
+8:11.1* «No sé»: lo escribe el mayor de los comentaristas, a la vista de todos, en vez de disimularlo.
+8:12 Vertió del aceite de la unción sobre la cabeza de Aharón y lo ungió para santificarlo.
+8:12.1 Vertió, y ungió || Al principio lo vierte sobre su cabeza, y después lo pone entre los párpados de sus ojos y lo extiende con su dedo de uno a otro (Horayot 12).
+8:13 Acercó Moshé a los hijos de Aharón, los vistió con túnicas, los ciñó con faja y les ató gorros, como mandó el Eterno a Moshé.
+8:13.1 Les ató [vayajavosh] || Expresión de atar.
+8:14 Acercó el toro de la ofrenda por el pecado, y apoyaron Aharón y sus hijos sus manos sobre la cabeza del toro de la ofrenda por el pecado.
+8:15 Lo degolló, y tomó Moshé la sangre y la puso sobre los cuernos del altar alrededor con su dedo, y purificó el altar; y la sangre la vertió en la base del altar, y lo santificó para expiar sobre él.
+8:15.1 Y purificó el altar || Lo limpió y lo purificó de su extrañeza para entrar en la santidad.
+8:15.2 Y lo santificó || Con este servicio.
+8:15.3 Para expiar sobre él || Desde ahora, todas las expiaciones.
+8:16 Tomó toda la grasa que está sobre las entrañas, el lóbulo del hígado, los dos riñones y su grasa, y lo quemó Moshé en el altar.
+8:16.1 Del hígado || Además del hígado: que tomaba un poco del hígado con él.
+8:17 El toro, su piel, su carne y su estiércol los quemó en el fuego fuera del campamento, como mandó el Eterno a Moshé.
+8:18 Acercó el carnero de la ofrenda de elevación, y apoyaron Aharón y sus hijos sus manos sobre la cabeza del carnero.
+8:19 Lo degolló, y roció Moshé la sangre sobre el altar alrededor.
+8:20 Partió el carnero en sus partes, y quemó Moshé la cabeza, las partes y la grasa.
+8:21 Las entrañas y las patas lavó con agua, y quemó Moshé todo el carnero en el altar: ofrenda de elevación es, para aroma grato; ofrenda de fuego es para el Eterno, como mandó el Eterno a Moshé.
+8:22 Acercó el segundo carnero, el carnero de investidura, y apoyaron Aharón y sus hijos sus manos sobre la cabeza del carnero.
+8:22.1 El carnero de investidura [miluím] || El carnero de la ofrenda de paz [shelamim]; pues miluím es expresión de shelamim: que llenan [memaleím] y completan [mashlimim] a los sacerdotes en su sacerdocio.
+8:23 Lo degolló, y tomó Moshé de su sangre y la puso sobre el lóbulo de la oreja derecha de Aharón, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho.
+8:24 Acercó a los hijos de Aharón, y puso Moshé de la sangre sobre el lóbulo de su oreja derecha, sobre el pulgar de su mano derecha y sobre el pulgar de su pie derecho; y roció Moshé la sangre sobre el altar alrededor.
+8:25 Tomó la grasa, la cola, toda la grasa que está sobre las entrañas, el lóbulo del hígado, los dos riñones y su grasa, y la pierna derecha;
+8:26 y del canasto de los panes sin levadura que está ante el Eterno tomó una torta sin levadura, una torta de pan de aceite y una oblea, y las puso sobre las grasas y sobre la pierna derecha.
+8:26.1 Y una torta de pan de aceite || Es la escaldada, en la que ponía mucho aceite frente al de las tortas y las obleas. Así se explica en Menajot (folio 89).
+8:27 Puso todo sobre las palmas de Aharón y sobre las palmas de sus hijos, y lo meció como ofrenda mecida ante el Eterno.
+8:28 Lo tomó Moshé de sobre sus palmas y lo quemó en el altar, sobre la ofrenda de elevación: investidura es, para aroma grato; ofrenda de fuego es para el Eterno.
+8:28.1 Y lo quemó en el altar || Moshé sirvió todos los siete días de la investidura con una túnica blanca (Avodá Zará 34).
+8:28.2 Sobre la ofrenda de elevación || Después de la ofrenda de elevación. Y no encontramos pierna de ofrenda de paz que se ofrezca en ningún lugar, salvo esta.
+8:29 Tomó Moshé el pecho y lo meció como ofrenda mecida ante el Eterno; del carnero de investidura fue la porción de Moshé, como mandó el Eterno a Moshé.
+8:30 Tomó Moshé del aceite de la unción y de la sangre que estaba sobre el altar y roció sobre Aharón, sobre sus vestiduras, sobre sus hijos y sobre las vestiduras de sus hijos con él; y santificó a Aharón, sus vestiduras, a sus hijos y las vestiduras de sus hijos con él.
+8:31 Dijo Moshé a Aharón y a sus hijos: «Cuezan la carne a la entrada de la Tienda del encuentro, y allí la comerán con el pan que está en el canasto de la investidura, como mandé, diciendo: Aharón y sus hijos la comerán.
+8:32 Lo que sobre de la carne y del pan lo quemarán en el fuego.
+8:33 Y de la entrada de la Tienda del encuentro no saldrán siete días, hasta el día en que se completen los días de su investidura; porque siete días llenará su mano.
+8:34 Como se hizo en este día mandó el Eterno hacer, para expiar por ustedes.
+8:34.1 Mandó el Eterno hacer || Todos los siete días. Y nuestros maestros interpretaron: «hacer», es la obra de la vaca [roja]; «para expiar», es la obra de Yom Kipur. Y enseña que el sumo sacerdote requiere apartarse siete días antes de Yom Kipur, y así el sacerdote que quema la vaca (Sifrá).
+8:35 A la entrada de la Tienda del encuentro permanecerán día y noche siete días, y guardarán la guardia del Eterno, y no morirán, porque así se me mandó».
+8:35.1 Y no morirán || Luego, si no lo hacen así, son reos de muerte.
+8:36 E hicieron Aharón y sus hijos todas las cosas que mandó el Eterno por mano de Moshé.
+8:36.1 E hicieron Aharón y sus hijos || Para decir su alabanza, que no se desviaron a derecha ni a izquierda.

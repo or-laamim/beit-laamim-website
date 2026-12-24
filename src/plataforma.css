@@ -1,0 +1,112 @@
+@import "@fontsource-variable/cormorant-garamond/index.css";
+@import "@fontsource-variable/cormorant-garamond/wght-italic.css";
+@import "@fontsource-variable/noto-serif-hebrew/index.css";
+@import "@fontsource-variable/inter/index.css";
+:focus-visible{outline:2px solid #b7923d;outline-offset:3px}
+button:enabled,summary{cursor:pointer}
+.marco-lectura{height:100vh;height:100dvh;isolation:isolate}
+.marco-lectura>header>div:first-child{padding-top:max(.55rem,env(safe-area-inset-top))}
+.marco-lectura.inmersion>header{display:none}
+.marco-lectura.inmersion>div{transform:none!important}
+.split-lector{display:grid;grid-template-columns:minmax(0,40fr) minmax(0,60fr);grid-template-rows:minmax(0,1fr);min-height:0;flex:1;overflow:hidden}
+.split-lector>section:first-child{overscroll-behavior:contain;padding:16px}
+.folios{container-type:inline-size;contain:layout style;min-width:0;overflow:hidden}
+.folio-top{padding-inline:2%;flex-shrink:0}
+.folio-top h2{color:#fffdf6;text-wrap:nowrap}
+.folio-top button{padding:0 10px;white-space:nowrap}
+.folio-top .link-kindle{display:flex;gap:.4rem;align-items:center;padding:0 10px;font-size:.82rem}
+.folio-controles>div:first-of-type{width:clamp(145px,40cqw,320px)}
+.folio-controles small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.folio-bottom{flex:none;margin:0 auto}
+.papeles{align-self:auto;box-shadow:0 20px 42px #040d185c,0 3px 6px #040d1826}
+.papel img{object-fit:contain;background:white}
+.lectura-corrida{position:relative;min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;padding:12px 0;overflow-anchor:none}
+.lectura-corrida>section{position:relative;margin:0 auto 16px;background:white;box-shadow:0 8px 24px #0004;color:#10243a}
+.lectura-corrida img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.indice-folios nav,.indice-folios form{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.indice-folios nav{padding-top:.5rem}
+.indice-folios form{margin-left:auto}
+.indice-folios form input{width:4em;border-bottom:1px solid #ffffff80;text-align:center}
+.indice-folios .lista-capitulos{display:flex;flex-direction:column;align-items:stretch;gap:6px;overscroll-behavior:contain}
+.indice-folios .lista-capitulos button,.indice-folios .lista-capitulos a{flex:none;flex-direction:row;justify-content:space-between;text-align:left;padding:.85rem 1rem;border-bottom:1px solid #ffffff30;font-size:15px}
+.indice-folios .lista-capitulos :is(span,a){color:#efd093}
+.indice-folios .lista-capitulos b{font-weight:450}
+.indice-folios mark{color:#10243a;background:#f4ce8c}
+.indice-folios .lista-capitulos button[aria-current=true]{background:#ffffff12}
+@container(max-width:840px){.folio-top button span,.folio-top .link-kindle,.folio-top .estilo-giro{display:none}.folio-top{gap:2px}.folio-top button{padding:0 6px}.folio-top small{font-size:12px}}
+@container(max-width:580px){
+ .folio-top{padding:4px 7px}.folio-top h2{font-size:16px;line-height:1.18}.folio-top>div small{display:none}
+ .folio-top button{min-width:39px;min-height:44px}
+ .folio-top button svg{flex-shrink:0}
+ .folio-bottom{padding:4px 8px max(6px,env(safe-area-inset-bottom))}.folio-controles,.folio-bottom p{gap:4px}.folio-zoom{padding-left:3px;margin-left:1px}
+ .folio-zoom button{min-width:34px;padding:0 3px;font-size:12px}
+ .folio-controles>div:first-of-type{flex:1;min-width:0;font-size:13px}.folio-controles small{font-size:12px;white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.25}
+ .indice-folios{padding:10px 14px}.indice-folios nav button{padding-inline:7px}
+ .indice-folios form input{padding:5px}
+}
+@media(max-width:830px) and (orientation:portrait){
+ .split-lector{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,35%) minmax(0,1fr)}
+ .split-lector>section:first-child{padding:0}
+ .split-lector .pantalla{min-height:0;max-height:100%}
+ .split-lector .folio-bottom p{display:none}
+}
+@media(max-height:530px) and (orientation:landscape){
+ .marco-lectura>header>div:first-child{padding:3px 10px;gap:3px}.folio-top{padding-block:0}
+ .folio-bottom{padding-block:0}.folio-bottom p,.folio-bottom>input{display:none}
+ .marco-lectura>header{max-height:76px;overflow-y:auto}
+}
+.buscar-estudio,.buscar-estudio label,.buscar-estudio a,.semana>div,.semana>div>div,.semana a,.semana footer{display:flex;align-items:center;gap:.6rem}
+.buscar-estudio{flex-wrap:wrap;gap:1rem;margin-bottom:2rem;color:#10243a}
+.buscar-estudio label{padding:.5rem 1rem;border:1px solid #10243a30;background:#fffdf6;border-radius:14px;flex:1 1 350px}
+.buscar-estudio input{width:100%;min-width:0;height:34px;outline:0}
+.buscar-estudio label:focus-within{box-shadow:0 0 0 2px #c8a85a}
+.buscar-estudio span,.buscar-estudio a,.buscar-estudio button{font-size:13px}
+.buscar-estudio a{margin-left:auto;border-bottom:1px solid #c8a85a;min-height:40px}
+.semana{background:linear-gradient(125deg,#122b46,#10243a 65%,#192c42);color:#fffdf6;padding:clamp(18px,3vw,34px);border-radius:20px;display:flex;flex-direction:column;gap:1rem;min-width:0}
+.semana>div,.semana footer{justify-content:space-between;flex-wrap:wrap}
+.semana>div>div{gap:0}
+.semana small,.semana footer,.semana h2 span{color:#ebce8b}
+.semana small{letter-spacing:.16em;text-transform:uppercase;font-size:12px;font-weight:650}
+.semana button,.semana select,.semana a{min-height:42px;font-size:13px}
+.semana select{padding:0 8px;background:#10243a;border:1px solid #ffffff47;border-radius:10px}
+.semana button{padding:0 .45rem;border-radius:10px}
+.semana button:hover{background:#ffffff24}
+.semana h2{font-size:clamp(34px,4vw,54px);line-height:1.15;margin:.35em 0;overflow-wrap:anywhere}
+.semana h2 span{font-family:var(--font-hebrew);font-size:.74em;display:inline-block;margin-left:.2em}
+.semana strong{font-weight:500}
+.semana p{font-size:14px;color:#f6f1e6}
+.semana footer{margin-top:auto;border-top:1px solid #ffffff38;padding-top:6px}
+.taller-guia{padding:14px 20px;border:1px solid #ae915572;border-radius:12px;text-align:left;max-width:720px;margin-inline:auto}
+.taller-guia summary{font-weight:500;font-size:15px}
+.taller-guia p{padding:.65rem 0;line-height:1.75;font-size:15px}
+.taller-guia span[lang=he]{font-size:25px;margin-right:6px}
+.taller-guia a,.taller-guia button{text-decoration:underline;text-decoration-color:#c8a85a;text-underline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;animation-iteration-count:1!important}}
+.papeles .papel[hidden]{display:none!important}
+.papeles .papel:not([hidden]){min-height:0}
+@media(max-width:760px){
+ .marco-lectura>header>div:first-child{padding-inline:10px;gap:6px}
+ .acciones-lector{gap:4px;flex-wrap:nowrap;justify-content:space-between}
+ .acciones-lector>[role=tablist]{flex:1}
+ .acciones-lector>[role=tablist] button{flex:1;padding:6px 4px;justify-content:center;min-height:38px;font-size:12px;letter-spacing:.07em}
+ .acciones-lector>button,.acciones-lector>a{min-height:40px;min-width:38px;justify-content:center;padding:6px}
+ .acciones-lector .rotulo-notas{display:none}
+ .acciones-lector>button[aria-label^=Abrir] span{display:none}
+ .acciones-lector>button[aria-label^=Abrir]{color:#87622c}
+ .acciones-lector>button[aria-label^=Abrir] svg{width:18px;height:18px}
+ .split-lector>section:nth-child(2)>div:first-child{gap:10px;justify-content:space-between;padding:6px 12px}
+ .split-lector>section:nth-child(2)>div:first-child button{font-size:12px;letter-spacing:.08em;min-height:34px}
+}
+@media(max-width:359px){.acciones-lector [role=tab] svg{display:none}}
+body:has([data-audio=beit]) .marco-lectura{height:calc(100dvh - 74px)}
+body:has([data-audio=beit][data-expanded=true]) .marco-lectura{height:calc(100dvh - min(45dvh,284px))}
+body:has([data-testid=reader-notes-drawer]) [data-audio=beit],body:has(.folios.enfoque) [data-audio=beit]{visibility:hidden}
+[data-audio=beit]{max-height:45dvh;display:flex;flex-direction:column}
+[data-audio=beit]>div{width:100%}
+[data-audio=beit]>div:last-child{flex-shrink:0}
+[data-audio=beit]>div:first-child{overflow:auto}
+#ficha-bereshit,[id^=ficha-]{scroll-margin-top:114px}
+@media(max-width:359px){
+ .acciones-lector>div:has([aria-label="Tamaño de letra"]){order:6}
+ .acciones-lector{flex-wrap:wrap;justify-content:flex-start}
+}

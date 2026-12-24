@@ -1,0 +1,301 @@
+# Ki Tetzé · Deuteronomio 21:10–25:19
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+21:10 «Cuando salgas a la guerra contra tus enemigos, y los ponga el Eterno, tu Dios, en tu mano, y tomes de ellos cautivos,
+21:10.1 Cuando salgas a la guerra || De la guerra opcional habla la Escritura: que en la guerra de la tierra de Israel no cabe decir «y tomes de ellos cautivos», que he aquí que ya se dijo (Deuteronomio 20): «no dejarás con vida ningún aliento».
+21:10.2 Y tomes de ellos cautivos || Para incluir a los kenaaneos que hay en ella, aunque son de las siete naciones (Sifrí; Sotá 35).
+21:11 y veas entre los cautivos una mujer de hermosa figura, y la desees, y la tomes para ti por mujer,
+21:11.1 Una mujer || Aun la mujer de otro hombre.
+21:11.2 Y la tomes para ti por mujer || No habló la Torá sino frente al mal impulso: que, si el Santo, bendito sea, no la permite, la tomará con prohibición. Pero si la tomó, su final será odiarla, como está dicho después: «cuando tenga un hombre…»; y su final será engendrar de ella un hijo desviado y rebelde. Por eso se juntaron estos pasajes (Tanjumá).
+21:11.2* Rashí lo dice sin rodeos: esto no es un ideal, es un freno. La ley obliga a detenerse un mes entero ante alguien que llora, y a verla como persona.
+21:12 la harás entrar dentro de tu casa, y rapará su cabeza y hará sus uñas,
+21:12.1 Y hará sus uñas || Las dejará crecer, para que se afee (Sifrí; Yevamot 48).
+21:13 y quitará de sobre sí el vestido de su cautiverio, y se quedará en tu casa y llorará a su padre y a su madre un mes de días; y después de esto vendrás a ella y serás su marido, y será para ti por mujer.
+21:13.1 Y quitará el vestido de su cautiverio || Porque son hermosos: que las hijas de las naciones se adornaban en la guerra para atraer a otros a ellas (Sifrí).
+21:13.2 Y se quedará en tu casa || En la casa que él usa: entra y tropieza con ella, sale y tropieza con ella, ve su llanto, ve su fealdad, para que se le vuelva despreciable (Sifrí).
+21:13.3 Y llorará a su padre || ¿Todo esto por qué? Para que la hija de Israel esté alegre y esta triste, la hija de Israel se adorne y esta se afee (allí mismo).
+21:14 Y será, si no la quieres, que la dejarás ir a donde ella quiera; y vender, no la venderás por plata; no te servirás de ella, porque la afligiste.
+21:14.1 Y será, si no la quieres || La Escritura te anuncia que tu final será odiarla (allí mismo).
+21:14.2 No te servirás de ella [titamer] || No la uses. En lengua persa llaman a la servidumbre y al uso imraá. De la enseñanza de Rabí Moshé el predicador lo aprendí.
+21:15 Cuando tenga un hombre dos mujeres, una amada y una odiada, y le den a luz hijos la amada y la odiada, y sea el hijo primogénito de la odiada,
+21:16 será, el día en que haga heredar a sus hijos lo que tenga, que no podrá dar la primogenitura al hijo de la amada ante el hijo de la odiada, el primogénito;
+21:17 sino que al primogénito, hijo de la odiada, reconocerá, para darle doble parte de todo lo que se halle suyo, porque él es el comienzo de su fuerza; suya es la norma de la primogenitura.
+21:17.1 Doble parte || Frente a [la parte de] dos hermanos.
+21:17.2 De todo lo que se halle suyo || De aquí [se aprende] que el primogénito no toma doble parte de lo que va a venir después de la muerte del padre como de lo que ya se posee (Sifrí; Bejorot 51).
+21:18 Cuando tenga un hombre un hijo desviado y rebelde, que no oye la voz de su padre ni la voz de su madre, y lo castigan y no los oye,
+21:18.1 Desviado [sorer] || Apartado [sar] del camino.
+21:18.2 Y rebelde [moré] || Se niega a las palabras de su padre; expresión de «rebeldes» [mamrim] (Deuteronomio 9).
+21:18.3 Y lo castigan || Lo advierten ante tres y lo azotan (Sifrí; Sanhedrín 71). El hijo desviado y rebelde no es culpable hasta que robe y coma un tartemar de carne y beba medio log de vino, como está dicho «glotón y bebedor», y está dicho (Proverbios 23): «no estés entre los bebedores de vino, entre los glotones de carne». Y el hijo desviado y rebelde es muerto por su final: llegó la Torá al fin de su pensamiento, que al final acaba el dinero de su padre, y busca aquello a lo que se acostumbró y no lo halla, y se para en el cruce de los caminos y asalta a las criaturas. Dijo la Torá: que muera inocente y no muera culpable (Sifrí; Sanhedrín 71).
+21:18.3* Los sabios fueron tan estrictos con las condiciones de esta ley que concluyeron: «nunca sucedió ni sucederá; se escribió para que la estudies y recibas recompensa» (Sanhedrín 71).
+21:19 lo tomarán su padre y su madre y lo sacarán a los ancianos de su ciudad y a la puerta de su lugar,
+21:20 y dirán a los ancianos de su ciudad: "Este hijo nuestro es desviado y rebelde, no oye nuestra voz, es glotón y bebedor".
+21:21 Y lo apedrearán todos los hombres de su ciudad con piedras y morirá; y quitarás el mal de en medio de ti, y todo Israel oirá y temerá.
+21:21.1 Y todo Israel oirá y temerá || De aquí [se aprende] que requiere proclamación en el tribunal: «Fulano es apedreado porque era un hijo desviado y rebelde».
+21:22 Y cuando haya en un hombre pecado de juicio de muerte, y sea hecho morir, y lo cuelgues de un madero,
+21:22.1 Y cuando haya en un hombre pecado de juicio de muerte || El juntar los pasajes declara que, si su padre y su madre se apiadan de él, al final saldrá a malos caminos, y cometerá transgresiones, y será culpable de muerte en el tribunal (véase Tanjumá).
+21:22.2 Y lo cuelgues de un madero || Nuestros maestros dijeron: todos los apedreados son colgados, como está dicho: «porque desprecio de Dios es un colgado»; y el que «bendice» [maldice] al Eterno es apedreado (Sanhedrín 45).
+21:23 no pasará la noche su cadáver en el madero, sino que enterrar, lo enterrarás aquel día, porque desprecio de Dios es un colgado; y no harás impura tu tierra que el Eterno, tu Dios, te da por heredad.
+21:23.1 Porque desprecio de Dios es un colgado || Es un desprecio del Rey, que la persona está hecha a la imagen de su figura, e Israel son sus hijos. Una parábola: dos hermanos gemelos que se parecían uno al otro; uno fue hecho rey, y uno fue tomado por asalto y colgado. Todo el que lo ve dice: «El rey está colgado». Todo «maldecir» [kelalá] de la Escritura es expresión de tener en poco y despreciar, como (1 Reyes 2): «y él me maldijo [kilelani] con una maldición fuerte».
+21:23.1* Hasta el peor culpable conserva la imagen de Dios. Por eso su cuerpo se cuida y se entierra el mismo día.
+22:1 No verás el toro de tu hermano o su cordero extraviados y te esconderás de ellos; devolver, los devolverás a tu hermano.
+22:1.1 Y te esconderás || Cierra el ojo como si no lo viera.
+22:1.2 No verás… y te esconderás || No lo verás de modo que te escondas de él: este es su sentido simple. Y nuestros maestros dijeron: hay veces en que sí te escondes… (Sifrí; Bavá Metsiá 30).
+22:2 Y si no está cerca de ti tu hermano, o no lo conoces, lo recogerás dentro de tu casa, y estará contigo hasta que lo busque tu hermano, y se lo devolverás.
+22:2.1 Hasta que lo busque [derosh] tu hermano || ¿Y se te ocurriría que se lo dará antes de que lo busque? Sino: averigua [darshehu] que no sea un engañador (Bavá Metsiá 27; véase Sifrí).
+22:2.2 Y se lo devolverás || Que haya en ello devolución: que no coma en tu casa tanto como su valor y se lo demandes. De aquí dijeron: toda cosa que hace [trabajo] y come, hará y comerá; y la que no hace y come, será vendida (Bavá Metsiá 28).
+22:3 Y así harás con su asno, y así harás con su vestido, y así harás con toda cosa perdida de tu hermano que se le pierda y la halles; no podrás esconderte.
+22:3.1 No podrás esconderte || Cerrar tu ojo como si no lo vieras.
+22:3.1* «No podrás»: no dice solo que está prohibido. Pide llegar a ser alguien a quien ya no le sale mirar para otro lado.
+22:4 No verás el asno de tu hermano o su toro caídos en el camino y te esconderás de ellos; levantar, los levantarás con él.
+22:4.1 Levantar, los levantarás || Esto es cargar: volver a cargar la carga que se cayó de sobre él.
+22:4.2 Con él || Con su dueño. Pero si se fue y se sentó, y le dijo: «Ya que sobre ti está el mandamiento, si quieres cargar, carga», está exento (allí, 32).
+22:5 No habrá prenda de varón sobre mujer, ni vestirá varón vestido de mujer, porque abominación del Eterno, tu Dios, es todo el que hace estas cosas.
+22:5.1 No habrá prenda de varón sobre mujer || Que se parezca a un hombre para ir entre los hombres, que esto no es sino por causa de adulterio (véase Sifrí).
+22:5.2 Ni vestirá varón vestido de mujer || Para ir y sentarse entre las mujeres. Otra explicación: que no se quite el vello del cuerpo ni el vello de la axila (Nazir 59).
+22:5.3 Porque abominación || No prohibió la Torá sino la vestidura que lleva a abominación (véase Sifrí).
+22:6 Cuando se encuentre un nido de ave ante ti en el camino, en cualquier árbol o sobre la tierra, pollos o huevos, y la madre echada sobre los pollos o sobre los huevos, no tomarás a la madre con los hijos;
+22:6.1 Cuando se encuentre || Excluye al que está preparado (Julín 139).
+22:6.2 No tomarás a la madre || Mientras está sobre sus hijos.
+22:7 dejar ir, dejarás ir a la madre, y a los hijos tomarás para ti, para que te vaya bien y alargues días.
+22:7.1 Para que te vaya bien… || Si por un mandamiento ligero, en que no hay pérdida de bolsillo, dijo la Torá «para que te vaya bien y alargues días», con más razón la recompensa de los mandamientos graves (allí, 142).
+22:8 Cuando construyas una casa nueva, harás un pretil a tu azotea, y no pondrás sangre en tu casa, no sea que caiga de ella el que cae.
+22:8.1 Cuando construyas una casa nueva || Si cumpliste el mandamiento de dejar ir a la madre del nido, tu final será construir una casa nueva, y cumplirás el mandamiento del pretil: que un mandamiento arrastra a otro mandamiento; y llegarás a viña, a campo y a ropas hermosas. Por eso se juntaron estos pasajes (Tanjumá).
+22:8.1* Un acto bueno abre la puerta del siguiente. No hace falta empezar por lo grande.
+22:8.2 Pretil || Un cerco alrededor de la azotea. Y Onkelós tradujo tiká, como un estuche [tik], que guarda lo que hay dentro de él.
+22:8.3 No sea que caiga el que cae || Este era digno de caer; y aun así, que no ruede su muerte por medio de ti: que se hace rodar el mérito por medio del inocente, y la culpa por medio del culpable (Sifrí).
+22:9 No sembrarás tu viña con mezclas, no sea que quede prohibido lo que llena, la semilla que siembres y el producto de la viña.
+22:9.1 Mezclas || Trigo, cebada y semilla de uva en una sola echada de la mano (Berajot 22).
+22:9.2 No sea que quede prohibido [tikdash] || Como en el Targum, «quede impuro». Toda cosa de que la persona se aparta, sea para alabanza, como lo santificado, sea para deshonra, como lo prohibido, le cae la expresión de «santo», como «no te acerques a mí, porque te santificaría» (Isaías 65).
+22:9.3 Lo que llena [hameleá] || (Esto es el llenar y el añadir que añade la semilla).
+22:10 No ararás con toro y con asno juntos.
+22:10.1 No ararás con toro y con asno || La misma ley hay para todas las dos especies que hay en el mundo (Bavá Kamá 54); y la misma ley hay para conducirlos juntos, atados de dos en dos, al llevar cualquier carga (Kiláyim 8:2).
+22:11 No vestirás shaatnez, lana y lino juntos.
+22:11.1 Shaatnez || Expresión de mezcla. Y nuestros maestros explicaron: cardado [shúa], hilado [tavui] y torcido [nuz] (Sifrí).
+22:12 Borlas harás para ti en las cuatro esquinas de tu vestidura con que te cubras.
+22:12.1 Borlas harás para ti || Aun de mezcla; por eso las juntó la Escritura (Yevamot 4).
+22:13 Cuando tome un hombre una mujer, y venga a ella, y la odie,
+22:13.1 Y venga a ella, y la odie || Su final:
+22:14 y le ponga palabras de calumnia, y saque sobre ella mal nombre, y diga: "A esta mujer tomé, y me acerqué a ella, y no hallé en ella señales de virginidad",
+22:14.1 Y le ponga palabras de calumnia || Una transgresión arrastra a otra transgresión: transgredió «no odiarás», su final será llegar a la mala lengua (véase Sifrí).
+22:14.2 A esta mujer || De aquí [se aprende] que no dice nada sino ante la otra parte del juicio (allí mismo).
+22:15 tomarán el padre de la joven y su madre, y sacarán las señales de virginidad de la joven a los ancianos de la ciudad, a la puerta;
+22:15.1 El padre de la joven y su madre || Los que criaron la mala planta serán avergonzados por ella (véase allí).
+22:16 y dirá el padre de la joven a los ancianos: "A mi hija di a este hombre por mujer, y la odió,
+22:16.1 Y dirá el padre de la joven || Enseña que no tiene permiso la mujer de hablar delante del hombre (allí mismo).
+22:17 y he aquí que él puso palabras de calumnia, diciendo: No hallé en tu hija señales de virginidad; y estas son las señales de virginidad de mi hija". Y extenderán el vestido ante los ancianos de la ciudad.
+22:17.1 Y extenderán el vestido || He aquí que esto es una figura: aclaran las cosas como un vestido (allí mismo; Ketubot, allí).
+22:18 Y tomarán los ancianos de aquella ciudad al hombre y lo castigarán,
+22:18.1 Y lo castigarán || Con azotes (allí mismo).
+22:19 y le impondrán cien de plata y los darán al padre de la joven, porque sacó mal nombre sobre una virgen de Israel; y será para él por mujer, no podrá dejarla ir todos sus días.
+22:20 Y si verdad fue esta cosa, no se hallaron en la joven señales de virginidad,
+22:20.1 Y si verdad fue la cosa || Con testigos y advertencia, que se prostituyó después del desposorio (Ketubot 44).
+22:21 sacarán a la joven a la entrada de la casa de su padre, y la apedrearán los hombres de su ciudad con piedras y morirá, porque hizo una infamia en Israel, prostituyéndose en la casa de su padre; y quitarás el mal de en medio de ti.
+22:21.1 A la entrada de la casa de su padre || «Vean lo que criaron» (allí, 45).
+22:21.2 Los hombres de su ciudad || En presencia de todos los hombres de su ciudad (Sifrí).
+22:21.3 Prostituyéndose en la casa de su padre [beit aviha] || Como «en la casa de su padre».
+22:22 Cuando se halle un hombre acostado con una mujer casada con marido, morirán también los dos, el hombre que se acostó con la mujer y la mujer; y quitarás el mal de Israel.
+22:22.1 Morirán también los dos || Excluye el acto por fuera, del que la mujer no tiene provecho (Sifrí; Sanhedrín 66).
+22:22.2 También || Para incluir a los que vienen después de ellos (Sifrí). Otra explicación: «también los dos», para incluir a la criatura: que, si ella estaba embarazada, no esperan con ella hasta que dé a luz (Arajín 7).
+22:23 Cuando haya una joven virgen, desposada con un hombre, y la halle un hombre en la ciudad y se acueste con ella,
+22:23.1 Y la halle un hombre en la ciudad || Por eso se acostó con ella: la brecha llama al ladrón. He aquí que, si se hubiera quedado en su casa, no le habría sucedido (Sifrí).
+22:24 los sacarán a los dos a la puerta de aquella ciudad, y los apedrearán con piedras y morirán: a la joven, por la cosa de que no clamó en la ciudad, y al hombre, por la cosa de que afligió a la mujer de su prójimo; y quitarás el mal de en medio de ti.
+22:25 Y si en el campo halla el hombre a la joven desposada, y la agarra el hombre y se acuesta con ella, morirá el hombre que se acostó con ella, él solo;
+22:26 y a la joven no le harás nada; no hay en la joven pecado de muerte, porque como cuando se levanta un hombre contra su prójimo y lo asesina, así es esta cosa;
+22:26.1 Porque como cuando se levanta… || Según su sentido simple, así se entiende: porque está forzada, y con violencia se levantó contra ella, como una persona que se levanta contra su compañero para matarlo. Y nuestros maestros interpretaron en esto: «he aquí que este vino a enseñar, y resulta que aprende…» (Sanhedrín 73).
+22:26.1* La Torá lo compara con un asesinato, y lo dice claro: en ella no hay ninguna culpa. Nadie le debe pedir cuentas a quien fue forzada.
+22:27 porque en el campo la halló; clamó la joven desposada, y no hubo quien la salvara.
+22:28 Cuando halle un hombre a una joven virgen que no está desposada, y la tome y se acueste con ella, y sean hallados,
+22:29 dará el hombre que se acostó con ella al padre de la joven cincuenta de plata, y será para él por mujer, porque la afligió; no podrá dejarla ir todos sus días.
+23:1 No tomará un hombre a la mujer de su padre, ni descubrirá la orilla del manto de su padre.
+23:1.1 No tomará || No tiene en ella toma, y el matrimonio no tiene efecto en ella (véase Kidushín 67).
+23:1.2 Ni descubrirá la orilla del manto de su padre || La que espera al cuñado, que le corresponde a su padre. ¿Y no está ya advertido de ella por «la desnudez del hermano de tu padre» (Levítico 18)? Sino para transgredir por ella dos prohibiciones, y para juntarle «no entrará el mamzer»: para enseñar que no hay mamzer sino de los que son culpables de ser cortados, y con más razón de los que son culpables de muerte del tribunal: que no hay en las relaciones prohibidas muerte del tribunal en que no haya ser cortado (Yevamot 49).
+23:2 No entrará el de testículos heridos ni el de miembro cortado en la asamblea del Eterno.
+23:2.1 El de testículos heridos || Que fueron heridos o aplastados sus testículos.
+23:2.2 Ni el de miembro cortado || Que se cortó el miembro, y ya no arroja la semilla en chorro, sino que la derrama y gotea, y no engendra (Sifrí; Yevamot 70).
+23:3 No entrará el mamzer en la asamblea del Eterno; aun la décima generación no entrará en la asamblea del Eterno.
+23:3.1 No entrará el mamzer en la asamblea del Eterno || No tomará a una mujer de Israel.
+23:4 No entrará el amonita ni el moavita en la asamblea del Eterno; aun la décima generación no entrarán en la asamblea del Eterno, para siempre,
+23:4.1 No entrará el amonita || No tomará a una mujer de Israel.
+23:4.1* Rut era moavita, y de ella nació David. Los sabios leyeron «el moavita», y no «la moavita» (Yevamot 76), y abrieron la puerta.
+23:5 por la cosa de que no salieron a su encuentro con pan y con agua en el camino, cuando salían de Egipto, y porque alquiló contra ti a Bilam, hijo de Beor, de Petor, de Aram Naharáyim, para maldecirte.
+23:5.1 Por la cosa || Por el consejo que aconsejaron contra ustedes, para hacerlos pecar.
+23:5.2 En el camino || Cuando estaban agitados (Sifrí).
+23:6 Y no quiso el Eterno, tu Dios, oír a Bilam, y te convirtió el Eterno, tu Dios, la maldición en bendición, porque te amó el Eterno, tu Dios.
+23:7 No buscarás su paz ni su bien todos tus días, para siempre.
+23:7.1 No buscarás su paz || De la regla que está dicha, «contigo habitará, en medio de ti», ¿acaso también este así? La Escritura enseña: «no buscarás su paz» (véase Sifrí).
+23:8 No abominarás al edomita, porque tu hermano es; no abominarás al egipcio, porque extranjero fuiste en su tierra.
+23:8.1 No abominarás al edomita || Por completo, aunque es digno de que lo abomines, que salió con espada a tu encuentro.
+23:8.2 No abominarás al egipcio || Del todo, aunque arrojaron a sus varones al Nilo. ¿Cuál es la razón? Que fueron para ustedes posada a la hora de la angustia. Por eso:
+23:8.2* No se borra lo que hicieron, y tampoco lo que dieron. La memoria justa guarda las dos cosas.
+23:9 los hijos que les nazcan, la tercera generación, entrará de ellos en la asamblea del Eterno.
+23:9.1 Los hijos que les nazcan, la tercera generación… || Y las demás naciones están permitidas enseguida. He aquí que aprendiste que el que hace pecar a la persona le es más duro que el que la mata: que el que la mata la mata en este mundo, y el que la hace pecar la saca de este mundo y del mundo venidero. Por eso Edom, que les salió al encuentro con espada, no fue abominado; y así Egipto, que los ahogaron; y estos, que los hicieron pecar, fueron abominados (Sifrí).
+23:10 Cuando salgas en campamento contra tus enemigos, te guardarás de toda cosa mala.
+23:10.1 Cuando salgas… te guardarás || Que el Satán acusa a la hora del peligro (Talmud de Yerushalaim, Shabat 2).
+23:11 Cuando haya en ti un hombre que no esté puro por accidente de la noche, saldrá fuera del campamento; no entrará dentro del campamento.
+23:11.1 Accidente de la noche || Habló la Escritura de lo que sucede (Sifrí).
+23:11.2 Saldrá fuera del campamento || Este es un mandamiento positivo.
+23:11.3 No entrará dentro del campamento || Este es una prohibición (allí mismo); y le está prohibido entrar al campamento de los levitas, y con más razón al campamento de la Presencia divina (véase Pesajim 68).
+23:12 Y será, hacia la tarde, que se lavará en agua, y al ponerse el sol entrará dentro del campamento.
+23:12.1 Y será, hacia la tarde || Cerca de la puesta de su sol se sumergirá, que no queda puro sin la puesta del sol (véase Sifrí).
+23:13 Y un lugar tendrás fuera del campamento, y saldrás allí, afuera;
+23:13.1 Y un lugar [yad] tendrás || Como en el Targum; como «cada uno en su lugar [yadó]» (Números 2).
+23:13.2 Fuera del campamento || Fuera de la nube.
+23:14 y una estaca tendrás además de tus armas; y será, cuando te sientes afuera, que cavarás con ella, y volverás y cubrirás lo que salió de ti.
+23:14.1 Además de tus armas || Aparte de los demás utensilios de tu uso.
+23:14.2 Tus armas [azeneja] || Como utensilios de guerra [zayin].
+23:15 Porque el Eterno, tu Dios, anda en medio de tu campamento para librarte y para poner a tus enemigos ante ti; y será tu campamento santo, y no verá en ti cosa indecente y se vuelva de tras de ti.
+23:15.1 Y no verá en ti || El Santo, bendito sea, «cosa indecente».
+23:16 No entregarás un siervo a su amo, que se libre hacia ti de su amo;
+23:16.1 No entregarás un siervo || Como en el Targum. Otra explicación: aun el siervo kenaaneo de uno de Israel que huyó de fuera de la Tierra a la tierra de Israel (Guitín 45).
+23:16.1* En un mundo que devolvía a los esclavos fugitivos, la Torá manda darles refugio y dejarlos escoger dónde vivir.
+23:17 contigo habitará, en medio de ti, en el lugar que escoja en una de tus puertas, donde le vaya bien; no lo oprimirás.
+23:18 No habrá prostituta sagrada entre las hijas de Israel, ni habrá prostituto sagrado entre los hijos de Israel.
+23:18.1 No habrá prostituta sagrada [kedeshá] || Libre a todos, dedicada y preparada para la prostitución.
+23:18.2 Ni habrá prostituto sagrado [kadesh] || Preparado para acostarse con varón. Y Onkelós tradujo: «no será una mujer de las hijas de Israel de un hombre siervo»: que también esta queda libre para una unión de prostitución, ya que el matrimonio con él no tiene efecto en ella, que he aquí que fueron comparados al asno, como está dicho: «quédense aquí con el asno» (Génesis 22): con el que se parece al asno. «Y no tomará un hombre de los hijos de Israel a una mujer sierva»: que también él se hace kadesh por medio de ella, que todas sus uniones son uniones de prostitución, ya que el matrimonio no tiene efecto para él con ella (véase Kidushín 68).
+23:19 No traerás paga de prostituta ni precio de perro a la casa del Eterno, tu Dios, por ningún voto, porque abominación del Eterno, tu Dios, son también los dos.
+23:19.1 Paga de prostituta || Le dio un cordero como su paga: no es apto para ofrenda.
+23:19.2 Ni precio de perro || Cambió un cordero por un perro (Sifrí; Temurá 29).
+23:19.3 También los dos || Para incluir lo que cambió de forma, como el trigo que lo hizo harina (allí, 30).
+23:20 No pagarás interés a tu hermano, interés de plata, interés de comida, interés de ninguna cosa en que haya interés.
+23:20.1 No pagarás interés || Advertencia al que toma prestado, que no dé interés al que presta (véase Sifrí); (y después, advertencia al que presta: «tu plata no le darás con interés»).
+23:21 Al de otra tierra pagarás interés, y a tu hermano no pagarás interés, para que te bendiga el Eterno, tu Dios, en todo lo que emprenda tu mano sobre la tierra a la que tú entras para heredarla.
+23:21.1 Al de otra tierra pagarás interés || Y no a tu hermano. Una prohibición que viene de un mandamiento positivo es mandamiento positivo, para transgredir por ello dos prohibiciones y un mandamiento positivo.
+23:22 Cuando hagas un voto al Eterno, tu Dios, no tardes en pagarlo, porque buscar, lo buscará el Eterno, tu Dios, de ti, y habrá en ti pecado.
+23:22.1 No tardes en pagarlo || Tres fiestas; y lo aprendieron nuestros maestros de la Escritura (Rosh Hashaná 4).
+23:23 Y si dejas de hacer votos, no habrá en ti pecado.
+23:24 Lo que sale de tus labios guardarás, y harás como hiciste el voto al Eterno, tu Dios, donación que hablaste con tu boca.
+23:24.1 Lo que sale de tus labios guardarás || Para poner un mandamiento positivo sobre la prohibición (allí, 6).
+23:25 Cuando entres a la viña de tu prójimo, comerás uvas según tu deseo, hasta saciarte, y en tu vasija no pondrás.
+23:25.1 Cuando entres a la viña de tu prójimo || Del trabajador habla la Escritura.
+23:25.2 Según tu deseo || Cuanto quieras.
+23:25.3 Hasta saciarte || Y no comer en exceso (Bavá Metsiá 87).
+23:25.4 Y en tu vasija no pondrás || De aquí [se aprende] que no habló la Torá sino a la hora de la vendimia, en el tiempo en que tú pones en la vasija del dueño de casa (Sifrí; Bavá Metsiá 89). Pero si vino a cavar y a remover la tierra, no come (allí, 87).
+23:26 Cuando entres al grano en pie de tu prójimo, arrancarás espigas con tu mano, y hoz no blandirás sobre el grano en pie de tu prójimo.
+23:26.1 Cuando entres al grano en pie de tu prójimo || También esto, del trabajador habla la Escritura.
+24:1 Cuando tome un hombre una mujer y sea su marido, y será, si no halla gracia a sus ojos, porque halló en ella cosa indecente, le escribirá un libro de separación, y lo pondrá en su mano y la dejará ir de su casa;
+24:1.1 Porque halló en ella cosa indecente || Es un mandamiento sobre él divorciarse de ella, para que no halle gracia a sus ojos (Guitín 90).
+24:2 y saldrá de su casa, e irá y será de otro hombre;
+24:2.1 De otro hombre || Este no es compañero del primero: él sacó a una malvada de su casa, y este la metió (allí mismo).
+24:3 y la odia el último hombre, y le escribe un libro de separación, y lo pone en su mano y la deja ir de su casa, o si muere el último hombre que la tomó por mujer,
+24:3.1 Y la odia el último hombre || La Escritura le anuncia que su final será odiarla; y si no, ella lo entierra, como está dicho: «o si muere» (Sifrí).
+24:4 no podrá su primer marido, que la dejó ir, volver a tomarla para que sea su mujer, después de que se hizo impura, porque abominación es ante el Eterno; y no harás pecar a la tierra que el Eterno, tu Dios, te da por heredad.
+24:4.1 Después de que se hizo impura || Para incluir a la mujer sospechada que se escondió [con otro] (Sifrí; Yevamot 11).
+24:5 Cuando tome un hombre una mujer nueva, no saldrá al ejército, ni pasará sobre él ninguna cosa; libre estará para su casa un año, y alegrará a su mujer que tomó.
+24:5.1 Una mujer nueva || Que es nueva para él, aunque sea viuda; excluye al que vuelve a tomar a la mujer de quien se divorció (Sifrí; Sotá 44).
+24:5.2 Ni pasará sobre él || Cosa del ejército.
+24:5.3 Ninguna cosa || Que sea necesidad del ejército: ni proveer agua y comida, ni arreglar los caminos. Pero los que vuelven de la línea de la guerra por boca del sacerdote, como el que construyó una casa y no la estrenó, o se desposó con una mujer y no la tomó, proveen agua y comida y arreglan los caminos (allí mismo).
+24:5.4 Estará para su casa || También por causa de su casa: si construyó una casa y la estrenó, y si plantó una viña y la redimió, no se mueve de su casa por las necesidades de la guerra.
+24:5.5 Estará || Para incluir su viña.
+24:5.6 Para su casa || Esta es su casa.
+24:5.7 Y alegrará || Alegrará a su mujer. Y su Targum es «y alegrará a su mujer»; y el que traduce «y se alegrará con su mujer» yerra, que ese no es el Targum de vesimaj [«y alegrará»], sino de vesamaj [«y se alegrará»].
+24:5.7* No dice que él sea feliz, sino que la haga feliz a ella. En esa diferencia de una letra hay toda una idea del matrimonio.
+24:6 No tomará en prenda las dos piedras del molino ni la piedra de arriba, porque un alma toma en prenda.
+24:6.1 No tomará en prenda || Si viene a tomarle prenda por su deuda en el tribunal, no le tomará en prenda las cosas con que se hace comida para el alma (Bavá Metsiá 113).
+24:6.2 Las dos piedras del molino [rejáyim] || Es la de abajo.
+24:6.3 Ni la piedra de arriba [réjev] || Es la de arriba.
+24:7 Cuando se halle un hombre que robe un alma de sus hermanos, de los hijos de Israel, y se sirva de ella y la venda, morirá aquel ladrón; y quitarás el mal de en medio de ti.
+24:7.1 Cuando se halle || Con testigos y advertencia; y así todo «se halle» que hay en la Torá.
+24:7.2 Y se sirva de ella || No es culpable hasta que la use.
+24:8 Guárdate en la llaga de tsaráat, para guardar mucho y hacer según todo lo que les enseñen los sacerdotes levitas; como les mandé, guardarán para hacer.
+24:8.1 Guárdate en la llaga de tsaráat || Que no arranques las señales de impureza y no cortes la mancha (Makot 22).
+24:8.2 Según todo lo que les enseñen || Sea encerrar, sea declarar impuro, sea declarar puro.
+24:9 Recuerda lo que hizo el Eterno, tu Dios, a Miryam en el camino, cuando salían de Egipto.
+24:9.1 Recuerda lo que hizo el Eterno, tu Dios, a Miryam || Si vienes a cuidarte de no ser golpeado con tsaráat, no hables mala lengua. Recuerda lo hecho a Miryam, que habló de su hermano y fue golpeada con llagas (véase Sifrí).
+24:10 Cuando prestes a tu prójimo un préstamo de cualquier cosa, no entrarás a su casa a tomar su prenda.
+24:10.1 Cuando prestes a tu prójimo || Cuando tu compañero te deba.
+24:10.2 Un préstamo de cualquier cosa || Una deuda de cualquier cosa.
+24:11 Afuera te quedarás de pie, y el hombre a quien tú prestas te sacará la prenda afuera.
+24:12 Y si es un hombre pobre, no te acostarás con su prenda;
+24:12.1 No te acostarás con su prenda || No te acuestes teniendo su prenda junto a ti (Sifrí; Bavá Metsiá 114).
+24:13 devolver, le devolverás la prenda al ponerse el sol, y se acostará con su vestido y te bendecirá; y para ti será justicia ante el Eterno, tu Dios.
+24:13.1 Al ponerse el sol || Si es cobija de noche; y si es prenda de día, devuélvela por la mañana. Y ya está escrito en «y estas son las normas» (Éxodo 22): «hasta que se ponga el sol se lo devolverás»: todo el día se lo devolverás, y al ponerse el sol lo tomarás.
+24:13.2 Y te bendecirá || Y si no te bendice, de todas maneras «para ti será justicia» (Sifrí).
+24:14 No oprimirás al jornalero pobre y necesitado, de tus hermanos o de tus extranjeros que están en tu tierra, en tus puertas.
+24:14.1 No oprimirás al jornalero || ¿Y no está ya escrito? Sino para transgredir por el necesitado dos prohibiciones: «no oprimirás la paga del jornalero», que es pobre y necesitado. Y del rico ya está advertido (Levítico 19): «no oprimirás a tu prójimo» (Bavá Metsiá 61).
+24:14.2 Necesitado || El que desea toda cosa.
+24:14.3 De tus extranjeros || Este es el converso por justicia [guer tsédek].
+24:14.4 En tus puertas || Este es el extranjero residente [guer toshav], que come carne no degollada.
+24:14.4* El derecho del trabajador no depende de su origen ni de su fe. Rashí lo cuenta caso por caso para que nadie quede fuera.
+24:14.5 Que están en tu tierra || Para incluir la paga de animales y de utensilios (Bavá Metsiá 111).
+24:15 En su día darás su paga, y no se pondrá sobre ello el sol, porque pobre es, y hacia ello alza su alma; y no clame contra ti al Eterno, y haya en ti pecado.
+24:15.1 Y hacia ello alza su alma || Hacia esta paga alza su alma hasta morir: subió por la rampa y se colgó del árbol (Sifrí; Bavá Metsiá 112).
+24:15.2 Y haya en ti pecado || De todas maneras; sino que se apresuran a cobrar por medio del que clama (Sifrí).
+24:16 No morirán padres por hijos, ni hijos morirán por padres; cada hombre por su pecado morirán.
+24:16.1 No morirán padres por hijos || Por testimonio de hijos. Y si dices «por la culpa de los hijos», ya está dicho: «cada hombre por su pecado morirán» (Sifrí; Sanhedrín 27).
+24:16.2 Cada hombre por su pecado morirán || Pero el que no es «hombre» muere por la culpa de su padre; y los pequeños mueren por la culpa de sus padres por mano del Cielo (Sifrí).
+24:17 No torcerás el juicio del extranjero ni del huérfano, y no tomarás en prenda la ropa de la viuda.
+24:17.1 No torcerás el juicio del extranjero ni del huérfano || Y del rico ya está advertido (Deuteronomio 16): «no torcerás el juicio»; y lo repitió del pobre para transgredir por él dos prohibiciones; porque es más fácil torcer el juicio del pobre que el del rico, por eso advirtió y lo repitió (Sifrí).
+24:17.2 Y no tomarás en prenda || Que no sea a la hora del préstamo.
+24:18 Y recordarás que siervo fuiste en Egipto, y te redimió el Eterno, tu Dios, de allí; por eso yo te mando hacer esta cosa.
+24:18.1 Y recordarás || Con esta condición te redimí: guardar mis estatutos, aunque haya pérdida de bolsillo en la cosa.
+24:19 Cuando siegues tu siega en tu campo y olvides una gavilla en el campo, no volverás a tomarla; para el extranjero, para el huérfano y para la viuda será, para que te bendiga el Eterno, tu Dios, en toda obra de tus manos.
+24:19.1 Y olvides una gavilla || Y no un montón. De aquí dijeron: una gavilla en que hay dos seá, y la olvidó, no es «olvidada» (Peá 6:2).
+24:19.2 En el campo || Para incluir lo olvidado del grano en pie, que olvidó segar una parte de él.
+24:19.3 No volverás a tomarla || De aquí dijeron: lo que está detrás de él es «olvidado», lo que está delante de él no es «olvidado», que no está en «no volverás» (Peá 44; Bavá Metsiá 11).
+24:19.4 Para que te bendiga || Aunque vino a su mano sin intención; con más razón al que hace con intención. Di desde ahora: si se cayó una moneda de su mano, y la halló un pobre y se sustentó con ella, he aquí que es bendecido por ella (Sifrí).
+24:19.4* Hasta un descuido tuyo puede ser la comida de alguien, y la Torá te lo cuenta como bendición.
+24:20 Cuando sacudas tu olivo, no le quitarás su hermosura detrás de ti; para el extranjero, para el huérfano y para la viuda será.
+24:20.1 No le quitarás su hermosura [tefaer] || No tomes su hermosura [tiféret] de él (Julín 131). De aquí [se aprende] que se deja la esquina [peá] al árbol.
+24:20.2 Detrás de ti || Esto es lo olvidado.
+24:21 Cuando vendimies tu viña, no rebuscarás detrás de ti; para el extranjero, para el huérfano y para la viuda será.
+24:21.1 No rebuscarás [teolel] || Si hallaste en ella racimos pequeños [olelot], no los tomes. ¿Y cuál es olelot? Todo el que no tiene ni hombro ni colgante. Si tiene uno de ellos, he aquí que es del dueño de casa (Sifrá). Y vi en el Talmud de Yerushalaim: ¿cuál es el hombro? Ramitas una encima de otra. ¿El colgante? Las que cuelgan de la columna y bajan.
+24:22 Y recordarás que siervo fuiste en la tierra de Egipto; por eso yo te mando hacer esta cosa.
+25:1 Cuando haya disputa entre hombres y se acerquen al juicio, y los juzguen, y declaren justo al justo y declaren culpable al culpable,
+25:1.1 Cuando haya disputa || Su final será que se acerquen al juicio. Di desde ahora: no sale paz de en medio de la disputa. ¿Quién causó que Lot se separara del justo? Di: la disputa.
+25:1.2 Y declaren culpable al culpable || ¿Acaso todos los que son hallados culpables en juicio son azotados? La Escritura enseña: «y será, si digno de ser golpeado es el culpable»: unas veces es azotado y otras veces no es azotado. ¿Y quién es el azotado? Aprende del asunto: «no pondrás bozal al toro cuando trilla»: una prohibición que no está ligada a un mandamiento positivo (véase Sifrí; Makot 13).
+25:2 será, si digno de ser golpeado es el culpable, que lo hará caer el juez y lo golpeará ante él, según su culpa, en número:
+25:2.1 Que lo hará caer el juez || Enseña que no lo azotan ni de pie ni sentado, sino inclinado (Makot 22).
+25:2.2 Ante él, según su culpa || Y detrás de él, según dos. De aquí dijeron: lo azotan dos partes por detrás y un tercio por delante (Sifrí; Makot 22).
+25:2.3 En número [bemispar] || Y no está vocalizado bamispar [«en el número»]; enseñó que está unido, para decir «en número de cuarenta», y no cuarenta completos, sino la cuenta que suma y completa hacia cuarenta; y son cuarenta menos uno (allí mismo).
+25:3 cuarenta lo golpeará, no añadirá; no sea que añada para golpearlo sobre estos muchos golpes, y sea despreciado tu hermano a tus ojos.
+25:3.1 No añadirá || De aquí la advertencia al que golpea a su compañero (véase Ketubot 33).
+25:3.2 Y sea despreciado tu hermano || Todo el día lo llama «culpable»; y desde que fue azotado, lo llamó «tu hermano».
+25:3.2* Pagada la falta, vuelve el nombre de hermano. El castigo termina, y nadie tiene derecho a alargarlo con desprecio.
+25:4 No pondrás bozal al toro cuando trilla.
+25:4.1 No pondrás bozal al toro || Habló la Escritura de lo que sucede; y la misma ley hay para todo animal, animal del campo y ave que hacen un trabajo en cosa de comida. Si es así, ¿por qué se dijo «toro»? Para excluir a la persona (Sifrí; Bavá Metsiá 88).
+25:4.2 Cuando trilla || ¿Acaso le pondrá bozal desde afuera? La Escritura enseña: «no pondrás bozal al toro», de todas maneras. ¿Y por qué se dijo «trilla»? Para decirte: así como la trilla es propia de una cosa cuyo trabajo no se terminó y que crece de la tierra, también todo lo que se le parece. Queda fuera el que ordeña, el que hace queso y el que bate leche, que no crece de la tierra; queda fuera el que amasa y el que da forma, que se terminó su trabajo para la jalá; queda fuera el que separa dátiles e higos secos, que se terminó su trabajo para el diezmo (Sifrí; Bavá Metsiá 89).
+25:5 Cuando habiten hermanos juntos, y muera uno de ellos y no tenga hijo, no será la mujer del muerto de un hombre extraño, afuera; su cuñado vendrá a ella y la tomará para sí por mujer, y cumplirá con ella como cuñado.
+25:5.1 Cuando habiten hermanos juntos || Que tuvieron un mismo habitar en el mundo; excluye a la mujer de su hermano que no estuvo en su mundo (Sifrí; Yevamot 17).
+25:5.2 Juntos || Los que están juntos en la heredad; excluye a su hermano de madre (allí mismo).
+25:5.3 Y no tenga [ein lo] hijo || Investiga sobre él [ayén alav]: hijo o hija, o hijo del hijo, o hija del hijo, o hijo de la hija, o hija de la hija (véase Yevamot 22).
+25:6 Y será, el primogénito que ella dé a luz se levantará por el nombre de su hermano muerto, y no se borrará su nombre de Israel.
+25:6.1 Y será el primogénito || El mayor de los hermanos, él cumple con ella como cuñado (Sifrí; Yevamot 24).
+25:6.2 Que dé a luz || Excluye a la mujer que no puede dar a luz.
+25:6.3 Se levantará por el nombre de su hermano || Este que tomó a su mujer tomará la heredad del muerto en los bienes de su padre.
+25:6.4 Y no se borrará su nombre || Excluye a la mujer del eunuco, cuyo nombre está borrado (Yevamot 24).
+25:7 Y si no quiere el hombre tomar a su cuñada, subirá su cuñada a la puerta, a los ancianos, y dirá: "Se niega mi cuñado a levantar para su hermano nombre en Israel; no quiere cumplir conmigo como cuñado".
+25:7.1 A la puerta || Como en el Targum, «a la puerta del tribunal».
+25:8 Y lo llamarán los ancianos de su ciudad y le hablarán; y él se pondrá de pie y dirá: "No quiero tomarla".
+25:8.1 Y se pondrá de pie || Estando de pie (Sifrí).
+25:8.2 Y dirá || En la lengua santa; y también ella dice sus palabras en la lengua santa (Yevamot 106; Sifrí).
+25:9 Y se acercará su cuñada a él ante los ojos de los ancianos, y le descalzará la sandalia de su pie, y escupirá ante él, y responderá y dirá: "Así se hará al hombre que no construye la casa de su hermano".
+25:9.1 Y escupirá ante él || Sobre el suelo (allí mismo).
+25:9.2 Que no construye || De aquí para el que fue descalzado, que no vuelva a tomarla como cuñado: que no está escrito «que no construyó», sino «que no construirá»: ya que no construyó, ya no construirá (Yevamot 10; véase Sifrí).
+25:10 Y será llamado su nombre en Israel: "Casa del descalzado de la sandalia".
+25:10.1 Y será llamado su nombre… || Es mandamiento sobre todos los que están allí de pie decir: «Descalzado de la sandalia» (Sifrí; Yevamot 106).
+25:11 Cuando riñan hombres juntos, un hombre y su hermano, y se acerque la mujer de uno para librar a su marido de la mano del que lo golpea, y extienda su mano y lo agarre de sus vergüenzas,
+25:11.1 Cuando riñan hombres || Su final será llegar a golpes, como está dicho: «de la mano del que lo golpea»: no sale paz de en medio de la riña (Sifrí).
+25:12 cortarás su palma; no se apiadará tu ojo.
+25:12.1 Cortarás su palma || Dinero, el valor de su vergüenza: todo según el que avergüenza y el que es avergonzado. ¿O acaso no es sino su mano, realmente? Se dijo aquí «no se apiadará», y se dijo más adelante de los testigos falsos (Deuteronomio 19) «no se apiadará»: así como allí es dinero, también aquí es dinero (Sifrí; véase Bavá Kamá 28).
+25:13 No tendrás en tu bolsa piedra y piedra, grande y pequeña.
+25:13.1 Piedra y piedra || Pesas.
+25:13.2 Grande y pequeña || La grande, que desmiente a la pequeña: que no tome con la grande y devuelva con la pequeña (Sifrí).
+25:14 No tendrás en tu casa efá y efá, grande y pequeña.
+25:14.1 No tendrás || Si hiciste así, no tendrás nada (véase allí).
+25:15 Piedra completa y justa tendrás; efá completa y justa tendrás, para que se alarguen tus días sobre la tierra que el Eterno, tu Dios, te da.
+25:15.1 Piedra completa y justa tendrás || Si hiciste así, tendrás mucho.
+25:16 Porque abominación del Eterno, tu Dios, es todo el que hace estas cosas, todo el que hace injusticia.
+25:17 Recuerda lo que te hizo Amalek en el camino, cuando salían de Egipto,
+25:17.1 Recuerda lo que te hizo || Si mentiste en las medidas y en las pesas, preocúpate por la provocación del enemigo, como está dicho (Proverbios 11): «balanzas de engaño son abominación del Eterno», y está escrito después: «vino la soberbia, y vendrá la deshonra» (Tanjumá).
+25:18 que te encontró en el camino y golpeó tu cola, a todos los débiles detrás de ti, y tú cansado y fatigado, y no temió a Dios.
+25:18.1 Que te encontró [karejá] en el camino || Expresión de suceso [mikré]. Otra explicación: expresión de kéri e impureza, que los hacía impuros acostándose con varones. Otra explicación: expresión de frío [kor] y calor: te enfrió y te entibió de tu hervor. Que todas las naciones temían pelear con ustedes, y vino este y empezó, y mostró el lugar a otros. Una parábola: un baño hirviendo al que ninguna criatura podía bajar. Vino un hijo de infamia, saltó y bajó a él; aunque se quemó, lo enfrió ante otros (Tanjumá).
+25:18.2 Y golpeó tu cola [vayezanev] || Golpe de cola: cortaba los miembros circuncidados y los arrojaba hacia arriba (Tanjumá).
+25:18.3 A todos los débiles detrás de ti || Faltos de fuerza por causa de su pecado, que la nube los echaba fuera (Tanjumá).
+25:18.4 Y tú cansado y fatigado || Cansado por la sed, como está escrito: «y tuvo sed allí el pueblo de agua» (Éxodo 17), y está escrito después: «y vino Amalek».
+25:18.5 Y fatigado || Por el camino.
+25:18.6 Y no temió || Amalek «a Dios», de hacerte mal.
+25:19 Y será, cuando te dé descanso el Eterno, tu Dios, de todos tus enemigos de alrededor, en la tierra que el Eterno, tu Dios, te da por heredad para heredarla, que borrarás el recuerdo de Amalek de debajo del cielo; no olvides».
+25:19.1 Borrarás el recuerdo de Amalek || Desde hombre hasta mujer, desde niño hasta el que mama, desde toro hasta cordero (1 Samuel 15): que no se mencione el nombre de Amalek ni aun por un animal, para decir: «Este animal era de Amalek» (Pesikta Zutarta).
+25:19.1* Amalek ataca por detrás, a los más cansados. Los maestros enseñaron que el pueblo ya no existe para nosotros; lo que toca borrar es esa manera de tratar al débil, empezando por la propia.

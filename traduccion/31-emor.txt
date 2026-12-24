@@ -1,0 +1,353 @@
+# Emor · Levítico 21:1–24:23
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+21:1 Dijo el Eterno a Moshé: «Di a los sacerdotes, hijos de Aharón, y diles: Por un muerto no se hará impuro ninguno entre su pueblo,
+21:1.1 Di a los sacerdotes || «Di» y «diles»: para advertir a los grandes sobre los pequeños (Yevamot 114).
+21:1.1* Decirlo dos veces: primero para que lo cumplan ustedes, después para que lo enseñen a sus hijos. En ese orden.
+21:1.2 Hijos de Aharón || ¿Acaso los profanados del sacerdocio? La Escritura enseña: «los sacerdotes».
+21:1.3 Hijos de Aharón || También los que tienen defectos se entienden.
+21:1.4 Hijos de Aharón || Y no las hijas de Aharón (Sifrá).
+21:1.5 No se hará impuro ninguno entre su pueblo || Mientras el muerto está entre su pueblo; queda fuera el muerto de mandamiento, que no tiene quien lo entierre (allí mismo).
+21:2 sino por su pariente cercano a él: por su madre, por su padre, por su hijo, por su hija y por su hermano;
+21:2.1 Sino por su pariente || No hay «su pariente» sino su esposa (allí mismo; Yevamot 22).
+21:3 y por su hermana virgen, cercana a él, que no fue de hombre, por ella se hará impuro.
+21:3.1 Cercana || Para incluir a la comprometida (Sifrá; Yevamot 60).
+21:3.2 Que no fue de hombre || En cuanto a unión.
+21:3.3 Por ella se hará impuro || Es mandamiento (Sifrá; Zevajim 100).
+21:4 No se hará impuro el esposo, entre su pueblo, para profanarse.
+21:4.1 No se hará impuro el esposo, entre su pueblo, para profanarse || No se hará impuro por su esposa no apta, por la que es profanado mientras está con él. Y así es el sentido simple del versículo: no se hará impuro el esposo por su pariente mientras está entre su pueblo, que tiene quien la entierre y no es muerto de mandamiento. ¿Y de qué pariente lo dije? De aquella que es «para profanarse»: por la que él se profana de su sacerdocio (véase Sifrá; Yevamot 90).
+21:5 No se harán calva en la cabeza, la orilla de su barba no raparán, y en su carne no harán incisión.
+21:5.1 No se harán calva || Por un muerto. ¿No fueron advertidos también los de Israel sobre esto? Sino que, porque se dijo de Israel «entre sus ojos» (Deuteronomio 14), ¿acaso no será culpable por toda la cabeza? La Escritura enseña: «en la cabeza». Y aprendan los de Israel de los sacerdotes por analogía verbal: se dijo aquí «calva» y se dijo de Israel «calva»: así como aquí es toda la cabeza, también allá toda la cabeza se entiende, cualquier lugar en que se haga calva en la cabeza; y así como allá es por un muerto, también aquí es por un muerto (Makot 20).
+21:5.2 La orilla de su barba no raparán || Porque se dijo de Israel «no destruirás», ¿acaso, si la arrancó con pinzas o con cepillo, será culpable? Por eso se dijo «no raparán»: que no es culpable sino por una cosa que se llama rapar y en la que hay destrucción; y esta es la navaja (allí mismo).
+21:5.3 En su carne no harán incisión || Porque se dijo de Israel «incisión por un muerto no pondrán» (Levítico 19), ¿acaso, si hizo cinco incisiones, no será culpable sino de una? La Escritura enseña: «no harán incisión», para hacer culpable por cada incisión; pues esta palabra sobra para una interpretación, que debía escribir «no se cortarán», y yo sabría que es incisión (Sifrá; Makot 20).
+21:6 Santos serán para su Dios, y no profanarán el Nombre de su Dios; porque las ofrendas de fuego del Eterno, pan de su Dios, ellos ofrecen; y serán santos.
+21:6.1 Santos serán || A la fuerza los santificará la casa de juicio en esto (Sifrá).
+21:7 Mujer prostituta o profanada no tomarán, y mujer divorciada de su marido no tomarán, porque santo es para su Dios.
+21:7.1 Prostituta [zoná] || La que tuvo unión con un israelita que le está prohibido, como aquellos por los que se es reo de ser cortado, o un natín, o un mamzer (Sifrá; Yevamot 61).
+21:7.2 Profanada [jalalá] || La que nació de las uniones no aptas del sacerdocio, como la hija de una viuda con un sumo sacerdote, o la hija de una divorciada (o de la que hizo jalitsá) con un sacerdote común; y así la que fue profanada del sacerdocio por la unión con uno de los no aptos para el sacerdocio (véase Sifrá, Kidushín 77).
+21:8 Lo santificarás, porque el pan de tu Dios él ofrece; santo será para ti, porque santo soy Yo, el Eterno, que los santifico.
+21:8.1 Lo santificarás || A la fuerza; que, si no quiso divorciarse, azótalo y castígalo hasta que se divorcie (Sifrá; Yevamot 88).
+21:8.2 Santo será para ti || Trátalo con santidad: que abra primero en toda cosa y bendiga primero en la comida (Horayot 12).
+21:9 Y la hija de un sacerdote, cuando se profane prostituyéndose, a su padre profana; en el fuego será quemada.
+21:9.1 Cuando se profane prostituyéndose || Cuando se profane por prostitución: que tenía el vínculo de un marido y se prostituyó, sea desde el compromiso, sea desde el matrimonio. Y nuestros maestros discutieron sobre la cosa; y todos reconocen que no habló la Escritura de una soltera (véase Sanhedrín 51).
+21:9.2 A su padre profana || Profanó y despreció el honor de él, pues dicen de él: «Maldito el que engendró a esta, maldito el que crio a esta» (allí mismo).
+21:10 Y el sacerdote que es mayor que sus hermanos, sobre cuya cabeza se vertió el aceite de la unción y cuya mano se llenó para vestir las vestiduras, no dejará crecer el cabello de su cabeza ni rasgará sus vestiduras;
+21:10.1 No dejará crecer [ifrá] || No dejará crecer el cabello por duelo. ¿Y qué es dejar crecer el cabello? Más de treinta días (allí mismo).
+21:11 a ningún alma muerta entrará; ni por su padre ni por su madre se hará impuro;
+21:11.1 A ningún alma muerta… || En la tienda del muerto.
+21:11.2 Alma muerta || Para incluir un cuarto [de log] de sangre del muerto, que hace impuro en la tienda (allí mismo).
+21:11.3 Ni por su padre ni por su madre se hará impuro || No viene sino para permitirle el muerto de mandamiento (Sifrá; Nazir 47).
+21:11.3* El sumo sacerdote, que no puede ir al entierro de su padre, debe detenerse a enterrar con sus manos a un desconocido que no tiene a nadie.
+21:12 del Santuario no saldrá, y no profanará el Santuario de su Dios, porque la corona del aceite de la unción de su Dios está sobre él; Yo soy el Eterno.
+21:12.1 Del Santuario no saldrá || No va tras la camilla (Sanhedrín 18). Y además de aquí aprendieron nuestros maestros que el sumo sacerdote ofrece estando de duelo ese día. Y así es su significado: aunque murieron su padre y su madre, no necesita salir del Santuario, sino que hace el servicio.
+21:12.2 Y no profanará el Santuario || Que no profana con esto el servicio, pues se lo permitió la Escritura. Luego, el sacerdote común que sirvió estando de duelo ese día, profanó (Zevajim 16; Sanhedrín 84).
+21:13 Él a una mujer en su virginidad tomará;
+21:14 viuda, divorciada, profanada, prostituta: a estas no tomará, sino que virgen de su pueblo tomará por esposa,
+21:14.1 Profanada || La que nació de las uniones no aptas del sacerdocio (Kidushín 77).
+21:15 y no profanará su descendencia entre su pueblo, porque Yo soy el Eterno, que lo santifico».
+21:15.1 Y no profanará su descendencia || Luego, si se casó con una de las no aptas, su descendencia de ella es profanada de la norma de la santidad del sacerdocio (allí mismo).
+21:16 Habló el Eterno a Moshé, diciendo:
+21:17 «Habla a Aharón, diciendo: Ningún hombre de tu descendencia, por sus generaciones, en quien haya defecto se acercará para ofrecer el pan de su Dios;
+21:17.1 El pan de su Dios || El alimento de su Dios. Toda comida se llama «pan», como en «hizo un gran pan [banquete]» (Daniel 5).
+21:18 porque ningún hombre en quien haya defecto se acercará: hombre ciego, o cojo, o de nariz hundida, o de miembros desiguales,
+21:18.1 Porque ningún hombre en quien haya defecto se acercará || No es justo que se acerque; como en «ofrécelo, pues, a tu gobernador» (Malaquías 1).
+21:18.1* La restricción es para el servicio en el altar, símbolo de lo entero. No toca la dignidad ni el sustento: como dice el versículo 22, come de lo santísimo igual que sus hermanos.
+21:18.2 De nariz hundida [jarum] || Que su nariz está hundida entre los dos ojos, de modo que se pinta los dos ojos a la vez (Sifrá; Bejorot 43).
+21:18.3 De miembros desiguales [sarúa] || Que uno de sus miembros es más grande que su compañero: un ojo grande y un ojo pequeño, o una pierna más larga que la otra (Sifrá; Bejorot 40).
+21:19 u hombre que tenga fractura de pie o fractura de mano,
+21:20 o de cejas largas, o con una tela, o con una mezcla en su ojo, o con sarna, o con herpes, o con testículo aplastado.
+21:20.1 De cejas largas [guibén] || En laaz, שורי״ציולש [cejudo]: que el pelo de las cejas de sus ojos es largo y está caído.
+21:20.2 O con una tela [dak] || Que tiene en sus ojos una tela, que llaman טיל״א [tela]; como en «el que extiende como una tela [dok]» (Isaías 40).
+21:20.3 O con una mezcla [tebalul] || Una cosa que confunde [mebalbel] el ojo, como un hilo blanco que se extiende desde lo blanco y atraviesa el cerco, que es el círculo que rodea lo negro, que llaman פרוני״לא [pupila]; y este hilo atraviesa el círculo y entra en lo negro. Y el Targum de tebalul es «jiliz», expresión de jilazón, «caracol», pues ese hilo se parece a un gusano. Y así lo llamaron los sabios de Israel entre los defectos del primogénito: caracol, serpiente, uva (Bejorot 38).
+21:20.4 O con sarna, o con herpes [garav, yaléfet] || Son especies de inflamación. Garav es el jéres, una inflamación seca por dentro y por fuera. Yaléfet es la erupción egipcia. ¿Y por qué se llama yaléfet? Porque va enroscándose [melapéfet] hasta el día de la muerte; y está húmeda por fuera y seca por dentro. Y en otro lugar llama garav a la inflamación húmeda por fuera y seca por dentro, como está dicho: «y con garav y con jéres» (Deuteronomio 28). Cuando pone garav junto a jéres, llama garav a la yaléfet; y cuando está junto a yaléfet, llama garav al jéres. Así se explica en Bejorot (folio 41).
+21:20.5 Con testículo aplastado [meróaj áshej] || Según el Targum, «de testículos quebrantados»: que sus testículos están aplastados. Pajadín, «testículos», como en «los tendones de sus muslos [pajadav] están entretejidos» (Job 40).
+21:21 Ningún hombre en quien haya defecto, de la descendencia de Aharón, el sacerdote, se aproximará para ofrecer las ofrendas de fuego del Eterno; defecto hay en él; el pan de su Dios no se aproximará a ofrecer.
+21:21.1 Ningún hombre en quien haya defecto || Para incluir los demás defectos.
+21:21.2 Defecto hay en él || Mientras su defecto está en él, no es apto; luego, si pasó su defecto, es apto (Sifrá).
+21:21.3 El pan de su Dios || Todo alimento se llama «pan».
+21:22 El pan de su Dios, de lo santísimo y de lo santo, comerá;
+21:22.1 De lo santísimo || Son las ofrendas santísimas.
+21:22.2 Y de lo santo, comerá || Son las cosas santas leves. Y si se dijeron las ofrendas santísimas, ¿por qué se dijeron las cosas santas leves? Si no se hubiera dicho, yo diría: de lo santísimo comerá el que tiene defecto, pues encontramos que se permitieron a un extraño, porque Moshé comió la carne de la investidura; pero del pecho y la pierna de las cosas santas leves no comerá, pues no encontramos extraño que participe en ellos. Por eso se dijeron las cosas santas leves. Así se explica en Zevajim (folio 101).
+21:23 pero a la cortina no entrará y al altar no se aproximará, porque defecto hay en él, y no profanará mis cosas santas, porque Yo soy el Eterno, que los santifico».
+21:23.1 Pero a la cortina || Para rociar las siete rociadas que son sobre la cortina.
+21:23.2 Y al altar || El exterior. Y ambos fue necesario escribirlos; y se explica en Torat Kohanim.
+21:23.3 Y no profanará mis cosas santas || Que, si sirvió, su servicio queda profanado, para no ser válido (Sifrá).
+21:24 Habló Moshé a Aharón, a sus hijos y a todos los hijos de Israel.
+21:24.1 Habló Moshé || Este mandamiento.
+21:24.2 A Aharón, a sus hijos y a todos los hijos de Israel || Para advertir a la casa de juicio sobre los sacerdotes (véase Sifrá).
+22:1 Habló el Eterno a Moshé, diciendo:
+22:2 «Habla a Aharón y a sus hijos, que se aparten de las cosas santas de los hijos de Israel, y no profanen mi santo Nombre, las que ellos me santifican; Yo soy el Eterno.
+22:2.1 Que se aparten [veyinazrú] || No hay nezirá sino separación. Y así dice: «y se aparte de tras de mí» (Ezequiel 14), «se apartaron hacia atrás» (Isaías 1): que se separen de las cosas santas en los días de su impureza (Sifrá).
+22:2.2 Que se aparten de las cosas santas de los hijos de Israel, las que ellos me santifican, y no profanen mi santo Nombre || Invierte el orden del versículo e interprétalo.
+22:2.3 Las que ellos me santifican || Para incluir las cosas santas de los sacerdotes mismos.
+22:3 Diles: Por sus generaciones, cualquier hombre de toda su descendencia que se acerque a las cosas santas que santifiquen los hijos de Israel al Eterno, con su impureza sobre él, será cortada esa alma de delante de mí; Yo soy el Eterno.
+22:3.1 Cualquier hombre que se acerque || Este acercarse no es sino comer. Y así encontramos que se dijo la advertencia de comer cosas santas en impureza con expresión de tocar: «ninguna cosa santa tocará» (Levítico 12), advertencia para el que come; y lo aprendieron nuestros maestros de una analogía verbal. Y es imposible decir que es culpable por tocar, pues ya se dijo «ser cortado» por comer en «Manda a Aharón» (Levítico 7), dos «ser cortado» uno junto a otro; y si por tocar es culpable, no necesitó hacerlo culpable por comer. Y así se interpreta en Torat Kohanim: ¿y acaso hay quien toca y es culpable? Si es así, ¿qué enseña «que se acerque»? Desde que sea apto para acercarse: que no son culpables por ello en cuanto a impureza sino si se ofreció lo que lo permite (Sifrá; Zevajim 45). Y si dices: tres «ser cortado» por la impureza de los sacerdotes, ¿para qué? Ya se interpretaron en el tratado de Shevuot (folio 7): una para lo general, una para lo particular…
+22:3.2 Con su impureza sobre él || Con la impureza de la persona sobre él. ¿Acaso de la carne habla la Escritura, «con la impureza de la carne sobre ella», y habla del puro que comió lo impuro? Forzosamente de su significado aprendes: de aquel cuya impureza vuela de él habla la Escritura; y este es la persona, que tiene purificación por inmersión (Sifrá).
+22:3.3 Será cortada || ¿Acaso de este lado a aquel lado: que será cortado de su lugar y se asentará en otro lugar? La Escritura enseña: «Yo soy el Eterno»: en todo lugar estoy Yo (allí mismo).
+22:4 Cualquier hombre de la descendencia de Aharón que tenga tsaráat o flujo no comerá de las cosas santas hasta que sea puro; y el que toque a cualquier impuro por un muerto, o el hombre del que salga emisión de simiente,
+22:4.1 A cualquier impuro por un muerto || Al que se hizo impuro por un muerto.
+22:5 o el hombre que toque cualquier reptil por el que se haga impuro, o a una persona por la que se haga impuro, por cualquiera de sus impurezas,
+22:5.1 Cualquier reptil por el que se haga impuro || En la medida apta para hacer impuro: como una lenteja (Jaguigá 11).
+22:5.2 O a una persona || A un muerto.
+22:5.3 Por la que se haga impuro || En su medida para hacer impuro, y es como una aceituna (Ohalot 2).
+22:5.4 Por cualquiera de sus impurezas || Para incluir al que toca a un hombre o una mujer con flujo, a una mujer en su apartamiento y a la que dio a luz.
+22:6 el alma que lo toque será impura hasta la tarde, y no comerá de las cosas santas sino después de bañar su carne en agua.
+22:6.1 El alma que lo toque || A uno de estos impuros.
+22:7 Cuando se ponga el sol será puro, y después comerá de las cosas santas, porque su pan es.
+22:7.1 Y después comerá de las cosas santas || Se interpreta en Yevamot (folio 74) de la ofrenda alzada: que le está permitido comerla con la puesta del sol.
+22:7.1* La primera página de la Mishná (Berajot 2) usa este versículo para fijar desde cuándo se dice el Shemá de la noche: desde que los sacerdotes entran a comer su pan.
+22:7.2 De las cosas santas || Y no de todas las cosas santas.
+22:8 Animal muerto o desgarrado no comerá, para hacerse impuro con él; Yo soy el Eterno.
+22:8.1 Animal muerto o desgarrado no comerá, para hacerse impuro con él || En cuanto a la impureza advirtió aquí: que, si comió cadáver de ave pura, que no tiene impureza por contacto ni por llevar, sino impureza por comer, en la garganta, le está prohibido comer cosas santas. Y es necesario decir «desgarrado»: aquel en cuya especie hay desgarrado; queda fuera el cadáver de ave impura, en cuya especie no hay desgarrado.
+22:9 Guardarán mi guardia, y no cargarán por ello pecado y morirán por él por haberlo profanado; Yo soy el Eterno, que los santifico.
+22:9.1 Guardarán mi guardia || De comer ofrenda alzada en impureza del cuerpo (Sanhedrín 83).
+22:9.2 Y morirán por él || Aprendimos que es muerte por mano del Cielo (allí mismo).
+22:10 Ningún extraño comerá cosa santa; el residente de un sacerdote y el jornalero no comerán cosa santa.
+22:10.1 No comerá cosa santa || De la ofrenda alzada habla la Escritura, pues todo el tema habla de ella.
+22:10.2 El residente de un sacerdote y el jornalero || El residente del sacerdote y su jornalero; por eso este toshav está vocalizado con pataj, porque está unido [a la palabra que sigue]. ¿Y quién es el «residente»? Es el siervo hebreo de oreja perforada, que está adquirido por él hasta el jubileo. ¿Y quién es el «jornalero»? Es el adquirido por una adquisición de años, que sale a los seis. Vino la Escritura y te enseñó aquí que su cuerpo no está adquirido por su señor para comer de su ofrenda alzada (Sifrá; Yevamot 70).
+22:11 Y el sacerdote, cuando adquiera a una persona, adquisición de su plata, esta comerá de ella; y el nacido en su casa, ellos comerán de su pan.
+22:11.1 Y el sacerdote, cuando adquiera a una persona || Un siervo kenaaneo, que está adquirido en su cuerpo.
+22:11.2 Y el nacido en su casa || Son los hijos de las siervas. Y la esposa del sacerdote come de la ofrenda alzada por este versículo, pues también ella es «adquisición de su plata». Y además se aprende de otro versículo (Números 18): «todo puro en tu casa…», en el Sifrí.
+22:12 Y la hija de un sacerdote, cuando sea de un hombre extraño, ella de la ofrenda alzada de las cosas santas no comerá.
+22:12.1 De un hombre extraño || De un levita o de un israelita (Sifrá).
+22:13 Pero la hija de un sacerdote, cuando sea viuda o divorciada, y no tenga descendencia, y vuelva a la casa de su padre como en su juventud, del pan de su padre comerá; y ningún extraño comerá de él.
+22:13.1 Viuda o divorciada || Del hombre extraño.
+22:13.2 Y no tenga descendencia || De él.
+22:13.3 Y vuelva || Luego, si tiene descendencia de él, le está prohibida la ofrenda alzada todo el tiempo que la descendencia exista (Yevamot 87).
+22:13.4 Y ningún extraño comerá de él || No viene sino para excluir al que está de duelo ese día, que le está permitida la ofrenda alzada: «extraño» te dije, y no «de duelo ese día» (allí, 68).
+22:14 Y hombre que coma cosa santa por error, añadirá su quinto sobre ella y dará al sacerdote la cosa santa.
+22:14.1 Que coma cosa santa || Ofrenda alzada.
+22:14.2 Y dará al sacerdote la cosa santa || Una cosa apta para ser santa: que no le paga dinero, sino frutos comunes, y ellos se hacen ofrenda alzada (Pesajim 32).
+22:15 Y no profanarán las cosas santas de los hijos de Israel, lo que alcen para el Eterno,
+22:15.1 Y no profanarán… || Dándolas de comer a extraños.
+22:16 cargándose de culpa que merece castigo al comer sus cosas santas; porque Yo soy el Eterno, que los santifico».
+22:16.1 Cargándose || A sí mismos cargarán de culpa «al comer sus cosas santas», que se separaron en calidad de ofrenda alzada, y se santificaron y quedaron prohibidas para ellos. Y Onkelós, que tradujo «cuando las coman en impureza», no necesitaba traducirlo así.
+22:16.2 Cargándose [vehisíu otam] || Este es uno de los tres et que Rabí Yishmael interpretaba en la Torá, que hablan de la persona misma. Y así, «en el día en que se completen los días de su nazireato, lo traerá» (Números 6): él se traerá a sí mismo. Y así, «y lo enterró en el valle» (Deuteronomio 34): él se enterró a sí mismo. Así se interpreta en el Sifrí.
+22:17 Habló el Eterno a Moshé, diciendo:
+22:18 «Habla a Aharón, a sus hijos y a todos los hijos de Israel, y diles: Cualquier hombre de la casa de Israel, o del extranjero en Israel, que ofrezca su ofrenda, por cualquiera de sus votos o por cualquiera de sus donaciones que ofrezcan al Eterno como ofrenda de elevación,
+22:18.1 Sus votos || «Sobre mí esté».
+22:18.2 Sus donaciones || «He aquí que este».
+22:19 para su aceptación será sin defecto, macho, de los vacunos, de los corderos o de las cabras.
+22:19.1 Para su aceptación || Traigan una cosa apta para hacerlos aceptos ante mí, que les sea de aceptación; en laaz, אפיי״מנט [apaciguamiento]. ¿Y qué es lo apto para la aceptación?
+22:19.2 Sin defecto, macho, de los vacunos, de los corderos o de las cabras || Pero en la ofrenda de elevación de ave no se necesita que sea sin defecto ni macho; y no se invalida por un defecto, sino por falta de un miembro (Sifrá).
+22:20 Nada en que haya defecto ofrecerán, porque no será de aceptación para ustedes.
+22:21 Y hombre que ofrezca sacrificio de paz al Eterno, para declarar un voto o como donación, de vacuno o de rebaño, sin defecto será para ser aceptado; ningún defecto habrá en él.
+22:21.1 Para declarar un voto || Para apartarlo con su palabra.
+22:22 Ceguera, o quebradura, o hendidura, o verruga, o sarna, o herpes: no ofrecerán de estos al Eterno, ni ofrenda de fuego pondrán de ellos sobre el altar para el Eterno.
+22:22.1 Ceguera [avéret] || Es un sustantivo del defecto de la ceguera, en expresión de femenino: que no haya en él defecto de ceguera.
+22:22.2 O quebradura || No la habrá.
+22:22.3 Hendidura || Un párpado que se partió o se melló; y así su labio que se partió o se melló (Bejorot 38).
+22:22.4 Verruga || En laaz, ורו״אה [verruga].
+22:22.5 Sarna || Una especie de erupción, y así yaléfet, «herpes». Y la expresión yaléfet es como «y asió [vayilpot] Shimshón» (Jueces 16): que está asida a él hasta el día de la muerte, pues no tiene curación.
+22:22.6 No ofrecerán || Tres veces: para advertir sobre consagrarlos, sobre degollarlos y sobre rociar su sangre (Temurá 6).
+22:22.7 Ni ofrenda de fuego pondrán || Es la advertencia de quemarlos.
+22:23 Y toro o cordero de miembros desiguales o de pezuña sin partir, como donación lo harás, pero como voto no será aceptado.
+22:23.1 De miembros desiguales [sarúa] || Un miembro más grande que su compañero.
+22:23.2 O de pezuña sin partir [kalut] || Sus pezuñas están unidas (Bejorot 40).
+22:23.3 Como donación lo harás || Para el mantenimiento de la Casa.
+22:23.4 Pero como voto || Para el altar.
+22:23.5 No será aceptado || ¿Qué consagración viene para ser aceptada? He aquí que dices: es la consagración del altar (Temurá 7).
+22:24 Lo que esté aplastado, machacado, arrancado o cortado no ofrecerán al Eterno, y en su tierra no lo harán;
+22:24.1 Aplastado, machacado, arrancado o cortado || En los testículos o en el miembro.
+22:24.2 Aplastado || Sus testículos están aplastados con la mano.
+22:24.3 Machacado || Machacados más que aplastados.
+22:24.4 Arrancado || Desprendidos con la mano hasta que se cortaron los hilos de los que cuelgan; pero están puestos dentro de la bolsa, y la bolsa no se arrancó.
+22:24.5 O cortado || Cortados con un instrumento, y todavía están en la bolsa (Bejorot 39).
+22:24.6 [Aplastado || Su Targum es «y lo aplastado»; esta es su expresión en arameo, expresión de machacar.
+22:24.7 Y machacado || Su Targum es «y lo hecho pedazos», como en «la casa grande en pedazos» (Amós 6), grietas finas; y así, «la caña que se hizo pedazos» (Shabat 80)].
+22:24.8 Y en su tierra no lo harán || Esta cosa: castrar ningún animal doméstico ni silvestre, incluso impuro. Por eso se dijo «en su tierra», para incluir todo lo que hay en su tierra; pues es imposible decir que no se les mandó sobre la castración sino en la tierra [de Israel], ya que la castración es obligación del cuerpo, y toda obligación del cuerpo rige en la tierra y fuera de la tierra.
+22:25 y de mano de un extranjero no ofrecerán el pan de su Dios de ninguno de estos, porque su daño está en ellos, defecto hay en ellos; no serán aceptados por ustedes».
+22:25.1 Y de mano de un extranjero || Que trajo una ofrenda en mano del sacerdote para ofrecerla al Cielo, «no ofrecerán» por él uno con defecto. Y aunque no se prohibieron los que tienen defecto para la ofrenda de los hijos de Noaj sino si les falta un miembro, esto rige en un altar particular de los campos; pero sobre el altar que está en el Mishkán no los ofrecerán. Pero una sin defecto la recibirán de ellos; por eso se dijo arriba «cualquier hombre [ish ish]», para incluir a las naciones, que hacen votos y donaciones como Israel (Julín 13).
+22:25.1* El Santuario estaba abierto a la ofrenda de cualquier pueblo. Shelomó lo pidió al inaugurar el Templo: que Dios escuche también «al extranjero que no es de tu pueblo Israel» (1 Reyes 8).
+22:25.2 Su daño || Como en el Targum, «su daño».
+22:25.3 No serán aceptados por ustedes || Para expiar por ustedes.
+22:26 Habló el Eterno a Moshé, diciendo:
+22:27 «Un toro, un cordero o una cabra, cuando nazca, estará siete días bajo su madre; y desde el octavo día en adelante será aceptado como ofrenda de fuego para el Eterno.
+22:27.1 Cuando nazca || Excluye al que sale por el costado (allí, 38).
+22:28 Y toro u oveja, a él y a su cría no degollarán en un mismo día.
+22:28.1 A él y a su cría || Rige en la hembra: que está prohibido degollar a la madre y al hijo o a la hija; y no rige en los machos, y está permitido degollar al padre y al hijo (allí, 78).
+22:28.2 A él y a su cría || También «a su cría y a él» se entiende (allí, 82).
+22:29 Y cuando sacrifiquen sacrificio de agradecimiento al Eterno, para su aceptación lo sacrificarán.
+22:29.1 Para su aceptación lo sacrificarán || Al principio de su sacrificar cuídense de que les sea de aceptación. ¿Y cuál es la aceptación?
+22:29.2 En ese día se comerá || No viene a advertir sino que el degüello sea con esa intención: no lo degüellen con intención de comerlo mañana; que, si piensan sobre él un pensamiento que invalida, no les será de aceptación. Otra explicación: «para su aceptación», según su conocimiento. De aquí [se aprende] que el que se ocupa sin intención no es válido en el degüello de las cosas santas. Y aunque lo detalló en las que se comen por dos días, volvió y lo detalló en las que se comen por un día: que su sacrificar sea con intención de comerlas en su tiempo.
+22:30 En ese día se comerá; no dejarán de él hasta la mañana; Yo soy el Eterno.
+22:30.1 En ese día se comerá || No viene a advertir sino que el degüello sea con esa intención; pues, si es para fijarle el tiempo de comer, ya está escrito: «y la carne de su sacrificio de paz de agradecimiento…» (Levítico 7).
+22:30.2 Yo soy el Eterno || Sabe quién decretó sobre la cosa, y no sea leve a tus ojos.
+22:31 Guardarán mis mandamientos y los harán; Yo soy el Eterno.
+22:31.1 Guardarán || Es el estudio.
+22:31.2 Y los harán || Es la obra (Sifrá).
+22:32 Y no profanarán mi santo Nombre, y seré santificado en medio de los hijos de Israel; Yo soy el Eterno, que los santifico,
+22:32.1 Y no profanarán || Transgrediendo mis palabras a propósito. De lo que se entiende por «y no profanarán», ¿qué enseña «y seré santificado»? Entrégate a ti mismo y santifica mi Nombre. ¿Acaso estando solo? La Escritura enseña: «en medio de los hijos de Israel». Y cuando se entregue, que se entregue con intención de morir; pues a todo el que se entrega con intención de que ocurra un milagro no se le hace un milagro. Pues así encontramos en Jananyá, Mishael y Azaryá, que no se entregaron con intención de que ocurriera un milagro, como está dicho (Daniel 3): «y si no, sépalo el rey…»: salve o no salve, «sépalo» (Sifrá).
+22:32.1* De aquí viene la expresión kidush Hashem, «santificar el Nombre». Se dice de quien dio la vida, y también de quien, con su honradez diaria, hace que otros hablen bien de Dios.
+22:33 que los saqué de la tierra de Egipto para ser su Dios; Yo soy el Eterno».
+22:33.1 Que los saqué || Con esa condición.
+22:33.2 Yo soy el Eterno || Fiel para pagar recompensa (allí mismo).
+23:1 Habló el Eterno a Moshé, diciendo:
+23:2 «Habla a los hijos de Israel y diles: Los tiempos señalados del Eterno, que ustedes proclamarán como convocaciones santas, estos son mis tiempos señalados.
+23:2.1 Habla a los hijos de Israel: los tiempos señalados del Eterno || Haz los tiempos señalados de modo que los de Israel los aprendan: que se añade un mes al año por los desterrados que salieron de su lugar para subir a la fiesta y todavía no llegaron a Yerushalaim (Sifrá).
+23:2.1* El calendario esperaba a los que venían de lejos. La fiesta no empezaba sin ellos.
+23:3 Seis días se hará obra, y en el séptimo día es Shabat de reposo, convocación santa; ninguna obra harán; Shabat es para el Eterno en todas sus moradas.
+23:3.1 Seis días || ¿Qué tiene que ver el Shabat con los tiempos señalados? Para enseñarte que, a todo el que profana los tiempos señalados, se le cuenta como si profanara los Shabatot; y a todo el que cumple los tiempos señalados, se le cuenta como si cumpliera los Shabatot (allí mismo).
+23:4 Estos son los tiempos señalados del Eterno, convocaciones santas, que proclamarán en su tiempo:
+23:4.1 Estos son los tiempos señalados del Eterno || Arriba habla de añadir un mes al año, y aquí habla de santificar el mes.
+23:5 En el mes primero, a los catorce del mes, entre las tardes, Pésaj para el Eterno.
+23:5.1 Entre las tardes || Desde las seis horas en adelante (allí mismo).
+23:5.2 Pésaj para el Eterno || El ofrecer una ofrenda cuyo nombre es pésaj.
+23:6 Y a los quince días de este mes, la fiesta de los panes sin levadura para el Eterno; siete días comerán panes sin levadura.
+23:7 En el primer día habrá para ustedes convocación santa; ninguna obra de trabajo harán.
+23:8 Ofrecerán ofrenda de fuego al Eterno siete días; en el séptimo día, convocación santa; ninguna obra de trabajo harán».
+23:8.1 Ofrecerán ofrenda de fuego… || Son las ofrendas añadidas que se dicen en el pasaje de Pinejás. ¿Y por qué se dijeron aquí? Para decir que las ofrendas añadidas no se impiden unas a otras.
+23:8.2 Ofrecerán ofrenda de fuego al Eterno || De cualquier manera: si no hay toros, trae carneros; y si no hay toros ni carneros, trae corderos (allí mismo).
+23:8.3 Siete días [shivat yamim] || En todo lugar en que se dice shivat es un sustantivo: una semana de días; en laaz, שטי״נא [septena]. Y así toda expresión de shemonat, shéshet, jaméshet, shelóshet.
+23:8.4 Obra de trabajo || Incluso obras que son para ustedes trabajo y necesidad, en cuya omisión hay pérdida de bolsillo, como una cosa que se pierde. Así lo entendí de Torat Kohanim, donde se enseña: «¿acaso también los días intermedios de la fiesta estarán prohibidos en obra de trabajo?…».
+23:9 Habló el Eterno a Moshé, diciendo:
+23:10 «Habla a los hijos de Israel y diles: Cuando vengan a la tierra que Yo les doy, y sieguen su siega, traerán el ómer, primicia de su siega, al sacerdote.
+23:10.1 Primicia de su siega || Que sea la primera de la siega (Sifrá).
+23:10.2 El ómer || La décima parte de la efá; así era su nombre, como en «y midieron con el ómer» (Éxodo 16).
+23:11 Mecerá el ómer ante el Eterno, para su aceptación; al día siguiente del Shabat lo mecerá el sacerdote.
+23:11.1 Mecerá || En todo mecer lleva y trae, sube y baja. Lleva y trae para detener los malos vientos; sube y baja para detener los malos rocíos (Menajot 62).
+23:11.2 Para su aceptación || Si lo ofrecen según esta norma, será de aceptación para ustedes.
+23:11.3 Al día siguiente del Shabat || Al día siguiente del primer día festivo de Pésaj; que, si dices el Shabat de la creación, no sabes cuál es (Sifrá; Menajot 66).
+23:12 Y harán, en el día en que mezan el ómer, un cordero sin defecto, de un año, como ofrenda de elevación para el Eterno;
+23:12.1 Y harán un cordero || Es una obligación que viene para el ómer.
+23:13 y su ofrenda vegetal, dos décimas de flor de harina mezclada con aceite, ofrenda de fuego para el Eterno, aroma grato; y su libación, vino, la cuarta parte del hin.
+23:13.1 Y su ofrenda vegetal || La ofrenda vegetal de sus libaciones.
+23:13.2 Dos décimas || Era doble.
+23:13.3 Y su libación, vino, la cuarta parte del hin || Aunque su ofrenda vegetal es doble, sus libaciones no son dobles.
+23:14 Pan, grano tostado y grano tierno no comerán hasta este mismo día, hasta que traigan la ofrenda de su Dios; estatuto perpetuo por sus generaciones, en todas sus moradas.
+23:14.1 Grano tostado [kalí] || Harina hecha de grano tierno y blando, que se seca en el horno.
+23:14.2 Y grano tierno [karmel] || Son granos tostados, que llaman גרניי״ליש [granillos].
+23:14.3 En todas sus moradas || Discutieron sobre ello los sabios de Israel. Hay quienes aprendieron de aquí que [la prohibición de] la cosecha nueva rige fuera de la tierra; y hay quienes dicen que no viene sino para enseñar que no se les mandó sobre la cosecha nueva sino después de heredar y asentarse, desde que conquistaron y repartieron (Kidushín 37).
+23:15 Contarán para ustedes desde el día siguiente del Shabat, desde el día en que traigan el ómer de la ofrenda mecida; siete semanas completas serán;
+23:15.1 Desde el día siguiente del Shabat || Desde el día siguiente del día festivo.
+23:15.2 Completas serán || Enseña que empieza a contar desde la tarde; que, si no, no son completas (Sifrá; Menajot 66).
+23:16 hasta el día siguiente de la séptima semana contarán, cincuenta días, y ofrecerán una ofrenda vegetal nueva al Eterno.
+23:16.1 La séptima semana || Como en el Targum, «la séptima semana».
+23:16.2 Hasta el día siguiente de la séptima semana contarán || Y no se incluye el «hasta»; y son cuarenta y nueve días.
+23:16.3 Cincuenta días, y ofrecerán una ofrenda vegetal nueva al Eterno || En el día cincuenta la ofrecerán. Y digo yo: esta es su interpretación; pero su sentido simple es: «hasta el día siguiente de la séptima semana», que es el día cincuenta, «contarán». Y es un versículo de orden invertido.
+23:16.4 Una ofrenda vegetal nueva || Es la primera ofrenda vegetal que se trajo de la cosecha nueva. Y si dices: ya se ofreció la ofrenda vegetal del ómer, no es como las demás ofrendas vegetales, pues viene de la cebada (Menajot 84).
+23:17 De sus moradas traerán pan de ofrenda mecida, dos, de dos décimas de flor de harina serán, con levadura se cocerán, primicias para el Eterno.
+23:17.1 De sus moradas || Y no de fuera de la tierra (Sifrá).
+23:17.2 Pan de ofrenda mecida || Pan de ofrenda alzada, que se alza en nombre de lo Alto. Y esta es la «ofrenda vegetal nueva» que se dice arriba.
+23:17.3 Primicias || La primera de todas las ofrendas vegetales; tampoco la ofrenda vegetal de los celos, que viene de la cebada, se ofrecerá de la cosecha nueva antes de los dos panes (allí mismo).
+23:18 Ofrecerán con el pan siete corderos sin defecto, de un año, un toro, cría de vacuno, y dos carneros; serán ofrenda de elevación para el Eterno, con su ofrenda vegetal y sus libaciones, ofrenda de fuego, aroma grato para el Eterno.
+23:18.1 Con el pan || Por causa del pan, obligación para el pan (Sifrá; Menajot 45).
+23:18.2 Con su ofrenda vegetal y sus libaciones || Según la norma de la ofrenda vegetal y las libaciones que se explican para cada animal en el pasaje de las libaciones: tres décimas para el toro, dos décimas para el carnero y una décima para el cordero; esta es la ofrenda vegetal. Y las libaciones: medio hin para el toro, un tercio del hin para el carnero y un cuarto del hin para el cordero.
+23:19 Harán un macho cabrío para ofrenda por el pecado y dos corderos de un año para sacrificio de paz.
+23:19.1 Harán un macho cabrío || ¿Acaso los siete corderos y el macho cabrío que se dicen aquí son los siete corderos y el macho cabrío que se dicen en el libro de los Censos [Números]? Cuando llegas a los toros y los carneros, no son los mismos. Di, pues: estos por sí mismos y aquellos por sí mismos: estos se ofrecieron por causa del pan, y aquellos como ofrendas añadidas (allí mismo).
+23:20 Los mecerá el sacerdote con el pan de las primicias como ofrenda mecida ante el Eterno, con los dos corderos; santos serán para el Eterno, para el sacerdote.
+23:20.1 Los mecerá el sacerdote como ofrenda mecida || Enseña que requieren mecerse vivos. ¿Acaso todos? La Escritura enseña: «con los dos corderos» (véase Menajot 62).
+23:20.2 Santos serán || Porque la ofrenda de paz de un particular es de las cosas santas leves, necesitó decir de la ofrenda de paz de la comunidad que es santísima.
+23:21 Proclamarán en este mismo día: convocación santa será para ustedes; ninguna obra de trabajo harán; estatuto perpetuo en todas sus moradas, por sus generaciones.
+23:22 Y cuando sieguen la siega de su tierra, no acabarás la orilla de tu campo al segar, y las espigas caídas de tu siega no recogerás; para el pobre y para el extranjero los dejarás; Yo soy el Eterno, su Dios».
+23:22.1 Y cuando sieguen || Volvió y repitió, para que se transgreda por ello dos prohibiciones. Dijo Rabí Avdimí, hijo de Rabí Yosef: ¿qué vio la Escritura para ponerlo en medio de las fiestas, Pésaj y Shavuot de un lado, y Rosh Hashaná, Yom Kipur y Sucot del otro lado? Para enseñarte que a todo el que da las espigas caídas, lo olvidado y la orilla al pobre como se debe, se le cuenta como si hubiera construido el Santuario y ofrecido en él sus ofrendas (Sifrá).
+23:22.2 Los dejarás || Deja delante de ellos, y ellos recogerán; y no te toca ayudar a uno de ellos [más que a otro] (Peá 5).
+23:22.3 Yo soy el Eterno, su Dios || Fiel para pagar recompensa.
+23:23 Habló el Eterno a Moshé, diciendo:
+23:24 «Habla a los hijos de Israel, diciendo: En el mes séptimo, el primero del mes, habrá para ustedes reposo, recuerdo de toque de shofar, convocación santa.
+23:24.1 Recuerdo de toque de shofar || El recuerdo de los versículos de recuerdos y de los versículos de shofar (Sifrá; Rosh Hashaná 32), para que se recuerde por ustedes la atadura de Yitzjak, en cuyo lugar se ofreció un carnero.
+23:25 Ninguna obra de trabajo harán, y ofrecerán ofrenda de fuego al Eterno».
+23:25.1 Y ofrecerán ofrenda de fuego || Las ofrendas añadidas que se dicen en el libro de los Censos.
+23:26 Habló el Eterno a Moshé, diciendo:
+23:27 «Pero a los diez de este mes séptimo es el día de las expiaciones; convocación santa será para ustedes; afligirán sus almas y ofrecerán ofrenda de fuego al Eterno.
+23:27.1 Pero [aj] || Todos los «pero» y «solamente» de la Torá son para excluir: expía por los que se vuelven, y no expía por los que no se vuelven (Sifrá).
+23:28 Ninguna obra harán en este mismo día, porque día de expiaciones es, para expiar por ustedes ante el Eterno, su Dios.
+23:29 Porque toda alma que no se aflija en este mismo día será cortada de su pueblo;
+23:30 y toda alma que haga cualquier obra en este mismo día, haré perecer a esa alma de en medio de su pueblo.
+23:30.1 Haré perecer || Porque dice «ser cortado» en todo lugar, y no sé qué es; cuando dice «haré perecer», enseñó sobre el ser cortado que no es sino perecer.
+23:31 Ninguna obra harán; estatuto perpetuo por sus generaciones, en todas sus moradas.
+23:31.1 Ninguna obra… || Para que se transgreda por ella con muchas prohibiciones, o para advertir sobre la obra de la noche como sobre la obra del día.
+23:32 Shabat de reposo es para ustedes, y afligirán sus almas; a los nueve del mes, por la tarde, de tarde a tarde, reposarán su Shabat».
+23:33 Habló el Eterno a Moshé, diciendo:
+23:34 «Habla a los hijos de Israel, diciendo: A los quince días de este mes séptimo, la fiesta de las cabañas, siete días para el Eterno.
+23:35 En el primer día, convocación santa; ninguna obra de trabajo harán.
+23:35.1 Convocación santa || Santifícalo con ropa limpia y con oración; y en los demás días festivos, con comida, con bebida, con ropa limpia y con oración (véase Sifrá).
+23:36 Siete días ofrecerán ofrenda de fuego al Eterno; en el octavo día, convocación santa será para ustedes, y ofrecerán ofrenda de fuego al Eterno; detención es; ninguna obra de trabajo harán.
+23:36.1 Detención [atséret] es || Los detuve junto a mí. Como un rey que invitó a sus hijos a un banquete por tantos y tantos días; cuando llegó su tiempo de despedirse, dijo: «Hijos míos, les ruego, deténganse conmigo todavía un día más; me es dura la separación de ustedes».
+23:36.2 Ninguna obra de trabajo || Incluso una obra que es trabajo para ustedes: que, si no la hacen, hay pérdida de bolsillo en la cosa.
+23:36.3 Harán || ¿Acaso también los días intermedios de la fiesta estarán prohibidos en obra de trabajo? La Escritura enseña: «es» (allí mismo).
+23:37 Estos son los tiempos señalados del Eterno que proclamarán como convocaciones santas, para ofrecer ofrenda de fuego al Eterno, ofrenda de elevación y ofrenda vegetal, sacrificio y libaciones, lo de cada día en su día,
+23:37.1 Ofrenda de elevación y ofrenda vegetal || La ofrenda vegetal de las libaciones, que se ofrece con la ofrenda de elevación.
+23:37.2 Lo de cada día en su día || El estatuto fijado en el libro de los Censos.
+23:37.3 Lo de cada día en su día || Luego, si pasó su día, se anuló su ofrenda (véase Sifrá).
+23:38 además de los Shabatot del Eterno, además de sus regalos, además de todos sus votos y además de todas sus donaciones que den al Eterno.
+23:39 Pero a los quince días del mes séptimo, cuando recojan el producto de la tierra, celebrarán la fiesta del Eterno siete días; en el primer día, reposo, y en el octavo día, reposo.
+23:39.1 Pero a los quince días celebrarán || Una ofrenda de paz como ofrenda festiva. ¿Acaso apartará al Shabat? La Escritura enseña: «pero»; puesto que puede compensarse todos los siete.
+23:39.2 Cuando recojan el producto de la tierra || Que este mes séptimo venga en el tiempo de la recolección. De aquí [se aprende] que se les mandó añadir un mes a los años; que, si no hay mes añadido, a veces cae en medio del verano o del invierno.
+23:39.3 Celebrarán || La ofrenda de paz festiva.
+23:39.4 Siete días || Si no la trajo en este, la traerá en este otro. ¿Acaso las traerá todos los siete? La Escritura enseña: «y lo celebrarán»: un día se entiende, y no más. ¿Y por qué se dijo siete? Para compensar (Jaguigá 9).
+23:40 Tomarán para ustedes en el primer día fruto de árbol hermoso, ramas de palmera, rama de árbol trenzado y sauces de arroyo, y se alegrarán ante el Eterno, su Dios, siete días.
+23:40.1 Fruto de árbol hermoso || Un árbol cuya madera y cuyo fruto tienen el mismo sabor (Sucá 35).
+23:40.2 Hermoso [hadar] || Que habita [hadar] en su árbol de un año a otro año; y este es el etrog (allí mismo).
+23:40.3 Ramas [kapot] de palmera || Está escrito sin vav: enseñó que no es sino una.
+23:40.4 Y rama de árbol trenzado || Cuyas ramas están trenzadas como cuerdas y como sogas; y este es el mirto, que está hecho como una trenza (allí, 32).
+23:41 Lo celebrarán como fiesta para el Eterno siete días en el año; estatuto perpetuo por sus generaciones; en el mes séptimo lo celebrarán.
+23:42 En las cabañas habitarán siete días; todo nativo en Israel habitará en las cabañas,
+23:42.1 Nativo || Es el nativo. «En Israel», para incluir a los conversos (Sifrá).
+23:43 para que sepan sus generaciones que en cabañas hice habitar a los hijos de Israel cuando los saqué de la tierra de Egipto; Yo soy el Eterno, su Dios».
+23:43.1 Que en cabañas hice habitar || Las nubes de gloria (allí mismo; Mejiltá 12).
+23:44 Habló Moshé los tiempos señalados del Eterno a los hijos de Israel.
+24:1 Habló el Eterno a Moshé, diciendo:
+24:2 «Manda a los hijos de Israel que tomen para ti aceite de oliva puro, machacado, para la luminaria, para encender la lámpara continua.
+24:2.1 Manda a los hijos de Israel || Este es el pasaje del mandamiento de las lámparas; y el pasaje «y tú mandarás» no se dijo sino en el orden de la obra del Mishkán, para explicar la necesidad del candelabro. Y así se entiende: «y tú, al final, mandarás a los hijos de Israel sobre esto».
+24:2.2 Aceite de oliva puro || Tres aceites salen de la oliva; el primero se llama «puro». Y se explican en Menajot (folio 86) y en Torat Kohanim.
+24:2.3 Continua || De noche a noche; como la ofrenda de elevación continua, que no es sino de día a día.
+24:3 Fuera de la cortina del testimonio, en la Tienda del encuentro, la dispondrá Aharón, de la tarde hasta la mañana, ante el Eterno, continuamente; estatuto perpetuo por sus generaciones.
+24:3.1 La cortina del testimonio || Que está delante del arca, que se llama «testimonio». Y nuestros maestros interpretaron de la lámpara occidental, que es testimonio para todos los que vienen al mundo de que la Presencia divina reposa en Israel: que ponía en ella aceite según la medida de sus compañeras, y de ella empezaba y con ella terminaba (Shabat 22; Menajot 86).
+24:3.2 La dispondrá Aharón, de la tarde hasta la mañana || La dispondrá con la disposición apta para la medida de toda la noche. Y calcularon los sabios medio log para cada lámpara, y alcanza también para las noches de la estación de Tevet; y esta medida se les fijó (Menajot 89).
+24:4 Sobre el candelabro puro dispondrá las lámparas ante el Eterno, continuamente.
+24:4.1 El candelabro puro || Que es de oro puro. Otra explicación: sobre la pureza del candelabro, que lo limpia y le quita la ceniza primero (véase Sifrá).
+24:5 Tomarás flor de harina y cocerás de ella doce tortas; de dos décimas será cada torta.
+24:6 Las pondrás en dos hileras, seis por hilera, sobre la mesa pura, ante el Eterno.
+24:6.1 Seis por hilera || Seis tortas, una hilera.
+24:6.2 La mesa pura || De oro puro. Otra explicación: sobre la pureza de la mesa: que los soportes no levanten el pan por encima de la mesa (allí mismo; Menajot 97).
+24:7 Pondrás sobre la hilera incienso puro, y será para el pan como recuerdo, ofrenda de fuego para el Eterno.
+24:7.1 Pondrás sobre la hilera || Sobre cada una de las dos hileras. Y eran dos platillos de incienso, un puñado lleno para cada una.
+24:7.2 Y será || Este incienso.
+24:7.3 Para el pan como recuerdo || Que del pan no hay nada para lo Alto, sino que el incienso se quema cuando lo retiran en cada Shabat; y es para recuerdo del pan, pues por medio de él se recuerda arriba, como el puñado, que es recuerdo de la ofrenda vegetal (véase Sifrá).
+24:8 En el día de Shabat, en cada día de Shabat, lo dispondrá ante el Eterno, continuamente, de parte de los hijos de Israel, pacto perpetuo.
+24:9 Será para Aharón y para sus hijos, y lo comerán en lugar santo, porque santísimo es para él de las ofrendas de fuego del Eterno, estatuto perpetuo».
+24:9.1 Será [vehaytá] || Esta ofrenda vegetal; pues toda cosa que viene del grano está incluida en «ofrenda vegetal».
+24:9.2 Y lo comerán || Se refiere al pan, que es de género masculino.
+24:10 Salió el hijo de una mujer israelita, y él era hijo de un hombre egipcio, en medio de los hijos de Israel; y riñeron en el campamento el hijo de la israelita y un hombre israelita.
+24:10.1 Salió el hijo de una mujer israelita || ¿De dónde salió? Rabí Leví dice: de su mundo salió. Rabí Berejyá dice: del pasaje de arriba salió: se burló y dijo: «"En el día de Shabat lo dispondrá": la costumbre del rey es comer pan caliente cada día; ¿acaso pan frío de nueve días?», con asombro. Y una Baraita dice: del tribunal de Moshé salió condenado. Vino a plantar su tienda dentro del campamento de Dan. Le dijeron: «¿Qué haces tú aquí?». Les dijo: «De los hijos de Dan soy». Le dijeron: «"Cada uno junto a su estandarte, con las señales de la casa de sus padres" está escrito» (Números 2). Entró en el tribunal de Moshé y salió condenado; se levantó y blasfemó (Sifrá, Vayikrá Rabá 32).
+24:10.1* Antes de la blasfemia hubo una persona a la que le dijeron «aquí no tienes lugar». El Midrash no lo justifica, pero no quiso que lo olvidáramos.
+24:10.2 Hijo de un hombre egipcio || Es el egipcio que mató Moshé (allí mismo).
+24:10.3 En medio de los hijos de Israel || Enseña que se convirtió (Sifrá).
+24:10.4 Y riñeron en el campamento || Por asuntos del campamento.
+24:10.5 Y un hombre israelita || Es el que estaba frente a él, que se opuso a que plantara su tienda.
+24:11 Pronunció el hijo de la mujer israelita el Nombre y maldijo, y lo trajeron a Moshé; y el nombre de su madre era Shelomit, hija de Divrí, de la tribu de Dan.
+24:11.1 Pronunció [vayikov] || Como en el Targum, «y expresó»: que pronunció el Nombre exclusivo y blasfemó. Y es el Nombre explícito, que oyó de Sinaí (Sifrá).
+24:11.2 Y el nombre de su madre era Shelomit, hija de Divrí || Es alabanza de Israel que la Escritura la hizo pública a esta, para decir que ella sola fue la descarriada.
+24:11.3 Shelomit || Porque parloteaba: «Paz [shelam] a ti, paz a ti, paz a ustedes»; parloteaba con palabras y preguntaba por la paz de todos.
+24:11.4 Hija de Divrí || Era habladora [dabranit]: hablaba con toda persona; por eso se malogró.
+24:11.5 De la tribu de Dan || Dice que el malvado causa deshonra a sí mismo, deshonra a su padre, deshonra a su tribu. Semejante a esto, «Aholiav, hijo de Ajisamaj, de la tribu de Dan» (Éxodo 31): alabanza para él, alabanza para su padre, alabanza para su tribu (Sifrá).
+24:12 Lo pusieron bajo guardia, hasta que se les aclarara por boca del Eterno.
+24:12.1 Lo pusieron || A él solo; y no pusieron con él al que recogía leña, aunque ambos fueron en un mismo tiempo. Y sabían que el que recogía leña era reo de muerte, pero no se les aclaró con qué muerte; por eso se dijo (Números 15): «porque no se había aclarado qué se le haría». Pero del que maldijo dice «hasta que se les aclarara», pues no sabían si era reo de muerte o no (Sifrá; Sanhedrín 78).
+24:13 Habló el Eterno a Moshé, diciendo:
+24:14 «Saca al que maldijo fuera del campamento; apoyarán todos los que oyeron sus manos sobre su cabeza, y lo apedreará toda la congregación.
+24:14.1 Los que oyeron || Son los testigos.
+24:14.2 Todos || Para incluir a los jueces (Sifrá).
+24:14.3 Sus manos || Le dicen: «Tu sangre está en tu cabeza, y nosotros no somos castigados por tu muerte, pues tú te lo causaste» (allí mismo).
+24:14.4 Toda la congregación || En presencia de toda la congregación. (De aquí [se aprende]) que el enviado de una persona es como ella misma (véase allí mismo).
+24:15 Y a los hijos de Israel hablarás, diciendo: Cualquier hombre que maldiga a su Dios cargará su pecado;
+24:15.1 Cargará su pecado || Con ser cortado, cuando no hay advertencia.
+24:16 y el que pronuncie el Nombre del Eterno morirá; lo apedreará toda la congregación; tanto el extranjero como el nativo, al pronunciar el Nombre, morirá.
+24:16.1 Y el que pronuncie el Nombre || No es culpable hasta que exprese el Nombre; y no el que maldice con otro nombre (Sanhedrín 56).
+24:16.2 El que pronuncie [venokev] || Expresión de maldecir, como en (Números 23) «¿cómo maldeciré [ekov]?» (Sanhedrín 56).
+24:17 Y hombre que golpee a cualquier alma de persona, morirá;
+24:17.1 Y hombre que golpee || Porque está dicho: «el que golpee a un hombre y muera» (Éxodo 21), no tengo sino que mató al hombre. La mujer y el menor, ¿de dónde? La Escritura enseña: «a cualquier alma de persona».
+24:18 y el que golpee el alma de un animal, lo pagará, alma por alma.
+24:19 Y hombre que ponga un defecto en su prójimo, como hizo, así se le hará:
+24:20 fractura por fractura, ojo por ojo, diente por diente; como puso un defecto en la persona, así se dará en él.
+24:20.1 Así se dará en él || Explicaron nuestros maestros que no es poner un defecto de verdad, sino pago de dinero: se lo valora como a un siervo. Por eso está escrito en él expresión de dar: una cosa que se da de mano en mano (Bavá Kamá 84; Ketubot 32).
+24:20.1* «Ojo por ojo» nunca se aplicó como mutilación. La tradición lo leyó siempre como indemnización: el daño se repara, no se copia.
+24:21 El que golpee a un animal lo pagará, y el que golpee a una persona morirá.
+24:21.1 El que golpee a un animal lo pagará || Arriba habló del que mata a un animal, y aquí habló del que le hace una herida.
+24:21.2 Y el que golpee a una persona morirá || Aunque no la mató, sino que le hizo una herida; pues no se dijo aquí «alma». Y del que golpea a su padre y a su madre habla la Escritura, y vino a compararlo con el que golpea a un animal: así como el que golpea a un animal, en vida, también el que golpea a su padre, en vida; excluye al que lo golpea después de la muerte. Porque encontramos que el que lo maldice después de la muerte es culpable, fue necesario decir del que golpea que está libre. Y así como en el animal es con daño, que, si no hay daño, no hay pago, también el que golpea a su padre no es culpable hasta que le haga una herida (Sifrá; Sanhedrín 84).
+24:22 Una misma ley habrá para ustedes; tanto para el extranjero como para el nativo será, porque Yo soy el Eterno, su Dios».
+24:22.1 Yo soy el Eterno, su Dios || El Dios de todos ustedes: así como hago exclusivo mi Nombre sobre ustedes, así lo hago exclusivo sobre los conversos.
+24:23 Habló Moshé a los hijos de Israel; sacaron al que maldijo fuera del campamento y lo apedrearon con piedra; y los hijos de Israel hicieron como mandó el Eterno a Moshé.
+24:23.1 Y los hijos de Israel hicieron || Todo el mandamiento que se dice de la lapidación en otro lugar: empujar, apedrear y colgar (véase Sifrá; Sanhedrín 43).

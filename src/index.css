@@ -1,10 +1,13 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Alef:wght@400;700&display=swap');
+@import "@fontsource/alef/hebrew-400.css";
 @import "tailwindcss";
 
+/* 1. PRIMITIVOS: los valores de marca. Ningún componente escribe un hex propio. */
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond Variable", "Cormorant Garamond", ui-serif, Georgia, serif;
+  /* Alef: rótulos e interfaz en hebreo. Noto Serif Hebrew: fuentes con nikud y teamim. */
   --font-hebrew: "Alef", sans-serif;
+  --font-fuente: "Noto Serif Hebrew Variable", "Alef", serif;
 
   --color-ivory: #F7F3EA;
   --color-warmwhite: #FFFCF6;
@@ -12,20 +15,309 @@
   --color-cinematicblue: #5E768C;
   --color-charcoal: #1B1B1B;
   --color-gold: #C8A85A;
+  --color-ocre: #7D5C1F;
   --color-sand: #D8C7A3;
-  --color-elegantgray: #8E8A84;
-  
-  /* Aliases for un-updated components */
+  --color-elegantgray: #53616e;
+
+  /* Rótulos pequeños: nunca por debajo de 12 px. */
+  --text-rotulo: 0.75rem;
+  --text-rotulo--line-height: 1.45;
+  --tracking-rotulo: 0.1em;
+
+  /* Aliases for compatibility */
   --color-institutional: var(--color-navy);
   --color-warmgray: var(--color-elegantgray);
 }
 
-body {
-  background-color: var(--color-warmwhite);
-  color: var(--color-charcoal);
-  font-family: var(--font-sans);
+/* 2. SEMÁNTICOS: `text-oro` es el dorado de texto. Se resuelve según la superficie. */
+@theme inline {
+  --color-oro: var(--oro-texto);
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-serif);
+:root {
+  --oro-texto: var(--color-ocre);
+  --barra-inferior: 0px;
+}
+.bg-navy, .bg-charcoal, .superficie-oscura { --oro-texto: var(--color-gold); }
+.bg-ivory, .bg-warmwhite, .bg-white, .superficie-clara,
+.bg-warmwhite\/75, .bg-white\/75, .bg-ivory\/80, .bg-ivory\/95 { --oro-texto: var(--color-ocre); }
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-warmwhite);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.font-hebrew {
+  font-family: var(--font-hebrew);
+}
+
+/* Estilos rescatados de hojas de versiones anteriores que ya no se cargaban. */
+.enlace-editorial {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--color-gold);
+  text-underline-offset: 6px;
+}
+.pregunta-clase { margin: 0 0 18px; }
+
+/* Accessible focus ring across all interactive elements */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly on horizontal carousels */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Scoped calligraphic golden stroke for Isaiah 56:7 signature on /nosotros */
+@keyframes beitSignatureDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.beit-signature-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.beit-signature-active .beit-signature-path {
+  animation: beitSignatureDraw 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* 3D book-turn perspective stage for PDF & Sidur folio viewers */
+.book-stage {
+  perspective: 2200px;
+  perspective-origin: center center;
+}
+
+.book-leaf {
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+.book-spread-perspective {
+  perspective: 1800px;
+  perspective-origin: 50% 48%;
+}
+
+.book-flip-leaf {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.book-flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: translateZ(0.8px);
+}
+
+.book-flip-face-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg) translateZ(0.8px);
+}
+
+@keyframes bookLeafTurnLeft {
+  0% {
+    transform: rotateY(0deg);
+    animation-timing-function: cubic-bezier(0.44, 0.04, 0.82, 0.62);
+  }
+  50% {
+    transform: rotateY(-90deg);
+    animation-timing-function: cubic-bezier(0.18, 0.38, 0.25, 1);
+  }
+  100% {
+    transform: rotateY(-180deg);
+  }
+}
+
+@keyframes bookLeafTurnRight {
+  0% {
+    transform: rotateY(0deg);
+    animation-timing-function: cubic-bezier(0.44, 0.04, 0.82, 0.62);
+  }
+  50% {
+    transform: rotateY(90deg);
+    animation-timing-function: cubic-bezier(0.18, 0.38, 0.25, 1);
+  }
+  100% {
+    transform: rotateY(180deg);
+  }
+}
+
+@keyframes bookFaceFrontShade {
+  0% {
+    opacity: 0.04;
+  }
+  46% {
+    opacity: 0.5;
+  }
+  52% {
+    opacity: 0.58;
+  }
+  100% {
+    opacity: 0.58;
+  }
+}
+
+@keyframes bookFaceBackShade {
+  0% {
+    opacity: 0.58;
+  }
+  48% {
+    opacity: 0.58;
+  }
+  56% {
+    opacity: 0.36;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes bookCastAway {
+  0% {
+    opacity: 0.56;
+  }
+  48% {
+    opacity: 0.28;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes bookCastOnto {
+  0% {
+    opacity: 0;
+  }
+  45% {
+    opacity: 0.14;
+  }
+  56% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.book-leaf-anim-left {
+  animation: bookLeafTurnLeft 860ms forwards;
+}
+
+.book-leaf-anim-right {
+  animation: bookLeafTurnRight 860ms forwards;
+}
+
+.book-face-front-shade {
+  animation: bookFaceFrontShade 860ms linear forwards;
+}
+
+.book-face-back-shade {
+  animation: bookFaceBackShade 860ms linear forwards;
+}
+
+.book-cast-away {
+  animation: bookCastAway 860ms ease-out forwards;
+}
+
+.book-cast-onto {
+  animation: bookCastOnto 860ms ease-out forwards;
+}
+
+/* Automatic keyword search match highlighting across study guides and folio excerpts */
+.reader-search-mark {
+  background-color: rgba(200, 168, 90, 0.34);
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-color 150ms ease, box-shadow 150ms ease, color 150ms ease;
+}
+
+.reader-search-mark[data-search-active="true"] {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  font-weight: 600;
+  box-shadow: 0 0 0 2px rgba(200, 168, 90, 0.45);
+}
+
+/* Prevent duplicate browser clear buttons beside custom reader search controls */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .beit-signature-path {
+    stroke-dashoffset: 0;
+  }
+  .book-leaf,
+  .book-flip-leaf {
+    will-change: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Clean print stylesheet for Mi Cuaderno and Study Guides */
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #10243A !important;
+  }
+  article,
+  section {
+    break-inside: avoid;
+  }
 }

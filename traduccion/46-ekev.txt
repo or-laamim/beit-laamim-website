@@ -1,0 +1,220 @@
+# Ékev · Deuteronomio 7:12–11:25
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+7:12 «Y será, por cuanto oigan estas normas y las guarden y las hagan, que guardará el Eterno, tu Dios, para ti el pacto y la bondad que juró a tus padres;
+7:12.1 Y será, por cuanto [ékev] oigan || Si los mandamientos ligeros, que la persona pisa con sus talones [akev], «oigan».
+7:12.1* Los mandamientos que nadie aplaude, los que se pisan sin mirar, son justo por los que empieza la bendición.
+7:12.2 Guardará el Eterno… || Guardará para ti su promesa (véase Tanjumá).
+7:13 y te amará, te bendecirá y te multiplicará, y bendecirá el fruto de tu vientre y el fruto de tu tierra, tu grano, tu mosto y tu aceite, las crías de tus vacas y los rebaños de tus ovejas, sobre la tierra que juró a tus padres darte.
+7:13.1 Las crías [shegar] de tus vacas || Los hijos de tu ganado, que la hembra echa [meshagueret] de sus entrañas.
+7:13.2 Y los rebaños [ashterot] de tus ovejas || Menajem explicó: «los fuertes del Bashán» (Salmos 22), lo escogido de las ovejas; como en «Ashterot Karnáyim» (Génesis 14), expresión de fuerza. Y Onkelós tradujo «y los rebaños de tus ovejas». Y nuestros maestros dijeron: ¿por qué se llamaron ashtarot? Porque enriquecen [maashirot] a sus dueños (Julín 84).
+7:14 Bendito serás más que todos los pueblos; no habrá en ti estéril, hombre ni mujer, ni en tu ganado.
+7:14.1 Estéril [akar] || El que no engendra.
+7:15 Apartará el Eterno de ti toda enfermedad; y todas las dolencias malas de Egipto que conociste no las pondrá en ti, sino que las dará a todos los que te odian.
+7:16 Consumirás a todos los pueblos que el Eterno, tu Dios, te da; no se apiadará tu ojo de ellos, y no servirás a sus dioses, porque es lazo para ti.
+7:17 Quizá digas en tu corazón: "Más numerosas son estas naciones que yo, ¿cómo podré expulsarlas?".
+7:17.1 Quizá [ki] digas en tu corazón || Por fuerza es expresión de «quizá»: quizá digas en tu corazón: «Porque son numerosas, no podré expulsarlas». No digas así: «no temas de ellas». Y no es correcto explicarlo con una de las demás expresiones de ki, de modo que le caiga después «no temas de ellas».
+7:18 No temas de ellas; recordar, recordarás lo que hizo el Eterno, tu Dios, al Faraón y a todo Egipto:
+7:19 las grandes pruebas que vieron tus ojos, las señales y los prodigios, la mano fuerte y el brazo extendido con que te sacó el Eterno, tu Dios; así hará el Eterno, tu Dios, a todos los pueblos ante los que tú temes.
+7:19.1 Las pruebas || Pruebas.
+7:19.2 Y las señales || Como «y se volvió serpiente» (Éxodo 4), «y se volverá sangre en lo seco» (allí mismo).
+7:19.3 Y los prodigios || Los golpes maravillosos.
+7:19.4 Y la mano fuerte || Es la peste.
+7:19.5 Y el brazo extendido || Es la espada del golpe de los primogénitos.
+7:20 Y también el avispón enviará el Eterno, tu Dios, contra ellos, hasta que perezcan los que queden y los que se escondan de ante ti.
+7:20.1 El avispón || Una especie de bicho volador, que les arrojaba veneno y los hacía estériles y cegaba sus ojos en todo lugar en que se escondían (Sotá 36).
+7:21 No te quiebres ante ellos, porque el Eterno, tu Dios, está en medio de ti, Dios grande y temible.
+7:22 Echará el Eterno, tu Dios, a estas naciones de ante ti poco a poco; no podrás acabarlas pronto, no sea que se multiplique contra ti el animal del campo.
+7:22.1 No sea que se multiplique contra ti el animal del campo || ¿Y no es que, si hacen la voluntad del Omnipresente, no temen al animal, como está dicho (Job 5): «y el animal del campo estará en paz contigo»? Sino que estaba descubierto ante Él que iban a pecar.
+7:23 Las pondrá el Eterno, tu Dios, ante ti, y las trastornará con gran trastorno, hasta que sean destruidas.
+7:23.1 Y las trastornará [vehamam] || Está todo vocalizado con kamats, porque la mem final no es de la raíz, y he aquí que es como «y trastornará a ellos»; pero «y mueve [vehamam] la rueda de su carreta» (Isaías 28) es todo raíz; por eso su mitad es kamats y su mitad es pataj, como los demás verbos de tres letras.
+7:24 Pondrá sus reyes en tu mano, y harás perecer su nombre de debajo del cielo; no se parará hombre ante ti, hasta que los destruyas.
+7:25 Las esculturas de sus dioses quemarán con fuego; no codiciarás la plata ni el oro que hay sobre ellas para tomarlos para ti, no sea que tropieces con ello, porque abominación del Eterno, tu Dios, es.
+7:26 Y no harás entrar abominación a tu casa, para que no seas destinado a destrucción como ella; aborrecer, la aborrecerás, y abominar, la abominarás, porque destinada a destrucción es.
+8:1 Todo el mandamiento que yo te mando hoy guardarán para hacer, para que vivan y se multipliquen, y entren y hereden la tierra que juró el Eterno a sus padres.
+8:1.1 Todo el mandamiento || Según su sentido simple. Y el Midrash de Agadá: si empezaste un mandamiento, termínalo, que no se llama sino por el nombre del que lo termina, como está dicho: «y los huesos de Yosef, que hicieron subir los hijos de Israel de Egipto, los enterraron en Shejem» (Josué 24). ¿Y no fue Moshé solo el que se ocupó de ellos para hacerlos subir? Sino que, porque no alcanzó a terminarlo y lo terminó Israel, se llama por el nombre de ellos (Tanjumá).
+8:2 Recordarás todo el camino por el que te hizo andar el Eterno, tu Dios, estos cuarenta años en el desierto, para afligirte, para probarte, para saber lo que hay en tu corazón: si guardarás sus mandamientos o no.
+8:2.1 Si guardarás sus mandamientos || Que no lo pruebes ni sospeches de Él.
+8:3 Te afligió y te hizo tener hambre, y te hizo comer el maná, que no conocías ni conocieron tus padres, para hacerte saber que no solo de pan vive el hombre, sino que de todo lo que sale de la boca del Eterno vive el hombre.
+8:4 Tu vestidura no se gastó de sobre ti, y tu pie no se hinchó, estos cuarenta años.
+8:4.1 Tu vestidura no se gastó || Las nubes de la gloria frotaban sus ropas y las planchaban, como prendas planchadas; y también a sus pequeños, conforme crecían, crecía su vestido con ellos, como el vestido del caracol, que crece con él (véase Yalkut Shimoní 850).
+8:4.2 No se hinchó [vatseka] || No se infló como masa [batsek], como sucede a los que andan descalzos, que sus pies se hinchan.
+8:5 Y sabrás con tu corazón que, como instruye un hombre a su hijo, el Eterno, tu Dios, te instruye.
+8:6 Y guardarás los mandamientos del Eterno, tu Dios, para andar por sus caminos y para temerlo.
+8:7 Porque el Eterno, tu Dios, te hace entrar a una tierra buena, tierra de arroyos de agua, de fuentes y de aguas profundas que brotan en el valle y en el monte;
+8:8 tierra de trigo, cebada, vid, higuera y granado; tierra de olivo de aceite y miel;
+8:8.1 Olivo de aceite || Aceitunas que producen aceite.
+8:9 tierra en la que no con escasez comerás pan, no te faltará nada en ella; tierra cuyas piedras son hierro, y de cuyos montes labrarás cobre.
+8:10 Comerás y te saciarás, y bendecirás al Eterno, tu Dios, por la tierra buena que te dio.
+8:11 Guárdate, no sea que olvides al Eterno, tu Dios, no guardando sus mandamientos, sus normas y sus estatutos que yo te mando hoy;
+8:12 no sea que comas y te sacies, y construyas casas buenas y habites en ellas,
+8:13 y tus vacas y tus ovejas se multipliquen, y plata y oro se te multiplique, y todo lo que tienes se multiplique,
+8:14 y se enaltezca tu corazón, y olvides al Eterno, tu Dios, que te sacó de la tierra de Egipto, de la casa de siervos;
+8:15 que te hizo andar por el desierto grande y temible, de serpiente abrasadora, alacrán y sed, donde no hay agua; que sacó para ti agua de la peña de pedernal;
+8:16 que te hizo comer en el desierto maná, que no conocieron tus padres, para afligirte y para probarte, para hacerte bien en tu final;
+8:17 y digas en tu corazón: "Mi fuerza y el poder de mi mano me hicieron esta riqueza".
+8:18 Recordarás al Eterno, tu Dios, porque Él es el que te da fuerza para hacer riqueza, para sostener su pacto que juró a tus padres, como este día.
+8:19 Y será, si olvidar, olvidas al Eterno, tu Dios, y vas tras otros dioses, y los sirves y te postras ante ellos, pongo por testigo contra ustedes hoy que perecer, perecerán;
+8:20 como las naciones que el Eterno hace perecer de ante ustedes, así perecerán, por cuanto no oyeron la voz del Eterno, su Dios.
+9:1 Oye, Israel: tú pasas hoy el Yardén para entrar a heredar naciones más grandes y fuertes que tú, ciudades grandes y fortificadas hasta el cielo,
+9:1.1 Más grandes y fuertes que tú || Tú eres fuerte, y ellas son más fuertes que tú (Sifrí, Deuteronomio 11).
+9:2 un pueblo grande y alto, hijos de gigantes, que tú conociste y de los que tú oíste: "¿Quién se parará ante los hijos del gigante?".
+9:3 Y sabrás hoy que el Eterno, tu Dios, es el que pasa delante de ti, fuego que consume; Él los destruirá y Él los doblegará ante ti, y los expulsarás y los harás perecer pronto, como te habló el Eterno.
+9:4 No digas en tu corazón, cuando los eche el Eterno, tu Dios, de ante ti, diciendo: "Por mi justicia me hizo entrar el Eterno a heredar esta tierra", y por la maldad de estas naciones el Eterno las expulsa de ante ti.
+9:4.1 No digas en tu corazón || «Mi justicia y la maldad de las naciones lo causaron».
+9:5 No por tu justicia ni por la rectitud de tu corazón entras tú a heredar su tierra, sino que por la maldad de estas naciones el Eterno, tu Dios, las expulsa de ante ti, y para sostener la palabra que juró el Eterno a tus padres, a Avraham, a Yitzjak y a Yaakov.
+9:5.1 No por tu justicia entras tú a heredar, sino [ki] que por la maldad de las naciones || He aquí que ki sirve con la expresión «sino».
+9:6 Y sabrás que no por tu justicia el Eterno, tu Dios, te da esta tierra buena para heredarla, porque pueblo de dura cerviz eres tú.
+9:7 Recuerda, no olvides, cómo airaste al Eterno, tu Dios, en el desierto; desde el día en que saliste de la tierra de Egipto hasta que vinieron hasta este lugar, rebeldes fueron con el Eterno.
+9:8 Y en Jorev airaron al Eterno, y se enojó el Eterno contra ustedes para destruirlos.
+9:9 Cuando subí al monte a tomar las tablas de piedra, las tablas del pacto que cortó el Eterno con ustedes, me quedé en el monte cuarenta días y cuarenta noches; pan no comí y agua no bebí.
+9:9.1 Me quedé [vaeshev] en el monte || No hay «sentarse» aquí sino expresión de detenerse (Meguilá 21).
+9:10 Me dio el Eterno las dos tablas de piedra, escritas con el dedo de Dios, y sobre ellas, según todas las palabras que habló el Eterno con ustedes en el monte, de en medio del fuego, en el día de la asamblea.
+9:10.1 Tablas [lujot] || Está escrito lujat [sin vav], que las dos eran iguales (Tanjumá).
+9:11 Y fue, al cabo de cuarenta días y cuarenta noches, que me dio el Eterno las dos tablas de piedra, las tablas del pacto.
+9:12 Me dijo el Eterno: "Levántate, baja pronto de aquí, porque se corrompió tu pueblo que sacaste de Egipto; se apartaron pronto del camino que les mandé, se hicieron una imagen fundida".
+9:13 Y me dijo el Eterno, diciendo: "Vi a este pueblo, y he aquí que pueblo de dura cerviz es.
+9:14 Suéltame, y los destruiré y borraré su nombre de debajo del cielo, y haré de ti una nación más fuerte y numerosa que él".
+9:15 Me volví y bajé del monte, y el monte ardía en fuego, y las dos tablas del pacto estaban sobre mis dos manos.
+9:16 Vi, y he aquí que habían pecado contra el Eterno, su Dios; se habían hecho un becerro fundido, se habían apartado pronto del camino que les mandó el Eterno.
+9:17 Agarré las dos tablas, las arrojé de sobre mis dos manos y las quebré ante sus ojos.
+9:18 Caí ante el Eterno como la primera vez, cuarenta días y cuarenta noches; pan no comí y agua no bebí, por todo su pecado que pecaron, haciendo el mal a los ojos del Eterno, para airarlo.
+9:18.1 Caí ante el Eterno como la primera vez, cuarenta días || Como está dicho (Éxodo 32): «y ahora, subiré al Eterno, quizá expíe»: en aquella subida me detuve cuarenta días. Resulta que se acababan el veintinueve de Av, que él subió el dieciocho de Tamuz. En aquel día se reconcilió con Israel y dijo a Moshé: «labra para ti dos tablas» (allí, 34). Hizo todavía cuarenta días; resulta que se acababan en Yom Kipur. En aquel día se reconcilió el Santo, bendito sea, con Israel con alegría, y dijo a Moshé: «perdoné, como tu palabra» (Números 14); por eso quedó fijado para perdón y para indulto. ¿Y de dónde [sabemos] que se reconcilió con agrado completo? Como está dicho de los cuarenta de las últimas tablas (Deuteronomio 10): «y yo estuve de pie en el monte como los días primeros»: así como los primeros, con agrado, también los últimos, con agrado. Di desde ahora: los de en medio fueron con enojo.
+9:19 Porque temí ante la ira y el furor con que se airó el Eterno contra ustedes para destruirlos; y me oyó el Eterno también aquella vez.
+9:20 Y contra Aharón se enojó mucho el Eterno para destruirlo, y oré también por Aharón en aquel tiempo.
+9:20.1 Y contra Aharón se enojó el Eterno || Porque los oyó a ustedes.
+9:20.2 Para destruirlo || Esto es el acabamiento de los hijos; y así dice (Amós 2): «y destruí su fruto desde arriba».
+9:20.3 Y oré también por Aharón || Y sirvió mi oración para expiar la mitad, y murieron dos y quedaron los dos.
+9:21 Y su pecado que hicieron, el becerro, lo tomé y lo quemé con fuego, y lo desmenucé, moliéndolo bien, hasta que fue fino como polvo; y arrojé su polvo al arroyo que baja del monte.
+9:21.1 Moliéndolo [tajón] || Expresión de presente, como «ir y acabar»; מולא״נט [moliendo] en laaz.
+9:22 Y en Taverá, y en Masá, y en Kivrot Hataavá, airaban al Eterno.
+9:23 Y cuando los envió el Eterno desde Kadesh Barnea, diciendo: "Suban y hereden la tierra que les di", se rebelaron contra la boca del Eterno, su Dios, y no le creyeron ni oyeron su voz.
+9:24 Rebeldes fueron con el Eterno desde el día en que los conocí.
+9:25 Caí ante el Eterno los cuarenta días y las cuarenta noches que caí, porque dijo el Eterno que los destruiría.
+9:25.1 Caí… || Estos son los mismos dichos arriba; y los repitió aquí, porque está escrito aquí el orden de su oración, como está dicho: «Señor, Eterno, no destruyas a tu pueblo…».
+9:26 Oré al Eterno y dije: "Señor, Eterno, no destruyas a tu pueblo y tu heredad, que redimiste con tu grandeza, que sacaste de Egipto con mano fuerte.
+9:27 Recuerda a tus siervos, a Avraham, a Yitzjak y a Yaakov; no mires a la dureza de este pueblo, ni a su maldad, ni a su pecado;
+9:28 no sea que digan en la tierra de donde nos sacaste: Por no poder el Eterno hacerlos entrar a la tierra que les habló, y por su odio a ellos, los sacó para hacerlos morir en el desierto.
+9:29 Y ellos son tu pueblo y tu heredad, que sacaste con tu gran fuerza y con tu brazo extendido".
+10:1 En aquel tiempo me dijo el Eterno: "Labra para ti dos tablas de piedra como las primeras, y sube a mí al monte, y haz para ti un arca de madera.
+10:1.1 En aquel tiempo || Al final de los cuarenta días se reconcilió conmigo y me dijo «labra para ti», y después de esto «y haz para ti un arca»; y yo hice el arca primero, que, cuando viniera con las tablas en mi mano, ¿dónde las pondría? Y no es esta el arca que hizo Betsalel, que he aquí que del Mishkán no se ocuparon hasta después de Yom Kipur, porque al bajar del monte les mandó la obra del Mishkán; y Betsalel hizo el Mishkán primero, y después el arca y los utensilios. Resulta que esta era otra arca, y es la que salía con ellos a la guerra; y la que hizo Betsalel no salió a la guerra sino en los días de Elí, y fueron castigados por ello, y fue tomada cautiva (Talmud de Yerushalaim, Shekalim 6).
+10:2 Y escribiré sobre las tablas las palabras que estaban sobre las primeras tablas que quebraste, y las pondrás en el arca".
+10:3 Hice un arca de madera de acacia, labré dos tablas de piedra como las primeras y subí al monte, con las dos tablas en mi mano.
+10:4 Escribió sobre las tablas, como la primera escritura, las diez palabras que les habló el Eterno en el monte, de en medio del fuego, en el día de la asamblea; y me las dio el Eterno.
+10:5 Me volví y bajé del monte, y puse las tablas en el arca que hice, y estuvieron allí, como me mandó el Eterno.
+10:6 Y los hijos de Israel partieron de Beerot Benei Yaakán a Moserá; allí murió Aharón y fue enterrado allí, y sirvió como sacerdote Elazar, su hijo, en su lugar.
+10:6.1 Y los hijos de Israel partieron de Beerot Benei Yaakán a Moserá || ¿Qué tiene que ver esto aquí? Y además, ¿de Beerot Benei Yaakán partieron a Moserá? ¿No vinieron de Moserá a Benei Yaakán, como está dicho: «y partieron de Moserot…» (Números 33)? Y además, «allí murió Aharón»: ¿no murió en el monte Hor? Sal y cuenta, y hallarás ocho jornadas de Moserot al monte Hor. Sino que también esto es de la reprensión: «Y todavía esto hicieron: cuando murió Aharón en el monte Hor, al final de los cuarenta años, y se retiraron las nubes de la gloria, temieron la guerra del rey de Arad, y pusieron cabeza para volver a Egipto, y volvieron atrás ocho jornadas, hasta Benei Yaakán, y de allí a Moserá. Allí pelearon contra ustedes los hijos de Leví, y mataron de ustedes, y ustedes de ellos, hasta que los hicieron volver al camino de su regreso; y de allí volvieron a Gudgodá, que es Jor Haguidgad».
+10:7 De allí partieron a Gudgodá, y de Gudgodá a Yotvatá, tierra de arroyos de agua.
+10:7.1 Y de Gudgodá… || Y en Moserá hicieron un gran duelo por la muerte de Aharón, que les causó esto, y les pareció como si hubiera muerto allí (Talmud de Yerushalaim, Sotá 1; Mejiltá, Éxodo 15; Tanjumá, Jukat). Y juntó Moshé esta reprensión a la rotura de las tablas para decir que es dura la muerte de los justos ante el Santo, bendito sea, como el día en que se quebraron las tablas; y para hacerte saber que le fue duro lo que dijeron, «pongamos una cabeza» (Números 14), para apartarse de Él, como el día en que hicieron el becerro (Vayikrá Rabá 20).
+10:8 En aquel tiempo separó el Eterno a la tribu de Leví, para cargar el arca del pacto del Eterno, para estar de pie ante el Eterno para servirlo y para bendecir en su nombre, hasta este día.
+10:8.1 En aquel tiempo separó el Eterno… || Se refiere al primer asunto.
+10:8.2 En aquel tiempo || En el primer año de su salida de Egipto, cuando erraron con el becerro y los hijos de Leví no erraron, los separó el Omnipresente de ustedes. Y juntó este versículo a la vuelta de Benei Yaakán, para decir que tampoco en esta erraron los hijos de Leví, sino que se mantuvieron en su fidelidad.
+10:8.3 Para cargar el arca || Los levitas.
+10:8.4 Para estar de pie ante el Eterno para servirlo y para bendecir en su nombre || Los sacerdotes; y es el alzar las manos (Arajín 11).
+10:9 Por eso no tuvo Leví parte ni heredad con sus hermanos; el Eterno es su heredad, como le habló el Eterno, tu Dios.
+10:9.1 Por eso no tuvo Leví parte || Porque fueron separados para el servicio del altar, y no están libres para arar y para sembrar.
+10:9.2 El Eterno es su heredad || Toma su porción preparada de la casa del Rey.
+10:10 Y yo estuve de pie en el monte como los días primeros, cuarenta días y cuarenta noches; y me oyó el Eterno también aquella vez: no quiso el Eterno destruirte.
+10:10.1 Y yo estuve de pie en el monte || Para recibir las últimas tablas. Y porque no explicó arriba cuánto estuvo en el monte en esta última subida, volvió y empezó por ella.
+10:10.2 Como los días primeros || De las primeras tablas: así como ellos, con agrado, también estos, con agrado; pero los de en medio, en que estuve allí para orar por ustedes, fueron con enojo.
+10:11 Me dijo el Eterno: "Levántate, ve a la partida delante del pueblo, y entrarán y heredarán la tierra que juré a sus padres darles".
+10:11.1 Me dijo el Eterno… || Aunque se apartaron de tras Él y erraron con el becerro, me dijo: «ve, guía al pueblo» (Éxodo 32).
+10:12 Y ahora, Israel, ¿qué pide el Eterno, tu Dios, de ti, sino temer al Eterno, tu Dios, andar por todos sus caminos, amarlo, y servir al Eterno, tu Dios, con todo tu corazón y con toda tu alma,
+10:12.1 Y ahora, Israel || Aunque hicieron todo esto, todavía están su misericordia y su cariño sobre ustedes; y por todo lo que pecaron ante Él no pide de ustedes «sino temer…».
+10:12.2 Sino temer… || Y nuestros maestros interpretaron de aquí: todo está en manos del Cielo, fuera del temor del Cielo (Berajot 33).
+10:12.2* No elegimos casi nada de lo que nos toca vivir. Cómo pararnos ante ello, sí.
+10:13 guardar los mandamientos del Eterno y sus estatutos que yo te mando hoy, para bien tuyo?
+10:13.1 Guardar los mandamientos del Eterno || Y tampoco esto es de balde, sino «para bien tuyo»: que reciban recompensa.
+10:14 He aquí que del Eterno, tu Dios, son el cielo y el cielo de los cielos, la tierra y todo lo que hay en ella.
+10:14.1 He aquí que del Eterno, tu Dios || Todo; y aun así, «solo a tus padres quiso el Eterno», de entre todo.
+10:15 Solo a tus padres quiso el Eterno, amándolos, y escogió a su descendencia después de ellos, a ustedes, de entre todos los pueblos, como este día.
+10:15.1 A ustedes || Como ven que ustedes son queridos «de entre todos los pueblos, como este día».
+10:16 Circunciden el prepucio de su corazón, y no endurezcan más su cerviz.
+10:16.1 El prepucio de su corazón || Lo que cierra su corazón y lo cubre.
+10:17 Porque el Eterno, su Dios, es Dios de los dioses y Señor de los señores, el Dios grande, poderoso y temible, que no favorece rostros ni toma soborno,
+10:17.1 Y Señor de los señores || No podrá ningún señor librarlos de su mano.
+10:17.2 Que no favorece rostros || Si se quitan su yugo.
+10:17.3 Ni toma soborno || Para apaciguarlo con dinero.
+10:18 que hace el juicio del huérfano y de la viuda, y ama al extranjero, dándole pan y vestidura.
+10:18.1 Que hace el juicio del huérfano y de la viuda || He aquí su poder; y junto a su poder hallas su humildad (Meguilá 31).
+10:18.2 Y ama al extranjero, dándole pan y vestidura || Y esta es una cosa importante, que todo lo que oró nuestro padre Yaakov fue por esto (Génesis 28): «y me dé pan para comer y ropa para vestir» (Bereshit Rabá 70).
+10:19 Amarán al extranjero, porque extranjeros fueron en la tierra de Egipto.
+10:19.1 Porque extranjeros fueron || El defecto que hay en ti no se lo digas a tu compañero (Bavá Metsiá 59).
+10:20 Al Eterno, tu Dios, temerás, a Él servirás, a Él te apegarás y por su nombre jurarás.
+10:20.1 Al Eterno, tu Dios, temerás || Y lo servirás y te apegarás a Él; y después de que haya en ti todas estas cualidades, entonces por su nombre jurarás.
+10:21 Él es tu alabanza y Él es tu Dios, que hizo contigo estas cosas grandes y temibles que vieron tus ojos.
+10:22 Con setenta almas bajaron tus padres a Egipto, y ahora te puso el Eterno, tu Dios, como las estrellas del cielo en abundancia.
+11:1 Amarás al Eterno, tu Dios, y guardarás su guardia, sus estatutos, sus normas y sus mandamientos, todos los días.
+11:2 Y sabrán hoy que no con sus hijos, que no conocieron y que no vieron la instrucción del Eterno, su Dios, su grandeza, su mano fuerte y su brazo extendido,
+11:2.1 Y sabrán hoy || Pongan el corazón en saber, en entender y en recibir mi reprensión.
+11:2.2 Que no con sus hijos || Hablo ahora, que podrían decir: «Nosotros no conocimos ni vimos todo esto».
+11:3 sus señales y sus obras que hizo en medio de Egipto, al Faraón, rey de Egipto, y a toda su tierra;
+11:4 y lo que hizo al ejército de Egipto, a sus caballos y a sus carros, que hizo desbordar las aguas del Mar de Suf sobre ellos cuando los perseguían a ustedes, y los hizo perecer el Eterno hasta este día;
+11:5 y lo que hizo a ustedes en el desierto, hasta que vinieron hasta este lugar;
+11:6 y lo que hizo a Datán y a Aviram, hijos de Eliav, hijo de Reuvén, que abrió la tierra su boca y los tragó, a ellos, a sus casas, a sus tiendas y a todo lo que se sostenía a sus pies, en medio de todo Israel.
+11:6.1 En medio de todo Israel || En todo lugar en que uno de ellos huía, la tierra se partía debajo de él y lo tragaba. Estas son palabras de Rabí Yehudá. Le dijo Rabí Nejemyá: «¿Y no se dijo ya (Números 16): "y abrió la tierra su boca", y no "sus bocas"?». Le dijo: «¿Y cómo sostengo "en medio de todo Israel"?». Le dijo: «Que se hizo la tierra en pendiente como un embudo, y en todo lugar en que estaba uno de ellos, rodaba y venía hasta el lugar de la abertura» (véase Yalkut Shimoní 752).
+11:6.2 Y a todo lo que se sostenía a sus pies || Son los bienes de la persona, que la sostienen sobre sus pies (Sanhedrín 110).
+11:7 Porque sus ojos son los que ven toda la gran obra del Eterno que hizo.
+11:7.1 Porque sus ojos son los que ven || Se refiere al versículo dicho arriba: «que no con sus hijos, que no conocieron», sino con ustedes, «porque sus ojos son los que ven…».
+11:8 Y guardarán todo el mandamiento que yo te mando hoy, para que se fortalezcan, y entren y hereden la tierra a la que ustedes pasan para heredarla,
+11:9 y para que alarguen días sobre la tierra que juró el Eterno a sus padres darles a ellos y a su descendencia, tierra que mana leche y miel.
+11:10 Porque la tierra a la que tú entras para heredarla no es como la tierra de Egipto, de donde salieron, que sembrabas tu semilla y regabas con tu pie, como huerto de verdura;
+11:10.1 No es como la tierra de Egipto || Sino mejor que ella. Y se dijo esta promesa a Israel al salir de Egipto, que decían: «Quizá no entraremos a una tierra buena y hermosa como esta». ¿Acaso para su deshonra habla la Escritura, y así les dijo: «no es como la tierra de Egipto, sino peor que ella»? La Escritura enseña: «y Jevrón fue construida siete años antes…» (Números 13): una sola persona las construyó, Jam: construyó Tsoán para Mitsráyim, su hijo, y Jevrón para Kenaan. Según el uso de la tierra, la persona construye lo hermoso y después de esto construye lo inferior, que los desechos de lo primero los pone en lo segundo; y en todo lugar lo querido va antes. He aquí que aprendiste que Jevrón es más hermosa que Tsoán. Y Egipto es más alabada que todas las tierras, como está dicho (Génesis 13): «como el jardín del Eterno, como la tierra de Egipto»; y Tsoán es la alabanza de Egipto, que era lugar del reino, que así dice (Isaías 30): «porque estaban en Tsoán sus príncipes»; y Jevrón es el desecho de Israel, por eso la apartaron para enterrar a los muertos; y aun así es más hermosa que Tsoán. Y en Ketubot (folio 112) lo interpretaron en otro sentido: ¿es posible que una persona construya una casa para su hijo menor y después para su hijo mayor? Sino que estaba más construida que Tsoán, una por siete.
+11:10.2 De donde salieron || Aun la tierra de Ramsés, en que habitaron, y es de lo mejor de la tierra de Egipto, como está dicho: «en lo mejor de la tierra…» (Génesis 47), tampoco ella es como la tierra de Israel.
+11:10.3 Y regabas con tu pie || La tierra de Egipto necesitaba que trajeras agua del Nilo con tu pie y la regaras: necesitas despertar de tu sueño y fatigarte; y lo bajo bebe y no lo alto, y tú haces subir el agua de lo bajo a lo alto. Pero esta, «de la lluvia del cielo bebe agua»: tú duermes sobre tu cama, y el Santo, bendito sea, riega lo bajo y lo alto, lo descubierto y lo que no está descubierto, a la vez (Sifrí).
+11:10.4 Como huerto de verdura || Que no le bastan las lluvias, y lo riegan con el pie y con el hombro.
+11:11 y la tierra a la que ustedes pasan para heredarla es tierra de montes y valles, de la lluvia del cielo bebe agua;
+11:11.1 Tierra de montes y valles || Es más alabado el monte que la llanura: que en la llanura, en el espacio de un kor siembras un kor; pero en el monte, del espacio de un kor, cinco kor: cuatro de sus cuatro laderas y uno en su cabeza.
+11:11.2 Y valles || Son llanura.
+11:12 tierra que el Eterno, tu Dios, busca; siempre están los ojos del Eterno, tu Dios, en ella, desde el comienzo del año hasta el final del año.
+11:12.1 Que el Eterno, tu Dios, busca || ¿Y no busca Él todas las tierras, como está dicho: «para hacer llover sobre tierra sin hombre» (Job 38)? Sino que, si se pudiera decir, no busca sino a ella, y por medio de aquella búsqueda con que la busca, busca a todas las tierras con ella.
+11:12.1* Los ojos puestos en un lugar no se apartan de los demás. A través de uno, dice Rashí, Dios busca a todos.
+11:12.2 Siempre están los ojos del Eterno, tu Dios, en ella || Para ver qué necesita, y renovar en ella decretos, a veces para bien, a veces para mal…, como se dice en Rosh Hashaná (folio 17).
+11:12.3 Desde el comienzo del año || Desde el comienzo del año se juzga qué será en su final (allí, 8).
+11:13 Y será, si oír, oyen mis mandamientos que yo les mando hoy, para amar al Eterno, su Dios, y para servirlo con todo su corazón y con toda su alma,
+11:13.1 Y será, si oír || «Y será» se refiere a lo dicho arriba: «de la lluvia del cielo bebe agua».
+11:13.2 Y será, si oír, oyen || Si oyes lo viejo, oirás lo nuevo; y así, «si olvidar, olvidas» (Deuteronomio 8): si empezaste a olvidar, tu final es que olvidarás todo; que así está escrito en el rollo: «si me dejas un día, dos días te dejaré».
+11:13.3 Les mando hoy || Que sean para ustedes nuevos, como si los oyeran en aquel mismo día (Sifrí).
+11:13.4 Para amar al Eterno || Que no digas: «He aquí que aprendo para ser rico, para que me llamen maestro, para recibir recompensa»; sino que todo lo que hagas, hazlo por amor, y al final el honor vendrá (allí mismo).
+11:13.5 Y para servirlo con todo su corazón || Un servicio que está en el corazón, y es la oración: que la oración se llama servicio, como está dicho: «tu Dios, al que tú sirves con constancia» (Daniel 6). ¿Y acaso hay servicio en Babel? Sino porque oraba, como está dicho (allí mismo): «y ventanas abiertas tenía…». Y así de David dice (Salmos 141): «esté firme mi oración como incienso ante ti».
+11:13.6 Con todo su corazón y con toda su alma || ¿Y no advirtió ya «con todo tu corazón y con toda tu alma» (Deuteronomio 6)? Sino: advertencia al individuo, advertencia a la comunidad (Sifrí).
+11:14 daré la lluvia de su tierra en su tiempo, la temprana y la tardía, y recogerás tu grano, tu mosto y tu aceite;
+11:14.1 Daré la lluvia de su tierra || Hicieron lo que les toca; también Yo haré lo que me toca (allí mismo).
+11:14.2 En su tiempo || Por las noches, para que no los moleste. Otra explicación: «en su tiempo»: en las noches de Shabat, en que todos se encuentran en sus casas.
+11:14.3 La temprana [yoré] || Es la lluvia que cae después de la siembra, que empapa [marvá] la tierra y las semillas.
+11:14.4 La tardía [malkosh] || La lluvia que baja cerca de la siega, para llenar el grano en sus cañas. Y la expresión malkosh es una cosa que se tarda, como traducimos (Génesis 30) «y los tardíos fueron para Laván»: lakishayá. Otra explicación: por eso se llama malkosh, que baja sobre las espigas [melilot] y sobre las cañas [kashin].
+11:14.5 Y recogerás tu grano || Tú lo recogerás a la casa, y no tus enemigos; como lo que está dicho: «si daré tu grano…, porque los que lo recogen lo comerán» (Isaías 62); y no como lo que está dicho: «y era, cuando sembraba Israel…» (Jueces 6).
+11:15 y daré hierba en tu campo para tu ganado, y comerás y te saciarás.
+11:15.1 Y daré hierba en tu campo || Que no necesites llevarlo a los desiertos. Otra explicación: que cortarás tu grano todos los días de las lluvias y lo echarás ante tu ganado, y retendrás tu mano de él treinta días antes de la siega, y no disminuirá de su grano (Sifrí).
+11:15.2 Y comerás y te saciarás || He aquí que esta es otra bendición: que se encuentre bendición en el pan dentro de las entrañas: «comerás y te saciarás».
+11:16 Guárdense, no sea que se seduzca su corazón, y se aparten y sirvan a otros dioses y se postren ante ellos,
+11:16.1 Guárdense || Cuando coman y se sacien, guárdense de patear: que no se rebela la persona contra el Santo, bendito sea, sino por la saciedad, como está dicho: «no sea que comas y te sacies, y tus vacas y tus ovejas se multipliquen» (Deuteronomio 8); ¿qué dice después? «Y se enaltezca tu corazón, y olvides».
+11:16.2 Y se aparten || Para separarse de la Torá, y por medio de esto, «y sirvan a otros dioses»: que, cuando la persona se separa de la Torá, va y se apega a la idolatría. Y así David dice: «porque me echaron hoy de unirme a la heredad del Eterno, diciendo: "Ve, sirve…"» (1 Samuel 26). ¿Y quién le dijo así? Sino: «Cuando soy echado de ocuparme de la Torá, he aquí que estoy cerca de servir a otros dioses».
+11:16.3 Otros dioses || Que son otros [extraños] para los que los sirven: clama a él y no le responde; resulta que le es como un desconocido (Sifrí).
+11:17 y se encienda la ira del Eterno contra ustedes, y detenga el cielo, y no haya lluvia, y la tierra no dé su producto, y perezcan pronto de sobre la tierra buena que el Eterno les da.
+11:17.1 Su producto [yevulá] || Aun lo que tú llevas [movil] a ella, como lo que está dicho (Hageo 1): «sembraron mucho y entró poco» (Sifrí).
+11:17.2 Y perezcan pronto || Además de todos los demás sufrimientos, los exiliaré de la tierra que les causó pecar. Una parábola: un rey que envió a su hijo a la casa del banquete, y se sentaba y le encargaba: «No comas más de lo que necesitas, para que vengas limpio a tu casa». Y no hizo caso aquel hijo: comió y bebió más de lo que necesitaba, y vomitó y ensució a todos los de la reunión. Lo tomaron por las manos y por los pies y lo arrojaron detrás del palacio (allí mismo).
+11:17.3 Pronto || No les doy plazo. Y si dicen: «¿Y no se dio plazo a la generación del diluvio, como está dicho: "y serán sus días ciento veinte años" (Génesis 6)?», la generación del diluvio no tenía de quién aprender, y ustedes tienen de quién aprender (Sifrí).
+11:18 Pongan estas mis palabras sobre su corazón y sobre su alma; átenlas por señal sobre su mano, y estarán por totafot entre sus ojos.
+11:18.1 Pongan estas mis palabras || Aun después de que sean exiliados, estén señalados con los mandamientos: pónganse tefilín, hagan mezuzot, para que no les sean nuevos cuando vuelvan. Y así dice (Jeremías 31): «pon para ti señales» (Sifrí).
+11:19 Enséñenlas a sus hijos, hablando de ellas, al sentarte en tu casa y al andar por el camino, al acostarte y al levantarte;
+11:19.1 Hablando de ellas || Desde la hora en que el hijo sabe hablar, enséñale «la Torá nos mandó Moshé»; que esta sea la enseñanza de su hablar. De aquí dijeron: cuando el niño empieza a hablar, su padre conversa con él en la lengua santa y le enseña Torá; y si no hizo así, he aquí que es como si lo enterrara, como está dicho: «enséñenlas a sus hijos, hablando de ellas…».
+11:20 y escríbelas sobre las jambas de tu casa y en tus puertas,
+11:21 para que se multipliquen sus días y los días de sus hijos sobre la tierra que juró el Eterno a sus padres darles, como los días del cielo sobre la tierra.
+11:21.1 Para que se multipliquen sus días y los días de sus hijos || Si hicieron así, se multiplicarán; y si no, no se multiplicarán: que las palabras de la Torá se interpretan, del «no», el «sí», y del «sí», el «no» (Sifrí).
+11:21.2 Darles || «Darles a ustedes» no está escrito aquí, sino «darles a ellos»; de aquí encontramos que se aprende la resurrección de los muertos de la Torá.
+11:22 Porque, si guardar, guardan todo este mandamiento que yo les mando para hacerlo, para amar al Eterno, su Dios, para andar por todos sus caminos y para apegarse a Él,
+11:22.1 Guardar, guardan || Advertencia de mucho guardar: cuidarse de que su estudio no se olvide (allí mismo).
+11:22.2 Para andar por todos sus caminos || Él es misericordioso, y tú sé misericordioso; Él hace bondades, y tú haz bondades (allí mismo).
+11:22.2* «Andar por sus caminos» no es misterio ni privilegio: es parecerse a Él en la compasión.
+11:22.3 Y para apegarse a Él || ¿Es posible decir así? ¿No es Él fuego que consume? Sino: apégate a los alumnos y a los sabios, y Yo lo tengo por ti como si te hubieras apegado a Él (Sifrí).
+11:23 expulsará el Eterno a todas estas naciones de ante ustedes, y heredarán naciones más grandes y fuertes que ustedes.
+11:23.1 Expulsará el Eterno || Hicieron lo que les toca; también Yo haré lo que me toca (allí mismo).
+11:23.2 Y fuertes, más que ustedes || Ustedes son valientes, y ellos son más valientes que ustedes. Que, si no fuera que los de Israel son valientes, ¿qué es aquella alabanza con que alaba a los emoreos, al decir «y fuertes, más que ustedes»? Sino que ustedes son más valientes que las demás naciones, y ellos son más valientes que ustedes (véase allí).
+11:24 Todo lugar que pise la planta de su pie, de ustedes será; desde el desierto y el Levanón, desde el río, el río Eufrates, hasta el mar último, será su límite.
+11:25 No se parará hombre ante ustedes; su espanto y su temor pondrá el Eterno, su Dios, sobre la faz de toda la tierra que pisen, como les habló».
+11:25.1 No se parará hombre… || No tengo sino un hombre. ¿De dónde una nación, una familia, y una mujer con sus hechicerías? La Escritura enseña: «no se parará», de todas maneras. Si es así, ¿qué enseña «hombre»? Aunque sea como Og, rey del Bashán (allí mismo).
+11:25.2 Su espanto y su temor || ¿Y no es el espanto temor? Sino: su espanto, sobre los cercanos, y su temor, sobre los lejanos. «Espanto» es expresión de sobresalto repentino; «temor» es expresión de preocupación de muchos días.
+11:25.3 Como les habló || ¿Y dónde habló? (Éxodo 23) «mi terror enviaré delante de ti…» (Sifrí, allí).

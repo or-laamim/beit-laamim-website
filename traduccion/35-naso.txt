@@ -1,0 +1,351 @@
+# Nasó · Números 4:21–7:89
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+4:21 Habló el Eterno a Moshé, diciendo:
+4:22 «Levanta la cuenta de los hijos de Guershón, también ellos, por la casa de sus padres, por sus familias;
+4:22.1 Levanta la cuenta de los hijos de Guershón, también ellos || Como te mandé sobre los hijos de Kehat: para ver cuántos hay que llegaron a la categoría del servicio.
+4:23 desde la edad de treinta años en adelante hasta la edad de cincuenta años los contarás, a todo el que entra a hacer ejército, para servir servicio en la Tienda del encuentro.
+4:24 Este es el servicio de las familias de Guershón, para servir y para cargar:
+4:25 llevarán los paños del Mishkán, la Tienda del encuentro, su cubierta, la cubierta de tájash que está sobre ella por encima y la cortina de la entrada de la Tienda del encuentro,
+4:25.1 Los paños del Mishkán || Los diez de abajo.
+4:25.2 La Tienda del encuentro || Los paños de pelo de cabra, hechos para tienda sobre él.
+4:25.3 Su cubierta || Las pieles de carnero teñidas de rojo.
+4:25.4 La cortina de la entrada || El velo del oriente.
+4:26 las colgaduras del atrio, la cortina de la entrada de la puerta del atrio, que está junto al Mishkán y junto al altar alrededor, sus cuerdas y todos los utensilios de su servicio; y todo lo que se haga para ellos, y servirán.
+4:26.1 Que está junto al Mishkán || Es decir: las colgaduras y la cortina del atrio, que cubren y protegen el Mishkán y el altar de cobre alrededor.
+4:26.2 Y todo lo que se haga para ellos || Como en el Targum, «y todo lo que se entregue a ellos», a los hijos de Guershón.
+4:27 Por boca de Aharón y de sus hijos será todo el servicio de los hijos de Guershón, en toda su carga y en todo su servicio; les encargarán la guardia de toda su carga.
+4:27.1 Por boca de Aharón y de sus hijos || ¿Y cuál de los hijos está nombrado sobre ellos? «Por mano de Itamar, hijo de Aharón, el sacerdote».
+4:28 Este es el servicio de las familias de los hijos de Guershón en la Tienda del encuentro; y su guardia, por mano de Itamar, hijo de Aharón, el sacerdote.
+4:29 Los hijos de Merarí, por sus familias, por la casa de sus padres los contarás;
+4:30 desde la edad de treinta años en adelante hasta la edad de cincuenta años los contarás, a todo el que entra al ejército, para servir el servicio de la Tienda del encuentro.
+4:31 Esta es la guardia de su carga, en todo su servicio en la Tienda del encuentro: las tablas del Mishkán, sus travesaños, sus columnas y sus basas,
+4:32 las columnas del atrio alrededor, sus basas, sus estacas y sus cuerdas, con todos sus utensilios y todo su servicio; y por nombre contarán los utensilios de la guardia de su carga.
+4:32.1 Sus estacas y sus cuerdas || De las columnas; pues las estacas y las cuerdas de las colgaduras estaban en la carga de los hijos de Guershón. Los paños y las colgaduras tenían estacas y cuerdas por abajo, para que no los levantara el viento; y las columnas tenían estacas y cuerdas alrededor, para colgar de ellas las colgaduras por su borde de arriba, con varas y palos, como se enseña en la obra del Mishkán.
+4:33 Este es el servicio de las familias de los hijos de Merarí, en todo su servicio en la Tienda del encuentro, por mano de Itamar, hijo de Aharón, el sacerdote».
+4:34 Contó Moshé, y Aharón, y los príncipes de la congregación, a los hijos de Kehat, por sus familias y por la casa de sus padres,
+4:35 desde la edad de treinta años en adelante hasta la edad de cincuenta años, a todo el que entra al ejército, para el servicio en la Tienda del encuentro.
+4:36 Fueron sus contados, por sus familias, dos mil setecientos cincuenta.
+4:37 Estos son los contados de las familias de Kehat, todo el que sirve en la Tienda del encuentro, que contó Moshé, y Aharón, por boca del Eterno, por mano de Moshé.
+4:38 Los contados de los hijos de Guershón, por sus familias y por la casa de sus padres,
+4:39 desde la edad de treinta años en adelante hasta la edad de cincuenta años, todo el que entra al ejército, para el servicio en la Tienda del encuentro,
+4:40 fueron sus contados, por sus familias, por la casa de sus padres, dos mil seiscientos treinta.
+4:41 Estos son los contados de las familias de los hijos de Guershón, todo el que sirve en la Tienda del encuentro, que contó Moshé, y Aharón, por boca del Eterno.
+4:42 Los contados de las familias de los hijos de Merarí, por sus familias, por la casa de sus padres,
+4:43 desde la edad de treinta años en adelante hasta la edad de cincuenta años, todo el que entra al ejército, para el servicio en la Tienda del encuentro,
+4:44 fueron sus contados, por sus familias, tres mil doscientos.
+4:45 Estos son los contados de las familias de los hijos de Merarí, que contó Moshé, y Aharón, por boca del Eterno, por mano de Moshé.
+4:46 Todos los contados que contó Moshé, y Aharón, y los príncipes de Israel, a los levitas, por sus familias y por la casa de sus padres,
+4:47 desde la edad de treinta años en adelante hasta la edad de cincuenta años, todo el que entra para servir servicio de servicio y servicio de carga en la Tienda del encuentro,
+4:47.1 Servicio de servicio || Es el canto con címbalos y arpas, que es servicio para otro servicio (Arajín 11).
+4:47.1* La música no es adorno de la ofrenda. La Torá la llama servicio, dos veces en la misma frase.
+4:47.2 Y servicio de carga || Según su sentido.
+4:48 fueron sus contados ocho mil quinientos ochenta.
+4:49 Por boca del Eterno los contó, por mano de Moshé, a cada uno en su servicio y en su carga; y sus contados, lo que mandó el Eterno a Moshé.
+4:49.1 Y sus contados, lo que mandó el Eterno a Moshé || Y aquellos contados eran según el mandamiento, desde la edad de treinta años hasta la edad de cincuenta.
+5:1 Habló el Eterno a Moshé, diciendo:
+5:2 «Manda a los hijos de Israel que envíen del campamento a todo el que tiene tsaráat, a todo el que tiene flujo y a todo impuro por un muerto;
+5:2.1 Manda a los hijos de Israel… || Este pasaje se dijo en el día en que se levantó el Mishkán; y ocho pasajes se dijeron en ese día, como se dice en el tratado de Guitín, en el capítulo «Los perjudicados» (Guitín, folio 60).
+5:2.2 Que envíen del campamento || Tres campamentos había allí en la hora de su acampar. Dentro de las colgaduras es el campamento de la Presencia divina. El acampar de los levitas alrededor, como se detalla en el pasaje Bamidbar Sinaí, es el campamento de los levitas. Y desde allí hasta el final del campamento de los estandartes, por los cuatro lados, es el campamento de Israel. El que tiene tsaráat es enviado fuera de todos; al que tiene flujo le está permitido el campamento de Israel, y es enviado de los otros dos; y al impuro por un muerto le está permitido incluso el de los levitas, y no es enviado sino del de la Presencia divina. Y todo esto lo interpretaron nuestros maestros de los versículos en el tratado de Pesajim (folio 67).
+5:2.3 Impuro por un muerto [tamé lanéfesh] || [El Targum:] «el que se hizo impuro por los huesos [tamei] de un alma de persona». Digo yo que es expresión de huesos de persona en lengua aramea. Y hay muchos en Bereshit Rabá: «Adriano, triturados sean sus tamei», triturados sean sus huesos.
+5:3 de varón a mujer los enviarán, fuera del campamento los enviarán, y no harán impuros sus campamentos, en medio de los cuales Yo habito».
+5:4 Hicieron así los hijos de Israel y los enviaron fuera del campamento; como habló el Eterno a Moshé, así hicieron los hijos de Israel.
+5:5 Habló el Eterno a Moshé, diciendo:
+5:6 «Habla a los hijos de Israel: Hombre o mujer, cuando hagan cualquier pecado de la persona, cometiendo infidelidad contra el Eterno, y sea culpable esa alma,
+5:6.1 Cometiendo infidelidad contra el Eterno || He aquí que volvió y escribió aquí el pasaje del que roba y jura en falso, que es lo que se dice en el pasaje Vayikrá: «y cometa infidelidad contra el Eterno, y niegue a su prójimo…». Y se repitió aquí por dos cosas que se renovaron en él. Una, que escribió «y confesarán»: enseñó que no debe el quinto y la ofrenda por la culpa por palabra de testigos, hasta que reconozca la cosa. Y la segunda, sobre lo robado al extranjero, que se da a los sacerdotes (véase Sifrí).
+5:7 confesarán su pecado que hicieron; devolverá su culpa en su capital, añadirá su quinto sobre ella y la dará a aquel con quien fue culpable.
+5:7.1 Su culpa en su capital || Es el capital sobre el que juró (Bavá Kamá 110).
+5:7.1* Maimónides abre las Leyes de la teshuvá con esta palabra, «confesarán»: decir con la boca lo que se hizo es el primer paso para repararlo.
+5:7.2 A aquel con quien fue culpable || A aquel a quien quedó obligado (Ketubot 19).
+5:8 Y si el hombre no tiene rescatador a quien devolver la culpa, la culpa que se devuelve será del Eterno, para el sacerdote, además del carnero de las expiaciones con el que expiará por él.
+5:8.1 Y si el hombre no tiene rescatador || Que murió el que reclamaba, que lo hizo jurar, y no tiene herederos.
+5:8.2 A quien devolver la culpa || Cuando este decidió confesar su culpa. Y dijeron nuestros maestros: ¿y acaso tienes una persona en Israel que no tenga rescatadores, o hijo, o hermano, o un pariente de carne cercano de la familia de su padre, hacia arriba hasta Yaakov? Sino que es el extranjero que murió y no tiene herederos (Sanhedrín 68).
+5:8.3 La culpa que se devuelve || Es el capital y el quinto (Bavá Kamá 110).
+5:8.4 Del Eterno, para el sacerdote || Lo adquirió el Nombre y lo dio al sacerdote de aquella guardia (Sifrí).
+5:8.5 Además del carnero de las expiaciones || El que se dice en Vayikrá, que él necesita traer.
+5:9 Y toda ofrenda alzada, de todas las cosas santas de los hijos de Israel que acerquen al sacerdote, de él será;
+5:9.1 Y toda ofrenda alzada… || Dijo Rabí Yishmael: ¿y acaso la ofrenda alzada se acerca al sacerdote? ¿No es él quien va tras ella a la casa de las eras? ¿Y qué enseña «que acerquen al sacerdote»? Son las primicias, de las que está dicho (Éxodo 23): «traerás a la casa del Eterno, tu Dios», y no sé qué se hará con ellas. La Escritura enseña: «al sacerdote, de él será». Vino la Escritura y enseñó sobre las primicias que se den al sacerdote (Sifrí).
+5:10 y las cosas santas de cada hombre, de él serán; lo que un hombre dé al sacerdote, de él será».
+5:10.1 Y las cosas santas de cada hombre, de él serán || Porque se dijeron los regalos de los sacerdotes y de los levitas, ¿acaso vendrán y los tomarán a la fuerza? La Escritura enseña: «y las cosas santas de cada hombre, de él serán»: dice que el favor de darlas es de los dueños. Y además muchas interpretaciones interpretaron de él en el Sifrí. Y una interpretación de agadá: «y las cosas santas de cada hombre, de él serán»: el que retiene sus diezmos y no los da, los diezmos serán suyos: al final su campo no da sino uno de cada diez de lo que estaba acostumbrado a dar (Tanjumá, Reé).
+5:10.2 Lo que un hombre dé al sacerdote || Los regalos que le corresponden.
+5:10.3 De él será || Mucho dinero (Berajot 63a).
+5:11 Habló el Eterno a Moshé, diciendo:
+5:12 «Habla a los hijos de Israel y diles: Cualquier hombre cuya esposa se desvíe y le cometa infidelidad,
+5:12.1 Cualquier hombre cuya esposa se desvíe || ¿Qué está escrito arriba del asunto? «Y las cosas santas de cada hombre, de él serán»: si retienes los regalos del sacerdote, por tu vida que tendrás que venir a él para traerle a la sotá.
+5:12.1* La Mishná cuenta que este rito dejó de hacerse en tiempos del Segundo Templo; lo suspendió Rabán Yojanán ben Zakai (Sotá 9:9).
+5:12.2 Cualquier hombre [ish ish] || Para enseñarte que comete infidelidad contra dos: contra «el Hombre de guerra» de arriba y contra su marido de abajo.
+5:12.3 Cuya esposa se desvíe [tisté] || Enseñaron nuestros maestros: los adúlteros no cometen adulterio hasta que entra en ellos un espíritu de necedad [shetut], pues está escrito tisté, y está escrito de ello: «el que comete adulterio con una mujer es falto de corazón» (Proverbios 6). Y el sentido simple del versículo: «se desvíe»: se aparte de los caminos del recato y se haga sospechosa a los ojos de él, como en «apártate [seté] de él y pasa» (allí, 4), «no se desvíe tu corazón a sus caminos» (allí, 7).
+5:12.4 Y le cometa infidelidad || ¿Y cuál es la infidelidad? «Y se acueste un hombre con ella».
+5:13 y se acueste un hombre con ella, con emisión de simiente, y quede oculto a los ojos de su marido, y ella se haya escondido y se haya hecho impura, y no haya testigo contra ella, y no fue forzada;
+5:13.1 Y se acueste un hombre || Excluye al menor y al que no es hombre (Sifrí).
+5:13.2 Con ella, con emisión de simiente || Su acostarse la hace no apta, y no el acostarse de su hermana la hace no apta (como en el suceso de dos hermanas que se parecían una a otra).
+5:13.3 Y quede oculto a los ojos de su marido || Excluye al ciego. Luego, si veía y disimulaba, el agua no la examina (Sifrí).
+5:13.4 Y se haya escondido || El tiempo que baste para la impureza de una unión.
+5:13.5 Y no haya testigo contra ella || Luego, si hay contra ella aunque sea un solo testigo que dijo «se hizo impura», no bebía (Sotá 4).
+5:13.6 Y no haya testigo contra ella || De la impureza, pero hay testigos del esconderse (allí, 2).
+5:13.7 Fue forzada [nitpasá] || Forzada, como en «y la agarre [utefasá] y se acueste con ella» (Deuteronomio 22).
+5:14 y pase sobre él un espíritu de celos, y tenga celos de su esposa, y ella se haya hecho impura; o pase sobre él un espíritu de celos, y tenga celos de su esposa, y ella no se haya hecho impura,
+5:14.1 Y pase sobre él || Antes del esconderse.
+5:14.2 Un espíritu de celos, y tenga celos || Explicaron nuestros maestros: expresión de advertencia: que la advierte: «No te escondas con tal hombre».
+5:14.3 Y ella se haya hecho impura; o pase sobre él… || Es decir: él la advirtió, y ella transgredió su advertencia, y no se sabe si se hizo impura o no.
+5:15 traerá el hombre a su esposa al sacerdote y traerá su ofrenda por ella, la décima parte de una efá de harina de cebada; no verterá sobre ella aceite ni pondrá sobre ella incienso, porque ofrenda vegetal de celos es, ofrenda vegetal de recuerdo, que recuerda la culpa.
+5:15.1 Harina || Que no sea de flor de harina.
+5:15.2 De cebada || Y no de trigo: ella hizo obra de animal, y su ofrenda es comida de animal (Sotá 14).
+5:15.3 No verterá sobre ella aceite || Para que su ofrenda no sea hermosa; pues el aceite se llama «luz», y ella actuó en la oscuridad.
+5:15.4 Ni pondrá sobre ella incienso || Que las madres se llamaron «incienso», como está dicho: «y a la colina del incienso» (Cantar de los Cantares 4), y ella se apartó de los caminos de ellas.
+5:15.5 Porque ofrenda vegetal de celos es || Esta harina; kémaj, «harina», es de género masculino.
+5:15.6 Ofrenda vegetal de celos || Despierta contra ella dos celos: el celo del Omnipresente y el celo del marido (Sifrí).
+5:16 La acercará el sacerdote y la pondrá ante el Eterno.
+5:17 Tomará el sacerdote agua santa en vasija de barro, y del polvo que haya en el suelo del Mishkán tomará el sacerdote y lo pondrá en el agua.
+5:17.1 Agua santa || Que se santificó en la pila. Porque fue hecha del cobre de los espejos de las que se reunían, y esta se apartó de los caminos de ellas, que se unían a sus maridos en Egipto bajo el manzano, y esta se corrompió con otro, sea examinada con ella.
+5:17.2 En vasija de barro || Ella dio de beber al adúltero vino escogido en copas escogidas; por eso beberá el agua amarga en un tazón despreciado de barro (Sotá 9).
+5:18 Pondrá el sacerdote a la mujer ante el Eterno, descubrirá la cabeza de la mujer y pondrá sobre sus palmas la ofrenda vegetal de recuerdo, ofrenda vegetal de celos es; y en la mano del sacerdote estará el agua amarga que maldice.
+5:18.1 Pondrá el sacerdote… || ¿No está ya dicho «y la pondrá ante el Eterno»? Sino que la llevaban de un lugar a otro para cansarla, y que se turbara su mente y confesara (Sotá 8).
+5:18.2 Descubrirá [ufará] || Deshace las trenzas de su cabello, para avergonzarla. De aquí [se aprende] para las hijas de Israel que descubrir la cabeza es deshonra para ellas (Ketubot 72).
+5:18.3 Ante el Eterno || En la puerta de Nikanor, que es la puerta oriental del patio, camino de todos los que entran (Sotá 7).
+5:18.4 Y pondrá sobre sus palmas || Para cansarla: quizá se turbe su mente y confiese, y no se borre el Nombre exclusivo en el agua (allí, 14).
+5:18.4* Todo el rito empuja hacia una salida antes de beber. Y si se llega a borrar el Nombre, es Dios quien acepta ser borrado para que haya paz en una casa.
+5:18.5 Amarga || Por su final: que es amarga para ella (allí, 20).
+5:18.6 Que maldice [hamearerim] || Que la hace faltar del mundo; expresión de «espina que daña [mamir]» (Ezequiel 28). Y no es posible explicar «agua maldita», pues es santa. Y no escribió la Escritura arurim, «maldita», sino mearerim, «que maldice» a otros. Y también Onkelós no tradujo «maldita», sino «que maldice», que muestra maldición en el cuerpo de esta.
+5:19 La hará jurar el sacerdote y dirá a la mujer: Si no se acostó hombre contigo, y si no te desviaste haciéndote impura estando bajo tu marido, queda libre de esta agua amarga que maldice.
+5:19.1 La hará jurar… || ¿Y cuál es el juramento? «Si no se acostó, queda libre». Luego, si se acostó, no queda libre; que de un «no» entiendes un «sí». Sino que es mandamiento abrir en los juicios de vida primero por la inocencia (allí, 17; Shevuot 36; Sanhedrín 33).
+5:20 Pero tú, si te desviaste estando bajo tu marido, y si te hiciste impura, y puso un hombre en ti su acostarse, fuera de tu marido
+5:20.1 Pero tú, si te desviaste [ki satit] || Ki sirve con el significado de «si».
+5:21 —y hará jurar el sacerdote a la mujer con juramento de maldición, y dirá el sacerdote a la mujer—: que te ponga el Eterno por maldición y por juramento en medio de tu pueblo, al hacer el Eterno que tu muslo caiga y tu vientre se hinche,
+5:21.1 Con juramento de maldición || Un juramento de imprecación.
+5:21.2 Que te ponga el Eterno por maldición || Que todos maldigan contigo: «Que te venga como le vino a Fulana».
+5:21.3 Y por juramento || Que todos juren contigo: «Que me ocurra como le ocurrió a Fulana, si no…». Y así dice: «y dejarán su nombre por juramento para mis escogidos» (Isaías 65), que los justos juran por el castigo de los malvados. Y así en cuanto a la bendición: «y serán bendecidas…» (Génesis 12), «por ti bendecirá Israel, diciendo…» (allí, 48).
+5:21.4 Tu muslo || En la maldición adelantó el muslo al vientre, porque por él empezó en la transgresión primero (Sotá 8).
+5:21.5 Se hinche [tsavá] || Como en el Targum, «hinchado».
+5:22 y entrará esta agua que maldice en tus entrañas, para hinchar el vientre y hacer caer el muslo. Y dirá la mujer: Amén, amén.
+5:22.1 Para hinchar [latsbot] el vientre || Como lehatsbot. Este es el uso del pataj con que está vocalizada la lámed. Y así, «para guiarlos en el camino» (Éxodo 13), «para mostrarles el camino por el que irán» (Deuteronomio 1). Y así, «y hacer caer el muslo»: que el agua hincha el vientre y hace caer el muslo.
+5:22.2 Para hinchar el vientre y hacer caer el muslo || El vientre y el muslo del hombre que se unió a ella. ¿O acaso no son sino los de ella? Cuando dice «que tu muslo caiga y tu vientre se hinche», he aquí que se dice lo de ella (Sotá 28).
+5:22.3 Amén, amén || Aceptación del juramento. Amén sobre la maldición, amén sobre el juramento. Amén si fue con este hombre, amén si fue con otro hombre. Amén que no me desvié comprometida ni casada, ni esperando a mi cuñado, ni tomada por él (allí, 18).
+5:23 Escribirá el sacerdote estas maldiciones en un libro y las borrará en el agua amarga.
+5:24 Dará de beber a la mujer el agua amarga que maldice, y entrará en ella el agua que maldice, para amargura.
+5:24.1 Dará de beber a la mujer || Este no es el orden de la obra, pues al principio ofrece su ofrenda vegetal; sino que la Escritura te anuncia que, cuando la haga beber, entrará en ella para amargura. Porque está dicho vientre y muslo, ¿de dónde el resto de todo el cuerpo? La Escritura enseña: «y entrará en ella», en toda ella. Si es así, ¿qué enseñan vientre y muslo? Porque ellos empezaron en la transgresión primero, por eso empezó por ellos el castigo (Sifrí).
+5:24.2 Para amargura || Para ser para ella mala y amarga.
+5:25 Tomará el sacerdote de la mano de la mujer la ofrenda vegetal de los celos, mecerá la ofrenda vegetal ante el Eterno y la acercará al altar.
+5:25.1 Mecerá || Lleva y trae, sube y baja. Y también ella la mece con él, pues la mano de ella está por encima de la mano del sacerdote.
+5:25.2 Y la acercará || Es el aproximarla al cuerno suroccidental del altar antes de tomar el puñado, como las demás ofrendas vegetales (Sotá 14).
+5:26 Tomará el sacerdote un puñado de la ofrenda vegetal, su recuerdo, lo quemará sobre el altar, y después dará de beber a la mujer el agua.
+5:26.1 Su recuerdo || Es el puñado; que, por medio de quemarlo, la ofrenda vegetal sube en recuerdo a lo Alto (Sifrí).
+5:27 Le dará de beber el agua, y será: si se hizo impura y cometió infidelidad contra su marido, entrará en ella el agua que maldice, para amargura; se hinchará su vientre y caerá su muslo, y será la mujer una maldición en medio de su pueblo.
+5:27.1 Le dará de beber el agua || Para incluir que, si dijo «no bebo» después de que se borró el rollo, le vierten el agua y la hacen beber a la fuerza, a menos que diga: «Impura soy» (Sifrí; Sotá 20).
+5:27.2 Se hinchará su vientre… || Aunque en la maldición mencionó primero el muslo, el agua no examina sino según el modo en que entra en ella (allí, 9).
+5:27.3 Será la mujer una maldición || Como expliqué: que todos maldigan con ella.
+5:27.4 En medio de su pueblo || Hay diferencia entre una persona que se envilece en un lugar en que la conocen y una persona que se envilece en un lugar en que no la conocen.
+5:28 Y si no se hizo impura la mujer, y pura es, quedará libre y concebirá simiente.
+5:28.1 Y si no se hizo impura la mujer || En este esconderse.
+5:28.2 Y pura es || De otro lugar.
+5:28.3 Quedará libre || Del agua que maldice. Y no solo esto, sino que «concebirá simiente»: si daba a luz con dolor, dará a luz con alivio; si daba a luz morenos, desde ahora da a luz blancos.
+5:29 Esta es la ley de los celos, cuando se desvíe una mujer estando bajo su marido y se haga impura,
+5:30 o un hombre sobre el que pase un espíritu de celos, y tenga celos de su esposa, y ponga a la mujer ante el Eterno, y haga con ella el sacerdote toda esta ley.
+5:30.1 O un hombre || Como en «o fue sabido» (Éxodo 21); es decir: si es un hombre celoso, por eso «ponga a la mujer».
+5:31 Quedará libre el hombre de culpa, y esa mujer cargará su culpa».
+5:31.1 Quedará libre el hombre de culpa || Si la examinó el agua, no se preocupe diciendo: «Soy responsable de su muerte»; libre está del castigo. Otra explicación: desde que la haga beber estará con él permitida, y queda libre de culpa, pues la sotá está prohibida a su marido (Sifrí).
+6:1 Habló el Eterno a Moshé, diciendo:
+6:2 «Habla a los hijos de Israel y diles: Hombre o mujer, cuando declare hacer voto de nazir, para apartarse para el Eterno,
+6:2.1 Cuando declare [yaflí] || Aparte. ¿Por qué se puso el pasaje del nazir junto al pasaje de la sotá? Para decirte que todo el que ve a la sotá en su corrupción se aparte del vino, que lleva al adulterio (Sotá 2).
+6:2.2 Voto de nazir || No hay nezirá en todo lugar sino separación; también aquí, que se separó del vino.
+6:2.3 Para apartarse para el Eterno || Para separarse a sí mismo del vino en nombre del Cielo.
+6:3 de vino y de bebida fuerte se apartará; vinagre de vino y vinagre de bebida fuerte no beberá, ni beberá ningún remojo de uvas, ni comerá uvas frescas ni secas.
+6:3.1 De vino y de bebida fuerte || Como en el Targum, «de vino nuevo y viejo»: que el vino embriaga cuando es viejo.
+6:3.2 Ningún remojo [mishrat] || Expresión de mojar en agua y en cualquier bebida. Y en la expresión de la Mishná hay muchos: «no se remojan tinta y tintes» (Shabat 17), «un nazir que remojó su pan» (Nazir 34).
+6:4 Todos los días de su apartamiento, de todo lo que se hace de la vid del vino, desde las semillas hasta la cáscara, no comerá.
+6:4.1 Las semillas [jartsanim] || Son las pepitas.
+6:4.2 La cáscara [zag] || Son las cáscaras de fuera, que las semillas están dentro de ellas como el badajo en la campana [zog].
+6:5 Todos los días del voto de su apartamiento, navaja no pasará sobre su cabeza; hasta cumplirse los días que se aparte para el Eterno, santo será; dejará crecer la melena del cabello de su cabeza.
+6:5.1 Santo será || Su cabello, para dejar crecer la melena del cabello de su cabeza (Sifrí; Taanit 11).
+6:5.2 La melena [pera] || Está vocalizado con segol, aunque está unido a «cabello de su cabeza»: una melena de cabello. Y la explicación de pera: crecimiento de cabello. Y así, «su cabeza no dejará crecer [yifrá]» (Levítico 21). Y no se llama pera a menos de treinta días (Sifrí; Sanhedrín 22).
+6:6 Todos los días que se aparte para el Eterno, a alma muerta no entrará;
+6:7 por su padre, por su madre, por su hermano y por su hermana no se hará impuro cuando mueran, porque el apartamiento de su Dios está sobre su cabeza.
+6:8 Todos los días de su apartamiento santo es para el Eterno.
+6:8.1 Todos los días de su apartamiento santo es || Es la santidad del cuerpo, de no hacerse impuro por los muertos (Sifrí).
+6:9 Y cuando muera un muerto junto a él de repente, de improviso, y haga impura la cabeza de su apartamiento, rapará su cabeza en el día de su purificación; en el séptimo día la rapará.
+6:9.1 De repente [befeta] || Es lo forzado.
+6:9.2 De improviso [pitom] || Es lo que ocurre por error. Y hay quienes dicen: petá pitom es una sola cosa: un suceso repentino.
+6:9.3 Y cuando muera un muerto junto a él || En la tienda en que él está.
+6:9.4 En el día de su purificación || En el día en que lo rocían. ¿O acaso no es sino en el octavo, en que está puro del todo? La Escritura enseña: «en el séptimo día». Si es el séptimo, ¿acaso aunque no lo hayan rociado? La Escritura enseña: «en el día de su purificación» (Sifrí).
+6:10 Y en el octavo día traerá dos tórtolas o dos pichones al sacerdote, a la entrada de la Tienda del encuentro.
+6:10.1 Y en el octavo día traerá dos tórtolas || Para excluir el séptimo. ¿O acaso no es sino para excluir el noveno? Fijó tiempo para los que se ofrecen y fijó tiempo para los que ofrecen: así como a los que se ofrecen los hizo aptos en el octavo y desde el octavo en adelante, también a los que ofrecen, en el octavo y desde el octavo en adelante (allí mismo).
+6:11 Hará el sacerdote una para ofrenda por el pecado y otra para ofrenda de elevación, y expiará por él por lo que pecó por el alma; y santificará su cabeza en ese día.
+6:11.1 Por lo que pecó por el alma || Que no se cuidó de la impureza del muerto. Rabí Elazar Hakapar dice: porque se afligió a sí mismo privándose del vino (Sifrí; Nazir 19).
+6:11.1* Rabí Elazar ve un pecado en negarse lo que la Torá permite. Si quien se privó solo del vino necesita expiación, cuánto más quien se priva de todo.
+6:11.2 Y santificará su cabeza || Para volver y empezar la cuenta de su nazireato.
+6:12 Apartará para el Eterno los días de su apartamiento y traerá un cordero de un año para ofrenda por la culpa; y los primeros días caerán, porque impuro fue su apartamiento.
+6:12.1 Apartará para el Eterno los días de su apartamiento || Volverá y contará su nazireato como al principio.
+6:12.2 Y los primeros días caerán || No subirán en la cuenta.
+6:13 Y esta es la ley del nazir: en el día en que se completen los días de su apartamiento, se traerá a la entrada de la Tienda del encuentro,
+6:13.1 Se traerá [yaví otó] || Se traerá a sí mismo. Y este es uno de los tres et que Rabí Yishmael interpretaba así. Semejante a él, «cargándose de culpa que merece castigo» (Levítico 22), a sí mismos. Semejante a él, «y lo enterró en el valle» (Deuteronomio 34): él se enterró a sí mismo.
+6:14 y ofrecerá su ofrenda al Eterno: un cordero de un año, sin defecto, para ofrenda de elevación; una cordera de un año, sin defecto, para ofrenda por el pecado; y un carnero sin defecto para ofrenda de paz;
+6:15 un canasto de panes sin levadura, tortas de flor de harina mezcladas con aceite, y obleas sin levadura untadas con aceite, y su ofrenda vegetal y sus libaciones.
+6:15.1 Y su ofrenda vegetal y sus libaciones || De la ofrenda de elevación y de la ofrenda de paz. Porque estaban en lo general y salieron para juzgarse por una cosa nueva, que requieren pan, las devolvió a su norma general: que requieren libaciones, como la norma de la ofrenda de elevación y de la ofrenda de paz (Sifrí).
+6:15.2 Tortas sin levadura y obleas sin levadura || Diez de cada especie.
+6:16 Las acercará el sacerdote ante el Eterno y hará su ofrenda por el pecado y su ofrenda de elevación;
+6:17 y el carnero hará como sacrificio de paz para el Eterno, junto con el canasto de los panes sin levadura, y hará el sacerdote su ofrenda vegetal y su libación.
+6:17.1 Como sacrificio de paz para el Eterno, junto con el canasto de los panes sin levadura || Degollará la ofrenda de paz con intención de santificar el pan (véase Menajot 46).
+6:17.2 Su ofrenda vegetal y su libación || Del carnero.
+6:18 Rapará el nazir, a la entrada de la Tienda del encuentro, la cabeza de su apartamiento, tomará el cabello de la cabeza de su apartamiento y lo pondrá sobre el fuego que está bajo el sacrificio de paz.
+6:18.1 Rapará el nazir, a la entrada de la Tienda del encuentro || ¿Acaso se rapará en el patio? Esto sería de modo despreciable. Sino: rapará el nazir después del degüello de la ofrenda de paz, de la que está escrito: «y la degollará a la entrada de la Tienda del encuentro».
+6:18.2 Que está bajo el sacrificio de paz || Bajo la olla en que la cuece. Porque la ofrenda de paz del nazir se cocía en el patio, pues el sacerdote debe tomar la espaldilla después de que se coció y mecerla ante el Eterno (véase Nazir 45).
+6:19 Tomará el sacerdote la espaldilla cocida del carnero, una torta sin levadura del canasto y una oblea sin levadura, y las pondrá sobre las palmas del nazir después de raparse su apartamiento.
+6:19.1 La espaldilla cocida || Después de que se coció (Julín 98).
+6:20 Las mecerá el sacerdote como ofrenda mecida ante el Eterno; cosa santa es para el sacerdote, además del pecho de la ofrenda mecida y además de la pierna de la ofrenda alzada; y después beberá el nazir vino.
+6:20.1 Cosa santa es para el sacerdote || La torta, la oblea y la espaldilla son ofrenda alzada para el sacerdote.
+6:20.2 Además del pecho de la ofrenda mecida || Además del pecho y la pierna que le corresponden de toda ofrenda de paz, se añade en la ofrenda de paz del nazir esta espaldilla. Porque la ofrenda de paz del nazir estaba en lo general y salió para juzgarse por una cosa nueva, el apartar la espaldilla, necesitó devolverla a su norma general, para juzgarse también en cuanto al pecho y la pierna (Sifrí).
+6:21 Esta es la ley del nazir que hace voto; su ofrenda al Eterno por su apartamiento, además de lo que alcance su mano; según su voto que hizo, así hará, además de la ley de su apartamiento».
+6:21.1 Además de lo que alcance su mano || Que, si dijo: «He aquí que soy nazir con la condición de raparme con cien ofrendas de elevación y con cien ofrendas de paz», «según su voto que hizo, así hará», añadiendo «sobre la ley de su apartamiento»: sobre la ley del nazir añade, y no quita. Que, si dijo: «He aquí que soy nazir cinco nazireatos con la condición de raparme con estos tres animales», no leo de él «según su voto que hizo, así hará» (allí mismo).
+6:22 Habló el Eterno a Moshé, diciendo:
+6:23 «Habla a Aharón y a sus hijos, diciendo: Así bendecirán a los hijos de Israel; díganles:
+6:23.1 Díganles [amor] || Como zajor, «recordar», y shamor, «guardar»; en laaz, דישנ״ט [diciendo].
+6:23.2 Díganles || Que todos oigan (allí mismo).
+6:23.3 Díganles || Está escrito completo: no los bendigas con prisa ni con apuro, sino con intención y con corazón íntegro (Tanjumá).
+6:24 Te bendiga el Eterno y te guarde.
+6:24.1 Te bendiga || Que se bendigan tus bienes.
+6:24.1* Quince palabras en hebreo: tres, cinco y siete. En las plaquitas de plata de Ketef Hinom, en Yerushalaim, aparecen escritas hace unos 2600 años.
+6:24.2 Y te guarde || Que no vengan sobre ti asaltantes para tomar tu dinero. Que el que da un regalo a su siervo no puede guardarlo de toda persona; y cuando vienen ladrones sobre él y se lo quitan, ¿qué provecho tiene de este regalo? Pero el Santo, bendito sea, Él es el que da y Él es el que guarda. Y muchas interpretaciones interpretaron de él en el Sifrí.
+6:25 Ilumine el Eterno su rostro hacia ti y te dé gracia.
+6:25.1 Ilumine el Eterno su rostro hacia ti || Te muestre un rostro que sonríe, un rostro radiante.
+6:25.2 Y te dé gracia || Te dé gracia [a los ojos de los demás] (Tanjumá).
+6:26 Levante el Eterno su rostro hacia ti y ponga para ti paz.
+6:26.1 Levante el Eterno su rostro hacia ti || Domine su ira.
+6:27 Pondrán mi Nombre sobre los hijos de Israel, y Yo los bendeciré».
+6:27.1 Pondrán mi Nombre || Los bendecirán con el Nombre explícito (Sifrí).
+6:27.2 Y Yo los bendeciré || A Israel, y estaré de acuerdo con los sacerdotes. Otra explicación: «y Yo los bendeciré», a los sacerdotes (Julín 49).
+7:1 Fue en el día en que acabó Moshé de levantar el Mishkán, y lo ungió, y lo santificó, a él y a todos sus utensilios, y el altar y todos sus utensilios; los ungió y los santificó.
+7:1.1 Fue en el día en que acabó [kalot] Moshé || Está escrito kalat [«novia de»]: el día en que se levantó el Mishkán, Israel era como una novia que entra al palio (Pesiktá; Tanjumá).
+7:1.2 Acabó Moshé || Betsalel, Aholiav y todo sabio de corazón hicieron el Mishkán, y la Escritura lo atribuyó a Moshé, porque entregó su alma por él, para ver la forma de cada cosa como se la mostró en el monte, para enseñar a los que hacían la obra, y no erró en ninguna forma. Y así encontramos en David: porque entregó su alma por la construcción del Santuario, como está dicho: «Recuerda, Eterno, a David toda su aflicción, que juró al Eterno…» (Salmos 132), por eso se llamó por su nombre, como está dicho (1 Reyes 12): «mira por tu casa, David» (Tanjumá).
+7:1.3 Acabó Moshé de levantar || Y no se dijo «en el día en que levantó». Enseña que todos los siete días de la investidura Moshé lo levantaba y lo desarmaba, y en aquel día lo levantó y no lo desarmó. Por eso se dijo «acabó Moshé de levantar»: aquel día se acabaron sus levantadas. Y era el primero del mes de Nisán. En el segundo se quemó la vaca; en el tercero rociaron la primera rociada; y en el séptimo se raparon (Sifrí).
+7:2 Acercaron los príncipes de Israel, cabezas de la casa de sus padres —ellos son los príncipes de las tribus, ellos los que estaban sobre los contados—,
+7:2.1 Ellos son los príncipes de las tribus || Que eran oficiales sobre ellos en Egipto, y los golpeaban por ellos, como está dicho (Éxodo 5): «y fueron golpeados los oficiales de los hijos de Israel…» (Sifrí).
+7:2.1* Los que recibieron los golpes en lugar de su gente fueron quienes después la representaron.
+7:2.2 Ellos los que estaban sobre los contados || Que estuvieron con Moshé y Aharón cuando contaron a Israel, como está dicho: «y con ustedes estará…» (Números 1).
+7:3 y trajeron su ofrenda ante el Eterno: seis carretas cubiertas y doce vacunos, una carreta por cada dos príncipes y un toro por cada uno, y los acercaron ante el Mishkán.
+7:3.1 Seis carretas cubiertas [tsav] || No hay tsav sino cubiertas. Y así, «y en carretas cubiertas [tsabim] y en mulos» (Isaías 66): las carretas cubiertas se llaman tsabim.
+7:3.2 Y los acercaron ante el Mishkán || Que no los recibió Moshé de mano de ellos hasta que se le dijo de boca del Omnipresente. Dijo Rabí Natán: ¿qué vieron los príncipes para donar aquí al principio, y en la obra del Mishkán no donaron al principio? Sino que así dijeron los príncipes: «Que done la comunidad lo que done, y lo que les falte, nosotros lo completaremos». Cuando vieron que la comunidad completó todo, como está dicho «y la obra les bastaba» (Éxodo 36), dijeron: «Desde ahora, ¿qué nos toca hacer?». Trajeron las piedras de shóham y de engaste para el efod y para el pectoral. Por eso donaron aquí al principio (Sifrí).
+7:4 Dijo el Eterno a Moshé, diciendo:
+7:5 «Toma de ellos, y serán para servir el servicio de la Tienda del encuentro, y los darás a los levitas, a cada uno según su servicio».
+7:6 Tomó Moshé las carretas y los vacunos y los dio a los levitas.
+7:7 Las dos carretas y los cuatro vacunos dio a los hijos de Guershón, según su servicio;
+7:7.1 Según su servicio || Que la carga de los hijos de Guershón era más ligera que la de Merarí, que llevaban las tablas, las columnas y las basas.
+7:8 y las cuatro carretas y los ocho vacunos dio a los hijos de Merarí, según su servicio, por mano de Itamar, hijo de Aharón, el sacerdote.
+7:9 Y a los hijos de Kehat no dio, porque el servicio de lo santo está sobre ellos: en el hombro llevarán.
+7:9.1 Porque el servicio de lo santo está sobre ellos || La carga de la cosa santa: el arca, la mesa…; por eso «en el hombro llevarán».
+7:10 Acercaron los príncipes la inauguración del altar en el día en que fue ungido; acercaron los príncipes su ofrenda ante el altar.
+7:10.1 Acercaron los príncipes la inauguración del altar || Después de que donaron las carretas y los vacunos para llevar el Mishkán, los levantó su corazón a donar ofrendas del altar para inaugurarlo.
+7:10.2 Acercaron los príncipes su ofrenda ante el altar || Porque no las recibió Moshé de mano de ellos hasta que se le dijo de boca del Poder divino (Sifrí).
+7:11 Dijo el Eterno a Moshé: «Un príncipe por día, un príncipe por día acercarán su ofrenda para la inauguración del altar».
+7:11.1 Acercarán su ofrenda para la inauguración del altar || Y todavía no sabía Moshé cómo ofrecerían, si según el orden de sus nacimientos, si según el orden de las jornadas, hasta que se le dijo de boca del Santo, bendito sea: ofrecerán según las jornadas, cada uno en su día (allí mismo).
+7:12 Fue el que acercó en el primer día su ofrenda Najshón, hijo de Aminadav, de la tribu de Yehudá;
+7:12.1 En el primer día || Aquel día tomó diez coronas: primero de la obra del principio, primero de los príncipes…, como se dice en Séder Olam.
+7:12.2 De la tribu de Yehudá || La Escritura lo relacionó con su tribu, y no que recaudó de su tribu y ofreció. ¿O acaso no dice «de la tribu de Yehudá» sino porque recaudó de su tribu y trajo? La Escritura enseña: «esta es la ofrenda de Najshón»: de lo suyo trajo (allí mismo).
+7:13 y su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:13.1 Llenos los dos de flor de harina || Como ofrenda vegetal de donación.
+7:14 una cuchara de diez [shekel], de oro, llena de incienso;
+7:14.1 De diez, de oro || Como en el Targum: un peso de diez shekel del Santuario había en ella.
+7:14.2 Llena de incienso || No encontramos incienso de un particular ni sobre el altar exterior sino este solo; y fue una instrucción de la hora (Menajot 50).
+7:15 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:15.1 Un toro || El escogido de su manada (véase Sifrí).
+7:16 un macho cabrío para ofrenda por el pecado;
+7:16.1 Un macho cabrío para ofrenda por el pecado || Para expiar por la tumba del abismo [una tumba oculta], impureza de duda (véase Sifrí).
+7:17 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Najshón, hijo de Aminadav.
+7:18 En el segundo día acercó Netanel, hijo de Tsuar, príncipe de Yisajar;
+7:18.1 Acercó Netanel, hijo de Tsuar… acercó su ofrenda || ¿Qué enseña «acercó» en la tribu de Yisajar, lo que no se dijo en todas las tribus? Porque vino Reuvén y reclamó y dijo: «Ya que se me adelantó Yehudá, ofrezca yo después de él». Le dijo Moshé: «De boca del Poder divino se me dijo que ofrezcan según el orden de las jornadas, por sus estandartes». Por eso dijo «acercó [hikriv] su ofrenda», y está falto de yud, de modo que se entiende hakrev, «acerca», expresión de orden: que de boca del Poder divino se le mandó: «Acerca». ¿Y qué es «acercó», «acercó» dos veces? Que por dos cosas mereció ofrecer segundo entre las tribus. Una, que conocían la Torá, como está dicho: «y de los hijos de Yisajar, conocedores de entendimiento para los tiempos» (1 Crónicas 12). Y otra, que ellos dieron consejo a los príncipes de donar estas ofrendas. Y en la obra de Rabí Moshé el predicador encontré: dijo Rabí Pinejás ben Yaír: Netanel, hijo de Tsuar, les dio este consejo.
+7:19 acercó su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:19.1 Una fuente de plata || El número de sus letras, en guematria, es 930, frente a los años de Adam, el primero.
+7:19.2 De ciento treinta su peso || Porque, cuando levantó descendencia para sostener el mundo, tenía ciento treinta años, como está dicho: «y vivió Adam ciento treinta años y engendró…» (Génesis 5).
+7:19.3 Un tazón de plata || En guematria, 520: por Noaj, que levantó descendencia a la edad de quinientos años, y por los veinte años en que se decretó el decreto del diluvio antes de su descendencia, como expliqué en «y serán sus días ciento veinte años» (allí, 6). Por eso se dijo «mizrak ejad késef», y no se dijo «mizrak késef ejad», como se dijo de la fuente: para decir que también las letras de «uno» se juntan al número.
+7:19.4 De setenta shekel || Frente a las setenta naciones que salieron de sus hijos.
+7:20 una cuchara de diez [shekel], de oro, llena de incienso;
+7:20.1 Una cuchara || Frente a la Torá, que se dio de la mano del Santo, bendito sea.
+7:20.2 De diez, de oro || Frente a las diez palabras.
+7:20.3 Llena de incienso || La guematria de ketóret, «incienso», es 613 mandamientos, con tal que cambies la kof por dálet, por medio del orden et-bash, gar-dak.
+7:21 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:21.1 Un toro || Frente a Avraham, de quien está dicho: «y tomó una cría de vacuno» (allí, 18).
+7:21.2 Un carnero || Frente a Yitzjak: «y tomó el carnero…» (allí, 22).
+7:21.3 Un cordero || Frente a Yaakov: «y los corderos separó Yaakov» (allí, 30).
+7:22 un macho cabrío para ofrenda por el pecado;
+7:22.1 Un macho cabrío || Para expiar por la venta de Yosef, de la que está dicho: «y degollaron un macho cabrío» (allí, 37).
+7:23 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Netanel, hijo de Tsuar.
+7:23.1 Y para el sacrificio de paz, dos vacunos || Frente a Moshé y Aharón, que pusieron paz entre Israel y su Padre que está en el cielo.
+7:23.2 Carneros, corderos y machos cabríos || Tres especies, frente a los sacerdotes, los levitas y los israelitas, y frente a la Torá, los Profetas y los Escritos. Tres veces cinco, frente a los cinco libros, las cinco palabras escritas en una tabla y las cinco escritas en la segunda. Hasta aquí, de la obra de Rabí Moshé el predicador.
+7:24 En el tercer día, el príncipe de los hijos de Zevulún, Eliav, hijo de Jelón;
+7:24.1 En el tercer día, el príncipe… || En el tercer día fue el príncipe que ofrecía el de Zevulún, y así todos. Pero de Netanel, de quien se dijo «acercó Netanel», cae bien después decir «príncipe de Yisajar», porque ya mencionó su nombre y su ofrecer; y en los demás, de los que no se dijo «acercó», cae sobre ellos esta expresión: «el príncipe de los hijos de Fulano»: aquel día fue el príncipe que ofrecía el de tal tribu.
+7:25 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:26 una cuchara de diez [shekel], de oro, llena de incienso;
+7:27 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:28 un macho cabrío para ofrenda por el pecado;
+7:29 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Eliav, hijo de Jelón.
+7:30 En el cuarto día, el príncipe de los hijos de Reuvén, Elitsur, hijo de Shedeur;
+7:31 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:32 una cuchara de diez [shekel], de oro, llena de incienso;
+7:33 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:34 un macho cabrío para ofrenda por el pecado;
+7:35 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Elitsur, hijo de Shedeur.
+7:36 En el quinto día, el príncipe de los hijos de Shimón, Shelumiel, hijo de Tsurishadai;
+7:37 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:38 una cuchara de diez [shekel], de oro, llena de incienso;
+7:39 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:40 un macho cabrío para ofrenda por el pecado;
+7:41 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Shelumiel, hijo de Tsurishadai.
+7:42 En el sexto día, el príncipe de los hijos de Gad, Eliasaf, hijo de Deuel;
+7:43 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:44 una cuchara de diez [shekel], de oro, llena de incienso;
+7:45 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:46 un macho cabrío para ofrenda por el pecado;
+7:47 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Eliasaf, hijo de Deuel.
+7:48 En el séptimo día, el príncipe de los hijos de Efráyim, Elishamá, hijo de Amihud;
+7:49 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:50 una cuchara de diez [shekel], de oro, llena de incienso;
+7:51 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:52 un macho cabrío para ofrenda por el pecado;
+7:53 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Elishamá, hijo de Amihud.
+7:54 En el octavo día, el príncipe de los hijos de Menashé, Gamliel, hijo de Pedahtsur;
+7:55 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:56 una cuchara de diez [shekel], de oro, llena de incienso;
+7:57 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:58 un macho cabrío para ofrenda por el pecado;
+7:59 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Gamliel, hijo de Pedahtsur.
+7:60 En el noveno día, el príncipe de los hijos de Binyamín, Avidán, hijo de Guidoní;
+7:61 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:62 una cuchara de diez [shekel], de oro, llena de incienso;
+7:63 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:64 un macho cabrío para ofrenda por el pecado;
+7:65 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Avidán, hijo de Guidoní.
+7:66 En el décimo día, el príncipe de los hijos de Dan, Ajiézer, hijo de Amishadai;
+7:67 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:68 una cuchara de diez [shekel], de oro, llena de incienso;
+7:69 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:70 un macho cabrío para ofrenda por el pecado;
+7:71 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Ajiézer, hijo de Amishadai.
+7:72 En el undécimo día, el príncipe de los hijos de Asher, Paguiel, hijo de Ojrán;
+7:73 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:74 una cuchara de diez [shekel], de oro, llena de incienso;
+7:75 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:76 un macho cabrío para ofrenda por el pecado;
+7:77 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Paguiel, hijo de Ojrán.
+7:78 En el duodécimo día, el príncipe de los hijos de Naftalí, Ajirá, hijo de Enán;
+7:79 su ofrenda: una fuente de plata, de ciento treinta [shekel] su peso; un tazón de plata, de setenta shekel, según el shekel del Santuario; llenos los dos de flor de harina mezclada con aceite, para ofrenda vegetal;
+7:80 una cuchara de diez [shekel], de oro, llena de incienso;
+7:81 un toro, cría de vacuno, un carnero y un cordero de un año, para ofrenda de elevación;
+7:82 un macho cabrío para ofrenda por el pecado;
+7:83 y para el sacrificio de paz, dos vacunos, cinco carneros, cinco machos cabríos y cinco corderos de un año. Esta es la ofrenda de Ajirá, hijo de Enán.
+7:84 Esta es la inauguración del altar, en el día en que fue ungido, de parte de los príncipes de Israel: doce fuentes de plata, doce tazones de plata, doce cucharas de oro;
+7:84.1 En el día en que fue ungido || En el mismo día en que fue ungido ofreció. ¿Y qué establezco con «después de que fue ungido» (versículo 88)? Que fue ungido primero, y después de esto ofreció. ¿O acaso «después de que fue ungido» es después de un tiempo, y no viene a enseñar «en el día en que fue ungido» sino para decir que fue ungido de día? Cuando dice (Levítico 7) «en el día en que los ungió», aprendimos que fue ungido de día. ¿Y qué enseña «en el día en que fue ungido»? En el día en que fue ungido ofreció (Sifrí).
+7:84.2 Doce fuentes de plata || Son las mismas que donaron, y no ocurrió en ellas nada que las invalidara (allí mismo).
+7:84.2* Doce regalos idénticos, y la Torá los escribe uno por uno sin resumir. Lo que cada persona da se recibe como si fuera el único.
+7:85 ciento treinta, cada fuente, de plata, y setenta, cada tazón; toda la plata de los utensilios, dos mil cuatrocientos, según el shekel del Santuario;
+7:85.1 Ciento treinta, cada fuente… || ¿Qué enseña? Porque está dicho «de ciento treinta su peso», y no detalló con qué shekel, por eso volvió y lo repitió aquí, y los incluyó a todos: «toda la plata de los utensilios, según el shekel del Santuario».
+7:85.2 Toda la plata de los utensilios… || Te enseñó que los utensilios del Santuario eran exactos en su peso: los pesas uno por uno, y los pesas todos juntos, y ni sobra ni falta (allí mismo).
+7:86 doce cucharas de oro llenas de incienso, de diez, de diez cada cuchara, según el shekel del Santuario; todo el oro de las cucharas, ciento veinte.
+7:86.1 Doce cucharas de oro || ¿Por qué se dijo? Porque está dicho «una cuchara de diez, de oro»: ella es de oro, y su peso, diez shekel de plata. ¿O acaso no es sino una cuchara de plata, y su peso, diez shekel de oro, pues los shekel de oro no son iguales en peso a los de plata? La Escritura enseña: «cucharas de oro»: de oro eran (allí mismo).
+7:87 Todos los vacunos para la ofrenda de elevación, doce toros; doce carneros; doce corderos de un año, con su ofrenda vegetal; y doce machos cabríos para ofrenda por el pecado.
+7:88 Y todos los vacunos del sacrificio de paz, veinticuatro toros; sesenta carneros; sesenta machos cabríos; sesenta corderos de un año. Esta es la inauguración del altar después de que fue ungido.
+7:89 Y cuando venía Moshé a la Tienda del encuentro para hablar con Él, oía la voz que le hablaba de sobre la cubierta que está sobre el arca del testimonio, de entre los dos querubines; y le hablaba.
+7:89.1 Y cuando venía Moshé || Dos versículos que se contradicen uno a otro; vino el tercero y decidió entre ellos. Un versículo dice: «y le habló el Eterno desde la Tienda del encuentro» (Levítico 1), y esto es fuera de la cortina; y un versículo dice: «y hablaré contigo de sobre la cubierta» (Éxodo 25). Vino este y decidió entre ellos: Moshé venía a la Tienda del encuentro, y allí oía la voz que venía de sobre la cubierta, de entre los dos querubines: la voz salía del cielo a entre los dos querubines, y de allí salía a la Tienda del encuentro (Sifrí).
+7:89.2 Oía la voz || ¿Acaso una voz baja? La Escritura enseña: «la voz»: es la voz que habló con él en Sinaí; y cuando llegaba a la entrada se cortaba, y no salía fuera de la Tienda.
+7:89.3 Que le hablaba [midaber] || Como mitdaber: es honor de lo Alto decir así: hablaba consigo mismo, y Moshé oía por sí solo.
+7:89.4 Y le hablaba || Para excluir a Aharón de las palabras (véase Sifrí).

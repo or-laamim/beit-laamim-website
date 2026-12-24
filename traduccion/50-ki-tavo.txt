@@ -1,0 +1,256 @@
+# Ki Tavó · Deuteronomio 26:1–29:8
+# Traducción de trabajo de Beit LaAmim, hecha desde el hebreo. Pendiente de revisión humana.
+# «cap:vers texto» es el versículo. «cap:vers.n lema || texto» es el comentario n de Rashí. «cap:vers.n* texto» es nota nuestra.
+# Los corchetes [ ] son aclaraciones del traductor; no están en el hebreo. La numeración es la del texto hebreo.
+
+26:1 «Y será, cuando entres a la tierra que el Eterno, tu Dios, te da por heredad, y la heredes y habites en ella,
+26:1.1 Y será, cuando entres… y la heredes y habites en ella || Declara que no estuvieron obligados a los primeros frutos hasta que conquistaron la tierra y la repartieron (véase Kidushín 37).
+26:2 que tomarás del comienzo de todo fruto de la tierra que traigas de tu tierra que el Eterno, tu Dios, te da, y lo pondrás en una canasta, e irás al lugar que escoja el Eterno, tu Dios, para hacer morar su nombre allí.
+26:2.1 Del comienzo || Y no todo comienzo: que no todos los frutos están obligados a los primeros frutos, sino las siete especies solas. Se dijo aquí «tierra» y se dijo más adelante (Deuteronomio 8) «tierra de trigo, cebada…»: así como allí es de las siete especies con que fue alabada la tierra de Israel, también aquí es la alabanza de la tierra de Israel, que son siete especies (Sifrí; Menajot 84).
+26:2.2 «Olivo de aceite» [de Deuteronomio 8] || Aceituna agurí, cuyo aceite está reunido [agur] dentro de ella (Sifrí; Berajot 39).
+26:2.3 «Y miel» [allí mismo] || Es miel de dátiles (Sifrí).
+26:2.4 Del comienzo || Una persona baja a su campo y ve un higo que maduró primero, ata a él un junco por señal y dice: «He aquí que este es primer fruto» (Sifrí; Bikurim 3).
+26:3 Y vendrás al sacerdote que haya en aquellos días, y le dirás: "Declaro hoy al Eterno, tu Dios, que entré a la tierra que juró el Eterno a nuestros padres darnos".
+26:3.1 Que haya en aquellos días || No tienes sino el sacerdote que hay en tus días, como sea él (Rosh Hashaná 25).
+26:3.2 Y le dirás || Que no eres desagradecido.
+26:3.2* La gratitud, aquí, no basta sentirla: se dice en voz alta y delante de alguien.
+26:3.3 Declaro hoy || Una vez al año y no dos veces (Sifrí).
+26:4 Y tomará el sacerdote la canasta de tu mano y la pondrá ante el altar del Eterno, tu Dios.
+26:4.1 Y tomará el sacerdote la canasta de tu mano || Para mecerla: el sacerdote pone su mano debajo de la mano del dueño y mece (Sucá 47).
+26:5 Y responderás y dirás ante el Eterno, tu Dios: "Un arameo quiso hacer perecer a mi padre; y bajó a Egipto y residió allí, con poca gente, y fue allí una nación grande, fuerte y numerosa.
+26:5.1 Y responderás || Expresión de levantar la voz (Sotá 32).
+26:5.2 Un arameo quiso hacer perecer a mi padre || Menciona las bondades del Omnipresente: «un arameo quiso hacer perecer a mi padre»: Laván buscó arrancarlo todo cuando persiguió a Yaakov; y porque pensó hacerlo, se lo contó el Omnipresente como si lo hubiera hecho: que a las naciones del mundo, el Santo, bendito sea, les cuenta el pensamiento como obra (véase Sifrí).
+26:5.2* Es el texto que abre el relato en la noche del Séder. Otros sabios leen «un arameo errante era mi padre»: el pueblo empieza su historia recordando que no tenía casa.
+26:5.3 Y bajó a Egipto || Y todavía otros vinieron contra nosotros para acabarnos, que después de esto bajó Yaakov a Egipto.
+26:5.4 Con poca gente || Con setenta almas (Sifrí).
+26:6 Y nos maltrataron los egipcios, y nos afligieron, y pusieron sobre nosotros servidumbre dura.
+26:7 Y clamamos al Eterno, Dios de nuestros padres, y oyó el Eterno nuestra voz, y vio nuestra aflicción, nuestro trabajo y nuestra opresión.
+26:8 Y nos sacó el Eterno de Egipto con mano fuerte y con brazo extendido, con gran temor, con señales y con prodigios.
+26:9 Y nos hizo entrar a este lugar, y nos dio esta tierra, tierra que mana leche y miel.
+26:9.1 A este lugar || Es la Casa del Santuario.
+26:9.2 Y nos dio esta tierra || Como se entiende.
+26:10 Y ahora, he aquí que traje el comienzo del fruto de la tierra que me diste, Eterno". Y lo pondrás ante el Eterno, tu Dios, y te postrarás ante el Eterno, tu Dios.
+26:10.1 Y lo pondrás || Declara que lo toma después de que lo meció el sacerdote, y lo sostiene en su mano mientras lee, y vuelve a mecerlo (Sifrí; Sucá 47).
+26:11 Y te alegrarás con todo el bien que te dio el Eterno, tu Dios, a ti y a tu casa, tú, el levita y el extranjero que está en medio de ti.
+26:11.1 Y te alegrarás con todo el bien || De aquí dijeron: no se lee la lectura de los primeros frutos sino en tiempo de alegría, desde Shavuot hasta Sucot, en que la persona recoge su grano, sus frutos, su vino y su aceite; pero desde Sucot en adelante, trae y no lee (Pesajim 36).
+26:11.2 Tú, el levita || También el levita está obligado a los primeros frutos, si plantaron dentro de sus ciudades.
+26:11.3 Y el extranjero que está en medio de ti || Trae y no lee, porque no puede decir «a nuestros padres» (Talmud de Yerushalaim, Maaser Shení 5:5).
+26:11.3* Maimónides, siguiendo ese mismo Talmud, resolvió lo contrario: el converso sí dice «nuestros padres», porque Avraham es padre de todo el que se acerca a Dios.
+26:12 Cuando acabes de dar el diezmo de todo el diezmo de tu producto en el año tercero, el año del diezmo, y lo des al levita, al extranjero, al huérfano y a la viuda, y coman en tus puertas y se sacien,
+26:12.1 Cuando acabes de dar el diezmo de todo el diezmo de tu producto en el año tercero || Cuando termines de separar los diezmos del año tercero. Fijó el tiempo de quitar y de confesar en la víspera de Pésaj del año cuarto, como está dicho (Deuteronomio 14): «al cabo de tres años sacarás…». Se dijo aquí «al cabo», y se dijo más adelante «al cabo de siete años», en cuanto a la asamblea (Deuteronomio 31): así como allí es en una fiesta, también aquí es en una fiesta. ¿O acaso, así como allí es la fiesta de Sucot, también aquí es la fiesta de Sucot? La Escritura enseña: «cuando acabes de dar el diezmo», los diezmos del año tercero: la fiesta en que se acaban los diezmos, y esta es Pésaj, que hay muchos árboles que se recogen después de Sucot. Resulta que los diezmos del tercero se acaban en Pésaj del cuarto. Y a todo el que detuvo sus diezmos lo obligó la Escritura a quitarlo de la casa (allí, 5:6).
+26:12.2 El año del diezmo || Año en que no se aplica sino un diezmo de los dos diezmos que se aplicaron en los dos años anteriores a él: que en el primer año del ciclo de siete se aplica el primer diezmo, como está dicho (Números 18): «cuando tomen de los hijos de Israel el diezmo», y el segundo diezmo, como está dicho (Deuteronomio 14): «y comerás ante el Eterno, tu Dios…, el diezmo de tu grano, de tu mosto y de tu aceite»; he aquí dos diezmos. Y vino y te enseñó aquí que en el año tercero no se aplica de aquellos dos diezmos sino uno. ¿Y cuál es? El primer diezmo; y en lugar del segundo diezmo dará el diezmo del pobre, como está dicho aquí: «y lo des al levita» lo que es suyo, he aquí el primer diezmo; «al extranjero, al huérfano y a la viuda», este es el diezmo del pobre (véase Sifrí).
+26:12.3 Y coman en tus puertas y se sacien || Dales lo suficiente para que se sacien. De aquí dijeron: no se da al pobre en la era menos de medio kav de trigo… (Sifrí; Talmud de Yerushalaim, Peá 8:5).
+26:13 dirás ante el Eterno, tu Dios: "Quité lo santo de la casa, y también lo di al levita, al extranjero, al huérfano y a la viuda, según todo tu mandamiento que me mandaste; no transgredí tus mandamientos ni olvidé.
+26:13.1 Dirás ante el Eterno, tu Dios || Confiesa que diste tus diezmos.
+26:13.2 Quité lo santo de la casa || Este es el segundo diezmo y el fruto del cuarto año (Sifrí; Maaser Shení 5:10). Y te enseñó que, si detuvo sus diezmos de dos años y no los hizo subir a Yerushalaim, tiene que hacerlos subir ahora.
+26:13.3 Y también lo di al levita || El primer diezmo. «Y también»: para incluir la ofrenda alzada y los primeros frutos.
+26:13.4 Y al extranjero, al huérfano y a la viuda || Este es el diezmo del pobre (allí mismo).
+26:13.5 Según todo tu mandamiento || Los di según su orden: no adelanté la ofrenda alzada a los primeros frutos, ni el diezmo a la ofrenda alzada, ni el segundo al primero: que la ofrenda alzada se llama «comienzo», que es la primera desde que se hizo grano; y está escrito (Éxodo 22): «tu abundancia y tu lagar no retrasarás»: no cambies el orden (Sifrí).
+26:13.6 No transgredí tus mandamientos || No separé de una especie por otra que no es de su especie, ni de lo nuevo por lo viejo (allí mismo).
+26:13.7 Ni olvidé || De bendecirte por separar los diezmos (Berajot 40).
+26:14 No comí de ello en mi duelo, no quité de ello en impureza, y no di de ello para un muerto; oí la voz del Eterno, mi Dios, hice según todo lo que me mandaste.
+26:14.1 No comí de ello en mi duelo || De aquí [se aprende] que está prohibido al que está en duelo (véase Bikurim 2:2).
+26:14.2 No quité de ello en impureza || Sea que yo esté impuro y ello puro, sea que yo esté puro y ello impuro (Sifrí). ¿Y dónde fue advertido de esto? «No podrás comer en tus puertas» (Deuteronomio 12): esto es comer con impureza, como está dicho de las cosas santas que dejaron de ser aptas (allí, 15): «en tus puertas lo comerás, el impuro y el puro…»; pero esto no podrás comerlo del modo de comer «en tus puertas» dicho en otro lugar (Yevamot 73).
+26:14.3 Y no di de ello para un muerto || Para hacerle caja y mortajas.
+26:14.4 Oí la voz del Eterno, mi Dios || Lo traje a la Casa Escogida.
+26:14.5 Hice según todo lo que me mandaste || Me alegré y alegré con ello (Sifrí; Maaser Shení 5:12).
+26:15 Mira desde la morada de tu santidad, desde el cielo, y bendice a tu pueblo, a Israel, y a la tierra que nos diste, como juraste a nuestros padres, tierra que mana leche y miel".
+26:15.1 Mira desde la morada de tu santidad || Hicimos lo que decretaste sobre nosotros; haz Tú lo que te toca hacer (Sifrí), que dijiste (Levítico 26): «si en mis estatutos andan…, daré sus lluvias en su tiempo».
+26:15.2 Que nos diste, como juraste a nuestros padres || Darnos, y cumpliste: «tierra que mana leche y miel».
+26:16 Este día el Eterno, tu Dios, te manda hacer estos estatutos y las normas; y los guardarás y los harás con todo tu corazón y con toda tu alma.
+26:16.1 Este día el Eterno, tu Dios, te manda || Cada día serán a tus ojos nuevos, como si en él, en ese día, hubieras sido mandado sobre ellos (Tanjumá).
+26:16.2 Y los guardarás y los harás || Una voz del cielo lo bendice: «Trajiste primeros frutos hoy; que merezcas [traerlos] el año que viene» (allí mismo).
+26:17 Al Eterno distinguiste hoy para que sea tu Dios, y para andar por sus caminos, guardar sus estatutos, sus mandamientos y sus normas, y oír su voz.
+26:17.1 Distinguiste [heemarta]… te distinguió [heemirjá] || No hay para ellos testigo que pruebe en la Escritura; y a mí me parece que es expresión de apartar y separar: «lo separaste para ti de los dioses extraños, para que sea tu Dios; y Él te apartó para sí de los pueblos de la tierra, para que seas para Él pueblo de tesoro propio». Y hallé para ellos un testigo, y es expresión de gloria, como (Salmos 94) «se glorían [yitameru] todos los que hacen iniquidad».
+26:18 Y el Eterno te distinguió hoy para que seas para Él pueblo de tesoro propio, como te habló, y para guardar todos sus mandamientos,
+26:18.1 Como te habló || «Y serán para mí tesoro propio» [Éxodo 19].
+26:19 y para ponerte en lo alto sobre todas las naciones que hizo, para alabanza, para nombre y para gloria, y para que seas pueblo santo para el Eterno, tu Dios, como habló».
+26:19.1 Y para que seas pueblo santo… como habló || «Y serán para mí santos» (Levítico 20:26).
+27:1 Mandó Moshé, y los ancianos de Israel, al pueblo, diciendo: «Guarden todo el mandamiento que yo les mando hoy.
+27:1.1 Guarden [shamor] todo el mandamiento || Expresión de presente, גרדנ״ט [guardando] en laaz.
+27:2 Y será, el día en que pasen el Yardén a la tierra que el Eterno, tu Dios, te da, que levantarás para ti piedras grandes y las cubrirás con cal.
+27:2.1 Que levantarás para ti || En el Yardén; y después sacarás de allí otras y construirás de ellas un altar en el monte Eval. Resulta que dices: tres clases de piedras hubo: doce en el Yardén, y otras tantas en el Guilgal, y otras tantas en el monte Eval, como se dice en el tratado de Sotá (folio 35).
+27:3 Y escribirás sobre ellas todas las palabras de esta Torá cuando pases, para que entres a la tierra que el Eterno, tu Dios, te da, tierra que mana leche y miel, como te habló el Eterno, Dios de tus padres.
+27:4 Y será, cuando pasen el Yardén, que levantarán estas piedras que yo les mando hoy en el monte Eval, y las cubrirás con cal.
+27:5 Y construirás allí un altar para el Eterno, tu Dios, altar de piedras; no blandirás sobre ellas hierro.
+27:6 De piedras enteras construirás el altar del Eterno, tu Dios, y ofrecerás sobre él ofrendas de elevación al Eterno, tu Dios.
+27:7 Y sacrificarás ofrendas de paz y comerás allí, y te alegrarás ante el Eterno, tu Dios.
+27:8 Y escribirás sobre las piedras todas las palabras de esta Torá, bien explicadas».
+27:8.1 Bien explicadas || En setenta lenguas (allí, 32).
+27:8.1* Setenta lenguas: una por cada nación del mundo. La Torá se escribió en piedra para que cualquiera pudiera leerla.
+27:9 Habló Moshé, y los sacerdotes levitas, a todo Israel, diciendo: «Atiende y oye, Israel: este día fuiste hecho pueblo para el Eterno, tu Dios.
+27:9.1 Atiende [hasket] || Como en el Targum.
+27:9.2 Este día fuiste hecho pueblo || Cada día será a tus ojos como si hoy hubieras entrado con Él en el pacto (Berajot 63).
+27:10 Y oirás la voz del Eterno, tu Dios, y harás sus mandamientos y sus estatutos que yo te mando hoy».
+27:11 Mandó Moshé al pueblo en aquel día, diciendo:
+27:12 «Estos estarán de pie para bendecir al pueblo sobre el monte Guerizim, cuando pasen el Yardén: Shimón, Leví, Yehudá, Yisajar, Yosef y Binyamín.
+27:12.1 Para bendecir al pueblo || Como se dice en el tratado de Sotá (folio 32): seis tribus subieron a la cima del monte Guerizim y seis a la cima del monte Eval, y los sacerdotes, los levitas y el arca, abajo, en medio. Volvieron los levitas el rostro hacia el monte Guerizim y empezaron con bendición: «Bendito el hombre que no haga escultura ni imagen fundida…», y estos y estos responden «amén». Volvieron el rostro hacia el monte Eval y empezaron con maldición, y dicen: «Maldito el hombre que haga escultura…», y así todos, hasta «maldito el que no sostenga».
+27:13 Y estos estarán de pie por la maldición en el monte Eval: Reuvén, Gad y Asher, Zevulún, Dan y Naftalí.
+27:14 Y responderán los levitas y dirán a todo hombre de Israel, en voz alta:
+27:15 "Maldito el hombre que haga escultura o imagen fundida, abominación del Eterno, obra de manos de artesano, y la ponga en secreto". Y responderá todo el pueblo y dirá: "Amén".
+27:16 "Maldito el que desprecia a su padre y a su madre". Y dirá todo el pueblo: "Amén".
+27:16.1 El que desprecia a su padre || Lo tiene en poco; expresión de «y sea despreciado tu hermano» (Deuteronomio 25).
+27:17 "Maldito el que hace retroceder el límite de su prójimo". Y dirá todo el pueblo: "Amén".
+27:17.1 El que hace retroceder el límite || Lo hace volver atrás y roba el terreno; expresión de «y fue echado atrás» (Isaías 59).
+27:18 "Maldito el que extravía a un ciego en el camino". Y dirá todo el pueblo: "Amén".
+27:18.1 El que extravía a un ciego || Al que está ciego en una cosa, y le da un mal consejo.
+27:19 "Maldito el que tuerce el juicio del extranjero, del huérfano y de la viuda". Y dirá todo el pueblo: "Amén".
+27:20 "Maldito el que se acuesta con la mujer de su padre, porque descubrió la orilla del manto de su padre". Y dirá todo el pueblo: "Amén".
+27:21 "Maldito el que se acuesta con cualquier animal". Y dirá todo el pueblo: "Amén".
+27:22 "Maldito el que se acuesta con su hermana, hija de su padre o hija de su madre". Y dirá todo el pueblo: "Amén".
+27:23 "Maldito el que se acuesta con su suegra". Y dirá todo el pueblo: "Amén".
+27:24 "Maldito el que golpea a su prójimo en secreto". Y dirá todo el pueblo: "Amén".
+27:24.1 El que golpea a su prójimo en secreto || De la mala lengua lo dice. Vi en la enseñanza de Rabí Moshé el predicador: once «malditos» hay aquí, frente a once tribus; y frente a Shimón no escribió «maldito», porque no tenía en su corazón bendecirlo antes de su muerte cuando bendijo a las demás tribus; por eso no quiso maldecirlo.
+27:24.1* Hablar mal de alguien a sus espaldas es golpearlo donde no puede defenderse.
+27:25 "Maldito el que toma soborno para golpear de muerte a un inocente". Y dirá todo el pueblo: "Amén".
+27:26 "Maldito el que no sostenga las palabras de esta Torá para hacerlas". Y dirá todo el pueblo: "Amén".
+27:26.1 El que no sostenga || Aquí incluyó toda la Torá entera, y la recibieron sobre sí con maldición y con juramento.
+28:1 Y será, si oír, oyes la voz del Eterno, tu Dios, para guardar y hacer todos sus mandamientos que yo te mando hoy, que te pondrá el Eterno, tu Dios, en lo alto sobre todas las naciones de la tierra.
+28:2 Y vendrán sobre ti todas estas bendiciones y te alcanzarán, cuando oigas la voz del Eterno, tu Dios:
+28:3 bendito tú en la ciudad y bendito tú en el campo;
+28:4 bendito el fruto de tu vientre, el fruto de tu tierra y el fruto de tu ganado, las crías de tus vacas y los rebaños de tus ovejas;
+28:4.1 Las crías [shegar] de tus vacas || Los hijos de tu ganado, que el animal echa [meshagueret] de sus entrañas.
+28:4.2 Y los rebaños [ashterot] de tus ovejas || Como en el Targum. Y nuestros maestros dijeron: ¿por qué se llamaron ashtarot? Porque enriquecen [maashirot] a sus dueños y los sostienen, como esas ashtarot, que son peñas fuertes.
+28:5 bendita tu canasta y tu amasadera;
+28:5.1 Bendita tu canasta || Tus frutos. Otra explicación: «tu canasta», cosa húmeda que cuelas en canastas.
+28:5.2 Y tu amasadera [mishártejá] || Cosa seca que queda [nishar] en la vasija y no escurre.
+28:6 bendito tú al entrar y bendito tú al salir.
+28:6.1 Bendito tú al entrar y bendito tú al salir || Que sea tu salida del mundo sin pecado, como tu entrada al mundo (Bavá Metsiá 107).
+28:7 Pondrá el Eterno a tus enemigos que se levanten contra ti golpeados ante ti; por un camino saldrán hacia ti, y por siete caminos huirán ante ti.
+28:7.1 Y por siete caminos huirán ante ti || Así es el modo de los que huyen asustados: se dispersan hacia todo lado.
+28:8 Mandará el Eterno contigo la bendición en tus graneros y en todo lo que emprenda tu mano, y te bendecirá en la tierra que el Eterno, tu Dios, te da.
+28:9 Te levantará el Eterno para sí como pueblo santo, como te juró, cuando guardes los mandamientos del Eterno, tu Dios, y andes por sus caminos.
+28:10 Y verán todos los pueblos de la tierra que el nombre del Eterno es llamado sobre ti, y te temerán.
+28:11 Y te hará abundar el Eterno para bien en el fruto de tu vientre, en el fruto de tu ganado y en el fruto de tu tierra, sobre la tierra que juró el Eterno a tus padres darte.
+28:12 Abrirá el Eterno para ti su buen tesoro, el cielo, para dar la lluvia de tu tierra en su tiempo y para bendecir toda obra de tu mano; y prestarás a muchas naciones, y tú no tomarás prestado.
+28:13 Y te pondrá el Eterno por cabeza y no por cola, y estarás solo arriba y no estarás abajo, cuando oigas los mandamientos del Eterno, tu Dios, que yo te mando hoy para guardar y hacer,
+28:14 y no te apartes de todas las palabras que yo les mando hoy, a derecha ni a izquierda, para ir tras otros dioses para servirlos.
+28:15 Y será, si no oyes la voz del Eterno, tu Dios, para guardar y hacer todos sus mandamientos y sus estatutos que yo te mando hoy, que vendrán sobre ti todas estas maldiciones y te alcanzarán:
+28:16 maldito tú en la ciudad y maldito tú en el campo;
+28:17 maldita tu canasta y tu amasadera;
+28:18 maldito el fruto de tu vientre y el fruto de tu tierra, las crías de tus vacas y los rebaños de tus ovejas;
+28:19 maldito tú al entrar y maldito tú al salir.
+28:20 Enviará el Eterno contra ti la carencia, el tumulto y la reprensión en todo lo que emprenda tu mano que hagas, hasta que seas destruido y hasta que perezcas pronto, por la maldad de tus obras, porque me abandonaste.
+28:20.1 La carencia [meerá] || Falta, como «tsaráat dañina [mameret]» (Levítico 13).
+28:20.2 El tumulto || Alboroto, ruido de espantos.
+28:21 Hará el Eterno que se te pegue la peste, hasta que te acabe de sobre la tierra a la que tú entras para heredarla.
+28:22 Te golpeará el Eterno con consunción, con fiebre, con inflamación, con ardor, con espada, con tizón y con añublo, y te perseguirán hasta que perezcas.
+28:22.1 Con consunción [shajéfet] || Que su carne se consume y se hincha.
+28:22.2 Con fiebre [kadájat] || Expresión de «porque un fuego se encendió [kadejá] en mi ira» (Deuteronomio 32); y es el fuego de los enfermos, מלו״וי [malavei, fiebre] en laaz, que es muy caliente.
+28:22.3 Con inflamación || Más caliente que la fiebre; y son clases de enfermedades.
+28:22.4 Con ardor [jarjur] || Enfermedad que lo calienta dentro del cuerpo, y siempre tiene sed de agua; y en laaz אישטרד״ימנט [ardor]. Expresión de «y mis huesos arden [jara] de sequedad» (Job 30), «se quemó [najar] el fuelle por el fuego» (Jeremías 6).
+28:22.5 Con espada || Traerá sobre ti tropas.
+28:22.6 Con tizón y con añublo || Golpe del grano que hay en los campos.
+28:22.7 Tizón [shidafón] || Viento del oriente; אשלי״דה [quemado] en laaz.
+28:22.8 Añublo [yerakón] || Sequedad, y la cara del grano palidece y se vuelve verde amarillenta; קמ״א (otra versión: קרו״א) en laaz.
+28:22.9 Hasta que perezcas || El Targum es «hasta que perezcas»; es decir, hasta perecer tú, que te acabes por ti mismo.
+28:23 Y será tu cielo que está sobre tu cabeza cobre, y la tierra que está debajo de ti, hierro.
+28:23.1 Y será tu cielo que está sobre tu cabeza cobre || Estas maldiciones Moshé las dijo de su propia boca; y las del monte Sinaí, de boca del Santo, bendito sea, las dijo, como se entiende. Y así está dicho (Levítico 26): «y si no me oyen…, y si andan conmigo con descuido»; y aquí dice: «la voz del Eterno, tu Dios…, hará el Eterno que se te pegue…, te golpeará el Eterno». Aligeró Moshé en sus maldiciones, al decirlas en singular. Y también en esta maldición aligeró: que en las primeras dice «su cielo como hierro y su tierra como cobre»: que el cielo no sudará, como el hierro no suda, y por esto habrá sequedad en el mundo, y la tierra sudará, como el cobre suda, y pudrirá sus frutos. Y aquí dice «tu cielo cobre y tu tierra hierro»: que el cielo sudará; aunque no vaciarán lluvia, de todas maneras no habrá sequedad de perdición en el mundo; y la tierra no sudará, como el hierro no suda, y los frutos no se pudren. Y de todas maneras es maldición: sea que esté como cobre, sea que esté como hierro, no sacará frutos; y así el cielo no vaciará lluvia (Sifrá, Levítico 26).
+28:23.1* Rashí nota que Moshé, obligado a decir palabras duras, las dice con la mano más suave que puede.
+28:24 Dará el Eterno por lluvia de tu tierra polvillo y polvo; del cielo bajará sobre ti, hasta que seas destruido.
+28:24.1 Por lluvia de tu tierra polvillo y polvo || «Viento después de la lluvia»: baja lluvia, y no toda la que necesita, y no hay en ella para asentar el polvo; y el viento viene y levanta el polvillo, y cubre la hierba de las semillas, que están húmedas del agua, y se pega a ellas, y se hace lodo, y se seca, y se pudren (Taanit 3).
+28:25 Te pondrá el Eterno golpeado ante tus enemigos; por un camino saldrás hacia él, y por siete caminos huirás ante él; y serás espanto para todos los reinos de la tierra.
+28:25.1 Espanto [zaavá] || Terror y temblor: que temblarán todos los que oigan tus golpes, por ti, y dirán: «Ay de nosotros, que no venga sobre nosotros como vino sobre estos».
+28:26 Y será tu cadáver comida para toda ave del cielo y para el animal de la tierra, y no habrá quien los espante.
+28:27 Te golpeará el Eterno con las úlceras de Egipto, con tumores, con sarna y con costras, de lo que no podrás sanar.
+28:27.1 Con las úlceras de Egipto || Eran muy malas: húmedas por dentro y secas por fuera, como se dice en Bejorot (folio 41).
+28:27.2 Sarna [garav] || Úlcera húmeda.
+28:27.3 Costras [jeres] || Úlcera seca como el barro cocido [jeres].
+28:28 Te golpeará el Eterno con locura, con ceguera y con pasmo del corazón.
+28:28.1 Y con pasmo del corazón || Cerrazón del corazón; אשטור״דישון [aturdimiento] en laaz.
+28:29 Y andarás a tientas al mediodía, como anda a tientas el ciego en la oscuridad, y no harás prosperar tus caminos; y estarás solo oprimido y robado todos los días, y no habrá quien salve.
+28:29.1 Oprimido || En todas tus obras habrá disputa.
+28:30 Te desposarás con una mujer, y otro hombre se acostará con ella; construirás una casa y no habitarás en ella; plantarás una viña y no la redimirás.
+28:30.1 Se acostará con ella [yishgalena] || Expresión de shegal, concubina; y la Escritura lo cambió por una expresión más digna, yishkavena; y esto es corrección de los escribas.
+28:30.2 No la redimirás || En el cuarto año, para comer su fruto (Meguilá 25).
+28:31 Tu toro será degollado ante tus ojos, y no comerás de él; tu asno será robado de ante ti, y no volverá a ti; tus ovejas serán dadas a tus enemigos, y no tendrás quien salve.
+28:32 Tus hijos y tus hijas serán dados a otro pueblo, y tus ojos lo verán y se consumirán por ellos todo el día, y no habrá fuerza en tu mano.
+28:32.1 Y se consumirán por ellos || Esperan que vuelvan y no vuelven. Toda espera que no llega se llama consumirse de los ojos.
+28:33 El fruto de tu tierra y todo tu trabajo lo comerá un pueblo que no conociste, y estarás solo oprimido y quebrantado todos los días.
+28:34 Y estarás loco por lo que vean tus ojos que verás.
+28:35 Te golpeará el Eterno con úlcera mala en las rodillas y en las piernas, de lo que no podrás sanar, desde la planta de tu pie hasta tu coronilla.
+28:36 Te conducirá el Eterno, a ti y a tu rey que levantes sobre ti, a una nación que no conociste tú ni tus padres, y servirás allí a otros dioses, madera y piedra.
+28:37 Y serás asombro, proverbio y habladuría entre todos los pueblos a los que te lleve el Eterno.
+28:37.1 Asombro [shamá] || Como pasmo; אש״ו אשטורדישו״ן [aturdimiento]: todo el que te vea se asombrará de ti.
+28:37.2 Proverbio || Cuando venga un mal golpe sobre una persona, dirán: «Este se parece al golpe de Fulano».
+28:37.3 Y habladuría [sheniná] || Expresión de «las enseñarás con agudeza» [veshinantam] (Deuteronomio 6): hablarán de ti. Y así su Targum, veleshoé, expresión de contar.
+28:38 Mucha semilla sacarás al campo, y poco recogerás, porque lo acabará la langosta.
+28:38.1 Lo acabará [yajselenu] || Lo consumirá; y por esto se llama jasil [una langosta], que lo acaba todo.
+28:39 Viñas plantarás y trabajarás, y vino no beberás ni guardarás, porque lo comerá el gusano.
+28:40 Olivos tendrás en todo tu límite, y con aceite no te ungirás, porque se caerá tu aceituna.
+28:40.1 Se caerá [yishal] || Dejará caer sus frutos; expresión de «y salte [venashal] el hierro» (Deuteronomio 19).
+28:41 Hijos e hijas engendrarás, y no serán para ti, porque irán en cautiverio.
+28:42 Todo tu árbol y el fruto de tu tierra lo empobrecerá la langosta tselatsal.
+28:42.1 Lo empobrecerá [yeyaresh] la langosta || La langosta lo hará pobre [rash] de fruto.
+28:42.2 Lo empobrecerá || Lo hará pobre.
+28:42.3 Tselatsal || Una clase de langosta. Y no se puede explicar yeyaresh como expresión de heredar, que si fuera así debía escribir yirash; ni como expresión de expulsar y echar, que si fuera así debía escribir yorish.
+28:43 El extranjero que está en medio de ti subirá sobre ti arriba, arriba, y tú bajarás abajo, abajo.
+28:44 Él te prestará y tú no le prestarás; él será cabeza y tú serás cola.
+28:45 Y vendrán sobre ti todas estas maldiciones, y te perseguirán y te alcanzarán, hasta que seas destruido, porque no oíste la voz del Eterno, tu Dios, para guardar sus mandamientos y sus estatutos que te mandó.
+28:46 Y serán en ti por señal y por prodigio, y en tu descendencia, para siempre.
+28:47 Porque no serviste al Eterno, tu Dios, con alegría y con buen corazón, por la abundancia de todo,
+28:47.1 Por la abundancia de todo || Cuando todavía tenías todo bien.
+28:47.1* La queja no es solo por no servir, sino por hacerlo sin alegría teniendo todo. La alegría también es parte del pacto.
+28:48 servirás a tus enemigos que enviará el Eterno contra ti, con hambre, con sed, con desnudez y con falta de todo; y pondrá un yugo de hierro sobre tu cuello, hasta destruirte.
+28:49 Alzará el Eterno contra ti una nación de lejos, del extremo de la tierra, como vuela el águila, nación cuya lengua no entenderás,
+28:49.1 Como vuela el águila || De repente, y su camino prospera, y son ligeros sus caballos.
+28:49.2 Cuya lengua no entenderás [tishmá] || No reconocerás su lengua. Y así, «oyes [tishmá] un sueño para interpretarlo» (Génesis 41), y así, «que Yosef entendía [shoméa]» (allí, 42); אינטינד״רי [entender].
+28:50 nación de rostro duro, que no favorecerá el rostro del anciano ni agraciará al joven.
+28:51 Y comerá el fruto de tu ganado y el fruto de tu tierra, hasta que seas destruido; que no te dejará grano, mosto ni aceite, crías de tus vacas ni rebaños de tus ovejas, hasta hacerte perecer.
+28:52 Y te sitiará en todas tus puertas, hasta someter tus murallas altas y fortificadas en que tú confías, en toda tu tierra; y te sitiará en todas tus puertas, en toda tu tierra que te dio el Eterno, tu Dios.
+28:52.1 Hasta someter [rédet] tus murallas || Expresión de dominio y conquista.
+28:53 Y comerás el fruto de tu vientre, la carne de tus hijos y de tus hijas que te dio el Eterno, tu Dios, en el sitio y en la angustia con que te angustiará tu enemigo.
+28:53.1 Y comerás… la carne de tus hijos… en el sitio || Porque sitiarán la ciudad y habrá allí angustia, apretura de hambre.
+28:54 El hombre más tierno en ti y el muy delicado será malo su ojo con su hermano, con la mujer de su seno y con el resto de sus hijos que deje,
+28:54.1 El más tierno en ti y el delicado || Es el tierno, es el delicado: expresión de regalo; y «por la delicadeza y la ternura» prueba que los dos son uno. Aunque es delicado y su ánimo aborrece una cosa asquerosa, le será dulce, por su hambre, la carne de sus hijos y de sus hijas, hasta que «será malo su ojo» con sus hijos que quedan, «de dar a uno de ellos de la carne de sus hijos», los hermanos de ellos, «que coma». Otra explicación: «el más tierno en ti»: el compasivo y blando de corazón, por la mucha hambre se harán crueles, y no darán de la carne de sus hijos degollados a sus hijos que quedan.
+28:55 de dar a uno de ellos de la carne de sus hijos que coma, por no quedarle nada, en el sitio y en la angustia con que te angustiará tu enemigo en todas tus puertas.
+28:56 La más tierna en ti y la delicada, que no probó la planta de su pie posarse sobre la tierra por la delicadeza y la ternura, será malo su ojo con el hombre de su seno, con su hijo y con su hija,
+28:56.1 Será malo su ojo con el hombre de su seno, con su hijo y con su hija || Los grandes.
+28:57 y con la criatura que sale de entre sus pies y con sus hijos que dé a luz, porque los comerá por falta de todo, en secreto, en el sitio y en la angustia con que te angustiará tu enemigo en tus puertas.
+28:57.1 Y con la criatura que sale de ella || Sus hijos pequeños: con todos ellos será mezquino su ojo, cuando coma a uno, de dar de la carne al que está junto a ella.
+28:58 Si no guardas para hacer todas las palabras de esta Torá escritas en este libro, para temer este nombre honrado y temible, al Eterno, tu Dios,
+28:59 hará extraordinarios el Eterno tus golpes y los golpes de tu descendencia, golpes grandes y fieles, y enfermedades malas y fieles.
+28:59.1 Hará extraordinarios el Eterno tus golpes || Extraordinarios y separados de los demás golpes.
+28:59.2 Y fieles || Para castigarte, para cumplir su misión.
+28:60 Y hará volver contra ti toda dolencia de Egipto que temiste, y se pegarán a ti.
+28:60.1 Que temiste || Los golpes. Cuando los de Israel veían golpes extraños que venían sobre Egipto, los temían, que no vinieran también sobre ellos. Sabe que así está escrito: «si oír, oyes…, toda enfermedad que puse en Egipto no pondré en ti» (Éxodo 15): no se atemoriza a la persona sino con una cosa que ella teme.
+28:61 También toda enfermedad y todo golpe que no está escrito en el libro de esta Torá, los hará subir el Eterno sobre ti, hasta que seas destruido.
+28:61.1 Los hará subir || Expresión de subir.
+28:62 Y quedarán con poca gente, en lugar de lo que fueron, como las estrellas del cielo en abundancia, porque no oíste la voz del Eterno, tu Dios.
+28:62.1 Y quedarán con poca gente, en lugar de… || Pocos en lugar de muchos.
+28:63 Y será, como se alegró el Eterno sobre ustedes en hacerles bien y en multiplicarlos, así hará alegrarse el Eterno sobre ustedes en hacerlos perecer y en destruirlos; y serán arrancados de sobre la tierra a la que tú entras para heredarla.
+28:63.1 Así hará alegrarse [yasís] el Eterno || A sus enemigos, «sobre ustedes, en hacerlos perecer…».
+28:63.1* Dios no se alegra del dolor: hace que otros se alegren. Los sabios enseñaron que ni siquiera la caída del malvado le da alegría (Meguilá 10).
+28:63.2 Y serán arrancados || Expresión de arrancar; y así (Proverbios 15), «la casa de los soberbios arrancará el Eterno».
+28:64 Y te dispersará el Eterno entre todos los pueblos, de un extremo de la tierra hasta el otro extremo de la tierra, y servirás allí a otros dioses que no conociste tú ni tus padres, madera y piedra.
+28:64.1 Y servirás allí a otros dioses || Como en el Targum: no servicio de divinidad propiamente, sino que pagan tributo e impuestos por cabeza a los sacerdotes de la idolatría.
+28:65 Y entre aquellas naciones no reposarás, y no habrá descanso para la planta de tu pie; y te dará el Eterno allí un corazón que tiembla, consumirse de ojos y angustia de alma.
+28:65.1 No reposarás [targuía] || No descansarás, como «y este es el reposo» (Isaías 28).
+28:65.2 Un corazón que tiembla [ragaz] || Un corazón temeroso, como en el Targum, «que teme»; como (Isaías 14) «el sheol, abajo, tembló por ti»; (Éxodo 15) «oyeron los pueblos, tiemblan»; (2 Samuel 22) «los cimientos del cielo temblaron».
+28:65.3 Y consumirse de ojos || Espera salvación, y no vendrá.
+28:66 Y estará tu vida colgada para ti enfrente, y temerás noche y día, y no confiarás en tu vida.
+28:66.1 Tu vida colgada para ti || En la duda. Toda duda se llama «colgada»: «quizá moriré hoy por la espada que viene sobre nosotros». Y nuestros maestros lo interpretaron: este es el que compra grano del mercado.
+28:66.2 Y no confiarás en tu vida || Este es el que se apoya en el panadero (véase Menajot 103).
+28:67 Por la mañana dirás: "Quién diera que fuera la tarde", y por la tarde dirás: "Quién diera que fuera la mañana", por el temor de tu corazón que temerás y por lo que vean tus ojos que verás.
+28:67.1 Por la mañana dirás: «Quién diera que fuera la tarde» || Y sea la tarde de ayer.
+28:67.2 Y por la tarde dirás: «Quién diera que fuera la mañana» || La de esa mañana: que las angustias se hacen fuertes siempre, y cada hora su maldición es mayor que la anterior (véase Sotá 49).
+28:68 Y te hará volver el Eterno a Egipto en barcos, por el camino del que te dije: No volverás más a verlo; y se ofrecerán en venta allí a tus enemigos por siervos y por siervas, y no habrá quien compre».
+28:68.1 En barcos || En naves, en cautiverio.
+28:68.2 Y se ofrecerán en venta allí a tus enemigos || Ustedes buscan ser vendidos a ellos por siervos y por siervas.
+28:68.3 Y no habrá quien compre || Porque decretarán sobre ti muerte y exterminio.
+28:68.4 Y se ofrecerán en venta [vehitmakartem] || En laaz איפורוונדרי״ץ וו״ש [y se venderán ustedes mismos]. Y no es correcto explicar vehitmakartem con la expresión «y serán vendidos» por medio de otros vendedores, porque está dicho después: «y no habrá quien compre».
+28:69 Estas son las palabras del pacto que mandó el Eterno a Moshé cortar con los hijos de Israel en la tierra de Moav, además del pacto que cortó con ellos en Jorev.
+28:69.1 Cortar con los hijos de Israel || Que reciban sobre sí la Torá con maldición y con juramento.
+28:69.2 Además del pacto || Las maldiciones de Levítico, que se dijeron en Sinaí.
+29:1 Llamó Moshé a todo Israel y les dijo: «Ustedes vieron todo lo que hizo el Eterno ante sus ojos en la tierra de Egipto, al Faraón, a todos sus siervos y a toda su tierra:
+29:2 las grandes pruebas que vieron tus ojos, aquellas señales y prodigios grandes.
+29:3 Y no les dio el Eterno corazón para saber, ojos para ver ni oídos para oír, hasta este día.
+29:3.1 Y no les dio el Eterno corazón para saber || Reconocer las bondades del Santo, bendito sea, y apegarse a Él.
+29:3.2 Hasta este día || Oí que en aquel mismo día en que dio Moshé el libro de la Torá a los hijos de Leví, como está escrito (Deuteronomio 31): «y la dio a los sacerdotes, hijos de Leví», vino todo Israel ante Moshé y le dijo: «Moshé, maestro nuestro: también nosotros estuvimos de pie en Sinaí y recibimos la Torá, y nos fue dada a nosotros. ¿Y por qué pones a los hijos de tu tribu al mando de ella? Y nos dirán el día de mañana: "No a ustedes les fue dada, a nosotros nos fue dada"». Y se alegró Moshé por la cosa, y por esto les dijo: «este día fuiste hecho pueblo…» [27:9]: este día entendí que ustedes están apegados y quieren al Omnipresente.
+29:3.2* La gente protesta porque no quiere quedarse sin la Torá, y Moshé se alegra. Ese día supo que ya era de todos.
+29:4 Y los conduje cuarenta años en el desierto; no se gastaron sus vestidos de sobre ustedes, y tu sandalia no se gastó de tu pie.
+29:5 Pan no comieron, y vino y bebida fuerte no bebieron, para que supieran que Yo soy el Eterno, su Dios.
+29:6 Y vinieron a este lugar, y salió Sijón, rey de Jeshbón, y Og, rey del Bashán, a nuestro encuentro para la guerra, y los golpeamos.
+29:6.1 Y vinieron a este lugar || Ahora se ven a sí mismos con grandeza y honor: no pateen contra el Omnipresente, y no se enaltezca su corazón; «y guardarán las palabras de este pacto». Otra explicación: «y no les dio el Eterno corazón para saber»: que no alcanza una persona el fin del pensamiento de su maestro y la sabiduría de su estudio hasta los cuarenta años; y por eso no fue estricto con ustedes el Omnipresente «hasta este día»; pero de aquí en adelante será estricto; y por eso, «guardarán las palabras de este pacto…» (Avodá Zará 5).
+29:7 Y tomamos su tierra y la dimos por heredad al reuvenita, al gadita y a la mitad de la tribu del menashita.
+29:8 Y guardarán las palabras de este pacto y las harán, para que tengan éxito en todo lo que hagan».
